@@ -1,0 +1,10 @@
+# Bancos personales o comerciales: nunca al repositorio
+Banco_preguntas*.json
+banco*.json
+*.private.json
+*privado*.json
+ESPECIALIZADAS_revision.md
+__pycache__/
+*.pyc
+fuente/dist/
+.DS_Store

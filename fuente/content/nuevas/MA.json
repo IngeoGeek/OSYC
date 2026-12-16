@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "MA-001",
+  "id_situacion": "MA-s01",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento numérico",
+  "situacion": "En grado 7.° del colegio Los Andes de Tunja, la docente Marcela planteó: «6 pintores pintan 4 salones en 5 días trabajando 8 horas diarias. ¿Cuántos días necesitarán 4 pintores para pintar 6 salones trabajando 6 horas diarias, al mismo ritmo?». Mateo escribió 5 · (4/6) · (6/4) · (6/8) = 3,75 días. Lucía organizó una tabla con las cuatro magnitudes y marcó con flechas cuáles aumentan o disminuyen cuando aumentan los días. La pintura cuesta $85.000 por galón y el grupo tiene 32 estudiantes, datos que aparecen en la hoja pero no se usan en el problema.",
+  "pregunta": "Con un análisis correcto de proporcionalidad compuesta, ¿cuántos días necesitan los 4 pintores para terminar los 6 salones?",
+  "opciones": {
+   "A": "6,67 días aproximadamente",
+   "B": "8,4375 días",
+   "C": "15 días"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Trata los pintores como directos (factor 4/6): con menos pintores se necesitan más días, de modo que el factor correcto es 6/4",
+   "B": "Trata las horas diarias como directas (factor 6/8): 5 · 1,5 · 1,5 · 0,75 = 8,4375; menos horas diarias exigen más días, no menos",
+   "C": "Los días son directos con los salones (6/4) e inversos con pintores (6/4) y horas (8/6): 5 · 1,5 · 1,5 · 4/3 = 15"
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En la proporcionalidad compuesta cada magnitud se compara por separado con la incógnita, manteniendo fijas las demás, y se decide si la relación es directa (el factor es nuevo/antiguo) o inversa (el factor es antiguo/nuevo). **Interpretación.** Más salones exigen más días (directa); más pintores o más horas diarias exigen menos días (inversas). **En este caso.** Días = 5 · (6/4) · (6/4) · (8/6) = 5 · 1,5 · 1,5 · 1,333… = 15 días. Comprobación por horas-pintor: 6 · 8 · 5 = 240 horas-pintor para 4 salones, es decir, 60 por salón; 6 salones requieren 360 horas-pintor y 4 · 6 = 24 horas-pintor por día, luego 360 ÷ 24 = 15. **Las trampas.** 8,4375 sale de tomar las horas como directas y 6,67 de tomar los pintores como directos; el precio del galón y el número de estudiantes son datos de relleno.",
+  "recordatorio": "En la regla de tres compuesta, cada magnitud se compara sola con la incógnita: directa, nuevo/antiguo; inversa, antiguo/nuevo.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-002",
+  "id_situacion": "MA-s01",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento numérico",
+  "situacion": "En grado 7.° del colegio Los Andes de Tunja, la docente Marcela planteó: «6 pintores pintan 4 salones en 5 días trabajando 8 horas diarias. ¿Cuántos días necesitarán 4 pintores para pintar 6 salones trabajando 6 horas diarias, al mismo ritmo?». Mateo escribió 5 · (4/6) · (6/4) · (6/8) = 3,75 días. Lucía organizó una tabla con las cuatro magnitudes y marcó con flechas cuáles aumentan o disminuyen cuando aumentan los días. La pintura cuesta $85.000 por galón y el grupo tiene 32 estudiantes, datos que aparecen en la hoja pero no se usan en el problema.",
+  "pregunta": "Al revisar el cuaderno, ¿qué diagnóstico describe con precisión el procedimiento con el que Mateo obtuvo 3,75 días?",
+  "opciones": {
+   "A": "usó bien la razón de salones, pero tomó pintores y horas como directas, siendo inversas",
+   "B": "invirtió la razón de los salones, que es directa, y por eso obtuvo menos días de los que debía",
+   "C": "omitió la magnitud horas diarias y solo comparó pintores con salones"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Mateo escribió 6/4 para salones (correcto) y 4/6 y 6/8 para pintores y horas, que son los factores de una relación directa",
+   "B": "En su producto aparece 6/4 para los salones, que es el factor correcto; el error no está en esa magnitud",
+   "C": "Su producto sí incluye el factor 6/8 de las horas; no omitió la magnitud, sino que la trató con la relación equivocada"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** Diagnosticar un error exige reconstruir el procedimiento del estudiante factor por factor y compararlo con la relación correcta de cada magnitud con la incógnita. **Interpretación.** En 5 · (4/6) · (6/4) · (6/8) cada factor corresponde a una magnitud: 4/6 a los pintores, 6/4 a los salones y 6/8 a las horas. **En este caso.** El factor de salones (6/4) es correcto porque la relación es directa. Los de pintores (4/6) y horas (6/8) son los de una relación directa, cuando ambas son inversas respecto a los días; con 6/4 y 8/6 se obtiene 15 días. El producto de Mateo da 3,75 días, un resultado que además debió alertarlo: menos pintores, menos horas y más salones no pueden reducir el tiempo. **Las trampas.** Decir que invirtió la razón de salones contradice lo escrito, y decir que omitió las horas desconoce el factor 6/8 presente en su cuaderno.",
+  "recordatorio": "Antes de corregir, lea cada factor del estudiante y pregúntese a qué magnitud corresponde y si respeta su relación.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-003",
+  "id_situacion": "MA-s02",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento numérico",
+  "situacion": "En grado 6.° del colegio San José de Sogamoso, el docente Andrés propuso este problema: en la feria de ciencias, tres luces se encienden cada 12, 18 y 30 segundos, respectivamente, y a las 7:00:00 se encendieron juntas. La exposición dura 10 minutos y el cartel mide 2 metros de ancho. Sofía multiplicó 12 · 18 · 30 = 6480 segundos y concluyó que las luces no vuelven a coincidir durante la exposición. Julián afirmó que, como mcd · mcm es igual al producto cuando se trata de dos números, para tres números basta calcular 6480 ÷ mcd(12, 18, 30).",
+  "pregunta": "¿Cuántas veces se encienden juntas las tres luces durante los 10 minutos de la exposición, contando el encendido de las 7:00:00?",
+  "opciones": {
+   "A": "4 veces",
+   "B": "3 veces",
+   "C": "1 vez"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "mcm(12, 18, 30) = 180 s; en 600 s coinciden en 0, 180, 360 y 540 s: cuatro encendidos simultáneos",
+   "B": "Cuenta las coincidencias en 180, 360 y 540 s, pero omite el encendido de las 7:00:00 que la pregunta pide incluir",
+   "C": "Sigue a Sofía: confunde el mcm con el producto 6480 s, que es un múltiplo común pero no el menor"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Paso omitido",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** Los eventos periódicos coinciden en los múltiplos comunes de sus periodos, y la primera coincidencia después del inicio ocurre en el mínimo común múltiplo. **Interpretación.** El producto de los periodos siempre es múltiplo común, pero solo coincide con el mcm cuando los números son primos entre sí. **En este caso.** 12 = 2²·3, 18 = 2·3², 30 = 2·3·5; mcm = 2²·3²·5 = 180 s. En 10 minutos hay 600 s, y los múltiplos de 180 en [0, 600] son 0, 180, 360 y 540 (720 ya se sale). Contando el encendido inicial, son 4 coincidencias. **Las trampas.** Responder 3 olvida la condición de contar el encendido de las 7:00:00; responder 1 replica el error de Sofía, que tomó 6480 s como el primer reencuentro. El ancho del cartel es un dato de relleno.",
+  "recordatorio": "Primer reencuentro = mcm, no producto; cuente los múltiplos del mcm dentro del intervalo, incluido el cero si se pide.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-004",
+  "id_situacion": "MA-s02",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento numérico",
+  "situacion": "En grado 6.° del colegio San José de Sogamoso, el docente Andrés propuso este problema: en la feria de ciencias, tres luces se encienden cada 12, 18 y 30 segundos, respectivamente, y a las 7:00:00 se encendieron juntas. La exposición dura 10 minutos y el cartel mide 2 metros de ancho. Sofía multiplicó 12 · 18 · 30 = 6480 segundos y concluyó que las luces no vuelven a coincidir durante la exposición. Julián afirmó que, como mcd · mcm es igual al producto cuando se trata de dos números, para tres números basta calcular 6480 ÷ mcd(12, 18, 30).",
+  "pregunta": "Sobre la propuesta de Julián de calcular el mcm de 12, 18 y 30 como 6480 ÷ mcd(12, 18, 30), ¿qué conclusión es correcta?",
+  "opciones": {
+   "A": "falla: da 1080, pero el mcm es 180; la identidad mcd · mcm = producto solo vale para dos números",
+   "B": "funciona, porque la identidad mcd · mcm = producto se extiende a cualquier cantidad de números",
+   "C": "funciona solo cuando los tres números son pares, como ocurre en este caso con 12, 18 y 30 segundos"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "6480 ÷ 6 = 1080 ≠ 180; para tres o más números la identidad no se conserva, porque los factores comunes se cuentan más de una vez",
+   "B": "Generaliza una propiedad de dos números a tres; el cálculo 6480 ÷ 6 = 1080 la refuta en este mismo ejemplo",
+   "C": "Inventa una condición que no corrige nada: con estos tres números pares el resultado 1080 ya es distinto del mcm 180"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Para dos enteros positivos se cumple mcd(a, b) · mcm(a, b) = a · b, porque cada primo aparece con el menor exponente en el mcd y con el mayor en el mcm. **Interpretación.** Con tres números, el producto acumula exponentes de tres factores y el mcd y el mcm solo recogen dos de ellos (el menor y el mayor), así que la identidad deja de valer en general. **En este caso.** mcd(12, 18, 30) = 6 y 6480 ÷ 6 = 1080, mientras que mcm(12, 18, 30) = 180. Para 3: exponentes 1, 2, 1, suma 4 en el producto, pero mín + máx = 1 + 2 = 3; esa diferencia explica el desfase. **Las trampas.** Extender la regla a tres números es una generalización indebida, y exigir que sean pares no cambia nada, pues el contraejemplo ya usa tres números pares.",
+  "recordatorio": "mcd · mcm = producto es una propiedad de pares de números; con tres, compruebe con factorización prima.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-005",
+  "id_situacion": "MA-s03",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento numérico",
+  "situacion": "En grado 9.° de la Institución Educativa Simón Bolívar de Barbosa (Santander), la docente Patricia pidió refutar dos afirmaciones que aparecieron en el tablero: (I) «la suma de dos números irracionales siempre es irracional» y (II) «el producto de dos números irracionales siempre es irracional». En la misma clase, Kevin sostuvo que 0,999… es menor que 1 «porque siempre le falta un poquito», y cerca de la mitad del grupo estuvo de acuerdo con él. El grupo usa calculadoras científicas de 10 dígitos y prepara una exposición para la semana de la ciencia.",
+  "pregunta": "¿Qué par de números irracionales refuta, a la vez, las afirmaciones (I) y (II) escritas en el tablero?",
+  "opciones": {
+   "A": "2 + √3 y 2 − √3",
+   "B": "√8 y √18",
+   "C": "π y 1 − π"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Ambos son irracionales; su suma es 4 y su producto es 4 − 3 = 1, ambos racionales, así que refutan (I) y (II)",
+   "B": "Su producto es √144 = 12, racional, pero su suma es 2√2 + 3√2 = 5√2, irracional: solo refuta la afirmación (II)",
+   "C": "Su suma es 1, racional, pero su producto π − π² es irracional (π es trascendente): solo refuta la afirmación (I)"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Una afirmación universal se refuta con un contraejemplo, y un mismo par refuta dos afirmaciones solo si cumple ambas condiciones. **Interpretación.** Hay que verificar que los dos números sean irracionales y que tanto la suma como el producto resulten racionales. **En este caso.** (2 + √3) + (2 − √3) = 4 y (2 + √3)(2 − √3) = 4 − 3 = 1; ambos racionales, y cada número es irracional porque √3 lo es. Con √8 y √18: producto √144 = 12 (racional) y suma 5√2 (irracional). Con π y 1 − π: suma 1 (racional) y producto π − π², irracional porque π no es raíz de ningún polinomio de coeficientes racionales. **Las trampas.** Los otros dos pares son contraejemplos válidos de una sola afirmación; elegirlos es dar una respuesta correcta a medias. Las calculadoras de 10 dígitos no deciden la irracionalidad.",
+  "recordatorio": "Los conjugados a + √b y a − √b son el contraejemplo doble: suma y producto racionales.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-006",
+  "id_situacion": "MA-s03",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En grado 9.° de la Institución Educativa Simón Bolívar de Barbosa (Santander), la docente Patricia pidió refutar dos afirmaciones que aparecieron en el tablero: (I) «la suma de dos números irracionales siempre es irracional» y (II) «el producto de dos números irracionales siempre es irracional». En la misma clase, Kevin sostuvo que 0,999… es menor que 1 «porque siempre le falta un poquito», y cerca de la mitad del grupo estuvo de acuerdo con él. El grupo usa calculadoras científicas de 10 dígitos y prepara una exposición para la semana de la ciencia.",
+  "pregunta": "Para los estudiantes que comparten la idea de Kevin, ¿qué argumento establece con mayor solidez que 0,999… = 1?",
+  "opciones": {
+   "A": "multiplicar 0,333… = 1/3 por 3, pues todos aceptan esa igualdad",
+   "B": "si 0,999… < 1, la diferencia sería positiva, pero no supera 10⁻ⁿ para ningún n",
+   "C": "comprobar con la calculadora que 1 − 0,9999999999 da un valor muy cercano a cero"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Supone que el grupo acepta 0,333… = 1/3, pero quien cree que «siempre falta un poquito» suele objetar también esa igualdad",
+   "B": "Muestra que 1 − 0,999… es menor que cualquier número positivo; el único número no negativo con esa propiedad es 0",
+   "C": "Una calculadora trunca el decimal infinito; ver un resto pequeño refuerza la idea de que «siempre falta algo»"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** Dos números reales son iguales si su diferencia no es positiva ni negativa; un decimal infinito es el límite de sus truncamientos. **Interpretación.** La concepción de Kevin trata 0,999… como un proceso inacabado y no como un número; el argumento debe atacar esa idea sin depender de otra igualdad que el grupo también podría rechazar. **En este caso.** Para todo n, 0,99…9 (n nueves) ≤ 0,999… ≤ 1, así que 0 ≤ 1 − 0,999… ≤ 10⁻ⁿ. Si la diferencia d fuera positiva, existiría un n con 10⁻ⁿ < d, contradicción; luego d = 0. **Las trampas.** El argumento de 1/3 es convincente para quien ya acepta 0,333… = 1/3, pero no resuelve la concepción de fondo; la calculadora trabaja con un decimal finito y confirma justamente el «poquito» que defiende Kevin.",
+  "recordatorio": "Para 0,999… = 1, demuestre que la diferencia es menor que cualquier positivo; no se apoye en otro decimal infinito.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-007",
+  "id_situacion": "MA-s04",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento numérico",
+  "situacion": "En grado 7.° del colegio Nuestra Señora de Chiquinquirá, Daniel resolvió 8/15 ÷ 4/5 dividiendo numerador entre numerador y denominador entre denominador: (8 ÷ 4)/(15 ÷ 5) = 2/3. El docente Hernán, que enseñó el algoritmo de multiplicar por el inverso, marcó la respuesta como correcta pero anotó «método no válido». Días después, Daniel aplicó la misma idea a la resta: 3/4 − 1/2 = (3 − 1)/(4 − 2) = 2/2 = 1. En el cuaderno también aparece un problema sobre el reparto de 12 empanadas entre 5 personas, que no se discute aquí.",
+  "pregunta": "¿Cuál es la valoración matemáticamente correcta del método que usó Daniel para dividir fracciones?",
+  "opciones": {
+   "A": "es inválido y solo acierta por casualidad cuando los términos son múltiplos entre sí",
+   "B": "es válido solo cuando las dos fracciones tienen igual denominador",
+   "C": "es válido siempre, pues (a ÷ c)/(b ÷ d) = ad/bc, aunque dé fracciones compuestas"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El método no depende de la casualidad: la igualdad (a ÷ c)/(b ÷ d) = ad/bc vale para todo a, b, c, d no nulos",
+   "B": "Inventa una condición: aquí los denominadores son 15 y 5 y el método da el resultado correcto 2/3",
+   "C": "Dividir término a término es equivalente al algoritmo usual; su desventaja es práctica, no de validez"
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Generalización indebida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Para fracciones con términos no nulos, (a/b) ÷ (c/d) = ad/bc. **Interpretación.** El cociente término a término (a ÷ c)/(b ÷ d) es una fracción compuesta que, al multiplicar numerador y denominador por cd, se convierte en ad/bc; por tanto, el método de Daniel es siempre correcto. Su limitación es práctica: si las divisiones no son exactas aparecen fracciones dentro de fracciones. **En este caso.** (8 ÷ 4)/(15 ÷ 5) = 2/3, y con el algoritmo usual 8/15 · 5/4 = 40/60 = 2/3. También 7/10 ÷ 2/5 = (7/2)/(10/5) = 3,5/2 = 7/4 = 1,75, igual a 7/10 · 5/2. **Las trampas.** Marcar «método no válido» descalifica un razonamiento correcto y enseña que solo vale el algoritmo del docente; la condición de igual denominador es una regla inventada.",
+  "recordatorio": "Dividir fracciones término a término es válido siempre: (a ÷ c)/(b ÷ d) = ad/bc.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-008",
+  "id_situacion": "MA-s04",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En grado 7.° del colegio Nuestra Señora de Chiquinquirá, Daniel resolvió 8/15 ÷ 4/5 dividiendo numerador entre numerador y denominador entre denominador: (8 ÷ 4)/(15 ÷ 5) = 2/3. El docente Hernán, que enseñó el algoritmo de multiplicar por el inverso, marcó la respuesta como correcta pero anotó «método no válido». Días después, Daniel aplicó la misma idea a la resta: 3/4 − 1/2 = (3 − 1)/(4 − 2) = 2/2 = 1. En el cuaderno también aparece un problema sobre el reparto de 12 empanadas entre 5 personas, que no se discute aquí.",
+  "pregunta": "¿Qué intervención confronta mejor el error de Daniel en la resta sin descalificar su método de división, que es correcto?",
+  "opciones": {
+   "A": "decirle que operar término a término nunca es válido con las fracciones",
+   "B": "explicarle de nuevo el algoritmo del mínimo común múltiplo y asignarle diez restas similares",
+   "C": "pedirle que estime: quitar una cantidad positiva a 3/4 no puede dar 1, que es mayor"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es falso para la multiplicación y la división, y obligaría a desautorizar un método que Daniel usó correctamente",
+   "B": "Repite un procedimiento sin confrontar la concepción; Daniel puede ejecutar el algoritmo y seguir creyendo que su idea vale",
+   "C": "Usa el sentido numérico del propio estudiante para que vea el absurdo y abre la pregunta de por qué la idea sirve en la división y no en la resta"
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Inacción o dilación",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Una concepción equivocada se confronta mejor con un conflicto cognitivo que el estudiante pueda reconocer por sí mismo, apoyado en el sentido numérico, que con la repetición del algoritmo; los Estándares de Matemáticas del MEN (2006) incluyen el razonamiento y la estimación como parte del pensamiento numérico. **Interpretación.** Daniel generalizó a la resta una idea válida para la división. **En este caso.** 3/4 − 1/2 = 1/4, mientras que su procedimiento da 1; como 1 > 3/4, restar una cantidad positiva habría aumentado el minuendo, lo cual es absurdo. Esa estimación lo lleva a preguntarse por qué la idea falla aquí y permite contrastar: en la división (a ÷ c)/(b ÷ d) = ad/bc, mientras que en la resta los «trozos» de tamaños distintos (cuartos y medios) no pueden restarse directamente. **Las trampas.** Repetir el algoritmo deja intacta la concepción, y prohibir el método término a término es falso para la división.",
+  "recordatorio": "Ante una generalización errónea, use la estimación del propio estudiante para crear el conflicto y delimite dónde sí vale su idea.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MA-009",
+  "id_situacion": "MA-s05",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento numérico",
+  "situacion": "En grado 9.° de la Institución Educativa Técnica de Málaga (Santander), el docente Fabián llevó dos facturas de la tienda escolar. En la primera, un kit de laboratorio cuesta $59.500 con el IVA del 19 % incluido; Natalia calculó el IVA como el 19 % de $59.500 y lo restó para hallar el precio sin impuesto. En la segunda, una calculadora tuvo un descuento del 30 % y, sobre el nuevo precio, otro descuento del 20 %; Samuel afirmó que eso equivale a un descuento del 50 %. La tienda abre de 6:30 a 7:00 a. m. y la atienden 3 estudiantes de grado 11.°.",
+  "pregunta": "¿Cuál es el precio del kit de laboratorio antes de aplicar el IVA del 19 % que viene incluido en la factura?",
+  "opciones": {
+   "A": "$48.195",
+   "B": "$50.000",
+   "C": "$70.805"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es el resultado de Natalia: 59.500 · 0,81; el 19 % se calcula sobre la base, no sobre el total que ya incluye el impuesto",
+   "B": "La base B cumple 1,19 · B = 59.500, luego B = 59.500 ÷ 1,19 = 50.000 y el IVA es $9.500",
+   "C": "Multiplica por 1,19 en lugar de dividir: aplica el impuesto por segunda vez a un precio que ya lo incluye"
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Si un precio incluye un porcentaje p calculado sobre la base, entonces total = base · (1 + p), y la base se obtiene dividiendo el total entre (1 + p). **Interpretación.** El 19 % del IVA se aplica a la base, no al total; restar el 19 % del total equivale a multiplicar por 0,81, lo que no deshace la multiplicación por 1,19. **En este caso.** B = 59.500 ÷ 1,19 = 50.000; IVA = 59.500 − 50.000 = 9.500, que es el 19 % de 50.000. Natalia obtuvo 59.500 · 0,19 = 11.305 y una base de 48.195, porque tomó como referencia el total. **Las trampas.** $48.195 es el error de base de referencia; $70.805 = 59.500 · 1,19 aplica el impuesto dos veces. El horario de la tienda es un dato de relleno.",
+  "recordatorio": "Precio con IVA incluido: base = total ÷ (1 + tasa), nunca total · (1 − tasa).",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-010",
+  "id_situacion": "MA-s05",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento numérico",
+  "situacion": "En grado 9.° de la Institución Educativa Técnica de Málaga (Santander), el docente Fabián llevó dos facturas de la tienda escolar. En la primera, un kit de laboratorio cuesta $59.500 con el IVA del 19 % incluido; Natalia calculó el IVA como el 19 % de $59.500 y lo restó para hallar el precio sin impuesto. En la segunda, una calculadora tuvo un descuento del 30 % y, sobre el nuevo precio, otro descuento del 20 %; Samuel afirmó que eso equivale a un descuento del 50 %. La tienda abre de 6:30 a 7:00 a. m. y la atienden 3 estudiantes de grado 11.°.",
+  "pregunta": "¿Qué descuento único equivale a los dos descuentos sucesivos de la calculadora, el 30 % y luego el 20 % sobre el nuevo precio?",
+  "opciones": {
+   "A": "50 %",
+   "B": "56 %",
+   "C": "44 %"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es la conjetura de Samuel: suma los porcentajes, pero el segundo descuento se aplica sobre un precio ya reducido",
+   "B": "Confunde el factor final 0,7 · 0,8 = 0,56, que es la fracción que se paga, con el descuento, que es 1 − 0,56",
+   "C": "El precio final es 0,7 · 0,8 = 0,56 del original; el descuento equivalente es 1 − 0,56 = 0,44, es decir, el 44 %"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Base equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los cambios porcentuales sucesivos se componen multiplicando sus factores: un descuento del r % corresponde al factor (1 − r/100). **Interpretación.** El segundo descuento se calcula sobre el precio ya rebajado, por eso los porcentajes no se suman. **En este caso.** Factor total = 0,70 · 0,80 = 0,56; se paga el 56 % del precio original y el descuento único equivalente es 100 % − 56 % = 44 %. Por ejemplo, con un precio de $100.000: tras el 30 % queda en $70.000 y tras el 20 % sobre ese valor queda en $56.000, es decir, $44.000 menos. **Las trampas.** Sumar 30 % + 20 % = 50 % es el error de Samuel, y 56 % confunde la fracción que se paga con la que se descuenta. Que la tienda la atiendan estudiantes de 11.° no interviene.",
+  "recordatorio": "Porcentajes sucesivos: multiplique factores (1 − r) y luego reste de 1; nunca sume los porcentajes.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-011",
+  "id_situacion": "MA-s06",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento variacional",
+  "situacion": "En grado 8.° del colegio Integrado de San Gil, la docente Rocío entregó esta tabla de tarifas de una empresa de mototaxis: 2 km → $7.400; 5 km → $11.000; 9 km → $15.800. Valentina dividió 15.800 entre 9, obtuvo $1.755,6 por kilómetro y concluyó que la tarifa es «proporcional, solo que con decimales». Brayan propuso el modelo T(x) = 3.700x a partir del primer dato. La empresa tiene 14 motos y atiende de 5 a. m. a 10 p. m. La docente quiere que el grupo encuentre el modelo que se ajusta a los tres datos y lo use para predecir.",
+  "pregunta": "Con el modelo que se ajusta a los tres datos de la tabla, ¿cuánto cuesta un recorrido de 12 km?",
+  "opciones": {
+   "A": "$21.800",
+   "B": "$44.400",
+   "C": "$19.400"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Toma $7.400 como valor inicial con 1.200 por kilómetro: 7.400 + 12 · 1.200; olvida que $7.400 ya corresponde a 2 km",
+   "B": "Usa el modelo de Brayan, T(x) = 3.700x, que solo pasa por el primer dato: para 5 km daría $18.500 y no $11.000",
+   "C": "Pendiente (11.000 − 7.400)/3 = 1.200; valor fijo 7.400 − 2 · 1.200 = 5.000; T(12) = 5.000 + 14.400 = 19.400"
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Generalización indebida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Una relación lineal T(x) = mx + b queda determinada por dos datos y debe comprobarse con los demás; la pendiente es el cociente entre la variación de T y la de x. **Interpretación.** El valor b es el cobro fijo (cuando x = 0), no el primer valor de la tabla. **En este caso.** m = (11.000 − 7.400)/(5 − 2) = 3.600/3 = 1.200 por km; b = 7.400 − 2 · 1.200 = 5.000. Comprobación con el tercer dato: 5.000 + 9 · 1.200 = 15.800. Entonces T(12) = 5.000 + 12 · 1.200 = 19.400. **Las trampas.** $21.800 confunde el cobro fijo con el valor para 2 km; $44.400 extiende un modelo proporcional que no cumple los otros dos datos. El número de motos y el horario son datos de relleno.",
+  "recordatorio": "En un modelo lineal, el término independiente es el valor en x = 0, no el primer dato de la tabla.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-012",
+  "id_situacion": "MA-s06",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En grado 8.° del colegio Integrado de San Gil, la docente Rocío entregó esta tabla de tarifas de una empresa de mototaxis: 2 km → $7.400; 5 km → $11.000; 9 km → $15.800. Valentina dividió 15.800 entre 9, obtuvo $1.755,6 por kilómetro y concluyó que la tarifa es «proporcional, solo que con decimales». Brayan propuso el modelo T(x) = 3.700x a partir del primer dato. La empresa tiene 14 motos y atiende de 5 a. m. a 10 p. m. La docente quiere que el grupo encuentre el modelo que se ajusta a los tres datos y lo use para predecir.",
+  "pregunta": "¿Qué evidencia de la propia tabla refuta de manera más directa la conclusión de Valentina de que la tarifa es proporcional?",
+  "opciones": {
+   "A": "el cociente T/x no es constante: 3.700, 2.200 y 1.755,6 pesos por km",
+   "B": "los tres puntos de la tabla quedan alineados sobre una recta del plano",
+   "C": "los incrementos son constantes: $1.200 por cada kilómetro adicional"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La proporcionalidad directa exige un cociente T/x constante; aquí cambia en cada dato y eso basta para refutarla",
+   "B": "Una relación proporcional también se representa con una recta; la alineación no distingue entre lineal y proporcional",
+   "C": "Muestra que la relación es lineal, pero una proporcional también tiene incrementos constantes; no refuta por sí sola"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Misma conclusión, razón equivocada"
+  },
+  "justificacion": "**La regla.** Una relación es de proporcionalidad directa si y solo si el cociente y/x es constante para todo x ≠ 0, lo que equivale a una recta que pasa por el origen. Toda proporcional es lineal, pero no toda lineal es proporcional. **Interpretación.** Para refutar la proporcionalidad hay que mostrar una propiedad que la proporcional cumple y la tabla no. **En este caso.** 7.400/2 = 3.700; 11.000/5 = 2.200; 15.800/9 ≈ 1.755,6: el cociente cambia, así que no hay proporcionalidad. Valentina calculó un solo cociente y lo generalizó. **Las trampas.** La alineación de los puntos y los incrementos constantes son ciertos, pero ambos son compatibles con una relación proporcional; sirven para afirmar que es lineal, no para negar que sea proporcional. Esta distinción entre función lineal y afín es central en el pensamiento variacional de los Estándares para 8.° y 9.°.",
+  "recordatorio": "Para negar la proporcionalidad, muestre que y/x cambia; recta e incrementos constantes no bastan.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MA-013",
+  "id_situacion": "MA-s07",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento variacional",
+  "situacion": "En grado 10.° de la Institución Educativa Agropecuaria de Charalá, el docente Álvaro planteó: con 60 m de malla se cercará una huerta rectangular aprovechando un muro de piedra como uno de los lados, de modo que la malla cubre solo los otros tres. Jhon propuso hacerla cuadrada «porque el cuadrado siempre da la mayor área» y repartió la malla en tres lados de 20 m. Karen escribió A(x) = x(60 − 2x), con x el ancho perpendicular al muro. La malla cuesta $4.200 el metro y la huerta tendrá cilantro y tomate.",
+  "pregunta": "¿Cuál es el área máxima que puede tener la huerta y con qué dimensiones se logra?",
+  "opciones": {
+   "A": "400 m², con un cuadrado de 20 m de lado",
+   "B": "450 m², con 15 m de ancho y 30 m de largo",
+   "C": "225 m², con un cuadrado de 15 m por lado"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Aplica la regla del cuadrado, que vale cuando la cerca rodea los cuatro lados; con el muro, A(20) = 20 · 20 = 400 < 450",
+   "B": "A(x) = 60x − 2x² tiene vértice en x = 60/4 = 15; el largo es 60 − 30 = 30 y el área 15 · 30 = 450 m²",
+   "C": "Reparte la malla entre cuatro lados (60 ÷ 4) e ignora que el muro ahorra un lado completo de cerca"
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Una función cuadrática A(x) = ax² + bx + c con a < 0 alcanza su máximo en x = −b/(2a). El cuadrado maximiza el área para un perímetro fijo cuando la cerca rodea los cuatro lados. **Interpretación.** Con el muro como lado, la malla cubre dos anchos y un largo: 2x + L = 60. **En este caso.** A(x) = x(60 − 2x) = −2x² + 60x; x = −60/(2 · (−2)) = 15 m, L = 60 − 30 = 30 m y A = 450 m². El cuadrado de Jhon da 400 m² y el reparto entre cuatro lados da 225 m². En el óptimo el largo duplica el ancho, lo que equivale a la mitad de un cuadrado de 30 m reflejado sobre el muro. **Las trampas.** La regla del cuadrado es una regla general que aquí no aplica, porque el muro cambia la restricción; el precio de la malla y los cultivos no deciden nada.",
+  "recordatorio": "Optimizar exige escribir la restricción real; el cuadrado es óptimo solo si la cerca va por los cuatro lados.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-014",
+  "id_situacion": "MA-s07",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento variacional",
+  "situacion": "En grado 10.° de la Institución Educativa Agropecuaria de Charalá, el docente Álvaro planteó: con 60 m de malla se cercará una huerta rectangular aprovechando un muro de piedra como uno de los lados, de modo que la malla cubre solo los otros tres. Jhon propuso hacerla cuadrada «porque el cuadrado siempre da la mayor área» y repartió la malla en tres lados de 20 m. Karen escribió A(x) = x(60 − 2x), con x el ancho perpendicular al muro. La malla cuesta $4.200 el metro y la huerta tendrá cilantro y tomate.",
+  "pregunta": "En el contexto de la huerta, ¿cuáles son el dominio y el rango de la función A(x) = x(60 − 2x) que tienen sentido?",
+  "opciones": {
+   "A": "dominio 0 < x < 60 y rango 0 < A ≤ 450",
+   "B": "dominio todos los reales y rango A ≤ 450",
+   "C": "dominio 0 < x < 30 y rango 0 < A ≤ 450"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Olvida que la malla cubre dos anchos: si x ≥ 30, el largo 60 − 2x sería nulo o negativo",
+   "B": "Es el dominio algebraico de la cuadrática; en el contexto, el ancho y el largo deben ser positivos",
+   "C": "El ancho x y el largo 60 − 2x deben ser positivos, luego 0 < x < 30; el área va de valores cercanos a 0 hasta 450"
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Regla general donde rige la excepción",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El dominio de un modelo contextual es el subconjunto de valores para los que todas las magnitudes tienen sentido, y el rango se deduce de ese dominio, no de la expresión algebraica aislada. **Interpretación.** Las dimensiones de un rectángulo deben ser positivas. **En este caso.** x > 0 y 60 − 2x > 0 dan 0 < x < 30. En ese intervalo A(x) es positiva, crece hasta x = 15, donde vale 450, y luego decrece hacia 0 sin alcanzarlo; el rango es 0 < A ≤ 450. **Las trampas.** Tomar 0 < x < 60 olvida que la malla se usa dos veces en el ancho; tomar todos los reales confunde el dominio algebraico de una cuadrática con el dominio del modelo, y además admitiría áreas negativas. Los Estándares para 10.° y 11.° piden modelar situaciones de variación y analizar el dominio y el rango de las funciones en el contexto.",
+  "recordatorio": "Dominio contextual: exija que todas las longitudes sean positivas; el rango se calcula sobre ese dominio.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python; MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MA-015",
+  "id_situacion": "MA-s08",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento variacional",
+  "situacion": "En grado 11.° del colegio Santa Teresita de Vélez, en una clase articulada con biología, un cultivo de levaduras pasó de 800 a 1.250 células por mililitro en 2 horas. El docente Ricardo indicó que el crecimiento es exponencial en ese periodo, con un mismo factor de aumento por hora. Tatiana calculó un aumento de 225 células por hora y proyectó con un modelo lineal. Óscar obtuvo el cociente 1.250/800 = 1,5625 y lo usó como factor de crecimiento por hora. El laboratorio tiene 6 microscopios y la temperatura se mantuvo en 28 °C.",
+  "pregunta": "Según el modelo exponencial con factor constante por hora, ¿cuántas células por mililitro habrá aproximadamente a las 5 horas?",
+  "opciones": {
+   "A": "1.925",
+   "B": "2.441",
+   "C": "7.451"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es la proyección lineal de Tatiana: 800 + 5 · 225; supone incrementos constantes, no un factor constante",
+   "B": "El factor en 2 h es 1,5625, así que el horario es √1,5625 = 1,25; N(5) = 800 · 1,25⁵ ≈ 2.441",
+   "C": "Usa 1,5625 como factor por hora, cuando ese cociente corresponde a 2 horas: 800 · 1,5625⁵ ≈ 7.451"
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Correcta",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** En un modelo exponencial N(t) = N₀ · bᵗ, el cociente entre dos valores separados por un intervalo Δt es b^Δt. **Interpretación.** Si el cociente se observa en 2 horas, el factor por hora es su raíz cuadrada. **En este caso.** 1.250/800 = 1,5625 = b², luego b = 1,25. N(5) = 800 · 1,25⁵ = 800 · 3,0518 ≈ 2.441,4 células por mililitro. **Las trampas.** Tatiana aplica un modelo lineal (incrementos constantes) a un fenómeno que el enunciado define como multiplicativo y obtiene 1.925; Óscar toma el factor de 2 horas como si fuera horario y obtiene 800 · 1,5625⁵ ≈ 7.451. Los microscopios y la temperatura son datos de relleno.",
+  "recordatorio": "En un exponencial, el factor por unidad es la raíz Δt-ésima del cociente observado en Δt.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-016",
+  "id_situacion": "MA-s08",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento variacional",
+  "situacion": "En grado 11.° del colegio Santa Teresita de Vélez, en una clase articulada con biología, un cultivo de levaduras pasó de 800 a 1.250 células por mililitro en 2 horas. El docente Ricardo indicó que el crecimiento es exponencial en ese periodo, con un mismo factor de aumento por hora. Tatiana calculó un aumento de 225 células por hora y proyectó con un modelo lineal. Óscar obtuvo el cociente 1.250/800 = 1,5625 y lo usó como factor de crecimiento por hora. El laboratorio tiene 6 microscopios y la temperatura se mantuvo en 28 °C.",
+  "pregunta": "Con ese mismo modelo exponencial, ¿cuánto tiempo después del inicio el cultivo alcanzará 5.000 células por mililitro?",
+  "opciones": {
+   "A": "8,2 horas aproximadamente",
+   "B": "5 horas",
+   "C": "18,7 horas aproximadamente"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Resuelve 1,25ᵗ = 6,25 con logaritmos: t = log 6,25 / log 1,25 ≈ 8,21 h",
+   "B": "Divide 6,25 entre 1,25 como si el exponente se obtuviera por división; con 5 h el cultivo solo llega a unas 2.441 células",
+   "C": "Usa el modelo lineal: (5.000 − 800)/225 ≈ 18,7 h, que ignora el crecimiento multiplicativo"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** Para despejar el exponente en N₀ · bᵗ = N se aplica logaritmo: t = log(N/N₀) / log b. **Interpretación.** El cociente N/N₀ indica cuántas veces debe multiplicarse la población, y el logaritmo cuenta cuántos factores b se necesitan. **En este caso.** 5.000/800 = 6,25; t = log 6,25 / log 1,25 = 0,7959/0,0969 ≈ 8,21 horas. Comprobación: 800 · 1,25^8,21 ≈ 5.000. **Las trampas.** Dividir 6,25 entre 1,25 = 5 confunde potenciación con multiplicación; además, el resultado contradice la pregunta anterior, pues a las 5 horas hay unas 2.441 células. El modelo lineal da 18,7 h porque subestima el crecimiento. La conexión entre funciones exponenciales y logarítmicas como inversas es parte del pensamiento variacional en 10.° y 11.°.",
+  "recordatorio": "Para hallar el tiempo en un exponencial, use logaritmos: t = log(N/N₀) / log b.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-017",
+  "id_situacion": "MA-s09",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento variacional",
+  "situacion": "En grado 9.° de la Institución Educativa Francisco de Paula Santander de Pamplona se vendieron 120 boletas para el festival de la canción: boletas de adulto a $8.000 y de estudiante a $5.000, con un recaudo de $735.000. En miles de pesos, el sistema es a + e = 120 y 8a + 5e = 735. Paula escribió 8a + 5(120 − a) = 735, luego 8a + 600 − a = 735, después 7a = 135, y concluyó que «el problema no tiene solución porque a no da entero». El docente Germán planea cambiar después el recaudo para discutir otros casos. El festival tuvo 14 participantes.",
+  "pregunta": "¿En qué paso falla el procedimiento de Paula y cuál es la solución correcta del problema?",
+  "opciones": {
+   "A": "es correcto y, como 135/7 no es entero, el problema no tiene solución",
+   "B": "falla al distribuir: escribió −a por −5a; se vendieron 75 de adulto y 45 de estudiante",
+   "C": "falla al distribuir: escribió −a por −5a; se vendieron 45 de adulto y 75 de estudiante"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Acepta un paso erróneo: 5(120 − a) = 600 − 5a, no 600 − a; con el paso corregido sí hay solución entera",
+   "B": "Ubica bien el error, pero intercambia las cantidades: 8 · 75 + 5 · 45 = 825, no 735",
+   "C": "8a + 600 − 5a = 735 da 3a = 135, a = 45 y e = 75; comprobación: 360 + 375 = 735"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Misma conclusión, razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Al sustituir una expresión en otra ecuación, la propiedad distributiva afecta a todos los términos del paréntesis: k(m − a) = km − ka. **Interpretación.** Un resultado no entero en un problema de conteo es una señal para revisar el procedimiento antes de concluir que no hay solución. **En este caso.** 8a + 5(120 − a) = 735 → 8a + 600 − 5a = 735 → 3a = 135 → a = 45 y e = 120 − 45 = 75. Comprobación: 8 · 45 + 5 · 75 = 360 + 375 = 735 miles de pesos. **Las trampas.** Concluir que no hay solución valida el error de distribución; la opción con 75 adultos localiza bien el error, pero asigna las cantidades al revés, lo que se detecta al sustituir en la segunda ecuación (da 825). El número de participantes es un dato de relleno.",
+  "recordatorio": "Distribuya el factor a todos los términos y compruebe siempre la solución en ambas ecuaciones.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-018",
+  "id_situacion": "MA-s09",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento variacional",
+  "situacion": "En grado 9.° de la Institución Educativa Francisco de Paula Santander de Pamplona se vendieron 120 boletas para el festival de la canción: boletas de adulto a $8.000 y de estudiante a $5.000, con un recaudo de $735.000. En miles de pesos, el sistema es a + e = 120 y 8a + 5e = 735. Paula escribió 8a + 5(120 − a) = 735, luego 8a + 600 − a = 735, después 7a = 135, y concluyó que «el problema no tiene solución porque a no da entero». El docente Germán planea cambiar después el recaudo para discutir otros casos. El festival tuvo 14 participantes.",
+  "pregunta": "Si el recaudo hubiera sido de $740.000 con las mismas 120 boletas y los mismos precios, ¿qué conclusión es correcta?",
+  "opciones": {
+   "A": "el sistema tiene solución única en los reales, pero ninguna con números enteros de boletas",
+   "B": "el sistema es inconsistente, porque las dos rectas que lo representan son paralelas entre sí",
+   "C": "el sistema tiene infinitas soluciones, porque a no queda determinado como entero"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "3a = 140 da a = 46,67: el sistema es compatible determinado, pero el contexto exige enteros no negativos",
+   "B": "Las rectas a + e = 120 y 8a + 5e = 740 tienen pendientes −1 y −8/5, así que se cortan en un punto",
+   "C": "Confunde «no entero» con «indeterminado»: hay exactamente un par real (46,67; 73,33) que cumple ambas ecuaciones"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** Un sistema lineal de 2 × 2 con pendientes distintas tiene solución única en los reales; si el contexto impone otra condición (enteros no negativos), hay que verificarla aparte. **Interpretación.** La existencia de solución algebraica no garantiza solución en el contexto. **En este caso.** 8a + 5(120 − a) = 740 → 3a = 140 → a = 46,67 y e = 73,33. El sistema es compatible determinado, pero no hay una cantidad entera de boletas que produzca exactamente $740.000; el dato del recaudo sería incoherente con los precios. **Las trampas.** Las rectas no son paralelas (pendientes −1 y −8/5), así que el sistema no es inconsistente; y un valor no entero no convierte el sistema en indeterminado. Distinguir el conjunto numérico de la solución es una decisión de modelación.",
+  "recordatorio": "Solución algebraica no es solución del problema: verifique las condiciones del contexto (enteros, signos).",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-019",
+  "id_situacion": "MA-s10",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento variacional",
+  "situacion": "En grado 11.° del Instituto Técnico Industrial de Barrancabermeja, la docente Liliana pidió resolver la inecuación (2x − 6)/(x + 1) ≤ 0. Esteban multiplicó ambos lados por (x + 1), obtuvo 2x − 6 ≤ 0 y respondió x ≤ 3. Mariana elaboró una tabla de signos con los valores críticos −1 y 3. La docente dispone de 20 minutos antes del descanso y quiere que el error de Esteban quede claro para todo el grupo con un ejemplo concreto. El curso usa GeoGebra en tabletas prestadas por la biblioteca.",
+  "pregunta": "¿Cuál es el conjunto solución de la inecuación (2x − 6)/(x + 1) ≤ 0 propuesta por la docente?",
+  "opciones": {
+   "A": "x ≤ 3",
+   "B": "−1 < x ≤ 3",
+   "C": "−1 ≤ x ≤ 3"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es la respuesta de Esteban: al multiplicar por (x + 1) supuso que es positivo e incluyó valores x < −1 que no cumplen",
+   "B": "El cociente es negativo entre los ceros −1 y 3 y vale cero en x = 3; en x = −1 no está definido",
+   "C": "Ubica bien el intervalo, pero incluye x = −1, donde el denominador se anula y la expresión no existe"
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Correcta",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** Multiplicar una desigualdad por una expresión conserva el sentido solo si la expresión es positiva; si su signo depende de x, se analiza con una tabla de signos. Los ceros del denominador nunca pertenecen a la solución. **Interpretación.** (x + 1) es negativo para x < −1, así que el paso de Esteban no es una equivalencia. **En este caso.** Valores críticos: x = 3 (numerador) y x = −1 (denominador). Para x < −1: (−)/(−) > 0; para −1 < x < 3: (−)/(+) < 0; para x > 3: (+)/(+) > 0. En x = 3 el cociente vale 0 y cumple ≤; en x = −1 no está definido. Solución: −1 < x ≤ 3. **Las trampas.** x ≤ 3 aplica la regla de multiplicar como si el factor fuera positivo; −1 ≤ x ≤ 3 olvida la restricción del denominador. El uso de GeoGebra no altera el análisis.",
+  "recordatorio": "En inecuaciones racionales no multiplique por una expresión de signo variable: use tabla de signos y excluya los ceros del denominador.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-020",
+  "id_situacion": "MA-s10",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En grado 11.° del Instituto Técnico Industrial de Barrancabermeja, la docente Liliana pidió resolver la inecuación (2x − 6)/(x + 1) ≤ 0. Esteban multiplicó ambos lados por (x + 1), obtuvo 2x − 6 ≤ 0 y respondió x ≤ 3. Mariana elaboró una tabla de signos con los valores críticos −1 y 3. La docente dispone de 20 minutos antes del descanso y quiere que el error de Esteban quede claro para todo el grupo con un ejemplo concreto. El curso usa GeoGebra en tabletas prestadas por la biblioteca.",
+  "pregunta": "Para que el grupo vea con un caso concreto por qué la respuesta de Esteban es incorrecta, ¿qué valor de prueba conviene usar?",
+  "opciones": {
+   "A": "x = 0, porque al sustituir da −6 ≤ 0 y muestra el procedimiento",
+   "B": "x = 3, porque es el extremo del intervalo donde el cociente vale exactamente cero",
+   "C": "x = −2, que cumple x ≤ 3 pero hace que el cociente valga 10, mayor que 0"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "x = 0 pertenece tanto a la respuesta de Esteban como a la correcta, así que no discrimina entre ellas",
+   "B": "x = 3 está incluido en ambas respuestas; no revela el error, que ocurre para x < −1",
+   "C": "Es un valor que la respuesta de Esteban acepta y la inecuación rechaza: (−10)/(−1) = 10 > 0"
+  },
+  "tipo_por_opcion": {
+   "A": "Dato de relleno",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Un contraejemplo eficaz es un valor que pertenece a la respuesta del estudiante y no satisface la condición original; los valores en los que coinciden ambas respuestas no diagnostican nada. **Interpretación.** El error de Esteban introduce los valores x < −1, que es donde (x + 1) es negativo. **En este caso.** Con x = −2: 2(−2) − 6 = −10 y −2 + 1 = −1, el cociente es 10 y 10 ≤ 0 es falso, aunque −2 ≤ 3. Con x = 0 el cociente es −6 (cumple en ambas respuestas) y con x = 3 es 0 (también cumple en ambas). **Las trampas.** Elegir x = 0 o x = 3 parece razonable porque son valores «fáciles» o críticos, pero no separan la respuesta errónea de la correcta. Con el contraejemplo se puede pasar a la pregunta de fondo: ¿qué tiene de especial x + 1 cuando x < −1?",
+  "recordatorio": "Un buen contraejemplo está en la respuesta del estudiante y fuera de la solución verdadera.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MA-021",
+  "id_situacion": "MA-s11",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento variacional",
+  "situacion": "En grado 11.° de la Institución Educativa Integrado de Oiba, el docente Mauricio analizó con datos de un ciclista de la liga departamental el tiempo t (en minutos) y la distancia recorrida d (en km): t = 0, 10, 25, 30, 45; d = 0, 3, 9, 11, 11. Luisa calculó la rapidez de cada tramo (0,3; 0,4; 0,4 y 0 km/min), las promedió y reportó 16,5 km/h como rapidez media de todo el recorrido. Al ver la gráfica, Felipe dijo que en el último tramo «el ciclista siguió a velocidad constante porque la línea es plana». La bicicleta del deportista pesa 8 kg.",
+  "pregunta": "¿Cuál es la rapidez media del ciclista en los 45 minutos del registro, expresada en kilómetros por hora?",
+  "opciones": {
+   "A": "16,5 km/h",
+   "B": "0,24 km/h aproximadamente",
+   "C": "14,7 km/h aproximadamente"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Promedia las rapideces de tramos de duración distinta (10, 15, 5 y 15 min) como si pesaran igual",
+   "B": "Calcula 11/45 ≈ 0,24, que está en km/min; omite convertir a km/h multiplicando por 60",
+   "C": "Rapidez media = distancia total / tiempo total = 11 km / 0,75 h ≈ 14,67 km/h"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La razón de cambio media en un intervalo es Δd/Δt entre sus extremos; equivale a un promedio de las razones de los tramos solo si se ponderan por su duración. **Interpretación.** Los tramos de la tabla no duran lo mismo, así que el promedio simple de sus rapideces no es la rapidez media. **En este caso.** Δd = 11 − 0 = 11 km y Δt = 45 min = 0,75 h; 11/0,75 ≈ 14,67 km/h. Ponderando: (0,3 · 10 + 0,4 · 15 + 0,4 · 5 + 0 · 15)/45 = 11/45 km/min, el mismo resultado. El promedio simple (0,3 + 0,4 + 0,4 + 0)/4 = 0,275 km/min = 16,5 km/h sobrevalora los tramos cortos. **Las trampas.** 16,5 km/h es el error de Luisa y 0,24 es la rapidez correcta en km/min presentada con la unidad equivocada. El peso de la bicicleta es relleno.",
+  "recordatorio": "Rapidez media = cambio total / tiempo total; el promedio de rapideces solo vale si los tramos duran lo mismo.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-022",
+  "id_situacion": "MA-s11",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En grado 11.° de la Institución Educativa Integrado de Oiba, el docente Mauricio analizó con datos de un ciclista de la liga departamental el tiempo t (en minutos) y la distancia recorrida d (en km): t = 0, 10, 25, 30, 45; d = 0, 3, 9, 11, 11. Luisa calculó la rapidez de cada tramo (0,3; 0,4; 0,4 y 0 km/min), las promedió y reportó 16,5 km/h como rapidez media de todo el recorrido. Al ver la gráfica, Felipe dijo que en el último tramo «el ciclista siguió a velocidad constante porque la línea es plana». La bicicleta del deportista pesa 8 kg.",
+  "pregunta": "Para diagnosticar si Felipe confunde el valor de una magnitud con su razón de cambio, ¿qué tarea es la más adecuada?",
+  "opciones": {
+   "A": "pedirle que calcule con la fórmula de la pendiente la rapidez de cada tramo de la tabla",
+   "B": "darle gráficas de distancia y de rapidez del mismo recorrido y pedir que marque cuándo se detuvo",
+   "C": "explicarle que una recta horizontal tiene pendiente cero y pedirle que lo copie en su cuaderno de notas"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Felipe puede aplicar la fórmula correctamente y seguir leyendo «línea plana» como «velocidad constante»",
+   "B": "Contrasta la magnitud y su razón de cambio en un mismo fenómeno: el reposo es horizontal en d(t) y cero en la rapidez",
+   "C": "Transmite la conclusión sin revelar ni confrontar la concepción; no diagnostica qué entiende Felipe"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** Una tarea diagnóstica debe poner en juego la concepción sospechada de modo que el estudiante la exprese; los procedimientos rutinarios pueden ejecutarse sin que la idea de fondo cambie. **Interpretación.** Felipe lee la altura de la gráfica (d constante) como si fuera la razón de cambio (rapidez constante), una confusión frecuente entre una magnitud y su variación. **En este caso.** En d(t), el tramo de 30 a 45 min es horizontal porque la distancia no cambia; la rapidez es 0 km/min. Si Felipe recibe la gráfica de rapidez del mismo recorrido, debe ubicar ese tramo sobre el eje t, y la diferencia entre ambas representaciones expone su lectura. **Las trampas.** Calcular pendientes es un procedimiento correcto, pero no obliga a interpretar; dictar la regla evita el diagnóstico. Los Estándares de Matemáticas del MEN (2006) asocian el pensamiento variacional con el análisis de la variación en distintos registros de representación.",
+  "recordatorio": "Para diagnosticar, ponga la concepción en conflicto con otra representación del mismo fenómeno; no pida solo calcular.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MA-023",
+  "id_situacion": "MA-s12",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento variacional",
+  "situacion": "En grado 8.° del Colegio Nacionalizado de Puente Nacional, el docente Wilson mostró figuras hechas con palillos: la figura 1 es un cuadrado (4 palillos), la figura 2 son dos cuadrados unidos en fila (7 palillos) y la figura 3, tres cuadrados en fila (10 palillos). Camila escribió «aₙ = 4n, porque cada cuadrado tiene 4 palillos». Sebastián escribió «aₙ = a₁ + n · 3». Diana explicó que veía «un palillo inicial y luego 3 palillos por cada cuadrado». Cada caja trae 50 palillos y el grupo tiene 28 estudiantes.",
+  "pregunta": "Con la regularidad de las figuras, ¿cuántos palillos tiene la figura 50 de la secuencia?",
+  "opciones": {
+   "A": "200",
+   "B": "154",
+   "C": "151"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Usa aₙ = 4n de Camila: cuenta dos veces cada palillo compartido entre cuadrados vecinos",
+   "B": "Usa la fórmula de Sebastián, a₁ + 50 · 3: suma 50 diferencias cuando de la figura 1 a la 50 hay 49",
+   "C": "La expresión de Diana es aₙ = 1 + 3n, equivalente a 4 + 3(n − 1); a₅₀ = 1 + 150 = 151"
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En una sucesión aritmética aₙ = a₁ + (n − 1)d, porque del primer término al n-ésimo hay n − 1 incrementos. **Interpretación.** La lectura geométrica de Diana (un palillo inicial y 3 por cuadrado) produce directamente aₙ = 1 + 3n, que coincide con la fórmula general. **En este caso.** a₁ = 4, d = 3: a₅₀ = 4 + 49 · 3 = 151 = 1 + 3 · 50. **Las trampas.** Camila cuenta 4 palillos por cuadrado y no descuenta los que comparten los cuadrados vecinos (200); Sebastián cuenta un incremento de más (154). Las cajas de 50 palillos y el número de estudiantes son datos de relleno.",
+  "recordatorio": "Del término 1 al n hay n − 1 saltos: aₙ = a₁ + (n − 1)d.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-024",
+  "id_situacion": "MA-s12",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento variacional",
+  "situacion": "En grado 8.° del Colegio Nacionalizado de Puente Nacional, el docente Wilson mostró figuras hechas con palillos: la figura 1 es un cuadrado (4 palillos), la figura 2 son dos cuadrados unidos en fila (7 palillos) y la figura 3, tres cuadrados en fila (10 palillos). Camila escribió «aₙ = 4n, porque cada cuadrado tiene 4 palillos». Sebastián escribió «aₙ = a₁ + n · 3». Diana explicó que veía «un palillo inicial y luego 3 palillos por cada cuadrado». Cada caja trae 50 palillos y el grupo tiene 28 estudiantes.",
+  "pregunta": "Si cada estudiante construye una figura distinta, de la 1 a la 20, ¿cuántos palillos se necesitan en total para todas?",
+  "opciones": {
+   "A": "650",
+   "B": "640",
+   "C": "1.220"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Suma aritmética: 20 · (a₁ + a₂₀)/2 = 20 · (4 + 61)/2 = 650",
+   "B": "Toma a₂₀ = 60 (3 · 20), olvidando el palillo inicial; 20 · (4 + 60)/2 = 640",
+   "C": "Multiplica 20 por a₂₀ = 61 sin promediar con el primer término; trata todas las figuras como si fueran la última"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Paso omitido",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** La suma de los n primeros términos de una sucesión aritmética es Sₙ = n(a₁ + aₙ)/2, que se justifica emparejando el primero con el último, el segundo con el penúltimo, y así sucesivamente. **Interpretación.** Hay que calcular bien el último término antes de aplicar la suma. **En este caso.** a₂₀ = 1 + 3 · 20 = 61; S₂₀ = 20 · (4 + 61)/2 = 20 · 32,5 = 650. Verificación alternativa: Σ(1 + 3n) para n = 1 a 20 = 20 + 3 · 210 = 650. **Las trampas.** 640 usa un último término equivocado (60), y 1.220 multiplica el último término por la cantidad de figuras sin promediar. Que haya 28 estudiantes no altera el cálculo, porque solo se construyen 20 figuras.",
+  "recordatorio": "Sₙ = n(a₁ + aₙ)/2: calcule primero bien el último término.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-025",
+  "id_situacion": "MA-s13",
+  "componente": "Matemáticas",
+  "tema": "Álgebra y funciones",
+  "situacion": "En grado 9.° de la Institución Educativa Luis Carlos Galán de Girón, la docente Sandra pidió simplificar expresiones racionales. Andrea escribió (x² − 9)/(x − 3) = x + 3 y afirmó que f(x) = (x² − 9)/(x − 3) y g(x) = x + 3 «son la misma función». Jorge escribió (x² + 9)/(x + 3) = x + 3 «por la misma regla» y lo comprobó con x = 0: «9/3 = 3 y 0 + 3 = 3, entonces está bien». El grupo trabaja con la guía 4 del periodo y tiene evaluación el viernes de la próxima semana.",
+  "pregunta": "Sobre las funciones f(x) = (x² − 9)/(x − 3) y g(x) = x + 3 que comparó Andrea, ¿qué afirmación es correcta?",
+  "opciones": {
+   "A": "coinciden si x ≠ 3; f no está definida en x = 3 y su gráfica tiene un hueco en (3, 6)",
+   "B": "son la misma función, porque la simplificación es algebraicamente válida para todo valor de x",
+   "C": "f tiene una asíntota vertical en x = 3, porque en ese valor se anula su denominador"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La simplificación vale solo donde x − 3 ≠ 0; las funciones difieren en su dominio",
+   "B": "Cancelar x − 3 supone dividir entre un factor no nulo; en x = 3 la expresión de f no existe",
+   "C": "Como el numerador también se anula en x = 3, hay una discontinuidad evitable y no una asíntota"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Regla general donde rige la excepción",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Dos funciones son iguales si tienen el mismo dominio y la misma regla de asignación. Cancelar un factor común exige que ese factor sea distinto de cero. **Interpretación.** (x² − 9)/(x − 3) = (x − 3)(x + 3)/(x − 3) = x + 3 solo para x ≠ 3. **En este caso.** Dom f = ℝ − {3} y Dom g = ℝ; por eso no son la misma función. La gráfica de f es la recta y = x + 3 sin el punto (3, 6). No hay asíntota, porque el límite cuando x tiende a 3 existe y vale 6; se trata de una discontinuidad evitable. **Las trampas.** Afirmar que son iguales aplica la simplificación como regla general ignorando la restricción; hablar de asíntota aplica a todos los ceros del denominador una conclusión que solo vale cuando el numerador no se anula.",
+  "recordatorio": "Simplificar no borra las restricciones: el dominio se fija con la expresión original.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-026",
+  "id_situacion": "MA-s13",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En grado 9.° de la Institución Educativa Luis Carlos Galán de Girón, la docente Sandra pidió simplificar expresiones racionales. Andrea escribió (x² − 9)/(x − 3) = x + 3 y afirmó que f(x) = (x² − 9)/(x − 3) y g(x) = x + 3 «son la misma función». Jorge escribió (x² + 9)/(x + 3) = x + 3 «por la misma regla» y lo comprobó con x = 0: «9/3 = 3 y 0 + 3 = 3, entonces está bien». El grupo trabaja con la guía 4 del periodo y tiene evaluación el viernes de la próxima semana.",
+  "pregunta": "Ante la comprobación de Jorge con x = 0, ¿qué respuesta de la docente es la más adecuada desde el punto de vista matemático y didáctico?",
+  "opciones": {
+   "A": "aceptar la comprobación, porque x = 0 pertenece al dominio y la igualdad allí se cumple",
+   "B": "mostrar que con x = 1 da 2,5 frente a 4: un caso que coincide no prueba una identidad",
+   "C": "pedirle que pruebe con x = −3, porque en ese valor se verá la diferencia entre las expresiones"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Un caso que coincide no prueba una identidad; justamente x = 0 es uno de los pocos valores en que ambas expresiones valen 3",
+   "B": "Un solo contraejemplo refuta la igualdad general y enseña la diferencia entre verificar un caso y demostrar",
+   "C": "En x = −3 la expresión de la izquierda no está definida; el resultado sería ambiguo y no refuta con claridad"
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Una identidad algebraica se demuestra para todos los valores del dominio; un caso particular que la cumple no la prueba, mientras que un caso que la incumple la refuta. **Interpretación.** El error de Jorge es doble: aplica una «regla» inexistente (x² + 9 no se factoriza en los reales) y valida con un único caso. **En este caso.** Con x = 1: (1 + 9)/(1 + 3) = 10/4 = 2,5 y 1 + 3 = 4; las expresiones difieren. La igualdad (x² + 9)/(x + 3) = x + 3 implicaría x² + 9 = x² + 6x + 9, es decir, x = 0: por eso el caso elegido por Jorge es precisamente el único donde coinciden. **Las trampas.** Aceptar la comprobación refuerza la idea de que un ejemplo demuestra; probar con x = −3 lleva a una expresión indefinida que no aclara el punto. El razonamiento y la argumentación son procesos generales que los Estándares de Matemáticas del MEN (2006) piden desarrollar.",
+  "recordatorio": "Un ejemplo no demuestra una identidad, pero un contraejemplo sí la refuta.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MA-027",
+  "id_situacion": "MA-s14",
+  "componente": "Matemáticas",
+  "tema": "Álgebra y funciones",
+  "situacion": "En grado 10.° del Colegio Técnico Agrícola de Guadalupe (Santander), el docente Ramiro asignó dos ecuaciones. Para √(x + 7) = x − 5, Yuliana elevó ambos lados al cuadrado, llegó a x² − 11x + 18 = 0 y respondió que las soluciones son 2 y 9. Para x³ = 4x, Cristian dividió ambos lados entre x, obtuvo x² = 4 y respondió x = 2. Ambos usaron la calculadora para las raíces. El docente recordó al grupo que, según el SIEE institucional, la nota del taller pesa el 15 % del periodo.",
+  "pregunta": "¿Cuál es el conjunto solución correcto de la ecuación √(x + 7) = x − 5 que resolvió Yuliana?",
+  "opciones": {
+   "A": "x = 2 y x = 9",
+   "B": "solo x = 9",
+   "C": "solo x = 2"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Elevar al cuadrado no es una equivalencia; sin verificar, se acepta x = 2, que da 3 = −3",
+   "B": "x² − 11x + 18 = 0 da 2 y 9; al verificar, x = 9 da √16 = 4 = 9 − 5 y x = 2 da 3 ≠ −3",
+   "C": "Descarta la raíz equivocada: x = 2 hace negativo el lado derecho, mientras que x = 9 cumple la ecuación"
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Elevar al cuadrado ambos miembros conserva las soluciones, pero puede agregar otras (las de √A = −B); toda solución obtenida así debe verificarse en la ecuación original. **Interpretación.** Como la raíz principal es no negativa, se requiere además x − 5 ≥ 0. **En este caso.** x + 7 = (x − 5)² = x² − 10x + 25 → x² − 11x + 18 = 0 → (x − 2)(x − 9) = 0. Verificación: x = 9 → √16 = 4 y 9 − 5 = 4 (cumple); x = 2 → √9 = 3 y 2 − 5 = −3 (no cumple). Solución: solo x = 9. **Las trampas.** Reportar 2 y 9 omite la verificación, y quedarse con 2 descarta la raíz válida. El peso del taller en el SIEE es un dato de relleno.",
+  "recordatorio": "Si eleva al cuadrado, verifique: la raíz principal nunca es negativa.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-028",
+  "id_situacion": "MA-s14",
+  "componente": "Matemáticas",
+  "tema": "Álgebra y funciones",
+  "situacion": "En grado 10.° del Colegio Técnico Agrícola de Guadalupe (Santander), el docente Ramiro asignó dos ecuaciones. Para √(x + 7) = x − 5, Yuliana elevó ambos lados al cuadrado, llegó a x² − 11x + 18 = 0 y respondió que las soluciones son 2 y 9. Para x³ = 4x, Cristian dividió ambos lados entre x, obtuvo x² = 4 y respondió x = 2. Ambos usaron la calculadora para las raíces. El docente recordó al grupo que, según el SIEE institucional, la nota del taller pesa el 15 % del periodo.",
+  "pregunta": "¿Qué diagnóstico describe por completo los errores de Cristian al resolver la ecuación x³ = 4x?",
+  "opciones": {
+   "A": "dividir entre x perdió x = 0 y tomar solo la raíz positiva perdió x = −2",
+   "B": "dividir entre x es válido; solo le faltó incluir la raíz negativa x = −2",
+   "C": "dividir entre x agregó una solución extraña que debe descartarse al verificar"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Las soluciones son −2, 0 y 2: x³ − 4x = x(x − 2)(x + 2) = 0; Cristian perdió dos por dos razones distintas",
+   "B": "Dividir entre x supone x ≠ 0 y elimina la solución x = 0; el diagnóstico queda incompleto",
+   "C": "Dividir entre una expresión variable no agrega soluciones, las pierde; x = 2 sí cumple la ecuación"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Paso omitido",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** Dividir ambos miembros entre una expresión que puede anularse puede eliminar soluciones; lo seguro es llevar todo a un miembro y factorizar. Además, x² = k con k > 0 tiene dos soluciones, ±√k. **Interpretación.** Las operaciones que no son equivalencias producen dos riesgos opuestos: elevar al cuadrado puede agregar soluciones y dividir entre la variable puede perderlas. **En este caso.** x³ − 4x = 0 → x(x² − 4) = 0 → x(x − 2)(x + 2) = 0 → x ∈ {−2, 0, 2}. Cristian perdió x = 0 al dividir y x = −2 al tomar solo la raíz positiva. **Las trampas.** Decir que dividir es válido ignora que x = 0 es solución; decir que se agregó una solución extraña confunde este caso con el de Yuliana, cuyo procedimiento sí generó una raíz extraña.",
+  "recordatorio": "Nunca divida entre la incógnita: factorice. Y x² = 4 tiene dos raíces.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-029",
+  "id_situacion": "MA-s15",
+  "componente": "Matemáticas",
+  "tema": "Álgebra y funciones",
+  "situacion": "En grado 11.° del Colegio Guanentá de San Gil, la docente Gloria definió f(x) = √(x − 2) y g(x) = x² − 6, y pidió estudiar las composiciones f(g(x)) y g(f(x)). Nicolás escribió que el dominio de f(g(x)) es x ≥ 2 «porque ese es el dominio de f». Para g(f(x)), Laura simplificó (√(x − 2))² − 6 = x − 8 y afirmó que su rango son todos los reales «porque es una función lineal». El grupo usa la plataforma institucional para entregar tareas y la de esta semana vence el martes.",
+  "pregunta": "Antes de corregir lo que escribió Nicolás, ¿cuál es el dominio correcto de la composición f(g(x)) = √(x² − 8)?",
+  "opciones": {
+   "A": "x ≥ 2",
+   "B": "x ≥ 2√2",
+   "C": "x ≤ −2√2 o x ≥ 2√2"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Toma el dominio de f para la variable x; en la composición la condición recae sobre g(x), no sobre x",
+   "B": "Resuelve bien x² ≥ 8, pero olvida la rama negativa: x = −3 también cumple, pues 9 − 8 = 1 ≥ 0",
+   "C": "Se exige g(x) ≥ 2, es decir, x² − 6 ≥ 2, x² ≥ 8 y |x| ≥ 2√2 ≈ 2,83"
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El dominio de f ∘ g está formado por los x del dominio de g tales que g(x) pertenece al dominio de f. **Interpretación.** La restricción de f (radicando no negativo) se aplica a la salida de g, no a la variable original. **En este caso.** Dom g = ℝ; se necesita g(x) − 2 ≥ 0, es decir, x² − 6 − 2 ≥ 0 → x² ≥ 8 → |x| ≥ √8 = 2√2 ≈ 2,83. Dominio: x ≤ −2√2 o x ≥ 2√2. Así, x = 2 no está en el dominio (4 − 8 < 0), aunque Nicolás lo incluyó, y x = −3 sí lo está. **Las trampas.** x ≥ 2 copia el dominio de la función externa; x ≥ 2√2 resuelve la inecuación cuadrática como si fuera lineal y pierde la rama negativa.",
+  "recordatorio": "En f ∘ g, la condición de f se impone a g(x): resuelva la inecuación completa, con sus dos ramas.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-030",
+  "id_situacion": "MA-s15",
+  "componente": "Matemáticas",
+  "tema": "Álgebra y funciones",
+  "situacion": "En grado 11.° del Colegio Guanentá de San Gil, la docente Gloria definió f(x) = √(x − 2) y g(x) = x² − 6, y pidió estudiar las composiciones f(g(x)) y g(f(x)). Nicolás escribió que el dominio de f(g(x)) es x ≥ 2 «porque ese es el dominio de f». Para g(f(x)), Laura simplificó (√(x − 2))² − 6 = x − 8 y afirmó que su rango son todos los reales «porque es una función lineal». El grupo usa la plataforma institucional para entregar tareas y la de esta semana vence el martes.",
+  "pregunta": "¿Cuál es el rango de la composición g(f(x)) que simplificó Laura y cuál es la razón que lo determina?",
+  "opciones": {
+   "A": "y ≥ −8, porque x − 8 alcanza su mínimo en x = 0",
+   "B": "todos los reales, porque x − 8 es una función lineal",
+   "C": "y ≥ −6, porque la composición solo admite valores x ≥ 2"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Usa x ≥ 0 como si la restricción fuera la de √x; el dominio real es x ≥ 2",
+   "B": "Aplica el rango de una lineal definida en ℝ; aquí el dominio está restringido por la raíz de f",
+   "C": "x − 8 con x ≥ 2 toma todos los valores desde −6 en adelante; la simplificación no amplía el dominio"
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Regla general donde rige la excepción",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El dominio de g ∘ f lo fijan los x del dominio de f, aunque la expresión simplificada parezca no tener restricciones; el rango se calcula sobre ese dominio. **Interpretación.** (√(x − 2))² = x − 2 solo para x ≥ 2, porque para x < 2 la raíz no existe en los reales. **En este caso.** g(f(x)) = x − 8 con x ≥ 2; es creciente, su mínimo es 2 − 8 = −6 y crece sin cota: rango y ≥ −6. **Las trampas.** Laura aplica el rango de la función lineal en ℝ, olvidando el dominio heredado de f; y ≥ −8 usa la restricción de √x en lugar de la de √(x − 2). El mismo cuidado se requiere en la pregunta sobre f(g(x)): en ambas composiciones el error es mirar la expresión final y no la cadena de restricciones.",
+  "recordatorio": "La simplificación no borra el dominio heredado: (√u)² = u solo si u ≥ 0.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-031",
+  "id_situacion": "MA-s16",
+  "componente": "Matemáticas",
+  "tema": "Álgebra y funciones",
+  "situacion": "En grado 11.° del colegio Santo Tomás de Bucaramanga, el docente Iván pidió hallar la inversa de f(x) = (2x + 1)/(x − 3), con x ≠ 3. Melissa escribió f⁻¹(x) = (x − 3)/(2x + 1) «porque la inversa es elevar a la menos uno». En un segundo ejercicio, con h(x) = (x − 1)² + 2 definida en todos los reales, Santiago despejó x en y = (x − 1)² + 2 y afirmó que h⁻¹(x) = 1 + √(x − 2). El grupo se prepara para la prueba Saber 11 y tiene un simulacro en dos semanas.",
+  "pregunta": "¿Cuál es la función inversa de f(x) = (2x + 1)/(x − 3) y cuál es el dominio en que está definida?",
+  "opciones": {
+   "A": "f⁻¹(x) = (x − 3)/(2x + 1), con x ≠ −1/2",
+   "B": "f⁻¹(x) = (3x + 1)/(x − 2), con x ≠ 2",
+   "C": "f⁻¹(x) = (3x + 1)/(x − 2), con x ≠ 3"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es la respuesta de Melissa: el recíproco 1/f(x), no la inversa; confunde la notación f⁻¹ con una potencia",
+   "B": "y(x − 3) = 2x + 1 → x(y − 2) = 3y + 1 → x = (3y + 1)/(y − 2); el dominio de f⁻¹ es el rango de f",
+   "C": "La regla es correcta, pero copia la restricción de f; el dominio de f⁻¹ es el rango de f, que excluye el 2"
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Correcta",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** La inversa de una función inyectiva intercambia entradas y salidas: Dom f⁻¹ = Rango f y Rango f⁻¹ = Dom f. La notación f⁻¹ no significa 1/f. **Interpretación.** Para hallarla se despeja x en y = f(x) y luego se renombran las variables. **En este caso.** y = (2x + 1)/(x − 3) → yx − 3y = 2x + 1 → x(y − 2) = 3y + 1 → x = (3y + 1)/(y − 2). Entonces f⁻¹(x) = (3x + 1)/(x − 2), con x ≠ 2; el valor 2 es la asíntota horizontal de f y no pertenece a su rango. Comprobación: f(0) = −1/3 y f⁻¹(−1/3) = (−1 + 1)/(−7/3) = 0. **Las trampas.** El recíproco de Melissa es el error de notación más frecuente; conservar x ≠ 3 confunde el dominio de f con el de f⁻¹.",
+  "recordatorio": "f⁻¹ no es 1/f; el dominio de la inversa es el rango de la función.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-032",
+  "id_situacion": "MA-s16",
+  "componente": "Matemáticas",
+  "tema": "Álgebra y funciones",
+  "situacion": "En grado 11.° del colegio Santo Tomás de Bucaramanga, el docente Iván pidió hallar la inversa de f(x) = (2x + 1)/(x − 3), con x ≠ 3. Melissa escribió f⁻¹(x) = (x − 3)/(2x + 1) «porque la inversa es elevar a la menos uno». En un segundo ejercicio, con h(x) = (x − 1)² + 2 definida en todos los reales, Santiago despejó x en y = (x − 1)² + 2 y afirmó que h⁻¹(x) = 1 + √(x − 2). El grupo se prepara para la prueba Saber 11 y tiene un simulacro en dos semanas.",
+  "pregunta": "¿Qué valoración de la afirmación de Santiago, h⁻¹(x) = 1 + √(x − 2) para h definida en todos los reales, es correcta?",
+  "opciones": {
+   "A": "es correcta, porque al despejar x en y = (x − 1)² + 2 se produce exactamente esa expresión",
+   "B": "es incorrecta, porque la inversa de h es la expresión 1/((x − 1)² + 2)",
+   "C": "h no es inyectiva en ℝ; solo si se restringe a x ≥ 1 su inversa es 1 + √(x − 2)"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Al despejar se obtiene x = 1 ± √(y − 2); elegir solo el signo + exige restringir antes el dominio de h",
+   "B": "Confunde la inversa con el recíproco de h; además, h no tiene inversa en ℝ por no ser inyectiva",
+   "C": "h(0) = h(2) = 3, así que no tiene inversa en ℝ; restringida a x ≥ 1 sí la tiene y es la de Santiago"
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Concepción alternativa",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Una función tiene inversa si y solo si es inyectiva en su dominio. Una cuadrática no es inyectiva en ℝ, pero sí en cada lado de su vértice. **Interpretación.** La expresión de Santiago es la inversa de una restricción de h, no de h. **En este caso.** h(0) = 1 + 2 = 3 y h(2) = 1 + 2 = 3: dos entradas con la misma salida. Despejando y = (x − 1)² + 2 se obtiene x = 1 ± √(y − 2). Si se restringe h a x ≥ 1, la inversa es 1 + √(x − 2), con dominio x ≥ 2; si se restringe a x ≤ 1, es 1 − √(x − 2). **Las trampas.** Aceptar la respuesta sin la restricción omite el paso de la inyectividad; proponer 1/h repite la confusión de notación vista con Melissa.",
+  "recordatorio": "Antes de invertir, verifique la inyectividad; en una cuadrática, restrinja a un lado del vértice.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-033",
+  "id_situacion": "MA-s17",
+  "componente": "Matemáticas",
+  "tema": "Álgebra y funciones",
+  "situacion": "En grado 10.° de la Institución Educativa Nuestra Señora de la Presentación de Zapatoca, la docente Adriana llevó al grupo al patio para medir la altura del asta de la bandera. Desde un punto a 12 m de la base, con un clinómetro casero, se midió un ángulo de elevación de 35° hasta la punta; los ojos de quien midió estaban a 1,5 m del suelo. El asta se pintó hace dos años y la bandera mide 1,2 m de largo. Tres equipos reportaron alturas distintas: 9,90 m, 8,40 m y 7,19 m.",
+  "pregunta": "Con los datos medidos en el patio, ¿cuál es la altura del asta redondeada a centésimas de metro?",
+  "opciones": {
+   "A": "8,40 m",
+   "B": "8,38 m",
+   "C": "9,90 m"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Calcula 12 · tan 35° ≈ 8,40, que es la altura sobre los ojos; omite sumar los 1,5 m",
+   "B": "Usa 12 · sen 35° + 1,5; el seno relaciona el cateto opuesto con la hipotenusa, que no se midió",
+   "C": "tan 35° = h/12 → h = 12 · 0,7002 ≈ 8,40 m sobre los ojos; más 1,5 m da 9,90 m"
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En un triángulo rectángulo, tan α = cateto opuesto / cateto adyacente. En los problemas de elevación, el triángulo se forma a la altura de los ojos del observador. **Interpretación.** La distancia horizontal de 12 m es el cateto adyacente y la altura sobre los ojos es el cateto opuesto. **En este caso.** h' = 12 · tan 35° = 12 · 0,70021 ≈ 8,40 m; altura total = 8,40 + 1,5 = 9,90 m. **Las trampas.** 8,40 m olvida que el ángulo se midió desde los ojos y no desde el suelo; 8,38 m usa el seno, que exigiría conocer la hipotenusa (la distancia de los ojos a la punta). El largo de la bandera y la fecha de pintura son datos de relleno.",
+  "recordatorio": "Ángulo de elevación con distancia horizontal: tangente; y sume la altura de los ojos.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-034",
+  "id_situacion": "MA-s17",
+  "componente": "Matemáticas",
+  "tema": "Álgebra y funciones",
+  "situacion": "En grado 10.° de la Institución Educativa Nuestra Señora de la Presentación de Zapatoca, la docente Adriana llevó al grupo al patio para medir la altura del asta de la bandera. Desde un punto a 12 m de la base, con un clinómetro casero, se midió un ángulo de elevación de 35° hasta la punta; los ojos de quien midió estaban a 1,5 m del suelo. El asta se pintó hace dos años y la bandera mide 1,2 m de largo. Tres equipos reportaron alturas distintas: 9,90 m, 8,40 m y 7,19 m.",
+  "pregunta": "¿Qué error explica que uno de los equipos reportara 7,19 m como altura del asta?",
+  "opciones": {
+   "A": "la calculadora estaba en radianes: 12 · tan(35 rad) + 1,5 ≈ 7,19",
+   "B": "se usó el seno en lugar de la tangente del ángulo de elevación",
+   "C": "se omitió sumar la altura de los ojos de la persona que midió"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "tan(35 rad) ≈ 0,474 y 12 · 0,474 + 1,5 ≈ 7,19; con grados se obtiene 9,90",
+   "B": "Con el seno se obtiene 12 · sen 35° + 1,5 ≈ 8,38 m, no 7,19 m; el dato no corresponde a ese error",
+   "C": "Sin sumar 1,5 m se obtiene 8,40 m, que es el reporte de otro equipo; no explica 7,19 m"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** Diagnosticar un error numérico consiste en reproducir el resultado con cada hipótesis y quedarse con la que lo genera exactamente. Las funciones trigonométricas de la calculadora dependen del modo angular (grados o radianes). **Interpretación.** 35 rad equivale a unos 2005°, un ángulo cuya tangente no tiene relación con la medición. **En este caso.** Con el modo en radianes, tan 35 ≈ 0,4738 y 12 · 0,4738 + 1,5 ≈ 7,19 m. Con el seno en grados: 12 · 0,5736 + 1,5 ≈ 8,38 m. Sin sumar los ojos: 8,40 m. Solo la hipótesis del modo en radianes reproduce 7,19. **Las trampas.** Los otros dos errores son frecuentes y plausibles, pero producen otros números; elegirlos sin comprobar es atribuir una causa sin evidencia.",
+  "recordatorio": "Para diagnosticar un resultado erróneo, reprodúzcalo con cada hipótesis; revise siempre el modo DEG/RAD.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "MA-035",
+  "id_situacion": "MA-s18",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En grado 7.° del Colegio Rural El Hatillo de Mogotes, la docente Yolanda notó en la prueba diagnóstica que muchos estudiantes respondieron que 25 × 0,4 es mayor que 25 y que 18 ÷ 0,5 es menor que 18; uno escribió «multiplicar siempre agranda y dividir siempre achica». Los mismos estudiantes calculan correctamente con el algoritmo de los decimales. Ella está planeando la unidad del segundo periodo y quiere referirla a los Estándares Básicos de Competencias en Matemáticas del MEN (2006). El colegio tiene conectividad dos días a la semana.",
+  "pregunta": "¿Qué tarea diagnostica mejor la concepción «multiplicar siempre agranda y dividir siempre achica» en este grupo?",
+  "opciones": {
+   "A": "resolver veinte multiplicaciones de decimales con el algoritmo usual y revisar los resultados",
+   "B": "ordenar sin calcular 8 × 0,7, 8 × 1,3 y 8 ÷ 0,5 respecto a 8, y justificar cada decisión",
+   "C": "memorizar la regla de correr la coma según los decimales de cada factor"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El grupo ya calcula bien con el algoritmo; acertar en el cálculo no revela si predice el tamaño del resultado",
+   "B": "Obliga a anticipar si el resultado es mayor o menor que 8 sin el algoritmo, que es justo donde opera la concepción",
+   "C": "Refuerza un procedimiento que ya dominan y no pone en juego el significado de multiplicar por un número menor que 1"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** Una tarea diagnóstica eficaz pone a prueba la concepción en un terreno donde el procedimiento rutinario no puede reemplazarla; los Estándares de Matemáticas del MEN (2006) incluyen en el pensamiento numérico el sentido numérico y la estimación, no solo el cálculo escrito. **Interpretación.** La concepción proviene de generalizar lo que ocurre con los naturales mayores que 1. **En este caso.** Comparar 8 × 0,7 = 5,6 (menor que 8), 8 × 1,3 = 10,4 (mayor) y 8 ÷ 0,5 = 16 (mayor) sin calcular obliga a razonar sobre el factor: multiplicar por un número entre 0 y 1 reduce, y dividir entre él amplía. La justificación escrita permite ver qué piensa cada estudiante. **Las trampas.** Más ejercicios de algoritmo y la regla de la coma trabajan lo que el grupo ya sabe hacer y dejan intacta la idea; además, no producen evidencia diagnóstica.",
+  "recordatorio": "Para diagnosticar una concepción, quite el algoritmo: pida predecir y justificar el tamaño del resultado.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MA-036",
+  "id_situacion": "MA-s18",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En grado 7.° del Colegio Rural El Hatillo de Mogotes, la docente Yolanda notó en la prueba diagnóstica que muchos estudiantes respondieron que 25 × 0,4 es mayor que 25 y que 18 ÷ 0,5 es menor que 18; uno escribió «multiplicar siempre agranda y dividir siempre achica». Los mismos estudiantes calculan correctamente con el algoritmo de los decimales. Ella está planeando la unidad del segundo periodo y quiere referirla a los Estándares Básicos de Competencias en Matemáticas del MEN (2006). El colegio tiene conectividad dos días a la semana.",
+  "pregunta": "Al planear la unidad, ¿qué decisión es coherente con la estructura de los Estándares Básicos de Competencias en Matemáticas del MEN?",
+  "opciones": {
+   "A": "ubicarla en el estándar exclusivo del grado 7.°, porque los Estándares se formulan grado por grado",
+   "B": "ubicarla en el pensamiento numérico de 6.° a 7.° e integrar procesos como razonar y comunicar",
+   "C": "ubicarla en el pensamiento métrico, porque los números decimales provienen de la medición"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Los Estándares no se formulan grado por grado, sino por conjuntos (1.° a 3.°, 4.° a 5.°, 6.° a 7.°, 8.° a 9.° y 10.° a 11.°)",
+   "B": "Los Estándares se agrupan por conjuntos de grados y por cinco pensamientos, y se articulan con procesos generales",
+   "C": "El origen histórico en la medición no cambia que la unidad trate el significado de las operaciones, propio del numérico"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** Según el MEN, los Estándares Básicos de Competencias en Matemáticas se organizan en cinco tipos de pensamiento (numérico, espacial, métrico, aleatorio y variacional), asociados a sus sistemas, y se presentan por conjuntos de grados (1.° a 3.°, 4.° a 5.°, 6.° a 7.°, 8.° a 9.° y 10.° a 11.°). Además, proponen cinco procesos generales: formular y resolver problemas, modelar, comunicar, razonar, y formular, comparar y ejercitar procedimientos. **Interpretación.** Una unidad sobre el efecto de multiplicar y dividir por decimales trabaja el significado de las operaciones y el sentido numérico. **En este caso.** Corresponde al pensamiento numérico del conjunto 6.° a 7.°, y la tarea de predecir y justificar moviliza el razonamiento y la comunicación. **Las trampas.** Buscar un «estándar del grado 7.°» desconoce la organización por conjuntos de grados; ubicarla en el pensamiento métrico confunde el contexto de origen de los decimales con el objeto de la unidad.",
+  "recordatorio": "Estándares de Matemáticas: cinco pensamientos, cinco procesos y conjuntos de dos o tres grados.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006); MEN, página de Estándares Básicos de Competencias",
+  "v": true
+ },
+ {
+  "id": "MA-037",
+  "id_situacion": "MA-s19",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En grado 8.° de la Institución Educativa Técnica Agroindustrial de Suaita, el docente Edwin planteó: «En el colegio hay 6 estudiantes por cada profesor. Escriba una ecuación con E (número de estudiantes) y P (número de profesores)». Doce de los 30 estudiantes escribieron 6E = P. Al preguntarles, Juan Pablo explicó: «se lee seis estudiantes, un profesor, así que el 6 va con la E». Los demás escribieron E = 6P. En el periódico mural del colegio aparecen las cifras reales: 420 estudiantes y 26 docentes.",
+  "pregunta": "¿Qué interpretación del error de los doce estudiantes es la más precisa según la explicación de Juan Pablo?",
+  "opciones": {
+   "A": "usan E y P como etiquetas de objetos y traducen el orden de las palabras, no como cantidades",
+   "B": "no dominan el despeje de ecuaciones lineales con dos incógnitas de primer grado",
+   "C": "confunden la proporcionalidad directa con la inversa en la relación entre las cantidades E y P"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Juan Pablo lee E como «estudiantes» y no como «número de estudiantes»; la ecuación copia la frase palabra por palabra",
+   "B": "No hubo despeje: el error está en la traducción del enunciado a la ecuación, antes de cualquier manipulación",
+   "C": "E y P son directamente proporcionales y la ecuación 6E = P también expresa una relación directa; ese no es el error"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Silla equivocada",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Para diagnosticar un error algebraico hay que atender a la explicación del estudiante y distinguir entre errores de traducción del lenguaje natural, errores de manipulación y errores conceptuales sobre la relación. **Interpretación.** El llamado error de inversión aparece cuando la letra se usa como abreviatura del objeto («E = estudiantes») y no como variable que representa una cantidad; entonces la ecuación reproduce el orden de la frase. **En este caso.** Juan Pablo dice que «el 6 va con la E» porque así suena la frase. Si E es un número, 6E = P implica que habría seis veces más profesores que estudiantes. La relación correcta es E = 6P. **Las trampas.** Atribuirlo al despeje describe un error de otro momento del proceso; hablar de proporcionalidad inversa es falso, porque 6E = P también es una relación directa. Las cifras del periódico mural son datos de relleno.",
+  "recordatorio": "Error de inversión: la letra se usa como etiqueta del objeto, no como número de objetos.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MA-038",
+  "id_situacion": "MA-s19",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En grado 8.° de la Institución Educativa Técnica Agroindustrial de Suaita, el docente Edwin planteó: «En el colegio hay 6 estudiantes por cada profesor. Escriba una ecuación con E (número de estudiantes) y P (número de profesores)». Doce de los 30 estudiantes escribieron 6E = P. Al preguntarles, Juan Pablo explicó: «se lee seis estudiantes, un profesor, así que el 6 va con la E». Los demás escribieron E = 6P. En el periódico mural del colegio aparecen las cifras reales: 420 estudiantes y 26 docentes.",
+  "pregunta": "¿Qué tarea confronta mejor el error 6E = P en la siguiente clase y ayuda a reconstruir el significado de las letras?",
+  "opciones": {
+   "A": "reemplazar las letras E y P por x y y para que la ecuación ya no se lea como si fueran palabras",
+   "B": "sustituir 10 profesores en 6E = P y contrastar el resultado con lo que dice el enunciado",
+   "C": "dar la regla de que la letra del grupo más numeroso va sola en un lado"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Cambiar las letras oculta el problema sin resolverlo; el estudiante puede seguir traduciendo el orden de la frase",
+   "B": "Con P = 10 resulta E = 10/6 ≈ 1,7 estudiantes, absurdo frente a los 60 que exige el enunciado; el conflicto lo ve el propio estudiante",
+   "C": "Es una regla mnemotécnica que no garantiza comprensión y falla en otras estructuras de enunciado"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Para que una letra funcione como variable, el estudiante debe poder asignarle valores y comprobar si la relación se conserva; el contraste numérico con el enunciado genera un conflicto que el propio estudiante puede resolver. **Interpretación.** Sustituir valores obliga a leer E y P como números, que es justo lo que falta en la concepción de etiqueta. **En este caso.** Si P = 10, la ecuación 6E = P da E = 10/6 ≈ 1,67 estudiantes, mientras que el enunciado exige 6 · 10 = 60. Con E = 6P se obtiene 60, que sí corresponde. El grupo puede probar también con 26 profesores y comparar con los 156 estudiantes que tendría el colegio según esa razón. **Las trampas.** Cambiar las letras no cambia el modo de leerlas, y una regla mnemotécnica sustituye la comprensión por un truco que falla con otros enunciados.",
+  "recordatorio": "Para reconstruir el sentido de la variable, haga que el estudiante sustituya números y compare con el enunciado.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MA-039",
+  "id_situacion": "MA-s20",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En grado 9.° del Colegio Departamental de Simacota, la docente Claudia pidió decidir si cuatro relaciones definen a y como función de x: (1) una tabla de la temperatura registrada cada hora, sin fórmula; (2) y = 3; (3) x² + y² = 25; (4) una gráfica definida por tramos. Ricardo respondió que (1) no es función «porque no tiene fórmula», que (2) no lo es «porque no tiene x» y que (3) sí lo es «porque tiene x y y relacionadas por una fórmula». La docente usará las respuestas para ajustar el plan de mejoramiento del periodo.",
+  "pregunta": "¿Qué concepción de función revelan, en conjunto, las tres respuestas de Ricardo?",
+  "opciones": {
+   "A": "asocia función con una fórmula algebraica que contenga x, no con una correspondencia única",
+   "B": "confunde función con relación lineal, porque solo acepta las expresiones algebraicas de primer grado",
+   "C": "comprende la definición, pero se equivocó al leer la tabla y la gráfica"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Rechaza la tabla por no tener fórmula y y = 3 por no tener x, y acepta x² + y² = 25 por tener fórmula: el criterio es la expresión",
+   "B": "Ricardo acepta x² + y² = 25, que no es de primer grado, y rechaza y = 3, que sí lo es; el patrón no es la linealidad",
+   "C": "Sus justificaciones muestran un criterio equivocado y coherente, no un descuido de lectura"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** Una función de x es una correspondencia que asigna a cada valor del dominio exactamente un valor; puede darse por tabla, gráfica, fórmula o descripción verbal, y no requiere que x aparezca en la fórmula. **Interpretación.** Para diagnosticar una concepción hay que buscar el criterio común que explica todas las respuestas. **En este caso.** Ricardo rechaza (1) por falta de fórmula, rechaza (2) porque la x no aparece y acepta (3) porque hay una fórmula con x y y: su criterio es la existencia de una expresión algebraica con x, no la unicidad de la imagen. Sin embargo, (1) y (2) sí son funciones y (3) no lo es. **Las trampas.** La hipótesis de la linealidad no explica que acepte una ecuación de segundo grado ni que rechace y = 3; atribuirlo a un descuido ignora que sus justificaciones son explícitas y coherentes entre sí.",
+  "recordatorio": "Para diagnosticar, busque el criterio común de todas las respuestas del estudiante.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MA-040",
+  "id_situacion": "MA-s20",
+  "componente": "Matemáticas",
+  "tema": "Álgebra y funciones",
+  "situacion": "En grado 9.° del Colegio Departamental de Simacota, la docente Claudia pidió decidir si cuatro relaciones definen a y como función de x: (1) una tabla de la temperatura registrada cada hora, sin fórmula; (2) y = 3; (3) x² + y² = 25; (4) una gráfica definida por tramos. Ricardo respondió que (1) no es función «porque no tiene fórmula», que (2) no lo es «porque no tiene x» y que (3) sí lo es «porque tiene x y y relacionadas por una fórmula». La docente usará las respuestas para ajustar el plan de mejoramiento del periodo.",
+  "pregunta": "¿Qué argumento refuta con mayor precisión la afirmación de Ricardo de que x² + y² = 25 define a y como función de x?",
+  "opciones": {
+   "A": "no se puede despejar y en términos de x, de modo que no define una función",
+   "B": "para x = 3 se obtienen y = 4 y y = −4, así que no hay un único valor de y",
+   "C": "su gráfica no es una recta, y las funciones deben representarse con rectas"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es falso: y = ±√(25 − x²); además, poder despejar no es el criterio, sino la unicidad del valor de y",
+   "B": "Un valor del dominio con dos imágenes basta para negar que sea función de x",
+   "C": "Hay funciones no lineales, como las cuadráticas o exponenciales; la forma de la gráfica no es el criterio"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Una relación define a y como función de x si a cada x del dominio le corresponde un único y; gráficamente, ninguna recta vertical corta la gráfica en más de un punto. **Interpretación.** Para refutar basta un valor de x con dos imágenes. **En este caso.** Con x = 3: 9 + y² = 25 → y² = 16 → y = 4 o y = −4. La circunferencia de radio 5 falla la prueba de la recta vertical en todo −5 < x < 5. En cambio, cada semicircunferencia, y = √(25 − x²) o y = −√(25 − x²), sí es una función. **Las trampas.** Decir que no se puede despejar es falso y, además, desplaza el criterio a una técnica algebraica; exigir rectas confunde función con función lineal, una generalización que también excluiría a las parábolas.",
+  "recordatorio": "Un solo x con dos valores de y basta para negar que sea función.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ }
+]

@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "LC-001",
+  "id_situacion": "LC-s01",
+  "componente": "Lectura crítica",
+  "tema": "Sentido global y estructura",
+  "situacion": "Columna publicada en el periódico de un municipio de Santander. «Cada enero vuelve la misma discusión: ¿deben los colegios dejar tareas para la casa? Quienes las defienden recuerdan que la práctica fortalece la memoria; quienes las rechazan señalan que muchos niños no tienen en casa ni un adulto disponible ni un rincón para trabajar. Ambos tienen algo de razón, y precisamente por eso la pregunta está mal planteada. Una guía de cuarenta ejercicios idénticos castiga al estudiante que no tiene ayuda y aburre al que ya entendió; una pregunta abierta para conversar en la cena, en cambio, convierte la casa en un lugar de aprendizaje sin exigirle a la familia que sepa álgebra. El problema nunca fue cuánto se trabaja fuera del aula, sino qué se envía. Mientras los consejos académicos sigan votando «tareas sí» o «tareas no», seguirán discutiendo sobre el empaque y no sobre el contenido.»",
+  "pregunta": "¿Cuál es la idea que el columnista defiende a lo largo de todo el texto y que da sentido a la imagen final del «empaque» y el «contenido»?",
+  "opciones": {
+   "A": "las tareas deben eliminarse porque perjudican a los niños que no tienen ayuda en casa",
+   "B": "el debate debe pasar de si se dejan tareas a qué tipo de trabajo se envía a la casa",
+   "C": "las preguntas abiertas de conversación enseñan álgebra mejor que las guías de ejercicios"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Toma una de las dos posturas que el autor presenta y matiza; él no pide eliminar las tareas, sino cambiar su tipo.",
+   "B": "Es la tesis: la columna descarta la disyuntiva «sí o no» y propone discutir la naturaleza del trabajo; la imagen final la condensa.",
+   "C": "Convierte un ejemplo en tesis y además le agrega una comparación de eficacia en álgebra que el texto no hace."
+  },
+  "tipo_por_opcion": {
+   "A": "Inferencia que excede lo dicho",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** La tesis de un texto argumentativo es la idea que organiza todos sus párrafos; los ejemplos y las posturas citadas están a su servicio, no la reemplazan. **Interpretación.** Para hallarla se pregunta qué idea vuelve coherentes las partes: la presentación de dos posturas, la crítica a ambas y el cierre con una imagen. **En este caso.** El autor reconoce razones a quienes defienden y a quienes rechazan las tareas, declara mal planteada la pregunta y ofrece un contraste entre dos tipos de trabajo. El cierre («empaque» frente a «contenido») resume que lo decisivo es qué se envía, no si se envía. **Las trampas.** La opción A adopta una de las posturas citadas, que el autor solo concede en parte. La opción C toma el ejemplo de la cena como si fuera la conclusión y le añade una comparación de eficacia que el texto no sostiene.",
+  "recordatorio": "La tesis es la idea que da sentido al conjunto, no la postura citada ni el ejemplo.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-002",
+  "id_situacion": "LC-s01",
+  "componente": "Lectura crítica",
+  "tema": "Falacias y supuestos",
+  "situacion": "Columna publicada en el periódico de un municipio de Santander. «Cada enero vuelve la misma discusión: ¿deben los colegios dejar tareas para la casa? Quienes las defienden recuerdan que la práctica fortalece la memoria; quienes las rechazan señalan que muchos niños no tienen en casa ni un adulto disponible ni un rincón para trabajar. Ambos tienen algo de razón, y precisamente por eso la pregunta está mal planteada. Una guía de cuarenta ejercicios idénticos castiga al estudiante que no tiene ayuda y aburre al que ya entendió; una pregunta abierta para conversar en la cena, en cambio, convierte la casa en un lugar de aprendizaje sin exigirle a la familia que sepa álgebra. El problema nunca fue cuánto se trabaja fuera del aula, sino qué se envía. Mientras los consejos académicos sigan votando «tareas sí» o «tareas no», seguirán discutiendo sobre el empaque y no sobre el contenido.»",
+  "pregunta": "Para que la alternativa del columnista responda realmente a la objeción de quienes rechazan las tareas, ¿qué supuesto no declarado necesita su argumento?",
+  "opciones": {
+   "A": "que la práctica repetida no ayuda a fortalecer la memoria de los estudiantes",
+   "B": "que en casa haya un adulto dispuesto a conversar, aunque no sepa del tema",
+   "C": "que son los consejos académicos quienes deciden la política de tareas del colegio"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El autor no niega el valor de la práctica; concede que los defensores tienen algo de razón. No es una premisa que necesite.",
+   "B": "Es el supuesto oculto: la pregunta para la cena exige un interlocutor, justo lo que la objeción dice que falta en muchos hogares.",
+   "C": "Es información que el texto sugiere en su cierre, pero no sostiene la alternativa ni responde a la objeción de la falta de apoyo en casa."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** Un supuesto no declarado es una premisa que el autor no escribe, pero sin la cual su conclusión no se sigue; se detecta preguntando qué tendría que ser verdad para que el argumento funcione. **Interpretación.** Cuando una propuesta se presenta como solución a una objeción, hay que verificar si resuelve la condición que la objeción señala o si la da por superada sin decirlo. **En este caso.** La objeción es que muchos niños no tienen en casa un adulto disponible. La alternativa (conversar en la cena) elimina la exigencia de saber álgebra, pero no la de tener con quién hablar. El argumento supone, sin decirlo, que ese adulto existe. **Las trampas.** La opción A atribuye al autor una negación que no hace: él concede valor a la práctica. La opción C es un dato verdadero del cierre, pero no es la premisa que hace funcionar la propuesta frente a la objeción.",
+  "recordatorio": "Supuesto oculto: lo que debe ser verdad para que la solución funcione y el autor no dice.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-003",
+  "id_situacion": "LC-s02",
+  "componente": "Lectura crítica",
+  "tema": "Argumentación: tesis y premisas",
+  "situacion": "Fragmento de un ensayo de divulgación sobre nutrición y escuela. «En un estudio hecho en escuelas rurales de una región, los niños que declararon desayunar todos los días obtuvieron, en promedio, mejores resultados en una prueba de lectura que quienes dijeron no hacerlo. De allí algunos concluyeron, con prisa, que basta un plato de avena para mejorar la comprensión lectora. La conclusión puede ser cierta, pero el dato no la demuestra. Los hogares donde se desayuna a diario suelen ser también hogares con ingresos más estables, con libros en la sala y con adultos que preguntan por las tareas. Separar el efecto del desayuno del efecto de todo lo que lo acompaña exige otro diseño: comparar estudiantes parecidos en todo lo demás o, mejor aún, observar qué pasa cuando una escuela empieza a ofrecer desayuno a todos sin excepción. Lo que sí deja claro el estudio es que el hambre y el aprendizaje viajan juntos, y eso ya es razón suficiente para alimentar a los niños, se demuestre o no que leen mejor.»",
+  "pregunta": "¿Qué función cumple, dentro del argumento, la oración «Los hogares donde se desayuna a diario suelen ser también hogares con ingresos más estables…»?",
+  "opciones": {
+   "A": "prueba que el desayuno no influye en la comprensión lectora de los estudiantes",
+   "B": "justifica por qué el autor considera necesario alimentar a todos los niños",
+   "C": "señala factores que acompañan al desayuno y podrían explicar la diferencia"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Excede lo dicho: el autor afirma que la conclusión «puede ser cierta»; solo dice que el dato no basta para demostrarla.",
+   "B": "Esa justificación está en la última oración y se apoya en otro motivo (el hambre); la oración por la que se pregunta cumple otra función.",
+   "C": "Es su función: introduce variables que viajan con el desayuno y que impiden atribuirle a él solo la diferencia en lectura."
+  },
+  "tipo_por_opcion": {
+   "A": "Inferencia que excede lo dicho",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En un texto argumentativo cada oración cumple una función: tesis, premisa, ejemplo, objeción o concesión. Preguntar por la función es preguntar qué hace la oración en el razonamiento, no qué dice aisladamente. **Interpretación.** Cuando un autor cuestiona una conclusión causal, suele presentar explicaciones alternativas (factores que acompañan a la supuesta causa) para mostrar que la relación observada no basta. **En este caso.** El autor acepta la asociación entre desayunar y leer mejor, pero rechaza el salto a «basta un plato de avena». La oración sobre ingresos, libros y adultos que preguntan por las tareas ofrece explicaciones rivales de la misma diferencia. Por eso a continuación pide un diseño que separe efectos. **Las trampas.** La opción A convierte una duda metodológica en una negación del efecto, que el autor expresamente no hace. La opción B confunde la oración con el cierre del texto, que defiende alimentar a los niños por otra razón.",
+  "recordatorio": "Explicación rival: lo que acompaña a la causa supuesta también puede producir el efecto.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-004",
+  "id_situacion": "LC-s02",
+  "componente": "Lectura crítica",
+  "tema": "Inferencia",
+  "situacion": "Fragmento de un ensayo de divulgación sobre nutrición y escuela. «En un estudio hecho en escuelas rurales de una región, los niños que declararon desayunar todos los días obtuvieron, en promedio, mejores resultados en una prueba de lectura que quienes dijeron no hacerlo. De allí algunos concluyeron, con prisa, que basta un plato de avena para mejorar la comprensión lectora. La conclusión puede ser cierta, pero el dato no la demuestra. Los hogares donde se desayuna a diario suelen ser también hogares con ingresos más estables, con libros en la sala y con adultos que preguntan por las tareas. Separar el efecto del desayuno del efecto de todo lo que lo acompaña exige otro diseño: comparar estudiantes parecidos en todo lo demás o, mejor aún, observar qué pasa cuando una escuela empieza a ofrecer desayuno a todos sin excepción. Lo que sí deja claro el estudio es que el hambre y el aprendizaje viajan juntos, y eso ya es razón suficiente para alimentar a los niños, se demuestre o no que leen mejor.»",
+  "pregunta": "Según el razonamiento del autor, ¿qué resultado aportaría la evidencia más fuerte de que el desayuno, por sí mismo, mejora la lectura?",
+  "opciones": {
+   "A": "que un estudio en más escuelas y más grados confirme que quienes desayunan leen mejor que quienes no",
+   "B": "que se compruebe que los hogares donde se desayuna a diario tienen más libros en la sala",
+   "C": "que mejore la lectura donde se empieza a dar desayuno a todos, frente a escuelas similares sin él"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Repite el mismo diseño de asociación con más datos; seguiría sin separar el desayuno de los ingresos, los libros y el acompañamiento.",
+   "B": "Refuerza la explicación rival (los libros), en lugar de aislar el efecto del desayuno; va en contra de lo que se pregunta.",
+   "C": "Es el diseño que el autor considera mejor: cambia solo el desayuno, para todos, y compara con un grupo parecido."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Correlación no es causalidad",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Una asociación entre dos variables no prueba causalidad cuando otras variables las acompañan. La evidencia causal más fuerte surge al modificar solo la supuesta causa y comparar con un grupo equivalente. **Interpretación.** Hay que identificar qué diseño propone el propio autor y escoger el resultado que se ajusta a ese criterio, no el que solo acumula más casos. **En este caso.** El autor menciona dos caminos: comparar estudiantes parecidos en todo lo demás o, «mejor aún», observar qué pasa cuando una escuela ofrece desayuno a todos. El resultado que combina ese cambio con una escuela de comparación similar es el que aísla el desayuno. **Las trampas.** La opción A amplía la muestra pero mantiene el problema: sigue midiendo una asociación. La opción B prueba que la variable de confusión existe, lo que debilita la conclusión causal en vez de fortalecerla.",
+  "recordatorio": "Más casos del mismo diseño no convierten una asociación en causa.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-005",
+  "id_situacion": "LC-s03",
+  "componente": "Lectura crítica",
+  "tema": "Lectura de datos en el texto",
+  "situacion": "Informe del comité de permanencia de una institución educativa rural (caso ficticio). «En 2025 se matricularon 240 estudiantes en básica secundaria y 60 en media. Al cierre del año se habían retirado 18 estudiantes de secundaria y 9 de media. El comité celebra que el número de retiros en media sea la mitad del de secundaria y propone concentrar la estrategia de acompañamiento en secundaria, “donde está el problema”. Se anota, además, que 12 de los 27 retiros correspondieron a traslados a otra institución del mismo municipio y que la sede principal estrenó comedor escolar en agosto. El comité solicita al consejo directivo aprobar dos horas semanales de tutoría para los grados sexto a noveno.»",
+  "pregunta": "¿Qué lectura de los datos del informe pone en duda la conclusión del comité sobre dónde está el problema?",
+  "opciones": {
+   "A": "los 27 retiros equivalen al 9 % de la matrícula, una cifra alta para ambos niveles",
+   "B": "los traslados muestran que la mayoría de los retiros no son abandono escolar",
+   "C": "en proporción, los retiros de media (15 %) duplican los de secundaria (7,5 %)"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El cálculo es correcto (27/300), pero mezcla los dos niveles y no permite saber cuál está peor; no cuestiona la conclusión.",
+   "B": "12 de 27 es menos de la mitad (44 %); afirmar que son «la mayoría» excede lo que dicen los datos.",
+   "C": "Correcto: 9/60 = 15 % y 18/240 = 7,5 %; con matrículas tan distintas, el número absoluto engaña y la tasa invierte la conclusión."
+  },
+  "tipo_por_opcion": {
+   "A": "Dato de relleno",
+   "B": "Inferencia que excede lo dicho",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Para comparar grupos de distinto tamaño se usan proporciones (tasas), no números absolutos. Un número menor de casos puede corresponder a una tasa mayor si la población es más pequeña. **Interpretación.** Ante una conclusión basada en conteos, conviene recalcular cada valor sobre su propia base antes de aceptar qué grupo es más afectado. **En este caso.** Secundaria: 18 ÷ 240 = 0,075 (7,5 %). Media: 9 ÷ 60 = 0,15 (15 %). La tasa de media es el doble de la de secundaria, aunque sus retiros sean la mitad en número. El comité leyó el conteo y no la proporción. **Las trampas.** La opción A calcula bien 27 ÷ 300 = 9 %, pero ese promedio esconde la diferencia entre niveles. La opción B lee 12 de 27 como mayoría, cuando es el 44 %.",
+  "recordatorio": "Grupos de distinto tamaño se comparan con tasas, no con conteos.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso; cálculos verificados con Python (LC_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "LC-006",
+  "id_situacion": "LC-s03",
+  "componente": "Lectura crítica",
+  "tema": "Inferencia",
+  "situacion": "Informe del comité de permanencia de una institución educativa rural (caso ficticio). «En 2025 se matricularon 240 estudiantes en básica secundaria y 60 en media. Al cierre del año se habían retirado 18 estudiantes de secundaria y 9 de media. El comité celebra que el número de retiros en media sea la mitad del de secundaria y propone concentrar la estrategia de acompañamiento en secundaria, “donde está el problema”. Se anota, además, que 12 de los 27 retiros correspondieron a traslados a otra institución del mismo municipio y que la sede principal estrenó comedor escolar en agosto. El comité solicita al consejo directivo aprobar dos horas semanales de tutoría para los grados sexto a noveno.»",
+  "pregunta": "Si se excluyen los traslados, ¿cuál de estas afirmaciones se puede sostener con los datos del informe, sin agregar información?",
+  "opciones": {
+   "A": "la tasa de abandono de media baja al 5 %, porque los traslados se concentran en ese nivel",
+   "B": "el comedor que se estrenó en agosto redujo el abandono durante el segundo semestre",
+   "C": "hubo 15 retiros sin traslado, pero el informe no dice cómo se reparten entre niveles"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El 5 % es 15/300, la tasa global; atribuirlo a media y suponer que allí se concentran los traslados es inventar un dato.",
+   "B": "El informe solo menciona el comedor; no da retiros por semestre ni relaciona ambas cosas. Es un dato de relleno convertido en causa.",
+   "C": "Es lo único que se deduce: 27 − 12 = 15; el informe no dice a qué nivel pertenecen los traslados."
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correlación no es causalidad",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Una inferencia válida se apoya solo en lo que el texto dice; cuando falta un dato (por ejemplo, la distribución de un subgrupo), la conclusión correcta reconoce ese límite. **Interpretación.** Hay que separar lo que se puede calcular (una resta, una tasa global) de lo que exigiría información que el texto no da. **En este caso.** Retiros totales: 18 + 9 = 27. Traslados: 12. Retiros que no son traslado: 27 − 12 = 15. El informe no dice cuántos traslados son de secundaria y cuántos de media, así que no se puede recalcular la tasa de cada nivel. **Las trampas.** La opción A usa la base equivocada (15/300 = 5 % es global) y además inventa dónde están los traslados. La opción B convierte un dato de relleno (el comedor) en causa, sin cifras por semestre.",
+  "recordatorio": "Si el texto no reparte el dato, la conclusión tampoco puede repartirlo.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso; cálculos verificados con Python (LC_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "LC-007",
+  "id_situacion": "LC-s04",
+  "componente": "Lectura crítica",
+  "tema": "Intención y punto de vista",
+  "situacion": "Carta de una familia al rector de un colegio de Pasto (caso ficticio). «Señor rector: le escribimos como padres de Valentina, estudiante de grado noveno. No venimos a pedir que le suban la nota de Química; sabemos que el tercer periodo fue flojo y ella también lo sabe. Venimos a preguntar por qué esa nota se compuso solo de dos evaluaciones escritas, cuando en la reunión de inicio de año se nos explicó que el sistema de evaluación del colegio incluía trabajos de laboratorio y autoevaluación. Si el sistema cambió, nos gustaría saber cuándo y por qué; si no cambió, nos gustaría saber cómo se va a corregir. Valentina quiere ser enfermera y no queremos que abandone las ciencias por un periodo. Quedamos atentos y agradecemos de antemano su respuesta.»",
+  "pregunta": "¿Cuál es el propósito principal de la carta que la familia de Valentina envía al rector del colegio?",
+  "opciones": {
+   "A": "pedir que se explique por qué la calificación no siguió los criterios anunciados",
+   "B": "solicitar que se revise la nota de Química de Valentina para que apruebe el periodo",
+   "C": "expresar la preocupación de la familia por la vocación de Valentina hacia la enfermería"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es el núcleo de la carta: pregunta por qué la nota no siguió lo explicado al inicio del año y cómo se resolverá.",
+   "B": "Contradice el texto: la familia declara expresamente que no pide subir la nota.",
+   "C": "Es información verdadera, pero secundaria: refuerza el motivo de la carta, no es lo que se le pide al rector."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Lectura literal equivocada",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** La intención comunicativa de un texto es lo que el autor busca lograr en su destinatario; se reconoce en lo que se pide o se propone, no en los datos de contexto que acompañan la petición. **Interpretación.** En una carta conviene distinguir la petición central de las aclaraciones (lo que no se pide) y de las razones afectivas que la respaldan. **En este caso.** La familia aclara que no busca una mejor nota, plantea la discrepancia entre dos evaluaciones escritas y los criterios anunciados (laboratorio y autoevaluación) y formula dos preguntas: si el sistema cambió, cuándo y por qué; si no, cómo se corregirá. Esa es la petición. **Las trampas.** La opción B ignora la negación explícita de la carta. La opción C toma la mención de la enfermería, que solo explica por qué el asunto le importa a la familia, como si fuera el propósito.",
+  "recordatorio": "El propósito está en lo que se pide, no en el contexto que lo acompaña.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-008",
+  "id_situacion": "LC-s04",
+  "componente": "Lectura crítica",
+  "tema": "Argumentación: tesis y premisas",
+  "situacion": "Carta de una familia al rector de un colegio de Pasto (caso ficticio). «Señor rector: le escribimos como padres de Valentina, estudiante de grado noveno. No venimos a pedir que le suban la nota de Química; sabemos que el tercer periodo fue flojo y ella también lo sabe. Venimos a preguntar por qué esa nota se compuso solo de dos evaluaciones escritas, cuando en la reunión de inicio de año se nos explicó que el sistema de evaluación del colegio incluía trabajos de laboratorio y autoevaluación. Si el sistema cambió, nos gustaría saber cuándo y por qué; si no cambió, nos gustaría saber cómo se va a corregir. Valentina quiere ser enfermera y no queremos que abandone las ciencias por un periodo. Quedamos atentos y agradecemos de antemano su respuesta.»",
+  "pregunta": "¿Qué función cumple la frase «No venimos a pedir que le suban la nota de Química» en la estrategia argumentativa de la carta?",
+  "opciones": {
+   "A": "reconoce que la calificación fue justa y que el colegio no cometió ningún error",
+   "B": "anticipa una lectura posible y traslada el reclamo de la nota al procedimiento",
+   "C": "indica que la familia aceptará sin objeciones la respuesta que dé el rector"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Excede lo dicho: la familia admite el bajo desempeño, pero cuestiona justamente el procedimiento de calificación.",
+   "B": "Es la función: previene que el rector lea la carta como presión por la nota y orienta la discusión hacia cómo se evaluó.",
+   "C": "Nada en la carta lo indica; al contrario, pide saber cómo se corregirá la situación si el sistema no cambió."
+  },
+  "tipo_por_opcion": {
+   "A": "Inferencia que excede lo dicho",
+   "B": "Correcta",
+   "C": "Inferencia que excede lo dicho"
+  },
+  "justificacion": "**La regla.** Una concesión o aclaración inicial en un texto argumentativo suele anticipar una objeción del destinatario para reforzar la petición principal. **Interpretación.** Hay que preguntar qué lectura del texto busca evitar el autor con esa frase y hacia dónde dirige la atención del lector. **En este caso.** Si la carta empezara por la nota, el rector podría entenderla como un reclamo por el resultado. Al negar esa intención y reconocer que el periodo fue flojo, la familia gana credibilidad y concentra el reclamo en la coherencia entre la calificación y lo anunciado en la reunión. **Las trampas.** La opción A confunde reconocer el bajo desempeño con aprobar el procedimiento. La opción C atribuye a la familia una disposición que el texto no expresa y que contradice su pregunta final.",
+  "recordatorio": "Negar una intención por adelantado sirve para enfocar la petición verdadera.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-009",
+  "id_situacion": "LC-s05",
+  "componente": "Lectura crítica",
+  "tema": "Relación entre textos o posturas",
+  "situacion": "Acta n.º 7 del consejo académico de una institución educativa (caso ficticio). «Tema: uso del celular en clase. La docente Marcela Ruiz (Matemáticas) propone prohibirlo durante toda la jornada, pues en su área los estudiantes se distraen con redes sociales y los resultados del periodo bajaron. El docente Hernán Quiñones (Ciencias Naturales) se opone: en sus clases el celular sirve para medir con sensores, grabar experimentos y consultar tablas, y prohibirlo lo dejaría sin el único equipo de laboratorio que tienen todos. La coordinadora recuerda que la sala de sistemas tiene 15 computadores para grupos de 38 estudiantes. Tras la discusión, ambos docentes coinciden en que el problema no es el aparato, sino el uso sin propósito. Se acuerda que cada área presente, en la próxima sesión, una propuesta de uso pedagógico con reglas claras. Se levanta la sesión a las 4:10 p. m.»",
+  "pregunta": "Según el acta, ¿qué explica mejor la diferencia entre las posturas iniciales de la docente Ruiz y del docente Quiñones?",
+  "opciones": {
+   "A": "Ruiz cree que el aparato es dañino en sí mismo y Quiñones cree que es neutral",
+   "B": "cada uno valora la medida según el uso que el celular tiene en su propia área",
+   "C": "Quiñones dispone de más recursos que Ruiz para controlar el uso del celular"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El acta dice que ambos terminan coincidiendo en que el problema no es el aparato; la diferencia no está en esa creencia.",
+   "B": "Es lo que muestra el acta: Ruiz ve distracción en Matemáticas; Quiñones, un instrumento de medición en Ciencias.",
+   "C": "Invierte el dato: Quiñones defiende el celular porque le faltan equipos; no tiene más recursos."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Inversión de la relación"
+  },
+  "justificacion": "**La regla.** Para comparar posturas se identifica en qué coinciden, en qué difieren y de dónde viene la diferencia (las experiencias, los criterios o los datos que cada una usa). **Interpretación.** Dos personas pueden compartir un diagnóstico general y aun así proponer medidas distintas porque cada una razona desde su contexto. **En este caso.** Ruiz basa su propuesta en lo que observa en Matemáticas (distracción y baja de resultados); Quiñones, en lo que el celular le permite hacer en Ciencias (medir, grabar, consultar). Ambos terminan aceptando que el problema es el uso sin propósito, lo que confirma que la diferencia venía del papel del aparato en cada área. **Las trampas.** La opción A atribuye a Ruiz una creencia que el acta desmiente al registrar la coincidencia final. La opción C invierte el motivo de Quiñones: su argumento es la escasez de equipos.",
+  "recordatorio": "Mismo diagnóstico, distinto contexto: de ahí suelen salir posturas opuestas.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-010",
+  "id_situacion": "LC-s05",
+  "componente": "Lectura crítica",
+  "tema": "Inferencia",
+  "situacion": "Acta n.º 7 del consejo académico de una institución educativa (caso ficticio). «Tema: uso del celular en clase. La docente Marcela Ruiz (Matemáticas) propone prohibirlo durante toda la jornada, pues en su área los estudiantes se distraen con redes sociales y los resultados del periodo bajaron. El docente Hernán Quiñones (Ciencias Naturales) se opone: en sus clases el celular sirve para medir con sensores, grabar experimentos y consultar tablas, y prohibirlo lo dejaría sin el único equipo de laboratorio que tienen todos. La coordinadora recuerda que la sala de sistemas tiene 15 computadores para grupos de 38 estudiantes. Tras la discusión, ambos docentes coinciden en que el problema no es el aparato, sino el uso sin propósito. Se acuerda que cada área presente, en la próxima sesión, una propuesta de uso pedagógico con reglas claras. Se levanta la sesión a las 4:10 p. m.»",
+  "pregunta": "¿Cuál de las siguientes conclusiones se apoya en lo registrado en el acta, sin ir más allá de lo que dice?",
+  "opciones": {
+   "A": "el dato de la sala de sistemas apoya lo dicho por Quiñones sobre la falta de equipos",
+   "B": "el consejo académico rechazó la propuesta de prohibición que presentó la docente Ruiz",
+   "C": "la baja en los resultados de Matemáticas se debió al uso de redes sociales en clase"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Se apoya en el acta: 15 computadores para 38 estudiantes muestran que no hay equipo para todos, como afirma Quiñones.",
+   "B": "Excede el acta: no se votó ni se rechazó nada; se aplazó la decisión hasta recibir propuestas de cada área.",
+   "C": "Es la interpretación de Ruiz, no un hecho establecido por el acta; tomarla como causa probada confunde opinión con dato."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inferencia que excede lo dicho",
+   "C": "Correlación no es causalidad"
+  },
+  "justificacion": "**La regla.** Una conclusión es válida si se deriva de lo que el texto registra; no lo es si convierte una opinión de un participante en hecho o atribuye decisiones que no se tomaron. **Interpretación.** En un acta hay que distinguir lo que dice cada participante, los datos que se aportan y lo que efectivamente se decide. **En este caso.** La coordinadora aporta un dato (15 computadores para grupos de 38) que no se discute y que coincide con la afirmación de Quiñones de que el celular es el único equipo que tienen todos. Lo que se decidió fue pedir propuestas por área, no aprobar ni rechazar la prohibición. **Las trampas.** La opción B inventa una decisión que el acta no registra. La opción C trata como causa demostrada lo que es la explicación que da una docente sobre sus resultados.",
+  "recordatorio": "En un acta, separe lo que alguien opina de lo que se decidió.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-011",
+  "id_situacion": "LC-s06",
+  "componente": "Lectura crítica",
+  "tema": "Intención y punto de vista",
+  "situacion": "Reseña publicada en una revista para docentes (libro ficticio). «En El aula sin paredes, la autora sostiene que las salidas de campo son la mejor forma de enseñar ecología, y lo cuenta con la pasión de quien lleva veinte años llevando niños a las quebradas del Magdalena Medio. Las anécdotas son memorables: el día en que un grupo encontró una rana que nadie supo nombrar, la tarde en que el río creció y hubo que improvisar la clase bajo un kiosco. Sin embargo, el lector que busque un método se quedará esperando. El libro no dice cómo se evaluó lo aprendido, ni qué hicieron los colegios sin transporte, ni cómo se compararon esos grupos con otros que estudiaron en el salón. Es un libro que dan ganas de leer y que es difícil de aplicar. Lo recomendaría a un docente desanimado; no a un consejo académico que deba decidir en qué gastar el presupuesto.»",
+  "pregunta": "¿Qué valoración global hace el reseñista del libro El aula sin paredes y de su utilidad para los docentes?",
+  "opciones": {
+   "A": "considera que las salidas de campo no sirven para enseñar ecología en el colegio",
+   "B": "le reconoce valor motivador, pero no sustento para decisiones institucionales",
+   "C": "sospecha que las anécdotas del libro fueron exageradas o inventadas por la autora"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Excede lo dicho: el reseñista no niega el valor de las salidas, sino que el libro demuestre que son la mejor forma.",
+   "B": "Es la valoración: lo recomienda a un docente desanimado y no a un consejo que decide presupuesto, por falta de método.",
+   "C": "El reseñista las califica de memorables y no pone en duda su veracidad; su crítica apunta a la falta de método."
+  },
+  "tipo_por_opcion": {
+   "A": "Inferencia que excede lo dicho",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** El punto de vista de un reseñista se reconoce en el balance entre lo que elogia y lo que critica, y en a quién recomienda (o no) la obra. **Interpretación.** Una reseña equilibrada puede valorar un aspecto (la escritura, la motivación) y cuestionar otro (la evidencia); la valoración global integra ambos. **En este caso.** El reseñista elogia la pasión y las anécdotas, critica que no haya evaluación, ni respuesta para colegios sin transporte, ni comparación con grupos de aula, y cierra con una recomendación diferenciada: sí para el ánimo del docente, no para decidir en qué invertir. **Las trampas.** La opción A transforma una crítica a la evidencia en una negación de la estrategia. La opción C atribuye al reseñista una sospecha que no expresa: las anécdotas le parecen memorables.",
+  "recordatorio": "Una reseña puede elogiar el relato y cuestionar la prueba al mismo tiempo.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-012",
+  "id_situacion": "LC-s06",
+  "componente": "Lectura crítica",
+  "tema": "Argumentación: tesis y premisas",
+  "situacion": "Reseña publicada en una revista para docentes (libro ficticio). «En El aula sin paredes, la autora sostiene que las salidas de campo son la mejor forma de enseñar ecología, y lo cuenta con la pasión de quien lleva veinte años llevando niños a las quebradas del Magdalena Medio. Las anécdotas son memorables: el día en que un grupo encontró una rana que nadie supo nombrar, la tarde en que el río creció y hubo que improvisar la clase bajo un kiosco. Sin embargo, el lector que busque un método se quedará esperando. El libro no dice cómo se evaluó lo aprendido, ni qué hicieron los colegios sin transporte, ni cómo se compararon esos grupos con otros que estudiaron en el salón. Es un libro que dan ganas de leer y que es difícil de aplicar. Lo recomendaría a un docente desanimado; no a un consejo académico que deba decidir en qué gastar el presupuesto.»",
+  "pregunta": "¿Cuál es la objeción de fondo que el reseñista dirige a la tesis de la autora de que las salidas de campo son «la mejor forma» de enseñar ecología?",
+  "opciones": {
+   "A": "que la autora no tiene suficiente experiencia en salidas de campo con estudiantes",
+   "B": "que se basa en experiencias propias sin comparar con otras formas de enseñar",
+   "C": "que el libro no advierte sobre los riesgos de llevar a los niños cerca de un río"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Contradice el texto: el reseñista destaca sus veinte años de trabajo con niños en las quebradas.",
+   "B": "Es la objeción: afirmar que algo es «lo mejor» exige comparar, y el libro no compara con grupos que estudiaron en el salón.",
+   "C": "La anécdota del río crecido aparece como recuerdo, no como crítica; el reseñista no plantea un problema de seguridad."
+  },
+  "tipo_por_opcion": {
+   "A": "Lectura literal equivocada",
+   "B": "Correcta",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** Una afirmación comparativa («la mejor forma») exige evidencia comparativa. Los ejemplos favorables, por numerosos que sean, no bastan si no se contrastan con alternativas. **Interpretación.** La objeción de fondo es la que ataca la relación entre la evidencia y la tesis, no los detalles del relato ni la persona que escribe. **En este caso.** El reseñista enumera tres ausencias: cómo se evaluó lo aprendido, qué pasa en colegios sin transporte y cómo se compararon los grupos de campo con los de aula. La tercera ataca directamente el «la mejor»: sin comparación no hay cómo afirmar superioridad. **Las trampas.** La opción A contradice la reseña, que subraya la larga experiencia de la autora. La opción C toma un detalle de una anécdota y lo convierte en una crítica que el texto no hace.",
+  "recordatorio": "Quien dice «lo mejor» tiene que comparar.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-013",
+  "id_situacion": "LC-s07",
+  "componente": "Lectura crítica",
+  "tema": "Inferencia",
+  "situacion": "Fragmento de un cuento (texto original). «La maestra Rosalba llegó a la vereda con una caja de tizas y una lista de nombres. Al tercer día ya había tachado dos: los hermanos Ortega no volverían, le dijeron, porque había que recoger el café. Ella no discutió. Esa tarde subió la loma hasta el cafetal con el cuaderno bajo el brazo y, mientras los niños llenaban los canastos, les fue pidiendo que anotaran cuántos kilos pesaba cada uno y que sumaran la jornada. Al bajar, el padre de los Ortega miró las cuentas de la cosecha, que nunca le habían cuadrado tan bien, y le preguntó cuánto le debía. —Nada —dijo ella—, pero el lunes me los manda con el cuaderno. El lunes, los dos niños llegaron temprano a la escuela, con el cuaderno de la cosecha bajo el brazo.»",
+  "pregunta": "¿Qué explica mejor, según el relato, que los hermanos Ortega regresaran a la escuela el lunes?",
+  "opciones": {
+   "A": "la cosecha de café terminó y los niños ya no eran necesarios en el cafetal",
+   "B": "el padre vio que lo que la escuela enseñaba servía para el trabajo familiar",
+   "C": "la maestra convenció al padre discutiendo con él la importancia de estudiar"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El texto no dice que la cosecha terminara; es una explicación externa que excede lo narrado.",
+   "B": "Es lo que el relato sugiere: las cuentas «nunca le habían cuadrado tan bien», y ese hallazgo precede al regreso de los niños.",
+   "C": "Contradice el texto: «Ella no discutió». La maestra actuó; no argumentó."
+  },
+  "tipo_por_opcion": {
+   "A": "Inferencia que excede lo dicho",
+   "B": "Correcta",
+   "C": "Lectura literal equivocada"
+  },
+  "justificacion": "**La regla.** En un texto narrativo, las causas a menudo no se enuncian; se infieren del orden de los hechos y de los detalles que el narrador elige destacar. **Interpretación.** Una inferencia válida se apoya en indicios del texto; una que agrega hechos no narrados o contradice lo dicho no es aceptable. **En este caso.** La secuencia es: los niños se van por la cosecha; la maestra lleva la escuela al cafetal y les hace anotar y sumar los kilos; el padre ve que las cuentas cuadran como nunca; la maestra pide que vuelvan con el cuaderno; los niños regresan. El indicio decisivo es el valor práctico que el padre descubre. **Las trampas.** La opción A inventa el fin de la cosecha. La opción C contradice una frase explícita del relato y atribuye a la maestra un recurso (la discusión) que ella evitó.",
+  "recordatorio": "En narrativa, la causa se infiere del orden de los hechos y de los detalles destacados.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-014",
+  "id_situacion": "LC-s07",
+  "componente": "Lectura crítica",
+  "tema": "Intención y punto de vista",
+  "situacion": "Fragmento de un cuento (texto original). «La maestra Rosalba llegó a la vereda con una caja de tizas y una lista de nombres. Al tercer día ya había tachado dos: los hermanos Ortega no volverían, le dijeron, porque había que recoger el café. Ella no discutió. Esa tarde subió la loma hasta el cafetal con el cuaderno bajo el brazo y, mientras los niños llenaban los canastos, les fue pidiendo que anotaran cuántos kilos pesaba cada uno y que sumaran la jornada. Al bajar, el padre de los Ortega miró las cuentas de la cosecha, que nunca le habían cuadrado tan bien, y le preguntó cuánto le debía. —Nada —dijo ella—, pero el lunes me los manda con el cuaderno. El lunes, los dos niños llegaron temprano a la escuela, con el cuaderno de la cosecha bajo el brazo.»",
+  "pregunta": "¿Qué efecto busca el narrador al incluir, justo después de la noticia de los retiros, la frase breve «Ella no discutió»?",
+  "opciones": {
+   "A": "subrayar que la maestra eligió actuar en vez de argumentar con la familia",
+   "B": "mostrar que la maestra aceptó con resignación que los niños dejaran la escuela",
+   "C": "sugerir que la maestra no conocía las normas que obligan a los niños a estudiar"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es el efecto: la frase prepara el contraste con lo que ella hace enseguida, subir al cafetal y llevar allí la escuela.",
+   "B": "Es una lectura literal que el resto del relato desmiente: esa misma tarde ella actúa para que vuelvan.",
+   "C": "Nada en el texto alude a normas ni al conocimiento de la maestra sobre ellas; la inferencia excede lo narrado."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Lectura literal equivocada",
+   "C": "Inferencia que excede lo dicho"
+  },
+  "justificacion": "**La regla.** En un texto literario, una frase breve y aislada suele tener un efecto de énfasis o de contraste; su sentido se completa con lo que viene después. **Interpretación.** Para interpretar un silencio o una omisión del personaje hay que mirar qué hace a continuación: la acción posterior revela si es resignación, estrategia o desinterés. **En este caso.** Después de «Ella no discutió», la maestra sube al cafetal con el cuaderno y convierte la jornada en una clase de registro y suma. El silencio no es renuncia, sino la elección de otro camino: mostrar en vez de discutir. **Las trampas.** La opción B se queda en la superficie de la frase y no considera la acción que sigue. La opción C introduce un tema (las normas) que el relato no toca.",
+  "recordatorio": "Un silencio en el relato se interpreta por la acción que lo sigue.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-015",
+  "id_situacion": "LC-s08",
+  "componente": "Lectura crítica",
+  "tema": "Lectura de datos en el texto",
+  "situacion": "Descripción de una infografía elaborada por estudiantes de grado décimo con datos de una encuesta a su propio curso (32 estudiantes). «Un círculo dividido en sectores muestra cómo reparte un estudiante promedio del curso las 24 horas de un día escolar: sueño, 7 horas; colegio, 6,5 horas; desplazamientos, 1,5 horas; pantallas por ocio, 4 horas; tareas y estudio en casa, 1 hora; oficios y trabajo familiar, 2 horas; comidas y aseo, 2 horas. Debajo, un titular en letras rojas dice: “Pasamos cuatro veces más tiempo en pantallas que estudiando”. Al lado, un recuadro aclara que 9 de los 32 encuestados no tienen conexión a internet en casa y que el promedio de pantallas de quienes sí la tienen es de 5 horas.»",
+  "pregunta": "¿Cuál de las siguientes afirmaciones se deriva correctamente de los datos de la infografía y su recuadro?",
+  "opciones": {
+   "A": "quienes tienen conexión dedican cinco veces más tiempo a pantallas que a estudiar en casa",
+   "B": "quienes no tienen conexión en casa promedian cerca de 1,4 horas diarias de pantallas",
+   "C": "cada estudiante con conexión en casa pasa 5 horas diarias frente a una pantalla"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La infografía no da el tiempo de estudio de ese subgrupo; solo el promedio general de 1 hora. La afirmación excede los datos.",
+   "B": "Correcto: el curso suma 32 × 4 = 128 horas; los 23 con conexión aportan 23 × 5 = 115; quedan 13 horas para 9 estudiantes, unas 1,44 cada uno.",
+   "C": "Lee un promedio como si fuera el valor de cada persona; unos pueden pasar 2 horas y otros 8."
+  },
+  "tipo_por_opcion": {
+   "A": "Inferencia que excede lo dicho",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Un promedio general es una media ponderada de los promedios de los subgrupos: total = (n₁ × media₁) + (n₂ × media₂). Conocido el total y un subgrupo, se despeja el otro. **Interpretación.** Un promedio describe al grupo, no a cada integrante; y los datos de un subgrupo no se pueden suponer iguales a los del grupo completo. **En este caso.** Total de horas de pantalla: 32 × 4 = 128. Con conexión: 32 − 9 = 23 estudiantes × 5 h = 115 h. Sin conexión: 128 − 115 = 13 h entre 9 estudiantes = 13 ÷ 9 ≈ 1,44 h. La afirmación correcta es la de cerca de 1,4 horas. **Las trampas.** La opción A usa para el subgrupo un tiempo de estudio que la infografía no informa. La opción C convierte el promedio de 5 horas en un valor individual.",
+  "recordatorio": "Del promedio total y el de un subgrupo se despeja el del otro; del promedio no se deduce el valor de cada uno.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso; cálculos verificados con Python (LC_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "LC-016",
+  "id_situacion": "LC-s08",
+  "componente": "Lectura crítica",
+  "tema": "Lectura de datos en el texto",
+  "situacion": "Descripción de una infografía elaborada por estudiantes de grado décimo con datos de una encuesta a su propio curso (32 estudiantes). «Un círculo dividido en sectores muestra cómo reparte un estudiante promedio del curso las 24 horas de un día escolar: sueño, 7 horas; colegio, 6,5 horas; desplazamientos, 1,5 horas; pantallas por ocio, 4 horas; tareas y estudio en casa, 1 hora; oficios y trabajo familiar, 2 horas; comidas y aseo, 2 horas. Debajo, un titular en letras rojas dice: “Pasamos cuatro veces más tiempo en pantallas que estudiando”. Al lado, un recuadro aclara que 9 de los 32 encuestados no tienen conexión a internet en casa y que el promedio de pantallas de quienes sí la tienen es de 5 horas.»",
+  "pregunta": "¿Qué objeción razonable puede hacerse al titular «Pasamos cuatro veces más tiempo en pantallas que estudiando», con base en la propia infografía?",
+  "opciones": {
+   "A": "solo compara con el estudio en casa, aunque el colegio también es tiempo de estudio",
+   "B": "el promedio de 4 horas incluye a quienes no tienen internet, lo cual exagera la cifra",
+   "C": "la encuesta incluye solo 32 estudiantes, así que sus datos carecen de todo valor"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es la objeción: si se cuentan las 6,5 horas de colegio, el estudio suma 7,5 horas, casi el doble de las 4 horas de pantalla.",
+   "B": "Invierte el efecto: incluir a quienes tienen menos pantalla baja el promedio (los conectados promedian 5); no lo exagera.",
+   "C": "Exagera la limitación: la muestra no permite generalizar a otros cursos, pero sí describe al curso encuestado, que es de lo que habla el titular."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inversión de la relación",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Un titular que compara dos cantidades debe definir ambas del mismo modo; si una categoría se recorta (por ejemplo, «estudiar» solo en casa), la comparación puede cambiar de sentido. **Interpretación.** Para objetar un titular con los datos del mismo texto se revisa qué categoría usa, si hay otras categorías que caben en ella y si el cálculo cambia al incluirlas. **En este caso.** Pantallas: 4 h; estudio en casa: 1 h; 4 ÷ 1 = 4, así que el titular es correcto solo si «estudiar» excluye el colegio. Con el colegio, el estudio es 6,5 + 1 = 7,5 h y la relación se invierte (7,5 ÷ 4 ≈ 1,9 veces más estudio que pantalla). **Las trampas.** La opción B invierte el efecto de incluir a los no conectados: el promedio baja. La opción C convierte una limitación real (no generalizar fuera del curso) en una descalificación total.",
+  "recordatorio": "Revise cómo define el titular cada término antes de aceptar la comparación.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso; cálculos verificados con Python (LC_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "LC-017",
+  "id_situacion": "LC-s09",
+  "componente": "Lectura crítica",
+  "tema": "Relación entre textos o posturas",
+  "situacion": "Dos intervenciones en un foro educativo municipal. Primera, de un rector: «Promover a un estudiante que no alcanzó los aprendizajes es engañarlo. Llegará a décimo sin saber despejar una ecuación y allí fracasará con más ruido. Reprobar a tiempo es un acto de honestidad con él y con su familia.» Segunda, de una orientadora escolar: «Repetir el año completo por dificultades en dos áreas obliga al estudiante a cursar de nuevo todo lo que sí aprendió y lo separa de sus compañeros. En orientación vemos que muchos de los que repiten terminan retirándose. Lo honesto es decirle a tiempo qué le falta y trabajarlo durante el año, con planes de apoyo reales, no con un taller de recuperación la última semana.»",
+  "pregunta": "Pese a que llegan a conclusiones opuestas, ¿qué comparten las dos intervenciones del foro?",
+  "opciones": {
+   "A": "ambas parten de que no debe ocultarse al estudiante lo que todavía no ha aprendido",
+   "B": "ambas aceptan que la repetición del año aumenta el riesgo de retiro de los estudiantes",
+   "C": "ambas consideran suficiente un taller de recuperación al final del año escolar"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es el punto común: el rector habla de no «engañarlo» y la orientadora de «decirle a tiempo qué le falta»; ambos invocan la honestidad.",
+   "B": "Solo la orientadora lo afirma, a partir de lo que observa en orientación; el rector no menciona el retiro.",
+   "C": "La orientadora lo rechaza expresamente y el rector no lo menciona; no es un punto común."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inferencia que excede lo dicho",
+   "C": "Lectura literal equivocada"
+  },
+  "justificacion": "**La regla.** Para relacionar dos posturas se distinguen la conclusión de cada una y los valores o premisas de partida; dos textos opuestos pueden compartir un valor y discrepar en el medio. **Interpretación.** Un indicio de premisa común es que ambos autores usen la misma palabra clave (aquí, «honestidad») con sentidos que se acercan. **En este caso.** El rector dice que promover sin aprendizajes es «engañar» y que reprobar es «honestidad». La orientadora replica que «lo honesto» es decir a tiempo lo que falta y trabajarlo. Ambos coinciden en no ocultar al estudiante su situación; difieren en el medio: repetir el año o apoyarlo durante el año. **Las trampas.** La opción B atribuye al rector una premisa que solo sostiene la orientadora. La opción C contradice a la orientadora, que critica el taller de la última semana.",
+  "recordatorio": "Posturas opuestas pueden compartir un valor y discrepar en el medio para lograrlo.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-018",
+  "id_situacion": "LC-s09",
+  "componente": "Lectura crítica",
+  "tema": "Falacias y supuestos",
+  "situacion": "Dos intervenciones en un foro educativo municipal. Primera, de un rector: «Promover a un estudiante que no alcanzó los aprendizajes es engañarlo. Llegará a décimo sin saber despejar una ecuación y allí fracasará con más ruido. Reprobar a tiempo es un acto de honestidad con él y con su familia.» Segunda, de una orientadora escolar: «Repetir el año completo por dificultades en dos áreas obliga al estudiante a cursar de nuevo todo lo que sí aprendió y lo separa de sus compañeros. En orientación vemos que muchos de los que repiten terminan retirándose. Lo honesto es decirle a tiempo qué le falta y trabajarlo durante el año, con planes de apoyo reales, no con un taller de recuperación la última semana.»",
+  "pregunta": "¿Qué supuesto no declarado necesita el argumento del rector para que reprobar sea, en efecto, la opción honesta?",
+  "opciones": {
+   "A": "que repetir el año le permitirá al estudiante aprender lo que no alcanzó",
+   "B": "que un estudiante de décimo debe saber despejar una ecuación para tener éxito",
+   "C": "que la orientadora desconoce las dificultades académicas de los estudiantes"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es el supuesto: si repetir no corrige lo que falta, reprobar solo aplaza el fracaso; el rector lo da por hecho sin decirlo.",
+   "B": "Esa idea está dicha en el texto, no es un supuesto oculto; además, no es la que hace que reprobar sea la mejor salida.",
+   "C": "El rector no habla de la orientadora; su intervención es la primera y no responde a ella. Es un supuesto ajeno al argumento."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Lectura literal equivocada",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** Un supuesto no declarado es la premisa que falta para que una conclusión se siga de las razones dadas; si se niega, el argumento se cae. **Interpretación.** Prueba útil: niegue el supuesto candidato y observe si la conclusión aún se sostiene. Si no, ese era el supuesto necesario. **En este caso.** El rector razona: promover sin aprendizajes lleva al fracaso en décimo; por tanto, reprobar es lo honesto. Pero reprobar solo evita ese fracaso si al repetir el estudiante aprende lo que le faltaba. Si se niega esa premisa (por ejemplo, porque repite sin apoyo), la conclusión no se sigue. Es justo lo que cuestiona la orientadora. **Las trampas.** La opción B es una premisa explícita, no un supuesto. La opción C atribuye al rector una idea sobre otra persona que su intervención no contiene.",
+  "recordatorio": "Niegue el candidato: si la conclusión se cae, era el supuesto.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-019",
+  "id_situacion": "LC-s10",
+  "componente": "Lectura crítica",
+  "tema": "Sentido global y estructura",
+  "situacion": "Columna de opinión en un portal de noticias regional. «Esta semana se publicó la lista de los diez colegios con mejores puntajes del departamento y, como cada año, la mayoría son privados. Algunos se apresuraron a concluir que la educación privada es mejor. Antes de firmar esa conclusión, conviene mirar quiénes entran a esos colegios: varios aplican examen de admisión, cobran pensiones que pocas familias pueden pagar y piden que los aspirantes no hayan reprobado ningún año. Un colegio que escoge a sus estudiantes no demuestra que enseña mejor que otro que recibe a todos; demuestra, como mínimo, que escoge bien. Si de verdad queremos saber qué colegio aporta más, deberíamos comparar cuánto avanzan los estudiantes entre que entran y que salen, no solo cómo salen.»",
+  "pregunta": "¿Cuál es la conclusión que el columnista busca que el lector acepte a partir de la lista de puntajes?",
+  "opciones": {
+   "A": "los colegios oficiales del departamento enseñan mejor que los colegios privados",
+   "B": "los colegios privados deberían eliminar los exámenes de admisión de sus aspirantes",
+   "C": "el puntaje de salida no basta para juzgar la calidad de la enseñanza de un colegio"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Invierte y excede la conclusión: el autor no afirma la superioridad de nadie; dice que la lista no permite saberlo.",
+   "B": "El autor menciona la admisión como factor que explica los puntajes, no propone suprimirla.",
+   "C": "Es la conclusión: sin considerar cómo llegan los estudiantes, el puntaje final mezcla lo que hace el colegio con lo que selecciona."
+  },
+  "tipo_por_opcion": {
+   "A": "Inferencia que excede lo dicho",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La conclusión de un texto argumentativo es la afirmación que las demás razones sostienen; suele aparecer como corrección de una conclusión ajena o como propuesta de criterio. **Interpretación.** Cuando un autor cuestiona una inferencia de otros («la privada es mejor»), su conclusión no tiene por qué ser la contraria; puede ser que la evidencia no permite concluir. **En este caso.** El columnista muestra que los colegios de la lista seleccionan a sus estudiantes (admisión, pensiones, no haber reprobado) y concluye que el puntaje final no prueba que enseñen mejor. Propone otro criterio: el avance entre la entrada y la salida. **Las trampas.** La opción A cambia la duda del autor por la afirmación contraria, que él no hace. La opción B toma un factor explicativo como si fuera una propuesta de política.",
+  "recordatorio": "Refutar una conclusión no equivale a afirmar la contraria.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-020",
+  "id_situacion": "LC-s10",
+  "componente": "Lectura crítica",
+  "tema": "Argumentación: tesis y premisas",
+  "situacion": "Columna de opinión en un portal de noticias regional. «Esta semana se publicó la lista de los diez colegios con mejores puntajes del departamento y, como cada año, la mayoría son privados. Algunos se apresuraron a concluir que la educación privada es mejor. Antes de firmar esa conclusión, conviene mirar quiénes entran a esos colegios: varios aplican examen de admisión, cobran pensiones que pocas familias pueden pagar y piden que los aspirantes no hayan reprobado ningún año. Un colegio que escoge a sus estudiantes no demuestra que enseña mejor que otro que recibe a todos; demuestra, como mínimo, que escoge bien. Si de verdad queremos saber qué colegio aporta más, deberíamos comparar cuánto avanzan los estudiantes entre que entran y que salen, no solo cómo salen.»",
+  "pregunta": "Usando el criterio que el propio columnista propone, ¿qué hallazgo respaldaría la conclusión que él pone en duda, es decir, que los colegios privados enseñan mejor?",
+  "opciones": {
+   "A": "que, con igual nivel al ingresar, los estudiantes de colegios privados avancen más",
+   "B": "que los mismos diez colegios ocupen los primeros lugares de la lista cinco años seguidos",
+   "C": "que algunos de los colegios privados de la lista no apliquen examen de admisión"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Aplica el criterio del autor (avance entre entrada y salida, con entrada comparable) y daría apoyo a la conclusión cuestionada.",
+   "B": "La estabilidad en la lista sigue midiendo solo cómo salen los estudiantes; no aísla lo que el colegio aporta.",
+   "C": "Reduce un poco la selección en algunos casos, pero no usa el criterio del avance ni descarta las pensiones y otros filtros."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** Para evaluar un argumento se puede usar su propio criterio: si el autor exige medir el avance, el hallazgo pertinente es uno que mida el avance con puntos de partida comparables. **Interpretación.** Un dato que repite la medida criticada (solo puntaje de salida) no cambia la discusión, por muy reiterado que sea. **En este caso.** El autor propone comparar cuánto avanzan los estudiantes desde que entran hasta que salen. Si, partiendo de niveles iguales, los estudiantes de colegios privados avanzan más, la diferencia ya no se explica por la selección y la conclusión «la privada enseña mejor» ganaría sustento. **Las trampas.** La opción B repite la medida de salida que el columnista considera insuficiente. La opción C toca uno de los filtros, pero no aplica el criterio de avance ni elimina los otros.",
+  "recordatorio": "Para evaluar un argumento, use su propio criterio.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-021",
+  "id_situacion": "LC-s11",
+  "componente": "Lectura crítica",
+  "tema": "Sentido global y estructura",
+  "situacion": "Fragmento de un texto divulgativo sobre clima. «Cada vez que una ola de frío inusual azota alguna ciudad, no falta quien pregunte, con ironía, dónde quedó el calentamiento global. La pregunta confunde dos escalas. El tiempo atmosférico es lo que ocurre hoy o esta semana en un lugar; el clima es el comportamiento promedio de ese tiempo durante décadas. Un día frío dice tanto del clima como un partido perdido dice de la temporada de un equipo: puede ser parte de una mala racha o una simple excepción, y solo la tabla completa lo aclara. Por eso los climatólogos no miran el termómetro de un martes, sino series de treinta años o más. Ahora bien, el argumento vale en ambas direcciones: tampoco una semana de calor extremo, por sí sola, prueba que el clima esté cambiando.»",
+  "pregunta": "¿Qué función cumple la última oración, introducida por «Ahora bien», dentro del fragmento?",
+  "opciones": {
+   "A": "introduce una duda del autor sobre la existencia misma del calentamiento global",
+   "B": "aplica el criterio de escala a la evidencia que parece favorecer el calentamiento",
+   "C": "contradice la distinción entre tiempo atmosférico y clima que el autor expuso antes"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Malinterpreta la concesión: el autor no duda del fenómeno, solo exige que la evidencia se lea en la escala correcta.",
+   "B": "Es su función: muestra coherencia; si un día frío no refuta el cambio climático, una semana caliente tampoco lo prueba.",
+   "C": "Al contrario, la aplica: usa la misma distinción para descartar otra conclusión apresurada."
+  },
+  "tipo_por_opcion": {
+   "A": "Inferencia que excede lo dicho",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Los conectores de contraste o concesión («ahora bien», «sin embargo») pueden introducir una objeción, pero también una extensión del propio argumento hacia el caso opuesto. **Interpretación.** Para saber qué hace la oración, hay que ver si contradice la tesis, la limita o la aplica a otro caso. **En este caso.** El autor critica a quien usa un día frío para negar el calentamiento y luego advierte que el mismo error se comete si una semana caliente se toma como prueba. No retrocede en su tesis: la vuelve simétrica y, por eso, más sólida. **Las trampas.** La opción A confunde rigor con duda sobre el fenómeno. La opción C dice que la oración contradice la distinción, cuando es una aplicación de ella.",
+  "recordatorio": "«Ahora bien» puede extender el argumento, no siempre objetarlo.",
+  "dificultad": 2,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-022",
+  "id_situacion": "LC-s11",
+  "componente": "Lectura crítica",
+  "tema": "Falacias y supuestos",
+  "situacion": "Fragmento de un texto divulgativo sobre clima. «Cada vez que una ola de frío inusual azota alguna ciudad, no falta quien pregunte, con ironía, dónde quedó el calentamiento global. La pregunta confunde dos escalas. El tiempo atmosférico es lo que ocurre hoy o esta semana en un lugar; el clima es el comportamiento promedio de ese tiempo durante décadas. Un día frío dice tanto del clima como un partido perdido dice de la temporada de un equipo: puede ser parte de una mala racha o una simple excepción, y solo la tabla completa lo aclara. Por eso los climatólogos no miran el termómetro de un martes, sino series de treinta años o más. Ahora bien, el argumento vale en ambas direcciones: tampoco una semana de calor extremo, por sí sola, prueba que el clima esté cambiando.»",
+  "pregunta": "¿Qué error de razonamiento señala el autor en quien pregunta, ante una ola de frío, dónde quedó el calentamiento global?",
+  "opciones": {
+   "A": "apoyarse en la autoridad de los climatólogos sin revisar los datos que presentan",
+   "B": "sacar una conclusión sobre una tendencia de décadas a partir de un caso aislado",
+   "C": "confundir la causa del frío con su consecuencia sobre la temperatura de la ciudad"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es al revés: el autor cita a los climatólogos para mostrar el método correcto; no les atribuye el error.",
+   "B": "Es el error que el texto describe: un día frío es un dato de tiempo atmosférico, insuficiente para juzgar el clima.",
+   "C": "El texto no discute causas ni consecuencias del frío; habla de escalas de tiempo. La opción introduce otra falacia."
+  },
+  "tipo_por_opcion": {
+   "A": "Silla equivocada",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Una generalización apresurada consiste en concluir sobre un conjunto o una tendencia a partir de pocos casos o de uno solo. **Interpretación.** Para nombrar el error hay que identificar qué evidencia se usa (un día frío) y qué se concluye con ella (que no hay calentamiento), y ver si las escalas coinciden. **En este caso.** Quien pregunta con ironía usa un evento de tiempo atmosférico (una ola de frío) para juzgar el clima, que se define por promedios de décadas. La analogía del partido y la temporada lo ilustra: un resultado aislado no permite leer la tabla. **Las trampas.** La opción A atribuye el error a quienes el autor presenta como modelo. La opción C nombra una confusión causal que no aparece en el texto.",
+  "recordatorio": "Un caso aislado no decide una tendencia.",
+  "dificultad": 2,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-023",
+  "id_situacion": "LC-s12",
+  "componente": "Lectura crítica",
+  "tema": "Inferencia",
+  "situacion": "Informe de la coordinación académica sobre el plan lector (caso ficticio). «Durante el primer semestre, los grupos sexto A y sexto B presentaron la misma prueba de comprensión lectora (puntaje de 0 a 100) en febrero y en junio. Sexto A, que participó en el plan lector con 30 minutos diarios de lectura en voz alta, pasó de 48 a 63 puntos de promedio. Sexto B, que no participó, pasó de 55 a 62. Al iniciar el año, sexto A tenía 35 estudiantes y sexto B, 34. En junio, cinco estudiantes de sexto A que habían obtenido bajos resultados en febrero se habían trasladado a otra sede y no presentaron la segunda prueba. La coordinación concluye que el plan lector “duplicó el avance” y propone extenderlo a toda la básica secundaria.»",
+  "pregunta": "¿Qué dato del informe obliga a matizar la conclusión de que el plan lector «duplicó el avance»?",
+  "opciones": {
+   "A": "sexto B partió de un promedio más alto, lo que demuestra que el plan lector no sirvió",
+   "B": "los dos grupos tenían casi el mismo número de estudiantes al iniciar el año escolar",
+   "C": "la salida de cinco estudiantes de bajo puntaje pudo subir el promedio final de sexto A"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El punto de partida distinto es un matiz, pero no «demuestra» que el plan no sirviera; la conclusión excede lo que dicen los datos.",
+   "B": "Es un dato verdadero, pero no afecta la conclusión; tamaños iniciales parecidos no explican la diferencia en el avance.",
+   "C": "Correcto: si se retiran los puntajes bajos, el promedio de junio sube aunque nadie haya mejorado; parte del avance puede ser efecto de la composición."
+  },
+  "tipo_por_opcion": {
+   "A": "Inferencia que excede lo dicho",
+   "B": "Dato de relleno",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Cuando el grupo que se evalúa al final no es el mismo del inicio, la diferencia de promedios mezcla el cambio de los estudiantes con el cambio de composición del grupo. **Interpretación.** Para evaluar la conclusión de un informe hay que buscar el dato que ofrezca una explicación alternativa del resultado, no cualquier dato verdadero. **En este caso.** Sexto A pasó de 48 a 63 (15 puntos) y sexto B de 55 a 62 (7 puntos). Pero en junio faltaron cinco estudiantes de sexto A con bajos resultados iniciales. Su ausencia sube el promedio de junio sin que nadie haya aprendido más, así que el avance de 15 puntos puede estar inflado. **Las trampas.** La opción A convierte un matiz en demostración de ineficacia. La opción B es verdadera, pero irrelevante para la conclusión.",
+  "recordatorio": "Si el grupo cambió, el promedio también cambió por quién salió, no solo por lo que se aprendió.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso; cálculos verificados con Python (LC_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "LC-024",
+  "id_situacion": "LC-s12",
+  "componente": "Lectura crítica",
+  "tema": "Lectura de datos en el texto",
+  "situacion": "Informe de la coordinación académica sobre el plan lector (caso ficticio). «Durante el primer semestre, los grupos sexto A y sexto B presentaron la misma prueba de comprensión lectora (puntaje de 0 a 100) en febrero y en junio. Sexto A, que participó en el plan lector con 30 minutos diarios de lectura en voz alta, pasó de 48 a 63 puntos de promedio. Sexto B, que no participó, pasó de 55 a 62. Al iniciar el año, sexto A tenía 35 estudiantes y sexto B, 34. En junio, cinco estudiantes de sexto A que habían obtenido bajos resultados en febrero se habían trasladado a otra sede y no presentaron la segunda prueba. La coordinación concluye que el plan lector “duplicó el avance” y propone extenderlo a toda la básica secundaria.»",
+  "pregunta": "Si se aceptara que la prueba y los grupos son comparables, ¿qué afirmación sobre las cifras del informe sería correcta?",
+  "opciones": {
+   "A": "sexto A terminó en junio con un promedio que duplica el obtenido por sexto B",
+   "B": "sexto A avanzó 8 puntos más que sexto B, es decir, un 8 % más que ese grupo",
+   "C": "el avance de sexto A (15 puntos) es algo más del doble del de sexto B (7)"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Confunde avance con nivel final: en junio sexto A tiene 63 y sexto B 62, casi iguales.",
+   "B": "La diferencia de 8 puntos es correcta, pero no equivale a 8 %: sobre el avance de sexto B (7) sería un 114 % más.",
+   "C": "Correcto: 63 − 48 = 15 y 62 − 55 = 7; 15 ÷ 7 ≈ 2,14, es decir, un poco más del doble."
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Avance es la diferencia entre el puntaje final y el inicial de un mismo grupo; comparar avances no es lo mismo que comparar niveles finales. Además, una diferencia en puntos no es una diferencia porcentual. **Interpretación.** Antes de aceptar una expresión como «duplicó», hay que precisar qué cantidad se duplicó (avance o nivel) y sobre qué base se calcula cualquier porcentaje. **En este caso.** Avance A = 63 − 48 = 15. Avance B = 62 − 55 = 7. Razón: 15 ÷ 7 ≈ 2,14. Diferencia: 15 − 7 = 8 puntos, que respecto del avance de B equivale a 8 ÷ 7 ≈ 114 % más. Niveles de junio: 63 frente a 62, casi iguales. **Las trampas.** La opción A compara niveles finales en lugar de avances. La opción B confunde puntos con porcentaje.",
+  "recordatorio": "Distinga avance de nivel, y puntos de porcentaje.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso; cálculos verificados con Python (LC_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "LC-025",
+  "id_situacion": "LC-s13",
+  "componente": "Lectura crítica",
+  "tema": "Intención y punto de vista",
+  "situacion": "Columna del periódico escolar, escrita por un estudiante de grado once. «Felicito al colegio por su nueva medida: desde este mes, quien llegue sin el saco del uniforme no entrará a la primera hora de clase. Por fin alguien entendió que el gran obstáculo para aprender trigonometría era una prenda azul. Seguramente, en las próximas pruebas de Estado los evaluadores revisarán nuestros sacos antes de corregir las respuestas. Mientras tanto, los compañeros que bajan de la vereda El Tablazo, a hora y media a pie, podrán aprovechar esa primera hora para reflexionar en la portería sobre la importancia de la presentación personal. Yo, por mi parte, propongo una medida complementaria: que el saco se le entregue a quien no lo tiene, en lugar de dejarlo afuera a él.»",
+  "pregunta": "¿Cuál es la intención predominante del estudiante de grado once que escribe la columna del periódico escolar?",
+  "opciones": {
+   "A": "felicitar al colegio por la medida que mejora la presentación personal de los estudiantes",
+   "B": "proponer que el colegio deje de exigir el saco como parte del uniforme escolar",
+   "C": "criticar con ironía una medida que deja fuera de clase a quienes más dificultades tienen"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es la lectura literal de la primera frase; el resto del texto (trigonometría, evaluadores, portería) revela que la felicitación es irónica.",
+   "B": "Excede lo dicho: el autor no pide eliminar el saco; propone entregarlo a quien no lo tiene.",
+   "C": "Es la intención: las felicitaciones son irónicas y el ejemplo de El Tablazo muestra a quién perjudica la medida."
+  },
+  "tipo_por_opcion": {
+   "A": "Lectura literal equivocada",
+   "B": "Inferencia que excede lo dicho",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La ironía dice lo contrario de lo que se quiere expresar; se reconoce por la exageración, el absurdo o el contraste entre lo que se afirma y lo que el contexto muestra. **Interpretación.** Para identificar la intención en un texto irónico se busca el blanco de la crítica y a quién afecta lo criticado. **En este caso.** El autor «felicita», pero enseguida ridiculiza la idea de que una prenda impida aprender trigonometría, imagina a evaluadores revisando sacos y presenta a los compañeros de El Tablazo, que caminan hora y media, «reflexionando» en la portería. Todo apunta a que la medida castiga a los más vulnerables. **Las trampas.** La opción A se queda con la superficie de la primera oración. La opción B atribuye al autor una propuesta más radical que la que hace.",
+  "recordatorio": "En la ironía, el sentido está en el contraste entre lo que se dice y lo que se muestra.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-026",
+  "id_situacion": "LC-s13",
+  "componente": "Lectura crítica",
+  "tema": "Sentido global y estructura",
+  "situacion": "Columna del periódico escolar, escrita por un estudiante de grado once. «Felicito al colegio por su nueva medida: desde este mes, quien llegue sin el saco del uniforme no entrará a la primera hora de clase. Por fin alguien entendió que el gran obstáculo para aprender trigonometría era una prenda azul. Seguramente, en las próximas pruebas de Estado los evaluadores revisarán nuestros sacos antes de corregir las respuestas. Mientras tanto, los compañeros que bajan de la vereda El Tablazo, a hora y media a pie, podrán aprovechar esa primera hora para reflexionar en la portería sobre la importancia de la presentación personal. Yo, por mi parte, propongo una medida complementaria: que el saco se le entregue a quien no lo tiene, en lugar de dejarlo afuera a él.»",
+  "pregunta": "¿Qué aporta la última oración de la columna, la que empieza con «Yo, por mi parte», al conjunto del texto?",
+  "opciones": {
+   "A": "deja la ironía y propone mantener el uniforme sin excluir al estudiante",
+   "B": "confirma que el autor apoya la medida y quiere ampliarla con otra norma parecida",
+   "C": "revela que el propio autor es uno de los estudiantes que no tienen saco"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es su aporte: cambia de registro y propone una solución concreta coherente con la crítica anterior.",
+   "B": "Toma al pie de la letra la palabra «complementaria»; la propuesta contradice la lógica de la medida, no la amplía.",
+   "C": "Nada en el texto permite saberlo; el autor habla de sus compañeros, no de sí mismo."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Lectura literal equivocada",
+   "C": "Inferencia que excede lo dicho"
+  },
+  "justificacion": "**La regla.** El cierre de una columna suele cumplir una función: resumir, proponer, interpelar o cambiar de registro. Su sentido se interpreta en relación con lo anterior. **Interpretación.** Cuando un texto irónico termina con una propuesta, conviene ver si esa propuesta mantiene la ironía o la abandona para dar una salida concreta. **En este caso.** Tras varias frases irónicas, el autor escribe «Yo, por mi parte, propongo»: pasa a la primera persona y a una sugerencia práctica. La propuesta conserva la exigencia del saco, pero invierte el trato: dar la prenda en lugar de dejar afuera al estudiante. **Las trampas.** La opción B lee «complementaria» literalmente y pasa por alto que la propuesta contradice la medida. La opción C hace una suposición biográfica sin apoyo.",
+  "recordatorio": "Un cierre que cambia de tono suele dejar ver la propuesta real del autor.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-027",
+  "id_situacion": "LC-s14",
+  "componente": "Lectura crítica",
+  "tema": "Inferencia",
+  "situacion": "Fragmento de un artículo de divulgación sobre salud. «Cuando una persona toma un antibiótico, no son sus bacterias las que “se acostumbran” al medicamento, como suele decirse. Lo que ocurre se parece más a una selección: entre millones de bacterias, unas pocas ya traían, por azar, alguna variación que les permite sobrevivir. El antibiótico elimina a las demás y deja el campo libre a las resistentes, que se multiplican. Por eso usar antibióticos para una gripa causada por virus no es un error inocente: no sirve contra el virus y, en cambio, ejerce presión selectiva sobre las bacterias que la persona lleva en su cuerpo. Cada uso innecesario es una pequeña oportunidad para que las resistentes ganen terreno.»",
+  "pregunta": "¿Cuál de estas afirmaciones es coherente con la explicación del autor sobre la resistencia a los antibióticos?",
+  "opciones": {
+   "A": "la resistencia aumenta porque el antibiótico favorece a las que ya eran resistentes",
+   "B": "las bacterias desarrollan la resistencia como respuesta al contacto con el antibiótico",
+   "C": "los antibióticos dejan de servir contra los virus cuando se usan con mucha frecuencia"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es la idea del texto: la variación existía antes del medicamento; el antibiótico solo elimina a las demás.",
+   "B": "Es la idea que el autor rechaza: presenta la resistencia como si el medicamento la provocara, invirtiendo el orden de los hechos.",
+   "C": "Malinterpreta el texto: los antibióticos nunca sirven contra los virus, se usen poco o mucho."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inversión de la relación",
+   "C": "Lectura literal equivocada"
+  },
+  "justificacion": "**La regla.** En la selección, la variación que permite sobrevivir existe antes del factor que selecciona; el factor no la produce, solo cambia qué variantes se multiplican. **Interpretación.** Para reconocer una afirmación coherente con un texto explicativo hay que identificar el mecanismo que propone y descartar las versiones que lo invierten o lo aplican a otro objeto. **En este caso.** El autor dice que las variaciones aparecen «por azar» y que «ya traían» la capacidad de sobrevivir; el antibiótico elimina a las demás y deja libres a las resistentes. La resistencia de la población sube por selección, no porque cada bacteria se adapte al contacto. **Las trampas.** La opción B es la creencia que el autor discute desde la primera línea. La opción C desplaza el mecanismo a los virus, contra los que el antibiótico nunca actúa.",
+  "recordatorio": "Seleccionar no es crear: la variación estaba antes del antibiótico.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-028",
+  "id_situacion": "LC-s14",
+  "componente": "Lectura crítica",
+  "tema": "Sentido global y estructura",
+  "situacion": "Fragmento de un artículo de divulgación sobre salud. «Cuando una persona toma un antibiótico, no son sus bacterias las que “se acostumbran” al medicamento, como suele decirse. Lo que ocurre se parece más a una selección: entre millones de bacterias, unas pocas ya traían, por azar, alguna variación que les permite sobrevivir. El antibiótico elimina a las demás y deja el campo libre a las resistentes, que se multiplican. Por eso usar antibióticos para una gripa causada por virus no es un error inocente: no sirve contra el virus y, en cambio, ejerce presión selectiva sobre las bacterias que la persona lleva en su cuerpo. Cada uso innecesario es una pequeña oportunidad para que las resistentes ganen terreno.»",
+  "pregunta": "¿Qué función cumple la oración que comienza con «Por eso usar antibióticos para una gripa causada por virus…»?",
+  "opciones": {
+   "A": "deriva una consecuencia práctica del mecanismo de selección explicado antes",
+   "B": "presenta un caso que contradice la idea de selección expuesta en el párrafo",
+   "C": "introduce una segunda causa de la resistencia distinta de la selección natural"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es su función: el conector «Por eso» liga el mecanismo con una recomendación de uso.",
+   "B": "El caso de la gripa no contradice la selección; la confirma, porque explica por qué un uso innecesario favorece a las resistentes.",
+   "C": "No hay una segunda causa: el uso innecesario actúa por el mismo mecanismo de presión selectiva."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Los conectores consecutivos («por eso», «por tanto», «así que») introducen una consecuencia de lo dicho antes; en textos divulgativos, a menudo una consecuencia práctica. **Interpretación.** Para identificar la función de una oración, se examina el conector que la introduce y se verifica qué relación establece con la idea anterior. **En este caso.** Primero el autor explica el mecanismo (selección de variantes que ya existían). Luego, con «Por eso», concluye que usar antibióticos contra un virus no ayuda contra la enfermedad y sí favorece a las bacterias resistentes. Es una aplicación práctica del mecanismo. **Las trampas.** La opción B lee el caso como contradicción cuando es una aplicación. La opción C inventa una causa adicional que el texto no propone.",
+  "recordatorio": "«Por eso» anuncia consecuencia de lo anterior.",
+  "dificultad": 2,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-029",
+  "id_situacion": "LC-s15",
+  "componente": "Lectura crítica",
+  "tema": "Lectura de datos en el texto",
+  "situacion": "Resumen de una encuesta a familias de una institución educativa de Boyacá (caso ficticio). «Se enviaron 400 formularios sobre el servicio de alimentación escolar y regresaron 160. De las respuestas, 120 califican el servicio como bueno o excelente. El informe de la rectoría se titula: “El 75 % de las familias está satisfecho con la alimentación escolar”. En el mismo documento se aclara que los formularios se entregaron en la reunión de padres de mayo, a la que asistieron sobre todo familias de la sede urbana, y que la sede rural de San Isidro, donde durante el año se recibieron quejas por raciones incompletas, devolvió solo 6 formularios.»",
+  "pregunta": "¿Cuál de las siguientes reformulaciones del titular se ajusta mejor a los datos del informe?",
+  "opciones": {
+   "A": "el 30 % de las familias encuestadas está insatisfecho con la alimentación escolar",
+   "B": "el 75 % de quienes respondieron califica bien el servicio, el 30 % de los encuestados",
+   "C": "el 40 % de las familias está satisfecho, porque regresaron 160 de los 400 formularios"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El 30 % corresponde a las satisfechas sobre el total enviado; las insatisfechas son 40 de 160 respuestas (25 %) o 40 de 400 (10 %).",
+   "B": "Correcto: 120/160 = 75 % de quienes respondieron y 120/400 = 30 % de las familias a las que se envió el formulario.",
+   "C": "El 40 % es la tasa de respuesta (160/400), no la de satisfacción; mezcla dos indicadores distintos."
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Un porcentaje solo tiene sentido con su base: el mismo número de casos puede ser el 75 % de quienes respondieron y el 30 % de quienes fueron consultados. **Interpretación.** Cuando hay baja respuesta, conviene informar a la vez la tasa de respuesta y el porcentaje sobre quienes respondieron, para no presentar una parte como si fuera el todo. **En este caso.** Tasa de respuesta: 160 ÷ 400 = 40 %. Satisfechos entre quienes respondieron: 120 ÷ 160 = 75 %. Satisfechos sobre el total consultado: 120 ÷ 400 = 30 %. El titular usa la segunda cifra como si hablara de todas las familias. **Las trampas.** La opción A toma el 30 % de satisfechos y lo presenta como insatisfacción. La opción C confunde la tasa de respuesta con la de satisfacción.",
+  "recordatorio": "Todo porcentaje necesita su base: ¿de quiénes?",
+  "dificultad": 3,
+  "fuente": "Texto original del caso; cálculos verificados con Python (LC_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "LC-030",
+  "id_situacion": "LC-s15",
+  "componente": "Lectura crítica",
+  "tema": "Falacias y supuestos",
+  "situacion": "Resumen de una encuesta a familias de una institución educativa de Boyacá (caso ficticio). «Se enviaron 400 formularios sobre el servicio de alimentación escolar y regresaron 160. De las respuestas, 120 califican el servicio como bueno o excelente. El informe de la rectoría se titula: “El 75 % de las familias está satisfecho con la alimentación escolar”. En el mismo documento se aclara que los formularios se entregaron en la reunión de padres de mayo, a la que asistieron sobre todo familias de la sede urbana, y que la sede rural de San Isidro, donde durante el año se recibieron quejas por raciones incompletas, devolvió solo 6 formularios.»",
+  "pregunta": "¿Qué supuesto, necesario para aceptar el titular de la rectoría, queda más afectado por la aclaración final del documento?",
+  "opciones": {
+   "A": "que las familias que respondieron representan bien a las de todas las sedes del colegio",
+   "B": "que las familias entendieron del mismo modo las categorías «bueno» y «excelente»",
+   "C": "que las quejas de San Isidro se refieren a la cantidad y no a la calidad de las raciones"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es el supuesto afectado: las respuestas vienen sobre todo de la sede urbana y la sede con quejas casi no respondió.",
+   "B": "Es un supuesto posible de cualquier encuesta, pero la aclaración final no dice nada sobre cómo se entendieron las categorías.",
+   "C": "El tipo de queja es un detalle de relleno; el problema para el titular es que esa sede casi no está representada."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** Generalizar de una muestra a una población exige que la muestra la represente; si los que responden se autoseleccionan o se concentran en un subgrupo, el resultado puede estar sesgado. **Interpretación.** Para decidir qué supuesto queda afectado por una aclaración, hay que preguntar qué condición del argumento toca esa aclaración. **En este caso.** La aclaración dice que los formularios se repartieron en una reunión a la que fueron sobre todo familias urbanas y que la sede de San Isidro, con quejas por raciones incompletas, devolvió apenas 6. Así, las opiniones menos favorables pueden estar subrepresentadas y el 75 % no describe a todas las familias. **Las trampas.** La opción B propone un supuesto real de las encuestas, pero ajeno a lo que la aclaración informa. La opción C se detiene en el tipo de queja, que no cambia el problema de representatividad.",
+  "recordatorio": "Una muestra sesgada no habla por toda la población.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso; cálculos verificados con Python (LC_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "LC-031",
+  "id_situacion": "LC-s16",
+  "componente": "Lectura crítica",
+  "tema": "Relación entre textos o posturas",
+  "situacion": "Dos opiniones publicadas en el boletín de una red de docentes. Docente de Lenguaje: «Desde que los estudiantes usan asistentes de inteligencia artificial, los ensayos que recibo están mejor escritos y dicen menos. Si el texto lo produce la máquina, el estudiante no ejercita lo que el ensayo debía entrenar: ordenar sus propias ideas. Por eso volví a pedir los borradores a mano y en clase.» Docente de Ciencias: «Prohibir la herramienta es enseñar para un mundo que ya no existe. Mis estudiantes la usan para revisar la redacción de sus informes de laboratorio, pero deben entregar sus datos crudos y defender oralmente sus conclusiones. Lo que evalúo es lo que la máquina no puede hacer por ellos.»",
+  "pregunta": "¿Qué tienen en común las decisiones de los dos docentes, a pesar de sus diferencias?",
+  "opciones": {
+   "A": "ambos prohíben a sus estudiantes usar la herramienta en cualquier tarea de sus clases",
+   "B": "ambos sostienen que la herramienta empeora la calidad de la redacción escolar",
+   "C": "ambos ajustan la evaluación para observar lo que el estudiante hace por sí mismo"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Solo el docente de Lenguaje restringe su uso para el borrador; el de Ciencias lo permite y critica la prohibición.",
+   "B": "Contradice el texto: el docente de Lenguaje dice que los ensayos están «mejor escritos»; su queja es que dicen menos.",
+   "C": "Es el punto común: borradores en clase en un caso; datos crudos y defensa oral en el otro. Ambos buscan evidencia del trabajo propio."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Lectura literal equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Comparar posturas exige separar las medidas concretas (prohibir, permitir) del propósito que las guía; dos medidas distintas pueden servir al mismo fin. **Interpretación.** La pregunta por lo común se responde en el nivel del propósito o del criterio, no en el de la medida particular. **En este caso.** El docente de Lenguaje pide borradores a mano en clase para ver cómo el estudiante ordena sus ideas. El de Ciencias acepta la herramienta para la redacción, pero exige datos crudos y defensa oral. Los dos rediseñan la evaluación para captar lo que el estudiante produce sin la máquina. **Las trampas.** La opción A extiende al docente de Ciencias una restricción que él rechaza. La opción B contradice al docente de Lenguaje, que reconoce mejor redacción.",
+  "recordatorio": "Medidas distintas pueden servir a un mismo propósito.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-032",
+  "id_situacion": "LC-s16",
+  "componente": "Lectura crítica",
+  "tema": "Relación entre textos o posturas",
+  "situacion": "Dos opiniones publicadas en el boletín de una red de docentes. Docente de Lenguaje: «Desde que los estudiantes usan asistentes de inteligencia artificial, los ensayos que recibo están mejor escritos y dicen menos. Si el texto lo produce la máquina, el estudiante no ejercita lo que el ensayo debía entrenar: ordenar sus propias ideas. Por eso volví a pedir los borradores a mano y en clase.» Docente de Ciencias: «Prohibir la herramienta es enseñar para un mundo que ya no existe. Mis estudiantes la usan para revisar la redacción de sus informes de laboratorio, pero deben entregar sus datos crudos y defender oralmente sus conclusiones. Lo que evalúo es lo que la máquina no puede hacer por ellos.»",
+  "pregunta": "Más allá de las medidas concretas que toma cada uno, ¿en qué difieren de fondo las posturas de los dos docentes?",
+  "opciones": {
+   "A": "en si la inteligencia artificial mejora o empeora la redacción de los textos escolares",
+   "B": "en si el ensayo es un trabajo escolar más importante que el informe de laboratorio",
+   "C": "en si la herramienta puede usarse en parte del trabajo sin anular lo que se evalúa"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Ninguno dice que empeore la redacción; el docente de Lenguaje admite que mejora. La diferencia está en otro punto.",
+   "B": "Ninguno compara el valor de los dos tipos de trabajo; cada uno habla de su propia área.",
+   "C": "Es la diferencia: para Lenguaje, en el ensayo la herramienta sustituye lo que se entrena; para Ciencias, puede limitarse a la redacción."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Inferencia que excede lo dicho",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La diferencia de fondo entre dos posturas es el punto en el que, aceptando lo mismo, sacan conclusiones distintas; no cualquier diferencia de detalle. **Interpretación.** Para hallarla, se busca la premisa en la que se separan: aquí, si el uso de la herramienta puede delimitarse dentro de la tarea. **En este caso.** En el ensayo, ordenar las ideas es el aprendizaje mismo, y si lo hace la máquina el ejercicio pierde sentido; por eso Lenguaje restringe. En el informe de laboratorio, la redacción es accesoria y lo evaluado (datos y conclusiones) se verifica aparte; por eso Ciencias permite. Discrepan en si el uso se puede acotar sin vaciar la tarea. **Las trampas.** La opción A atribuye a los docentes un desacuerdo sobre la calidad de la redacción que no tienen. La opción B inventa una jerarquía entre tareas que ninguno establece.",
+  "recordatorio": "La diferencia de fondo está en la premisa donde los caminos se separan.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-033",
+  "id_situacion": "LC-s17",
+  "componente": "Lectura crítica",
+  "tema": "Inferencia",
+  "situacion": "Fragmento de una novela juvenil (texto original). «El profesor desenrolló el mapa de Colombia y pidió que cada uno señalara dónde había nacido. Los de la cabecera municipal clavaron el dedo en el punto negro que tenía nombre. Yolima, que venía de una vereda que no aparecía, se quedó mirando la mancha verde de la cordillera. —¿Y usted? —le preguntó el profesor. Ella señaló un lugar sin letras, entre dos curvas de nivel, y dijo: —Aquí, donde el río hace la ese. Algunos se rieron. El profesor no. Sacó un marcador, dibujó un punto pequeño y escribió al lado, con cuidado: La Ese. Desde entonces, el mapa del salón fue el único en el mundo que tenía ese nombre.»",
+  "pregunta": "¿Qué sugiere el gesto del profesor de escribir «La Ese» en el mapa del salón, después de que algunos se rieron?",
+  "opciones": {
+   "A": "que corrige un error de quienes hicieron el mapa al omitir la vereda de Yolima",
+   "B": "que castiga a los compañeros que se rieron con una lección sobre curvas de nivel",
+   "C": "que reconoce como válido el lugar de Yolima aunque no figure en el mapa impreso"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Excede lo dicho: nada indica que la omisión sea un error, y el final aclara que solo ese mapa tenía el nombre.",
+   "B": "El texto no muestra ningún castigo ni lección dirigida a quienes se rieron; el gesto se dirige a Yolima.",
+   "C": "Es lo que el gesto sugiere: el profesor no se ríe y da al lugar de Yolima el mismo trato (punto y nombre) que a la cabecera."
+  },
+  "tipo_por_opcion": {
+   "A": "Inferencia que excede lo dicho",
+   "B": "Inferencia que excede lo dicho",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En un texto literario, el sentido de un gesto se infiere del contraste con otros personajes y de los detalles con que se narra. **Interpretación.** Una inferencia aceptable se apoya en indicios del texto (quién reacciona, cómo, qué cambia); no agrega intenciones o hechos que el texto no sugiere. **En este caso.** Los compañeros se ríen; el profesor «no». Luego dibuja un punto y escribe el nombre «con cuidado». El contraste y el detalle muestran respeto: el lugar que Yolima nombra a su manera recibe en el aula la misma legitimidad que los lugares impresos. **Las trampas.** La opción A supone un error de los cartógrafos que el texto no plantea. La opción B imagina un castigo que el relato no narra.",
+  "recordatorio": "El sentido de un gesto se lee en el contraste y en el detalle.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-034",
+  "id_situacion": "LC-s17",
+  "componente": "Lectura crítica",
+  "tema": "Intención y punto de vista",
+  "situacion": "Fragmento de una novela juvenil (texto original). «El profesor desenrolló el mapa de Colombia y pidió que cada uno señalara dónde había nacido. Los de la cabecera municipal clavaron el dedo en el punto negro que tenía nombre. Yolima, que venía de una vereda que no aparecía, se quedó mirando la mancha verde de la cordillera. —¿Y usted? —le preguntó el profesor. Ella señaló un lugar sin letras, entre dos curvas de nivel, y dijo: —Aquí, donde el río hace la ese. Algunos se rieron. El profesor no. Sacó un marcador, dibujó un punto pequeño y escribió al lado, con cuidado: La Ese. Desde entonces, el mapa del salón fue el único en el mundo que tenía ese nombre.»",
+  "pregunta": "¿Qué efecto tiene la última oración, la que empieza con «Desde entonces», en el sentido del fragmento?",
+  "opciones": {
+   "A": "aclara que el mapa del salón tenía errores que luego nadie se ocupó de corregir",
+   "B": "anuncia que la vereda de Yolima fue reconocida oficialmente gracias al profesor",
+   "C": "muestra que lo que Yolima sabe de su lugar quedó incorporado a la vida del aula"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Lee el «único en el mundo» como defecto; el tono del fragmento lo presenta como algo valioso, no como un error.",
+   "B": "Excede lo narrado: el nombre quedó solo en el mapa del salón, precisamente porque no es oficial.",
+   "C": "Es su efecto: el mapa del salón, ahora único, conserva el lugar de Yolima como parte del conocimiento compartido."
+  },
+  "tipo_por_opcion": {
+   "A": "Lectura literal equivocada",
+   "B": "Inferencia que excede lo dicho",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El final de un relato breve suele condensar su sentido; frases como «desde entonces» marcan la permanencia de un cambio. **Interpretación.** Interpretar el efecto de una oración exige leerla en relación con lo anterior y con el tono del texto, no aisladamente. **En este caso.** La oración final dice que, desde entonces, el mapa del salón fue el único con ese nombre. La singularidad no se presenta como falla, sino como huella de un reconocimiento: lo que Yolima sabía de su territorio pasó a formar parte del aula. **Las trampas.** La opción A interpreta la singularidad como error, en contra del tono del relato. La opción B atribuye al gesto consecuencias oficiales que el texto no menciona y que contradicen el «único».",
+  "recordatorio": "«Desde entonces» señala que el cambio permanece.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-035",
+  "id_situacion": "LC-s18",
+  "componente": "Lectura crítica",
+  "tema": "Lectura de datos en el texto",
+  "situacion": "Infografía publicada por el semillero de investigación de un colegio de Montería, con datos del propio semillero (caso ficticio). «Título: Reciclar sí paga. Una barra muestra que en 2024 el colegio vendió 1.200 kg de material reciclable y en 2025, 1.800 kg. Otra barra muestra los ingresos: 600.000 pesos en 2024 y 720.000 pesos en 2025. Un ícono de árbol acompaña la frase: “¡50 % más reciclaje, 50 % más recursos para el semillero!”. En letra pequeña, al pie, se lee que en 2025 bajó el precio que paga la bodega por kilogramo de cartón, el material más vendido, y que el semillero ganó el segundo puesto en la feria municipal de ciencia.»",
+  "pregunta": "Con los datos de la infografía, ¿cuánto habría ingresado el colegio en 2025 si el precio promedio por kilogramo se hubiera mantenido igual al de 2024?",
+  "opciones": {
+   "A": "1.080.000 pesos",
+   "B": "900.000 pesos",
+   "C": "864.000 pesos"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Aplica el 50 % de aumento a los ingresos de 2025 (720.000 × 1,5); usa la base equivocada.",
+   "B": "Correcto: en 2024 el precio promedio fue 600.000 ÷ 1.200 = 500 pesos/kg; 1.800 kg × 500 = 900.000 pesos.",
+   "C": "Aplica un 20 % adicional sobre los 720.000 de 2025, como si el aumento de ingresos se repitiera; no usa el precio por kilogramo."
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** Ingreso = cantidad × precio promedio. Si se quiere aislar el efecto de la cantidad, se mantiene fijo el precio del año base y se multiplica por la nueva cantidad. **Interpretación.** El precio promedio de un año se obtiene dividiendo los ingresos entre los kilogramos vendidos en ese año; luego se aplica a la cantidad del otro año. **En este caso.** Precio 2024: 600.000 ÷ 1.200 = 500 pesos/kg. Ingreso hipotético 2025: 1.800 × 500 = 900.000 pesos. El ingreso real fue 720.000, de modo que el precio promedio de 2025 fue 720.000 ÷ 1.800 = 400 pesos/kg, coherente con la baja del cartón anunciada al pie. **Las trampas.** La opción A multiplica por 1,5 los ingresos de 2025 en lugar de los de 2024. La opción C suma un 20 % más a 2025, sin pasar por el precio por kilogramo.",
+  "recordatorio": "Para aislar el efecto de la cantidad, deje fijo el precio del año base.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso; cálculos verificados con Python (LC_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "LC-036",
+  "id_situacion": "LC-s18",
+  "componente": "Lectura crítica",
+  "tema": "Falacias y supuestos",
+  "situacion": "Infografía publicada por el semillero de investigación de un colegio de Montería, con datos del propio semillero (caso ficticio). «Título: Reciclar sí paga. Una barra muestra que en 2024 el colegio vendió 1.200 kg de material reciclable y en 2025, 1.800 kg. Otra barra muestra los ingresos: 600.000 pesos en 2024 y 720.000 pesos en 2025. Un ícono de árbol acompaña la frase: “¡50 % más reciclaje, 50 % más recursos para el semillero!”. En letra pequeña, al pie, se lee que en 2025 bajó el precio que paga la bodega por kilogramo de cartón, el material más vendido, y que el semillero ganó el segundo puesto en la feria municipal de ciencia.»",
+  "pregunta": "¿Qué recurso de la infografía puede inducir a error al lector, a la luz de las cifras y de la nota al pie?",
+  "opciones": {
+   "A": "atribuir a los ingresos el crecimiento porcentual que solo tuvieron los kilogramos",
+   "B": "ocultar que los ingresos de 2025 fueron menores que los obtenidos en el año 2024",
+   "C": "presentar la baja del precio del cartón como la causa del aumento del reciclaje"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es el recurso engañoso: los kilogramos crecieron 50 % (1.200 a 1.800), pero los ingresos solo 20 % (600.000 a 720.000).",
+   "B": "Es falso: los ingresos subieron de 600.000 a 720.000 pesos; lo que la frase exagera es cuánto subieron.",
+   "C": "La infografía no establece esa relación; menciona la baja del precio al pie, sin vincularla con los kilogramos."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inversión de la relación",
+   "C": "Correlación no es causalidad"
+  },
+  "justificacion": "**La regla.** Un mismo porcentaje no puede trasladarse de una variable a otra si entre ellas media un factor que cambió (aquí, el precio). El porcentaje de cambio se calcula para cada variable con su propia base. **Interpretación.** Al evaluar una infografía, hay que recalcular sus porcentajes y revisar la letra pequeña, donde a menudo aparece el dato que matiza el mensaje principal. **En este caso.** Kilogramos: (1.800 − 1.200) ÷ 1.200 = 50 %. Ingresos: (720.000 − 600.000) ÷ 600.000 = 20 %. La frase del ícono atribuye el 50 % a ambos. La nota al pie (baja del precio del cartón) explica por qué los ingresos crecieron menos que el peso. El premio en la feria es un dato de relleno. **Las trampas.** La opción B invierte la dirección del cambio en los ingresos. La opción C atribuye a la infografía una relación causal que no hace.",
+  "recordatorio": "Cada variable tiene su propio porcentaje de cambio; no se presta.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso; cálculos verificados con Python (LC_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "LC-037",
+  "id_situacion": "LC-s19",
+  "componente": "Lectura crítica",
+  "tema": "Argumentación: tesis y premisas",
+  "situacion": "Fragmento de un ensayo sobre evaluación escrito por una docente de Matemáticas. «En el aula solemos tratar el error como una mancha: se marca en rojo, se resta y se olvida. Sin embargo, un error bien leído dice más que un acierto. Cuando un estudiante escribe que 3/4 + 1/2 = 4/6, no está adivinando: aplica con total coherencia la idea de sumar “lo de arriba con lo de arriba y lo de abajo con lo de abajo”, que le parece natural, en un terreno donde no vale. Corregirle el resultado sin nombrar esa idea equivale a podar la rama y dejar la raíz. Por tanto, la pregunta del docente no debería ser solo “¿está bien o mal?”, sino “¿qué tendría que pensar alguien para llegar a esto?”. Responderla toma más tiempo, es cierto; pero ahorra el que se perdería repitiendo la misma corrección en cada examen.»",
+  "pregunta": "En el razonamiento de la autora, ¿qué papel cumple el ejemplo del estudiante que escribe 3/4 + 1/2 = 4/6?",
+  "opciones": {
+   "A": "muestra que el estudiante todavía no domina la suma de números naturales básicos",
+   "B": "ilustra que los errores con fracciones son los más frecuentes en todo el bachillerato",
+   "C": "sirve de evidencia de que tras un error puede haber una idea aplicada con coherencia"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Invierte el ejemplo: el estudiante suma bien 3 + 1 y 4 + 2; el problema es extender ese procedimiento a las fracciones.",
+   "B": "El texto no afirma nada sobre frecuencias; usar el ejemplo para una afirmación estadística excede lo dicho.",
+   "C": "Es su papel: el ejemplo respalda la premisa de que el error «dice más que un acierto», porque revela el razonamiento del estudiante."
+  },
+  "tipo_por_opcion": {
+   "A": "Inversión de la relación",
+   "B": "Inferencia que excede lo dicho",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En un argumento, un ejemplo puede funcionar como evidencia de una premisa general; su función se identifica al ver qué afirmación respalda. **Interpretación.** Hay que preguntar qué afirmación quedaría sin apoyo si se eliminara el ejemplo. **En este caso.** La autora afirma que el error «bien leído» dice más que un acierto. El ejemplo lo prueba: sumar numeradores y denominadores (3 + 1 = 4, 4 + 2 = 6) no es azar, sino una idea coherente aplicada donde no corresponde (la suma correcta es 3/4 + 2/4 = 5/4). De esa lectura del error sale la propuesta de preguntar qué pensó el estudiante. **Las trampas.** La opción A lee el error como falta de dominio de los naturales, cuando el estudiante los suma bien. La opción B convierte el ejemplo en una afirmación de frecuencia que el texto no hace.",
+  "recordatorio": "Pregunte qué afirmación quedaría sin apoyo si se quitara el ejemplo.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-038",
+  "id_situacion": "LC-s19",
+  "componente": "Lectura crítica",
+  "tema": "Argumentación: tesis y premisas",
+  "situacion": "Fragmento de un ensayo sobre evaluación escrito por una docente de Matemáticas. «En el aula solemos tratar el error como una mancha: se marca en rojo, se resta y se olvida. Sin embargo, un error bien leído dice más que un acierto. Cuando un estudiante escribe que 3/4 + 1/2 = 4/6, no está adivinando: aplica con total coherencia la idea de sumar “lo de arriba con lo de arriba y lo de abajo con lo de abajo”, que le parece natural, en un terreno donde no vale. Corregirle el resultado sin nombrar esa idea equivale a podar la rama y dejar la raíz. Por tanto, la pregunta del docente no debería ser solo “¿está bien o mal?”, sino “¿qué tendría que pensar alguien para llegar a esto?”. Responderla toma más tiempo, es cierto; pero ahorra el que se perdería repitiendo la misma corrección en cada examen.»",
+  "pregunta": "¿Qué objeción práctica a su propuesta reconoce la autora en el cierre del fragmento, y cómo la responde?",
+  "opciones": {
+   "A": "que el error del estudiante es fruto del azar; responde que él sigue una idea coherente",
+   "B": "que basta preguntar si la respuesta está bien o mal; responde que esa pregunta sobra",
+   "C": "que leer el error toma tiempo; responde que se ahorra al no repetir correcciones"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Esa idea responde a una visión del error, no a una objeción contra la propuesta del docente; no es la que la autora concede con «es cierto».",
+   "B": "Exagera: la autora dice que la pregunta no debería ser «solo» esa; no afirma que sobre.",
+   "C": "Es la objeción señalada por «es cierto»: el costo de tiempo. La respuesta, introducida por «pero», es que se ahorra después."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Inferencia que excede lo dicho",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Una concesión reconoce una objeción contra la propia tesis («es cierto…») y la responde a continuación («pero…»). Identificarla exige mirar los marcadores que la anuncian. **Interpretación.** Hay que distinguir entre las ideas que el autor discute en el desarrollo y la objeción que concede expresamente a su propuesta. **En este caso.** La propuesta es cambiar la pregunta del docente. La autora concede: «Responderla toma más tiempo, es cierto». Y replica: «pero ahorra el que se perdería repitiendo la misma corrección en cada examen». Objeción y respuesta están marcadas por «es cierto» y «pero». **Las trampas.** La opción A toma una idea del desarrollo (el estudiante no adivina), que no es una objeción concedida a la propuesta. La opción B convierte «no solo» en «sobra».",
+  "recordatorio": "«Es cierto…, pero…» marca objeción concedida y respuesta.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-039",
+  "id_situacion": "LC-s20",
+  "componente": "Lectura crítica",
+  "tema": "Falacias y supuestos",
+  "situacion": "Acta de la asamblea de padres de grado séptimo de un colegio de Bucaramanga (caso ficticio). «El representante de los padres, señor Álvaro Pinzón, presenta la propuesta de salida pedagógica a un páramo, con un costo de 85.000 pesos por estudiante. Afirma que “o hacemos la salida este año o los muchachos se gradúan sin conocer un páramo”. La madre Liliana Ortiz pregunta si existen opciones de menor costo y comenta que varias familias no podrían pagar. El señor Pinzón responde que quienes se oponen a la salida “no valoran la educación ambiental de sus hijos”. El docente de Ciencias, Fabián Rojas, informa que el humedal del municipio, a veinte minutos del colegio, permite trabajar los mismos contenidos de ecosistemas y servicios ecosistémicos, aunque no es un páramo. Se acuerda consultar el valor de una rifa y decidir en la próxima asamblea.»",
+  "pregunta": "¿Qué falla de razonamiento contiene la respuesta del señor Pinzón a la pregunta de la madre Liliana Ortiz?",
+  "opciones": {
+   "A": "presenta como necesaria una salida que el docente de Ciencias considera inútil",
+   "B": "descalifica a quien discrepa en lugar de responder la pregunta por el costo",
+   "C": "confunde el humedal con el páramo al comparar los contenidos de las dos salidas"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El docente no dice que la salida sea inútil; dice que el humedal permite trabajar los mismos contenidos.",
+   "B": "Es la falla: desplaza la discusión hacia los motivos de quien pregunta (ataque a la persona) y deja sin respuesta la pregunta por opciones más baratas.",
+   "C": "Quien compara es el docente, no el señor Pinzón, y él distingue expresamente: «aunque no es un páramo»."
+  },
+  "tipo_por_opcion": {
+   "A": "Inferencia que excede lo dicho",
+   "B": "Correcta",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** La falacia contra la persona (ad hominem) responde a un argumento atacando a quien lo formula o atribuyéndole malas intenciones, en lugar de responder su contenido. **Interpretación.** Para identificar la falla hay que comparar lo que se preguntó con lo que se respondió y ver si la respuesta trata el contenido o a quien pregunta. **En este caso.** La madre pregunta si hay opciones más baratas, porque varias familias no podrían pagar. El señor Pinzón no habla de costos ni de alternativas: dice que quienes se oponen «no valoran la educación ambiental de sus hijos». Además, la madre no se opuso; preguntó. La respuesta desacredita en lugar de responder. **Las trampas.** La opción A atribuye al docente una valoración que no hace. La opción C achaca al señor Pinzón una comparación que hizo el docente, quien además distinguió los dos ecosistemas.",
+  "recordatorio": "Si la respuesta habla de la persona y no de la pregunta, hay ad hominem.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ },
+ {
+  "id": "LC-040",
+  "id_situacion": "LC-s20",
+  "componente": "Lectura crítica",
+  "tema": "Argumentación: tesis y premisas",
+  "situacion": "Acta de la asamblea de padres de grado séptimo de un colegio de Bucaramanga (caso ficticio). «El representante de los padres, señor Álvaro Pinzón, presenta la propuesta de salida pedagógica a un páramo, con un costo de 85.000 pesos por estudiante. Afirma que “o hacemos la salida este año o los muchachos se gradúan sin conocer un páramo”. La madre Liliana Ortiz pregunta si existen opciones de menor costo y comenta que varias familias no podrían pagar. El señor Pinzón responde que quienes se oponen a la salida “no valoran la educación ambiental de sus hijos”. El docente de Ciencias, Fabián Rojas, informa que el humedal del municipio, a veinte minutos del colegio, permite trabajar los mismos contenidos de ecosistemas y servicios ecosistémicos, aunque no es un páramo. Se acuerda consultar el valor de una rifa y decidir en la próxima asamblea.»",
+  "pregunta": "¿Por qué es débil la disyuntiva «o hacemos la salida este año o los muchachos se gradúan sin conocer un páramo», teniendo en cuenta el acta?",
+  "opciones": {
+   "A": "porque en séptimo aún quedan varios años antes de graduarse para una salida así",
+   "B": "porque el humedal municipal es un páramo más cercano y de menor costo, según el docente",
+   "C": "porque el costo de 85.000 pesos impide al colegio hacer cualquier salida pedagógica"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es la debilidad: presenta dos opciones como únicas, cuando faltan varios grados antes de la graduación en los que podría hacerse la salida.",
+   "B": "Contradice el acta: el docente aclara que el humedal «no es un páramo»; ofrece contenidos parecidos, no el mismo ecosistema.",
+   "C": "Excede lo dicho: el acta muestra dificultad de algunas familias y una rifa en estudio, no que toda salida sea imposible."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Lectura literal equivocada",
+   "C": "Inferencia que excede lo dicho"
+  },
+  "justificacion": "**La regla.** Un falso dilema presenta solo dos alternativas cuando existen otras; se debilita mostrando una opción que el dilema omite. **Interpretación.** Para criticar una disyuntiva hay que buscar en el propio texto los datos que abren una tercera posibilidad, sin inventar información. **En este caso.** La disyuntiva supone que este año es la última oportunidad. Pero el acta es de grado séptimo: antes de graduarse quedan octavo, noveno, décimo y once. La salida podría hacerse más adelante, por ejemplo cuando se consiga financiación. El dato del humedal ayuda a la discusión de contenidos, pero no responde a la disyuntiva sobre el páramo. **Las trampas.** La opción B contradice la aclaración del docente. La opción C convierte la dificultad de algunas familias en una imposibilidad general.",
+  "recordatorio": "Falso dilema: busque en el texto la opción que la disyuntiva calla.",
+  "dificultad": 3,
+  "fuente": "Texto original del caso",
+  "v": true
+ }
+]

@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "MB-001",
+  "id_situacion": "MB-s01",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento espacial y métrico",
+  "situacion": "En una institución educativa de Barbosa (Santander), la docente Marcela Rueda propone a grado 9.° calcular la altura del asta de la bandera sin subirse a ella. A las 10:00 a. m., en el patio plano, los estudiantes clavan verticalmente una vara de 1,50 m, cuya sombra mide 0,90 m; al mismo tiempo, la sombra del asta mide 7,20 m. Laura escribe: «La vara es a su sombra como 0,90 es a 1,50; entonces la altura del asta es 7,20 × 0,90 ÷ 1,50 = 4,32 m». Julián, en cambio, razona: «La vara es 0,60 m más alta que su sombra, así que el asta mide 7,20 + 0,60 = 7,80 m». La docente recuerda que el asta fue pintada el año pasado con recursos del fondo de servicios educativos.",
+  "pregunta": "¿Cuál es la altura del asta y qué diagnóstico corresponde a los procedimientos de Laura y de Julián?",
+  "opciones": {
+   "A": "4,32 m; Laura plantea bien la proporción y Julián confunde la razón con una diferencia",
+   "B": "12 m; Laura invierte la razón altura/sombra y Julián usa un modelo aditivo",
+   "C": "7,80 m; Julián conserva la diferencia entre altura y sombra, que es lo invariante"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Aceptar 4,32 m es validar la razón invertida: la sombra de la vara (0,90) quedó en el numerador, de modo que se obtuvo una altura menor que la propia sombra del asta, lo cual contradice que la vara sea más alta que su sombra.",
+   "B": "Con triángulos semejantes, altura/sombra es constante: 1,50/0,90 = h/7,20, luego h = 7,20 × 1,50 ÷ 0,90 = 12 m. Laura invirtió esa razón y Julián supuso que se conserva la diferencia, error aditivo clásico en proporcionalidad.",
+   "C": "Lo invariante entre triángulos semejantes es la razón entre lados correspondientes, no su diferencia; el razonamiento aditivo de Julián es una concepción alternativa documentada en el aprendizaje de la proporcionalidad."
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** Si dos triángulos son semejantes, las razones entre lados correspondientes son iguales; la constante es multiplicativa, no aditiva. **Interpretación.** La vara y su sombra forman un triángulo rectángulo semejante al que forman el asta y su sombra, por lo que altura/sombra debe ser la misma en ambos. **En este caso.** 1,50 ÷ 0,90 = 1,666…; h = 7,20 × 1,50 ÷ 0,90 = 12 m. Laura calculó 7,20 × 0,90 ÷ 1,50 = 4,32 m (razón invertida) y Julián 7,20 + 0,60 = 7,80 m (conservó la diferencia). Una prueba de sensatez basta para descartar 4,32 m: si la vara es más alta que su sombra, el asta también debe serlo. **Las trampas.** La hora y el dato del fondo de servicios educativos son relleno; el razonamiento aditivo produce un número verosímil, por eso es la trampa más eficaz.",
+  "recordatorio": "Semejanza: se conserva el cociente altura/sombra, no la diferencia.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py); MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-002",
+  "id_situacion": "MB-s01",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento espacial y métrico",
+  "situacion": "En una institución educativa de Barbosa (Santander), la docente Marcela Rueda propone a grado 9.° calcular la altura del asta de la bandera sin subirse a ella. A las 10:00 a. m., en el patio plano, los estudiantes clavan verticalmente una vara de 1,50 m, cuya sombra mide 0,90 m; al mismo tiempo, la sombra del asta mide 7,20 m. Laura escribe: «La vara es a su sombra como 0,90 es a 1,50; entonces la altura del asta es 7,20 × 0,90 ÷ 1,50 = 4,32 m». Julián, en cambio, razona: «La vara es 0,60 m más alta que su sombra, así que el asta mide 7,20 + 0,60 = 7,80 m». La docente recuerda que el asta fue pintada el año pasado con recursos del fondo de servicios educativos.",
+  "pregunta": "La docente exige justificar por qué los dos triángulos son semejantes antes de usar la proporción. ¿Qué justificación es válida y no circular?",
+  "opciones": {
+   "A": "criterio AA: ambos son rectángulos y los rayos paralelos forman igual ángulo con el suelo",
+   "B": "criterio LLL: los tres pares de lados correspondientes de ambos triángulos son proporcionales entre sí",
+   "C": "criterio LAL: comparten el ángulo recto y altura y sombra están en la misma razón"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es válida: vara y asta son verticales sobre suelo plano (ángulo recto) y, por estar el Sol muy lejos, sus rayos son prácticamente paralelos y forman el mismo ángulo de elevación; dos ángulos iguales bastan.",
+   "B": "Es circular: para afirmar que los tres lados son proporcionales habría que conocer la altura del asta, que es justamente la incógnita que se quiere calcular con la semejanza.",
+   "C": "También es circular: decir que altura y sombra del asta están en la misma razón que en la vara supone conocida la altura del asta; el ángulo recto solo no basta sin la proporción de lados."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Para usar una proporción entre lados hay que establecer antes la semejanza con información conocida; el criterio AA exige solo dos pares de ángulos iguales. **Interpretación.** Una justificación es circular cuando usa como premisa lo que se quiere concluir. **En este caso.** Se conocen: verticalidad de vara y asta sobre un patio plano (ángulo de 90° con el suelo) y paralelismo de los rayos solares en el mismo instante (igual ángulo de elevación). Con ello los triángulos son semejantes por AA y solo entonces 1,50/0,90 = h/7,20. LLL y LAL requieren proporcionalidad de lados que incluyen la altura desconocida. **Las trampas.** Las opciones B y C llegan a la «misma conclusión» (son semejantes) con una razón inválida; además, el dato del patio plano es decisivo, porque con pendiente el ángulo con el suelo ya no sería recto.",
+  "recordatorio": "Primero AA con lo que se sabe; después la proporción con lo que se busca.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-003",
+  "id_situacion": "MB-s02",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento espacial y métrico",
+  "situacion": "En el colegio rural de Charalá, el docente Hernán Pinzón lleva a grado 8.° a revisar la huerta escolar, cuyo lote triangular, según el plano del comité ambiental, tiene lados de 9 m, 12 m y 16 m. Andrés afirma: «La esquina es recta, porque 9 y 12 están en razón 3:4, como en el triángulo 3-4-5». Valentina replica que 9 + 12 = 21 supera a 16 y que por eso el ángulo mayor es agudo. Más tarde, para comprobar que la esquina del nuevo cuarto de herramientas es recta, Sofía marca 30 cm sobre una pared, 40 cm sobre la otra y verifica que la cuerda entre las marcas mide 50 cm. El lote recibió abono orgánico en marzo.",
+  "pregunta": "¿Cómo debe clasificar el docente el triángulo del lote según su ángulo mayor y qué argumento lo sustenta?",
+  "opciones": {
+   "A": "rectángulo, porque 9 y 12 guardan la razón 3:4 de la terna 3-4-5",
+   "B": "acutángulo, porque la suma 9 + 12 supera al lado mayor de 16 m",
+   "C": "obtusángulo, porque 16² = 256 supera la suma 9² + 12² = 225"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "La razón 3:4 de dos lados no basta: con 9 y 12 el triángulo sería rectángulo solo si el tercer lado midiera 15 m; aquí mide 16 m, así que la analogía con 3-4-5 no se cumple.",
+   "B": "La desigualdad triangular (9 + 12 > 16) solo garantiza que el triángulo existe; no informa si el ángulo mayor es agudo, recto u obtuso.",
+   "C": "Si c² > a² + b², el ángulo opuesto al lado mayor es obtuso (consecuencia del teorema del coseno y del recíproco de Pitágoras): 256 > 225, de modo que el ángulo opuesto a 16 m es obtuso."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Para un triángulo de lados a ≤ b ≤ c: si c² = a² + b² es rectángulo; si c² > a² + b², obtusángulo; si c² < a² + b², acutángulo. **Interpretación.** El criterio compara cuadrados y combina el recíproco de Pitágoras con su extensión por el teorema del coseno; la desigualdad triangular es otra regla con otro propósito. **En este caso.** 9² + 12² = 81 + 144 = 225 y 16² = 256; como 256 > 225, el ángulo opuesto al lado de 16 m es obtuso. Para que fuera recto, el tercer lado debería medir √225 = 15 m. **Las trampas.** Andrés generaliza a partir de dos lados (la razón 3:4) sin verificar el tercero; Valentina usa una regla verdadera para una conclusión que esa regla no permite. El dato del abono es relleno.",
+  "recordatorio": "Compare c² con a² + b²: mayor, obtuso; igual, recto; menor, agudo.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-004",
+  "id_situacion": "MB-s02",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento espacial y métrico",
+  "situacion": "En el colegio rural de Charalá, el docente Hernán Pinzón lleva a grado 8.° a revisar la huerta escolar, cuyo lote triangular, según el plano del comité ambiental, tiene lados de 9 m, 12 m y 16 m. Andrés afirma: «La esquina es recta, porque 9 y 12 están en razón 3:4, como en el triángulo 3-4-5». Valentina replica que 9 + 12 = 21 supera a 16 y que por eso el ángulo mayor es agudo. Más tarde, para comprobar que la esquina del nuevo cuarto de herramientas es recta, Sofía marca 30 cm sobre una pared, 40 cm sobre la otra y verifica que la cuerda entre las marcas mide 50 cm. El lote recibió abono orgánico en marzo.",
+  "pregunta": "La comprobación de Sofía con 30 cm, 40 cm y 50 cm permite afirmar que la esquina es recta. ¿Qué resultado matemático justifica esa conclusión?",
+  "opciones": {
+   "A": "el recíproco de Pitágoras: si a² + b² = c², el ángulo opuesto a c es recto",
+   "B": "el teorema de Pitágoras: en todo triángulo rectángulo se cumple a² + b² = c²",
+   "C": "la desigualdad triangular, pues 30 + 40 supera a 50 y el triángulo existe"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Sofía parte de las medidas (30² + 40² = 2500 = 50²) y concluye el ángulo recto: esa es la dirección del recíproco, que va de la relación métrica al ángulo.",
+   "B": "El teorema directo supone que el triángulo ya es rectángulo y concluye la relación entre lados; usarlo aquí es razonar en la dirección contraria a la que se necesita.",
+   "C": "Que 30 + 40 > 50 solo asegura que con esas medidas se forma un triángulo; no distingue entre un triángulo rectángulo y uno que no lo sea."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** El teorema de Pitágoras va de «el triángulo es rectángulo» a «a² + b² = c²»; su recíproco va de «a² + b² = c²» a «el ángulo opuesto a c es recto». **Interpretación.** Un enunciado y su recíproco no son equivalentes en general; aquí ambos son verdaderos, pero cada uno sirve para una dirección del razonamiento. **En este caso.** Sofía mide lados y quiere concluir un ángulo: 30² + 40² = 900 + 1600 = 2500 = 50², luego el ángulo entre las paredes es recto por el recíproco. **Las trampas.** La opción B cita un teorema verdadero pero en la dirección equivocada, error frecuente que conviene hacer explícito en clase; la opción C usa una condición necesaria para que exista el triángulo, no suficiente para el ángulo recto.",
+  "recordatorio": "Medidas → ángulo recto: recíproco de Pitágoras.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py); MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-005",
+  "id_situacion": "MB-s03",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento espacial y métrico",
+  "situacion": "En San Gil, el docente Wilson Ardila plantea a grado 9.° un problema con el tanque de agua lluvia de la institución: un cilindro de 1,5 m de radio y 4 m de altura rematado arriba por una semiesfera del mismo radio; el tanque se apoya en una placa de concreto de 0,5 m de espesor. Para el volumen, Daniela usó (4/3)πr³ en la cúpula y Kevin tomó 3 m como radio. Luego se pide cotizar la pintura del exterior visible (pared lateral y cúpula; la base queda sobre la placa) con dos manos, sabiendo que un galón rinde 12 m² por mano. El tanque fue donado por una empresa local en 2023.",
+  "pregunta": "¿Cuál es la capacidad del tanque en litros, redondeada al litro, y qué produjo los resultados de Daniela y Kevin?",
+  "opciones": {
+   "A": "42 412 L; Daniela tiene razón, pues la cúpula se calcula con el volumen completo de la esfera",
+   "B": "35 343 L; Daniela sumó una esfera completa y Kevin confundió el diámetro con el radio",
+   "C": "169 646 L; Kevin acierta y Daniela omitió que la cúpula ocupa medio volumen"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La cúpula es media esfera, (2/3)πr³; con (4/3)πr³ se agrega una semiesfera de más, unos 7 069 L que no existen en el tanque.",
+   "B": "V = πr²h + (2/3)πr³ = π(2,25·4 + 2,25) = 11,25π ≈ 35,343 m³ = 35 343 L. Daniela obtuvo 42 412 L con la esfera completa y Kevin unos 169,6 m³ al usar 3 m como radio.",
+   "C": "Con radio 3 m los volúmenes se multiplican: el cilindro por 4 y la semiesfera por 8; el radio dado es 1,5 m, de modo que 169 646 L sobreestima casi cinco veces la capacidad."
+  },
+  "tipo_por_opcion": {
+   "A": "Fórmula vecina",
+   "B": "Correcta",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** El volumen de un sólido compuesto se obtiene sumando los volúmenes de sus partes no superpuestas: cilindro πr²h y semiesfera (2/3)πr³; 1 m³ = 1 000 L. **Interpretación.** Cada parte se reconoce por su forma y por la medida correcta (radio, no diámetro). **En este caso.** Cilindro: π·1,5²·4 = 9π; semiesfera: (2/3)π·1,5³ = 2,25π; total 11,25π ≈ 35,343 m³ ≈ 35 343 L. Con esfera completa: 9π + 4,5π = 13,5π ≈ 42 412 L. Con r = 3: 36π + 18π = 54π ≈ 169,6 m³. **Las trampas.** El espesor de la placa (0,5 m) y la donación son datos de relleno: la placa no forma parte del recipiente. El distractor C cambia la escala con un error de lectura del dato (diámetro por radio).",
+  "recordatorio": "Sólido compuesto: suma de partes, cada una con su fórmula y su radio.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-006",
+  "id_situacion": "MB-s03",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento espacial y métrico",
+  "situacion": "En San Gil, el docente Wilson Ardila plantea a grado 9.° un problema con el tanque de agua lluvia de la institución: un cilindro de 1,5 m de radio y 4 m de altura rematado arriba por una semiesfera del mismo radio; el tanque se apoya en una placa de concreto de 0,5 m de espesor. Para el volumen, Daniela usó (4/3)πr³ en la cúpula y Kevin tomó 3 m como radio. Luego se pide cotizar la pintura del exterior visible (pared lateral y cúpula; la base queda sobre la placa) con dos manos, sabiendo que un galón rinde 12 m² por mano. El tanque fue donado por una empresa local en 2023.",
+  "pregunta": "¿Cuántos galones, como mínimo, deben comprarse para pintar el exterior visible con dos manos?",
+  "opciones": {
+   "A": "5 galones, porque el área visible es de unos 51,84 m² y un galón cubre 12 m²",
+   "B": "10 galones, porque deben pintarse 58,90 m² entre pared, cúpula y base, dos manos",
+   "C": "9 galones, porque 2 × 51,84 m² ÷ 12 m² ≈ 8,64 y se debe redondear hacia arriba"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Calcula bien el área visible (2πrh + 2πr² ≈ 51,84 m²), pero omite la segunda mano; con una sola mano saldrían 4,32 galones, es decir, 5.",
+   "B": "Incluye la base circular (πr² ≈ 7,07 m²), que queda apoyada en la placa y no se pinta; con ella el área sería ≈ 58,90 m² y los galones, ≈ 9,82, es decir, 10.",
+   "C": "Área: 2π(1,5)(4) + 2π(1,5)² = 12π + 4,5π = 16,5π ≈ 51,84 m²; con dos manos, 103,67 m² ÷ 12 = 8,64, y como no se venden fracciones se compran 9 galones."
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Dato de relleno",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El área de un sólido compuesto que se pinta es la suma solo de las caras expuestas: lateral del cilindro 2πrh y semiesfera 2πr²; las caras de unión o apoyo no se cuentan. **Interpretación.** El número de galones es un problema de cubrimiento: total a cubrir ÷ rendimiento, redondeado por exceso. **En este caso.** 2π·1,5·4 = 12π; 2π·1,5² = 4,5π; total 16,5π ≈ 51,84 m². Dos manos: 103,67 m²; 103,67 ÷ 12 ≈ 8,64 → 9 galones. **Las trampas.** Olvidar la segunda mano da 5 galones; incluir la base da 10 galones; y usar 4πr² para la cúpula duplicaría su área. El redondeo debe hacerse siempre por exceso: aquí 8,64 da 9, pero con 8,2 también habría que comprar 9 galones.",
+  "recordatorio": "Pintar: solo caras expuestas, por número de manos, y redondear por exceso.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-007",
+  "id_situacion": "MB-s04",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento espacial y métrico",
+  "situacion": "En una sala de informática de Vélez, la docente Gloria Patiño trabaja con grado 10.° en GeoGebra. Los estudiantes dibujan el triángulo A(1, 2), B(4, 2), C(4, 6) y le aplican primero una reflexión respecto a la recta y = x y luego una traslación según el vector (−3, 1). Camilo hizo las transformaciones en el orden contrario. Paula observa que la imagen tiene la misma área que el original y concluye: «Como se conservan las distancias, la composición es una rotación». Varios equipos usan computadores recién donados por el programa Computadores para Educar.",
+  "pregunta": "¿Cuál es la imagen correcta del vértice C y qué obtuvo Camilo al invertir el orden?",
+  "opciones": {
+   "A": "C'(3, 5); Camilo obtuvo (7, 1), lo que muestra que el orden de la composición importa",
+   "B": "C'(7, 1); Camilo obtuvo (3, 5), pero el orden no altera la composición de isometrías",
+   "C": "C'(−7, 7); Camilo obtuvo (3, 5), porque reflejar en y = x solo cambia el signo de la abscisa"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Reflejar en y = x intercambia coordenadas: C(4, 6) → (6, 4); trasladar (−3, 1): (3, 5). En el orden de Camilo: (4, 6) → (1, 7) → (7, 1). Los resultados difieren, así que la composición no es conmutativa.",
+   "B": "Asigna a la secuencia pedida el resultado del orden inverso y afirma que el orden no importa; la reflexión y esta traslación no conmutan, como prueban los puntos distintos.",
+   "C": "Confunde la reflexión en y = x con la reflexión en el eje y, que sí cambia el signo de x: (−4, 6) + (−3, 1) = (−7, 7); la reflexión en y = x intercambia las coordenadas."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Fórmula vecina"
+  },
+  "justificacion": "**La regla.** La reflexión en y = x lleva (x, y) en (y, x); la traslación según (a, b) lleva (x, y) en (x + a, y + b). La composición de transformaciones se aplica en el orden indicado y, en general, no es conmutativa. **Interpretación.** Verificar con un punto concreto es un recurso eficaz para refutar la conmutatividad. **En este caso.** Orden pedido: C(4, 6) → (6, 4) → (6 − 3, 4 + 1) = (3, 5). Orden de Camilo: (4, 6) → (1, 7) → (7, 1). **Las trampas.** La opción B toma la regla «las isometrías conservan distancias» y la extiende a «conmutan», que es falso; la opción C usa la fórmula de otra reflexión. El origen de los computadores es relleno.",
+  "recordatorio": "Reflexión en y = x: intercambiar coordenadas; el orden de la composición importa.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-008",
+  "id_situacion": "MB-s04",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento espacial y métrico",
+  "situacion": "En una sala de informática de Vélez, la docente Gloria Patiño trabaja con grado 10.° en GeoGebra. Los estudiantes dibujan el triángulo A(1, 2), B(4, 2), C(4, 6) y le aplican primero una reflexión respecto a la recta y = x y luego una traslación según el vector (−3, 1). Camilo hizo las transformaciones en el orden contrario. Paula observa que la imagen tiene la misma área que el original y concluye: «Como se conservan las distancias, la composición es una rotación». Varios equipos usan computadores recién donados por el programa Computadores para Educar.",
+  "pregunta": "¿Cómo debe responder la docente a la conclusión de Paula de que la composición es una rotación?",
+  "opciones": {
+   "A": "acepta la conclusión, porque toda composición de isometrías que conserva el área es una rotación",
+   "B": "la rechaza, porque la traslación cambia las distancias y la imagen deja de ser congruente",
+   "C": "la rechaza, porque la composición invierte la orientación y toda rotación la conserva"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Conservar distancias y área es propio de toda isometría, incluidas las reflexiones y las reflexiones con deslizamiento; esa propiedad no identifica a las rotaciones.",
+   "B": "La traslación es una isometría: conserva distancias; la imagen sí es congruente con el original, así que el argumento contra Paula es falso aunque la conclusión sea correcta.",
+   "C": "Recorrido A→B→C antihorario en el original y horario en la imagen A'(−1, 2), B'(−1, 5), C'(3, 5): una reflexión invierte la orientación y la traslación la mantiene; una rotación la conserva siempre."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Las isometrías del plano se clasifican en directas (conservan la orientación: traslaciones y rotaciones) e inversas (la invierten: reflexiones y reflexiones con deslizamiento). La composición de una inversa con una directa es inversa. **Interpretación.** Conservar distancias es necesario pero no suficiente para hablar de rotación. **En este caso.** El determinante de orientación de A(1, 2), B(4, 2), C(4, 6) es positivo (antihorario) y el de sus imágenes A'(−1, 2), B'(−1, 5), C'(3, 5) es negativo (horario); ambas áreas valen 6. Por tanto, la composición es una isometría inversa (una reflexión con deslizamiento) y no una rotación. **Las trampas.** La opción B llega a la misma conclusión que la correcta con una razón falsa sobre la traslación; la opción A confunde una propiedad común a todas las isometrías con una propiedad de las rotaciones.",
+  "recordatorio": "Rotación y traslación conservan orientación; la reflexión la invierte.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py); MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-009",
+  "id_situacion": "MB-s05",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento espacial y métrico",
+  "situacion": "En un proyecto de topografía escolar en Oiba, el docente Fabián Duarte organiza grado 10.° en equipos. El equipo 1 mide con un clinómetro, a 1,5 m del suelo, un ángulo de elevación de 30° hacia la cima de un cerro; avanza 40 m en línea recta hacia él y mide 45°. Natalia calculó 40·tan 15° y Esteban, 40·tan 30°. El equipo 2 quiere hallar la distancia desde el punto A hasta un árbol al otro lado del río: traza una base AB de 50 m y mide los ángulos de 62° en A y 48° en B hacia el árbol. Ese día el río estaba crecido por las lluvias de la semana.",
+  "pregunta": "¿Cuál es la altura aproximada de la cima respecto al suelo donde está el equipo 1?",
+  "opciones": {
+   "A": "54,6 m, porque h = 40 ÷ (cot 30° − cot 45°) da la altura de la cima",
+   "B": "56,1 m, porque a h = 40 ÷ (cot 30° − cot 45°) se suma la altura del clinómetro",
+   "C": "10,7 m, porque la diferencia entre los dos ángulos es 15° y la base recorrida mide 40 m"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El cálculo es correcto para la altura sobre el ojo del observador (≈ 54,64 m), pero omite que los ángulos se midieron a 1,5 m del suelo y la pregunta es por la altura desde el suelo.",
+   "B": "Con x la distancia desde el segundo punto, h = x·tan 45° y h = (x + 40)·tan 30°; resolviendo, h = 40/(√3 − 1) ≈ 54,64 m sobre el clinómetro, y desde el suelo ≈ 56,1 m.",
+   "C": "Restar los ángulos y aplicar 40·tan 15° (procedimiento de Natalia) no tiene sustento: la tangente se aplica en un triángulo rectángulo y 15° no es un ángulo de ninguno de ellos."
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** En un triángulo rectángulo, tan α = cateto opuesto/cateto adyacente; con dos ángulos de elevación desde puntos alineados se plantean dos ecuaciones con la misma altura. **Interpretación.** Las medidas se toman desde el instrumento, así que la altura del instrumento se suma al final. **En este caso.** h = x·tan 45° = x y h = (x + 40)·tan 30°. Entonces h = (h + 40)/√3, h(√3 − 1) = 40, h ≈ 54,64 m; más 1,5 m del clinómetro: ≈ 56,1 m. **Las trampas.** Natalia restó ángulos (≈ 10,7 m) y Esteban usó un solo triángulo con la base de 40 m como cateto (≈ 23,1 m). La opción A omite la altura del clinómetro, que aquí es dato decisivo, mientras el río crecido es relleno.",
+  "recordatorio": "Dos ángulos de elevación: dos ecuaciones con la misma altura, y sumar el instrumento.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-010",
+  "id_situacion": "MB-s05",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento espacial y métrico",
+  "situacion": "En un proyecto de topografía escolar en Oiba, el docente Fabián Duarte organiza grado 10.° en equipos. El equipo 1 mide con un clinómetro, a 1,5 m del suelo, un ángulo de elevación de 30° hacia la cima de un cerro; avanza 40 m en línea recta hacia él y mide 45°. Natalia calculó 40·tan 15° y Esteban, 40·tan 30°. El equipo 2 quiere hallar la distancia desde el punto A hasta un árbol al otro lado del río: traza una base AB de 50 m y mide los ángulos de 62° en A y 48° en B hacia el árbol. Ese día el río estaba crecido por las lluvias de la semana.",
+  "pregunta": "Para el equipo 2, ¿cuál es la distancia aproximada desde el punto A hasta el árbol?",
+  "opciones": {
+   "A": "39,5 m, porque 50·sen 48° ÷ sen 70° relaciona ese lado con el ángulo opuesto en B",
+   "B": "47,0 m, porque 50·sen 62° ÷ sen 70° usa el ángulo que se midió en el punto A",
+   "C": "42,1 m, porque 50·sen 48° ÷ sen 62° compara los dos ángulos medidos en la base"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El tercer ángulo, en el árbol, es 180° − 62° − 48° = 70° y se opone a la base AB = 50 m; el lado A–árbol se opone al ángulo de 48° en B: 50·sen 48°/sen 70° ≈ 39,5 m.",
+   "B": "Asocia el lado A–árbol con el ángulo de A, que no le es opuesto; 50·sen 62°/sen 70° ≈ 47,0 m es en realidad la distancia desde B hasta el árbol.",
+   "C": "Omite calcular el ángulo en el árbol y empareja la base con el ángulo de 62°, que no es su opuesto; la ley de senos exige pares lado–ángulo opuesto."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Base equivocada",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** Ley de senos: a/sen A = b/sen B = c/sen C, donde cada lado se empareja con el ángulo opuesto. **Interpretación.** Antes de aplicarla hay que identificar qué ángulo se opone a cada lado; con dos ángulos conocidos, el tercero sale de la suma de 180°. **En este caso.** Ángulo en el árbol T: 180° − 62° − 48° = 70°, opuesto a AB = 50 m. El lado AT se opone al ángulo en B (48°): AT = 50·sen 48°/sen 70° ≈ 50·0,7431/0,9397 ≈ 39,5 m. BT = 50·sen 62°/sen 70° ≈ 47,0 m. **Las trampas.** Confundir el ángulo adyacente con el opuesto (opción B) y saltarse el ángulo del árbol (opción C) son errores frecuentes; las lluvias son relleno.",
+  "recordatorio": "Ley de senos: cada lado con su ángulo opuesto, nunca con el adyacente.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-011",
+  "id_situacion": "MB-s06",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento aleatorio",
+  "situacion": "En el colegio de Socorro, la docente Diana Ortiz pide a grado 7.° registrar el tiempo, en minutos, que tardan en llegar al colegio. Un grupo de 11 estudiantes obtiene: 10, 12, 12, 13, 14, 15, 15, 15, 16, 18 y 75; el dato de 75 corresponde a Yeison, que vive en una vereda y llega en dos transportes. Mariana informa al curso: «El estudiante típico del grupo tarda 19,5 minutos». Tomás propone retirar a Yeison «para que el promedio no se dañe». La docente quiere usar el caso para discutir la elección de la medida de tendencia central. Los datos se recogieron con una encuesta en papel.",
+  "pregunta": "¿Qué observación debe hacer la docente sobre la afirmación de Mariana acerca del estudiante típico del grupo?",
+  "opciones": {
+   "A": "es correcta, porque la media de 19,5 minutos usa todos los datos y es la medida más completa",
+   "B": "es incorrecta, porque la moda de 15 minutos es la única medida válida para datos de tiempo",
+   "C": "la media es 19,5, pero la mediana de 15 representa mejor al típico por el dato atípico de 75"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Que la media use todos los datos es cierto, pero precisamente por eso el valor 75 la arrastra: 10 de los 11 estudiantes tardan menos de 19,5 minutos, así que no describe al «típico».",
+   "B": "La moda no es la única medida válida para tiempos; aquí coincide con la mediana (15), pero el criterio para elegir es la presencia del atípico, no el tipo de variable.",
+   "C": "Media = 215/11 ≈ 19,5 min, mientras la mediana (sexto dato ordenado) es 15; con un dato atípico tan alejado, la mediana es resistente y describe mejor el valor central del grupo."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Generalización indebida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La media es sensible a los valores extremos y la mediana es resistente; cuando hay datos atípicos, la mediana suele describir mejor el centro de la distribución. **Interpretación.** Elegir la medida es una decisión argumentada a partir de la forma de los datos, no una preferencia por la fórmula «más completa». **En este caso.** Suma = 215; media = 215/11 ≈ 19,55 min. Ordenados, el sexto dato es 15 (mediana); la moda también es 15. Solo un estudiante supera los 19,5 minutos. **Las trampas.** La opción A parte de una propiedad verdadera de la media para una conclusión falsa; la opción B acierta en que Mariana se equivoca, pero por una razón inexistente. El formato de la encuesta es relleno.",
+  "recordatorio": "Con atípicos, la mediana resiste y la media se desplaza.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py); MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-012",
+  "id_situacion": "MB-s06",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento aleatorio",
+  "situacion": "En el colegio de Socorro, la docente Diana Ortiz pide a grado 7.° registrar el tiempo, en minutos, que tardan en llegar al colegio. Un grupo de 11 estudiantes obtiene: 10, 12, 12, 13, 14, 15, 15, 15, 16, 18 y 75; el dato de 75 corresponde a Yeison, que vive en una vereda y llega en dos transportes. Mariana informa al curso: «El estudiante típico del grupo tarda 19,5 minutos». Tomás propone retirar a Yeison «para que el promedio no se dañe». La docente quiere usar el caso para discutir la elección de la medida de tendencia central. Los datos se recogieron con una encuesta en papel.",
+  "pregunta": "Si se retirara el dato de Yeison, como propone Tomás, ¿qué ocurriría con la media y la mediana del grupo?",
+  "opciones": {
+   "A": "ambas bajarían unos 5,5 minutos, porque se retira el mismo dato de las dos medidas",
+   "B": "la media bajaría unos 5,5 minutos y la mediana solo medio minuto, de 15 a 14,5",
+   "C": "la media bajaría unos 5,5 minutos y la mediana seguiría siendo de 15 minutos"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Retirar un dato afecta de modo distinto a cada medida: la media depende del valor de todos los datos, la mediana solo de la posición central.",
+   "B": "Sin el 75 quedan 10 datos con suma 140: media 14 (baja ≈ 5,55 min); la mediana pasa a ser el promedio del quinto y sexto datos, (14 + 15)/2 = 14,5 (baja 0,5 min).",
+   "C": "Con 10 datos la mediana ya no es un dato único sino el promedio de los dos centrales, 14 y 15; por eso cambia, aunque muy poco, a 14,5 minutos."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Correcta",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** Con n par, la mediana es el promedio de los dos datos centrales; la media es la suma dividida entre n. **Interpretación.** El efecto de quitar un atípico muestra la sensibilidad de la media frente a la resistencia de la mediana. **En este caso.** Sin 75: suma 140, n = 10, media = 14 (antes ≈ 19,55; baja ≈ 5,55). Datos centrales: quinto = 14 y sexto = 15; mediana = 14,5 (antes 15; baja 0,5). **Las trampas.** La opción C olvida que al cambiar la paridad de n cambia la regla de la mediana. Además, la docente debe advertir que retirar a Yeison no es neutral: excluye a quien representa la realidad de la vereda, y lo correcto es reportar ambas medidas en lugar de eliminar datos reales.",
+  "recordatorio": "Quitar un atípico mueve mucho la media y poco la mediana.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-013",
+  "id_situacion": "MB-s07",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento aleatorio",
+  "situacion": "En una institución de Málaga (Santander), el docente Óscar Mantilla revisa con grado 10.° un cartel que preparó el consejo estudiantil. El cartel compara la aprobación del servicio de la tienda escolar: 64 % en 2025 y 72 % en 2026, con barras cuyo eje vertical empieza en 60 %. La encuesta de 2026 se hizo a 80 estudiantes que estaban en la fila de la tienda durante el descanso, de un total de 1 200 matriculados. El cartel concluye: «La aprobación se triplicó y todo el colegio respalda la tienda». El cartel fue impreso en la papelería del barrio.",
+  "pregunta": "¿Qué análisis cuantitativo del gráfico debe orientar el docente frente a la afirmación de que la aprobación se triplicó?",
+  "opciones": {
+   "A": "las barras sugieren el triple, aunque 72 % es apenas 1,125 veces 64 %, un aumento de 8 puntos",
+   "B": "las barras muestran bien el triple, porque la altura sobre el eje mide el cambio relativo real",
+   "C": "el gráfico es correcto, porque un aumento de 8 puntos porcentuales equivale a un 8 % más"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Sobre un eje que empieza en 60, las barras miden 4 y 12 unidades (razón 3), pero la razón real es 72/64 = 1,125: un aumento de 8 puntos porcentuales, o del 12,5 % relativo.",
+   "B": "La altura visible desde 60 % no representa la magnitud: la razón entre alturas (12/4) solo mide el cambio relativo si el eje empieza en cero.",
+   "C": "Confunde puntos porcentuales con porcentaje relativo: de 64 a 72 son 8 puntos, pero el aumento relativo es 8/64 = 12,5 %; además, el problema del eje truncado sigue presente."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Concepción alternativa",
+   "C": "Fórmula vecina"
+  },
+  "justificacion": "**La regla.** En un gráfico de barras la longitud debe ser proporcional al valor, por lo que el eje debe empezar en cero; truncarlo exagera las diferencias. **Interpretación.** Hay que distinguir entre diferencia en puntos porcentuales y cambio relativo porcentual. **En este caso.** Alturas visibles: 64 − 60 = 4 y 72 − 60 = 12, razón 3. Razón real: 72/64 = 1,125. Diferencia: 8 puntos porcentuales; cambio relativo: 8/64 = 12,5 %. **Las trampas.** «Se triplicó» confunde la apariencia con el dato; la opción C mezcla puntos con porcentaje. La papelería es relleno.",
+  "recordatorio": "Eje truncado: las barras exageran; compare los valores, no las alturas.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-014",
+  "id_situacion": "MB-s07",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento aleatorio",
+  "situacion": "En una institución de Málaga (Santander), el docente Óscar Mantilla revisa con grado 10.° un cartel que preparó el consejo estudiantil. El cartel compara la aprobación del servicio de la tienda escolar: 64 % en 2025 y 72 % en 2026, con barras cuyo eje vertical empieza en 60 %. La encuesta de 2026 se hizo a 80 estudiantes que estaban en la fila de la tienda durante el descanso, de un total de 1 200 matriculados. El cartel concluye: «La aprobación se triplicó y todo el colegio respalda la tienda». El cartel fue impreso en la papelería del barrio.",
+  "pregunta": "Sobre la conclusión «todo el colegio respalda la tienda», ¿qué observación metodológica es la más ajustada?",
+  "opciones": {
+   "A": "la muestra es válida, porque se encuestó a los primeros que llegaron y eso es una selección aleatoria",
+   "B": "la muestra es insuficiente, porque 80 estudiantes son menos del 10 % de los 1 200 matriculados",
+   "C": "la muestra solo incluye a compradores de la tienda, un sesgo que no se corrige ampliándola"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Encuestar a quien está a mano es un muestreo por conveniencia, no aleatorio: no todos los estudiantes tenían la misma probabilidad de ser seleccionados.",
+   "B": "El problema no es el porcentaje de la población encuestada: una muestra aleatoria de 80 podría ser útil; esta falla por cómo se eligió, no por su tamaño.",
+   "C": "Quienes hacen fila en la tienda son, por selección, usuarios del servicio; esa muestra excluye a quienes no compran, posiblemente por insatisfacción. Encuestar a más personas en la fila repetiría el mismo sesgo."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Dato de relleno",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La validez de una inferencia depende ante todo de la forma de selección de la muestra (aleatoriedad, representatividad); el tamaño reduce el error aleatorio, pero no corrige el sesgo de selección. **Interpretación.** Generalizar de una muestra de usuarios a todo el colegio es extender una conclusión a una población que no fue muestreada. **En este caso.** 80/1 200 ≈ 6,7 %, dato que no decide: la falla es que solo se consultó a quienes estaban comprando. Una alternativa sería un muestreo aleatorio por listas de cursos. **Las trampas.** La opción B convierte un dato de relleno en criterio («menos del 10 %»), regla que no existe; la opción A confunde llegar primero con azar.",
+  "recordatorio": "El tamaño no cura el sesgo: importa cómo se elige la muestra.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py); MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-015",
+  "id_situacion": "MB-s08",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento aleatorio",
+  "situacion": "En Zapatoca, la docente Liliana Gómez trabaja probabilidad condicional con grado 11.° usando una encuesta de la institución: de 200 estudiantes de los grados 10.° y 11.°, 90 están en décimo y 110 en undécimo; 60 de décimo y 60 de undécimo practican algún deporte. Sebastián escribe: «Si elijo al azar a alguien que practica deporte, la probabilidad de que sea de décimo es 60/90». Camila afirma: «Practicar deporte es independiente del grado, porque en ambos grados hay 60 deportistas». La encuesta se hizo durante la semana de la ciencia.",
+  "pregunta": "¿Qué debe señalar la docente sobre la probabilidad que calculó Sebastián para un estudiante elegido entre los deportistas?",
+  "opciones": {
+   "A": "es correcta, porque 60 deportistas de décimo sobre 90 de décimo es lo que se pide",
+   "B": "pide P(décimo | deporte) = 60/120 = 1/2, pero calculó P(deporte | décimo) = 2/3",
+   "C": "pide P(décimo y deporte), que es 60/200 = 0,3, porque el total es de 200 estudiantes"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "60/90 condiciona en «ser de décimo» (denominador 90); la pregunta condiciona en «practicar deporte», cuyo total es 120. Es la confusión clásica entre P(A|B) y P(B|A).",
+   "B": "Condicionar en «practica deporte» reduce el espacio muestral a los 120 deportistas: 60/120 = 1/2. Sebastián invirtió la condición y calculó 60/90 = 2/3.",
+   "C": "60/200 es la probabilidad de la intersección sin condición; la frase «si elijo a alguien que practica deporte» indica que ya se sabe que practica, por lo que el denominador es 120."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Correcta",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** P(A | B) = P(A ∩ B)/P(B): el evento condicionante define el nuevo espacio muestral; en general P(A | B) ≠ P(B | A). **Interpretación.** En una tabla de contingencia, el denominador es el total de la fila o columna del evento condicionante. **En este caso.** Deportistas: 60 + 60 = 120. P(décimo | deporte) = 60/120 = 1/2; P(deporte | décimo) = 60/90 = 2/3; P(décimo ∩ deporte) = 60/200 = 0,3. **Las trampas.** Las tres cifras salen de la misma tabla y cambian solo de denominador: esa es la base equivocada que hay que hacer visible. La semana de la ciencia es relleno.",
+  "recordatorio": "P(A|B): el denominador es el total de B.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py); MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-016",
+  "id_situacion": "MB-s08",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento aleatorio",
+  "situacion": "En Zapatoca, la docente Liliana Gómez trabaja probabilidad condicional con grado 11.° usando una encuesta de la institución: de 200 estudiantes de los grados 10.° y 11.°, 90 están en décimo y 110 en undécimo; 60 de décimo y 60 de undécimo practican algún deporte. Sebastián escribe: «Si elijo al azar a alguien que practica deporte, la probabilidad de que sea de décimo es 60/90». Camila afirma: «Practicar deporte es independiente del grado, porque en ambos grados hay 60 deportistas». La encuesta se hizo durante la semana de la ciencia.",
+  "pregunta": "¿Cómo debe evaluar la docente la afirmación de Camila sobre la independencia entre practicar deporte y el grado?",
+  "opciones": {
+   "A": "es falsa, porque P(deporte | décimo) = 2/3 y P(deporte) = 3/5 no coinciden",
+   "B": "es verdadera, porque los dos grados aportan el mismo número de deportistas",
+   "C": "es falsa, porque los eventos «décimo» y «deporte» tienen estudiantes en común"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Independencia exige P(deporte | décimo) = P(deporte): 60/90 = 2/3 ≈ 0,667 frente a 120/200 = 3/5 = 0,6. Como difieren, los eventos son dependientes.",
+   "B": "Igual número absoluto no implica igual proporción: con grupos de 90 y 110, 60 deportistas son el 66,7 % y el 54,5 %; la independencia se juzga con proporciones.",
+   "C": "Llega a la conclusión correcta con una razón falsa: compartir elementos es lo opuesto a ser mutuamente excluyentes, y nada dice sobre independencia; eventos independientes de probabilidad positiva siempre se intersecan."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** A y B son independientes si P(A ∩ B) = P(A)·P(B), o, equivalentemente, si P(A | B) = P(A) cuando P(B) > 0. Independencia y exclusión mutua son nociones distintas. **Interpretación.** La comparación debe hacerse con proporciones condicionales, no con frecuencias absolutas. **En este caso.** P(deporte) = 120/200 = 0,6; P(deporte | décimo) = 60/90 ≈ 0,667; P(deporte | undécimo) = 60/110 ≈ 0,545. Hay dependencia. Equivalente: P(décimo ∩ deporte) = 0,3 y P(décimo)·P(deporte) = 0,45·0,6 = 0,27. **Las trampas.** Camila usa frecuencias absolutas iguales; la opción C confunde independencia con exclusión mutua, error frecuente incluso en estudiantes de último grado.",
+  "recordatorio": "Independencia: P(A|B) = P(A); no confundir con «no tener elementos comunes».",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py); MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-017",
+  "id_situacion": "MB-s09",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento aleatorio",
+  "situacion": "En una clase de grado 8.° en Puente Nacional, el docente Jairo Ramírez juega con una moneda equilibrada y un dado. Tras cinco sellos seguidos, Isabela apuesta a cara: «Ya tiene que salir cara, porque la ley de los grandes números obliga a que se equilibren». Luego el docente pregunta la probabilidad de obtener al menos un 6 en cuatro lanzamientos de un dado; Samuel responde 4 × 1/6 = 2/3 y Yuliana, (1/6)⁴. El salón cuenta con un tablero digital que el docente usa para registrar los resultados.",
+  "pregunta": "¿Qué respuesta del docente corrige mejor el razonamiento de Isabela sobre la racha de cinco sellos?",
+  "opciones": {
+   "A": "tiene razón: tras cinco sellos la probabilidad de cara aumenta para compensar la racha",
+   "B": "la moneda tenderá a dar cara solo si se lanza muchas veces más, por efecto de la ley de los grandes números",
+   "C": "cada lanzamiento es independiente y P(cara) sigue en 1/2; la frecuencia tiende a 1/2 por dilución"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "La moneda no tiene memoria: los lanzamientos son independientes y la probabilidad de cara en el sexto es 1/2, igual que en el primero; esa es la falacia del jugador.",
+   "B": "Reformula la misma falacia: la ley de los grandes números no hace que salgan más caras para compensar; la diferencia absoluta entre caras y sellos puede crecer aunque la frecuencia relativa tienda a 1/2.",
+   "C": "Explica la independencia y el sentido correcto de la ley: la frecuencia relativa se acerca a 1/2 porque la racha queda diluida entre muchos lanzamientos, no porque se compense."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En ensayos independientes la probabilidad de cada resultado no depende de los anteriores; la ley de los grandes números afirma que la frecuencia relativa converge a la probabilidad, no que los resultados se compensen. **Interpretación.** La falacia del jugador atribuye memoria al dispositivo aleatorio y suele justificarse con una lectura errónea de la ley de los grandes números. **En este caso.** P(cara en el sexto lanzamiento | cinco sellos) = 1/2. Si después hay 1 000 lanzamientos equilibrados, la racha de 5 pesa poco en la frecuencia: dilución, no corrección. **Las trampas.** La opción B suena técnica porque nombra la ley, pero sostiene la misma idea de compensación; el tablero digital es relleno.",
+  "recordatorio": "La moneda no tiene memoria: la frecuencia converge por dilución, no por compensación.",
+  "dificultad": 2,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-018",
+  "id_situacion": "MB-s09",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento aleatorio",
+  "situacion": "En una clase de grado 8.° en Puente Nacional, el docente Jairo Ramírez juega con una moneda equilibrada y un dado. Tras cinco sellos seguidos, Isabela apuesta a cara: «Ya tiene que salir cara, porque la ley de los grandes números obliga a que se equilibren». Luego el docente pregunta la probabilidad de obtener al menos un 6 en cuatro lanzamientos de un dado; Samuel responde 4 × 1/6 = 2/3 y Yuliana, (1/6)⁴. El salón cuenta con un tablero digital que el docente usa para registrar los resultados.",
+  "pregunta": "¿Cuál es la probabilidad de obtener al menos un 6 en cuatro lanzamientos y qué error cometió Samuel?",
+  "opciones": {
+   "A": "2/3; Samuel acierta, porque en cada lanzamiento hay 1/6 y los cuatro se suman",
+   "B": "cerca de 0,518; Samuel sumó probabilidades de eventos que no son mutuamente excluyentes",
+   "C": "cerca de 0,0008; Samuel debió multiplicar, como Yuliana, porque los lanzamientos son independientes"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Sumar 1/6 cuatro veces solo valdría si los eventos fueran excluyentes; con seis lanzamientos esa suma daría 1, absurdo, porque es posible no obtener ningún 6.",
+   "B": "P(ningún 6) = (5/6)⁴ ≈ 0,482; por complemento, P(al menos un 6) = 1 − 0,482 ≈ 0,518. Samuel contó varias veces los casos con más de un 6.",
+   "C": "(1/6)⁴ ≈ 0,0008 es la probabilidad de obtener 6 en los cuatro lanzamientos, no la de al menos uno; la independencia justifica multiplicar, pero sobre el evento correcto."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Correcta",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** Para «al menos uno» conviene el complemento: P(al menos un éxito) = 1 − P(ningún éxito). La regla de la suma requiere eventos mutuamente excluyentes; la del producto, eventos independientes. **Interpretación.** Combinar complemento e independencia evita contar dos veces los resultados con varios 6. **En este caso.** P(no 6 en un lanzamiento) = 5/6; P(ningún 6 en cuatro) = (5/6)⁴ = 625/1 296 ≈ 0,482; P(al menos uno) ≈ 0,518. **Las trampas.** Samuel usa la suma fuera de su condición; Yuliana aplica bien el producto, pero al evento «todos son 6», que responde a otra pregunta.",
+  "recordatorio": "«Al menos uno»: uno menos «ninguno».",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-019",
+  "id_situacion": "MB-s10",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento aleatorio",
+  "situacion": "Para la feria de la ciencia de un colegio de Suaita, el grado 11.° del docente Álvaro Sanabria diseña un juego: cada jugador paga $2 000, lanza dos dados y, si la suma es 7, recibe $8 000 (en caso contrario no recibe nada). Mateo argumenta: «Hay 11 sumas posibles, del 2 al 12, así que P(7) = 1/11». Ana responde que al listar pares sin orden le salen 21 resultados, de los cuales 3 suman 7. El dinero recaudado se destinará a la salida pedagógica al Parque Nacional del Chicamocha.",
+  "pregunta": "¿Cuál es la ganancia esperada del jugador por partida, teniendo en cuenta lo que paga por jugar?",
+  "opciones": {
+   "A": "−$666,67, porque 8 000·(1/6) − 2 000 descuenta lo pagado por jugar",
+   "B": "$1 333,33, porque 8 000·(1/6) es lo que se espera recibir en cada partida",
+   "C": "−$1 272,73, porque 8 000·(1/11) − 2 000 usa las 11 sumas posibles"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "De los 36 pares ordenados equiprobables, 6 suman 7: P(7) = 1/6. Ganancia esperada = (1/6)·8 000 − 2 000 = 1 333,33 − 2 000 ≈ −666,67 pesos por partida.",
+   "B": "Calcula el valor esperado de lo que se recibe, pero omite restar los $2 000 que siempre se pagan; la ganancia del jugador es lo recibido menos lo pagado.",
+   "C": "Usa P(7) = 1/11, como si las 11 sumas fueran equiprobables; la suma 7 se obtiene de 6 maneras y la suma 2 de una sola, de modo que ese espacio no es uniforme."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Paso omitido",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** El valor esperado de una variable aleatoria discreta es E(X) = Σ x·P(x); la ganancia neta incluye el costo del juego. **Interpretación.** Para asignar probabilidades se necesita un espacio muestral equiprobable: los 36 pares ordenados de dos dados distinguibles. **En este caso.** Casos favorables: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) → 6/36 = 1/6. Ganancia neta: si gana, 8 000 − 2 000 = 6 000 con probabilidad 1/6; si pierde, −2 000 con probabilidad 5/6. E = 1 000 − 1 666,67 = −666,67. **Las trampas.** Olvidar el costo (opción B) y usar un espacio no equiprobable (opción C). El destino del dinero es relleno: el juego favorece al puesto, lo cual conviene discutir de forma explícita con los estudiantes.",
+  "recordatorio": "Ganancia esperada: Σ (ganancia neta × probabilidad), con espacio equiprobable.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-020",
+  "id_situacion": "MB-s10",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento aleatorio",
+  "situacion": "Para la feria de la ciencia de un colegio de Suaita, el grado 11.° del docente Álvaro Sanabria diseña un juego: cada jugador paga $2 000, lanza dos dados y, si la suma es 7, recibe $8 000 (en caso contrario no recibe nada). Mateo argumenta: «Hay 11 sumas posibles, del 2 al 12, así que P(7) = 1/11». Ana responde que al listar pares sin orden le salen 21 resultados, de los cuales 3 suman 7. El dinero recaudado se destinará a la salida pedagógica al Parque Nacional del Chicamocha.",
+  "pregunta": "¿Qué argumento refuta mejor, a la vez, la afirmación de Mateo y el conteo de Ana?",
+  "opciones": {
+   "A": "lanzar los dados 20 veces en clase y comparar la frecuencia observada de la suma 7 con la fracción 1/11",
+   "B": "aceptar a Ana: con 21 pares sin orden, 3 suman 7 y la probabilidad correcta es 1/7",
+   "C": "listar los 36 pares ordenados equiprobables: 6 suman 7; ni las sumas ni los pares sin orden lo son"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Veinte lanzamientos producen una frecuencia muy variable que no permite distinguir 1/11 de 1/6 con seguridad; la simulación sirve como apoyo, pero el argumento decisivo es el conteo en un espacio equiprobable.",
+   "B": "Los 21 pares no ordenados no son equiprobables: {3,4} puede salir como (3,4) o (4,3), mientras que {3,3} solo de una forma; por eso 3/21 no es la probabilidad.",
+   "C": "Distinguir los dados (por ejemplo, rojo y azul) produce 36 resultados igualmente probables; 6 suman 7, P = 1/6. Así se ve por qué fallan las 11 sumas y los 21 pares no ordenados."
+  },
+  "tipo_por_opcion": {
+   "A": "Inacción o dilación",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La regla de Laplace (casos favorables/casos posibles) solo vale si los casos posibles son equiprobables. **Interpretación.** Tanto Mateo como Ana cuentan resultados que no tienen la misma probabilidad; la representación que lo hace visible es la tabla 6 × 6 de pares ordenados. **En este caso.** Espacio: 36 pares ordenados; suma 7: 6 pares → 1/6. Las sumas van de 2 a 12, pero 2 sale de 1 manera y 7 de 6. Los 21 pares no ordenados incluyen 6 dobles (probabilidad 1/36 cada uno) y 15 no dobles (2/36 cada uno). **Las trampas.** La opción A propone evidencia empírica insuficiente para decidir; la opción B «corrige» a Mateo con otro espacio no equiprobable.",
+  "recordatorio": "Laplace exige casos equiprobables: con dos dados, 36 pares ordenados.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py); MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-021",
+  "id_situacion": "MB-s11",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento aleatorio",
+  "situacion": "En Barichara, la docente Patricia León organiza el sorteo de dos cupos para un taller de robótica entre los representantes de grado 10.°: en una bolsa hay 5 balotas de 10A y 3 de 10B, y se extraen dos sin reposición. Brayan calcula la probabilidad de que ambos cupos sean para 10A como (5/8)², y Lucía afirma que la probabilidad de que la segunda balota sea de 10A «depende de la primera, así que no se puede saber sin verla». El taller será dictado por una universidad de Bucaramanga.",
+  "pregunta": "¿Cuál es la probabilidad de que los dos cupos sean para 10A y qué error cometió Brayan?",
+  "opciones": {
+   "A": "25/64; Brayan acierta, porque cada una de las dos extracciones tiene probabilidad 5/8 de ser de 10A",
+   "B": "5/14; Brayan trató el sorteo como si hubiera reposición y no actualizó la segunda extracción",
+   "C": "5/8; basta con la primera extracción, porque la segunda queda determinada por ella"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "(5/8)² supone que la primera balota se devuelve; sin reposición, tras sacar una de 10A quedan 4 de 10A entre 7, así que el segundo factor debe ser 4/7.",
+   "B": "P = (5/8)·(4/7) = 20/56 = 5/14 ≈ 0,357; equivale a C(5,2)/C(8,2) = 10/28. Brayan obtuvo 25/64 ≈ 0,391 al mantener 5/8 en la segunda extracción.",
+   "C": "5/8 es la probabilidad de que la primera sea de 10A; que ambas lo sean exige además la segunda, cuya probabilidad condicional es 4/7, de modo que la intersección es menor."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Correcta",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** Sin reposición, P(A₁ ∩ A₂) = P(A₁)·P(A₂ | A₁), con la condicional calculada sobre la urna ya modificada. **Interpretación.** La multiplicación de probabilidades iguales solo vale con reposición o independencia; aquí la excepción es la regla. **En este caso.** P(1.ª de 10A) = 5/8; P(2.ª de 10A | 1.ª de 10A) = 4/7; producto = 20/56 = 5/14 ≈ 0,357. Por conteo: C(5,2)/C(8,2) = 10/28 = 5/14. **Las trampas.** Brayan aplica la regla de los eventos independientes donde no rige; la opción C confunde un evento con la intersección. La universidad que dicta el taller es relleno.",
+  "recordatorio": "Sin reposición: el segundo factor se calcula con la urna cambiada.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-022",
+  "id_situacion": "MB-s11",
+  "componente": "Matemáticas",
+  "tema": "Pensamiento aleatorio",
+  "situacion": "En Barichara, la docente Patricia León organiza el sorteo de dos cupos para un taller de robótica entre los representantes de grado 10.°: en una bolsa hay 5 balotas de 10A y 3 de 10B, y se extraen dos sin reposición. Brayan calcula la probabilidad de que ambos cupos sean para 10A como (5/8)², y Lucía afirma que la probabilidad de que la segunda balota sea de 10A «depende de la primera, así que no se puede saber sin verla». El taller será dictado por una universidad de Bucaramanga.",
+  "pregunta": "Ante la afirmación de Lucía, ¿cuál es la probabilidad de que la segunda balota sea de 10A cuando no se conoce la primera?",
+  "opciones": {
+   "A": "4/7, porque al sacar la primera queda una balota menos de 10A en la bolsa",
+   "B": "no puede calcularse, porque la segunda extracción depende de la primera",
+   "C": "5/8, por probabilidad total: (5/8)(4/7) + (3/8)(5/7) = 35/56"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "4/7 es la probabilidad condicionada a que la primera haya sido de 10A; si no se conoce la primera, hay que ponderar los dos casos posibles.",
+   "B": "La dependencia no impide el cálculo: con el teorema de la probabilidad total se combinan los dos escenarios de la primera extracción con sus probabilidades.",
+   "C": "P(2.ª de 10A) = P(1.ª 10A)·4/7 + P(1.ª 10B)·5/7 = 20/56 + 15/56 = 35/56 = 5/8; por simetría, sin información, cada posición tiene la misma probabilidad que la primera."
+  },
+  "tipo_por_opcion": {
+   "A": "Silla equivocada",
+   "B": "Inacción o dilación",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Teorema de la probabilidad total: P(B) = Σ P(B | Aᵢ)·P(Aᵢ), con los Aᵢ formando una partición. **Interpretación.** Dependencia entre extracciones no significa que la probabilidad marginal de la segunda sea incalculable ni distinta de la primera. **En este caso.** (5/8)·(4/7) + (3/8)·(5/7) = 20/56 + 15/56 = 35/56 = 5/8. El resultado coincide con la proporción inicial, lo que muestra que en un sorteo sin reposición el orden de extracción no favorece a nadie. **Las trampas.** La opción A responde a una pregunta condicional distinta; la opción B confunde dependencia con imposibilidad de calcular. Es un resultado contraintuitivo, útil para discutir la justicia de los sorteos.",
+  "recordatorio": "Sin información previa, la segunda extracción tiene la misma probabilidad que la primera.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-023",
+  "id_situacion": "MB-s12",
+  "componente": "Matemáticas",
+  "tema": "Argumentación y demostración",
+  "situacion": "En un colegio de Mogotes, la docente Claudia Vargas pide a grado 11.° demostrar: «Si n es un entero y n² es par, entonces n es par». Felipe entrega: «Sea n par, n = 2k. Entonces n² = 4k² = 2(2k²), que es par. Por lo tanto, si n² es par, n es par. ∎». Luego la docente propone analizar una conjetura de Karen: «Si n² es divisible por 4, entonces n es divisible por 4», y pide a cada estudiante proponer un contraejemplo. Juan Pablo propone n = 3 y Mónica, n = 4. La actividad hace parte del plan de nivelación aprobado por el consejo académico.",
+  "pregunta": "¿Qué debe señalar la docente sobre la demostración que entregó Felipe para el enunciado propuesto?",
+  "opciones": {
+   "A": "demostró el recíproco; debe probar el contrarrecíproco: si n es impar, n² es impar",
+   "B": "es válida, porque mostró que la paridad de n y la de n² coinciden en todos los casos",
+   "C": "es incompleta, porque solo vale para n positivo y debe repetirse para n negativo"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Felipe partió de «n par» y llegó a «n² par», que es el recíproco del enunciado. Probar «n impar ⇒ n² impar»: n = 2k + 1, n² = 2(2k² + 2k) + 1, establece el enunciado por contraposición.",
+   "B": "Felipe solo probó una implicación (n par ⇒ n² par); que la paridad coincida en ambos sentidos es justamente lo que falta demostrar en la dirección pedida.",
+   "C": "La representación n = 2k con k entero cubre los pares positivos, negativos y el cero; el defecto no es el signo, sino la dirección de la implicación."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Una implicación P ⇒ Q es equivalente a su contrarrecíproco ¬Q ⇒ ¬P, pero no a su recíproco Q ⇒ P. **Interpretación.** Detectar el paso inválido exige comparar la hipótesis usada por el estudiante con la hipótesis del enunciado. **En este caso.** Enunciado: n² par ⇒ n par. Felipe probó n par ⇒ n² par. Prueba válida: si n es impar, n = 2k + 1 y n² = 4k² + 4k + 1 = 2(2k² + 2k) + 1, impar; por contraposición, n² par ⇒ n par. **Las trampas.** Las opciones B y C dan explicaciones plausibles que no tocan el error real; el plan de nivelación es relleno.",
+  "recordatorio": "Probar el recíproco no prueba el enunciado; el contrarrecíproco sí.",
+  "dificultad": 3,
+  "fuente": "Razonamiento lógico estándar; MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-024",
+  "id_situacion": "MB-s12",
+  "componente": "Matemáticas",
+  "tema": "Argumentación y demostración",
+  "situacion": "En un colegio de Mogotes, la docente Claudia Vargas pide a grado 11.° demostrar: «Si n es un entero y n² es par, entonces n es par». Felipe entrega: «Sea n par, n = 2k. Entonces n² = 4k² = 2(2k²), que es par. Por lo tanto, si n² es par, n es par. ∎». Luego la docente propone analizar una conjetura de Karen: «Si n² es divisible por 4, entonces n es divisible por 4», y pide a cada estudiante proponer un contraejemplo. Juan Pablo propone n = 3 y Mónica, n = 4. La actividad hace parte del plan de nivelación aprobado por el consejo académico.",
+  "pregunta": "¿Cuál de los valores propuestos refuta la conjetura de Karen y qué condición debe cumplir para hacerlo?",
+  "opciones": {
+   "A": "n = 3, porque 3² = 9 no es divisible por 4 y 3 tampoco lo es",
+   "B": "n = 2, porque 2² = 4 es divisible por 4 y 2 no lo es",
+   "C": "n = 4, porque 4² = 16 es divisible por 4 y 4 también lo es"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "n = 3 no cumple la hipótesis (9 no es múltiplo de 4); un contraejemplo debe satisfacer la hipótesis y violar la conclusión, así que n = 3 no prueba nada sobre la conjetura.",
+   "B": "Un contraejemplo cumple la hipótesis y no la conclusión: 2² = 4 es divisible por 4, pero 2 no lo es. Con un solo caso así, la conjetura queda refutada.",
+   "C": "n = 4 cumple tanto la hipótesis como la conclusión: es un caso que confirma la conjetura, no que la refute; ningún número de confirmaciones la demuestra."
+  },
+  "tipo_por_opcion": {
+   "A": "Dato de relleno",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Un contraejemplo de «si P, entonces Q» es un caso en que P es verdadera y Q es falsa; basta uno para refutar un enunciado universal. **Interpretación.** Los casos que no cumplen P o que cumplen P y Q no refutan; esta distinción es central en la competencia de razonamiento. **En este caso.** n = 2: 4 es divisible por 4 y 2 no lo es → refuta. n = 3: no cumple P. n = 4: cumple P y Q. También servirían n = 6 (36 divisible por 4; 6 no) o n = 10. **Las trampas.** Elegir un caso que no cumple la hipótesis (opción A) es el error más frecuente; un caso confirmatorio (opción C) se confunde a menudo con evidencia de verdad.",
+  "recordatorio": "Contraejemplo: hipótesis verdadera y conclusión falsa.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-025",
+  "id_situacion": "MB-s13",
+  "componente": "Matemáticas",
+  "tema": "Argumentación y demostración",
+  "situacion": "En Piedecuesta, el docente Ricardo Celis trabaja demostración con grado 11.°. Daniel evaluó n² + n + 41 para n = 1, 2, …, 10, obtuvo siempre números primos y concluyó: «La expresión da un primo para todo n natural». En otra tarea, Melissa intenta probar por inducción que 2 + 4 + … + 2n = n² + n + 1: supone que se cumple para n = k y obtiene correctamente que S(k) + 2(k + 1) = (k + 1)² + (k + 1) + 1; omite el caso inicial y escribe «queda demostrado». El docente usa estas producciones en la jornada pedagógica.",
+  "pregunta": "¿Cuál es la intervención más adecuada del docente frente a la conclusión de Daniel?",
+  "opciones": {
+   "A": "pedirle que verifique hasta n = 30; si se mantiene, la conjetura queda probada por inducción",
+   "B": "aceptar la conclusión, porque diez casos consecutivos son evidencia suficiente en grado 11.°",
+   "C": "mostrar que n = 40 da 41², y discutir que comprobar casos no demuestra un enunciado universal"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Verificar más casos no es inducción matemática; y de hecho la expresión da primos hasta n = 39, de modo que la conjetura «sobreviviría» a esa verificación y seguiría siendo falsa.",
+   "B": "Ningún número finito de casos demuestra un enunciado sobre todos los naturales; aceptar la conclusión reforzaría la generalización inductiva insuficiente.",
+   "C": "Para n = 40, n² + n + 41 = 1 600 + 40 + 41 = 1 681 = 41²: compuesto. El contraejemplo refuta la conjetura y permite contrastar la verificación de casos con la demostración."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Generalización indebida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Un enunciado universal se demuestra con un argumento general y se refuta con un solo contraejemplo; la verificación de casos particulares solo sustenta conjeturas. **Interpretación.** El polinomio n² + n + 41 es un ejemplo clásico de patrón que se sostiene muchos pasos y luego falla. **En este caso.** Para n = 0, …, 39 la expresión da primos (verificado); para n = 40, 40² + 40 + 41 = 40·41 + 41 = 41·41 = 1 681, compuesto. **Las trampas.** La opción A confunde «inducción» en sentido empírico con la inducción matemática y propone un límite de verificación que el contraejemplo supera; la opción B fija un umbral de casos que no existe en matemáticas.",
+  "recordatorio": "Muchos casos sugieren; solo un argumento general demuestra.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-026",
+  "id_situacion": "MB-s13",
+  "componente": "Matemáticas",
+  "tema": "Argumentación y demostración",
+  "situacion": "En Piedecuesta, el docente Ricardo Celis trabaja demostración con grado 11.°. Daniel evaluó n² + n + 41 para n = 1, 2, …, 10, obtuvo siempre números primos y concluyó: «La expresión da un primo para todo n natural». En otra tarea, Melissa intenta probar por inducción que 2 + 4 + … + 2n = n² + n + 1: supone que se cumple para n = k y obtiene correctamente que S(k) + 2(k + 1) = (k + 1)² + (k + 1) + 1; omite el caso inicial y escribe «queda demostrado». El docente usa estas producciones en la jornada pedagógica.",
+  "pregunta": "¿Qué diagnóstico corresponde al trabajo de Melissa con la fórmula 2 + 4 + … + 2n = n² + n + 1?",
+  "opciones": {
+   "A": "el paso inductivo es correcto, pero el caso base falla (n = 1 da 2 ≠ 3) y la fórmula es falsa siempre",
+   "B": "la prueba es válida, porque el paso inductivo es lo esencial y el caso base es solo una comprobación opcional",
+   "C": "el paso inductivo es inválido, porque supone verdadero para n = k lo que se quiere demostrar"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El paso k → k + 1 está bien hecho, pero para n = 1 la suma es 2 y la fórmula da 3. La suma real es n² + n, así que la fórmula propuesta falla en todos los casos: el paso inductivo solo traslada la falsedad.",
+   "B": "Sin caso base la cadena inductiva no arranca: aquí el paso inductivo es correcto y aun así la fórmula es falsa para todo n, lo que muestra que el caso base es indispensable.",
+   "C": "Suponer P(k) no es circular: es la hipótesis inductiva, que se usa para derivar P(k + 1); objetar ese supuesto es una concepción errónea sobre el método."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Paso omitido",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** La inducción matemática exige dos partes: el caso base P(1) y el paso inductivo P(k) ⇒ P(k + 1). Ninguna es prescindible. **Interpretación.** Un paso inductivo válido sobre una fórmula falsa es posible: solo garantiza que, si la fórmula valiera en un caso, valdría en el siguiente. **En este caso.** Si S(k) = k² + k + 1, entonces S(k + 1) = k² + k + 1 + 2k + 2 = (k + 1)² + (k + 1) + 1: el paso es correcto. Pero S(1) = 2 y la fórmula da 3. La suma correcta es n² + n = n(n + 1), y la propuesta siempre excede en 1. **Las trampas.** La opción B sobrevalora el paso inductivo y la C lo cuestiona por una razón falsa; ambas reflejan concepciones documentadas sobre la inducción.",
+  "recordatorio": "Inducción: sin caso base, el paso inductivo puede «demostrar» fórmulas falsas.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-027",
+  "id_situacion": "MB-s14",
+  "componente": "Matemáticas",
+  "tema": "Argumentación y demostración",
+  "situacion": "En un colegio de Curití, la docente Andrea Castellanos revisa una prueba de grado 9.°. El enunciado da dos triángulos ABC y DEF con AB = DE = 9 cm, AC = DF = 6 cm y ∠B = ∠E = 35°, y pregunta si son congruentes. Jhon escribe: «Tienen dos lados y un ángulo iguales; por LAL son congruentes». Laura dibuja en GeoGebra con esos datos y obtiene dos triángulos diferentes, uno con BC ≈ 15,6 cm y otro con BC ≈ 6,5 cm. La prueba se aplicó en la segunda semana del periodo, según el cronograma del SIEE.",
+  "pregunta": "¿Cuál es el error en la justificación de Jhon y qué valores puede tomar el ángulo C con esos datos?",
+  "opciones": {
+   "A": "no hay error, porque dos lados y un ángulo iguales siempre bastan; ∠C ≈ 59,4°",
+   "B": "el ángulo dado no está entre los lados (es LLA, no LAL); ∠C ≈ 59,4° o ≈ 120,6°",
+   "C": "el ángulo dado es agudo y LAL exige que sea recto; por eso ∠C ≈ 120,6° solamente"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "LAL exige que el ángulo esté comprendido entre los dos lados; con el ángulo opuesto a uno de ellos (LLA) pueden existir dos triángulos, como mostró Laura.",
+   "B": "∠B está entre AB y BC, no entre AB y AC; es un caso LLA. Por ley de senos, sen C = 9·sen 35°/6 ≈ 0,860, de modo que ∠C ≈ 59,4° o ∠C ≈ 120,6°, y ambos son posibles (35° + 120,6° < 180°).",
+   "C": "LAL no exige ángulo recto; el criterio especial con ángulo recto es hipotenusa-cateto. Además, ∠C ≈ 59,4° también es posible, de modo que hay dos soluciones."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Correcta",
+   "C": "Fórmula vecina"
+  },
+  "justificacion": "**La regla.** LAL requiere el ángulo comprendido entre los dos lados; LLA no es criterio de congruencia en general (caso ambiguo). **Interpretación.** Revisar la posición del ángulo respecto de los lados es el paso que suele omitirse al nombrar un criterio. **En este caso.** sen C = AB·sen B/AC = 9·sen 35°/6 ≈ 0,860 → C ≈ 59,4° o C ≈ 120,6°. Con C ≈ 59,4°: A ≈ 85,6° y BC ≈ 15,6 cm; con C ≈ 120,6°: A ≈ 24,4° y BC ≈ 6,5 cm. Dos triángulos no congruentes cumplen los datos. **Las trampas.** La opción A llega a una congruencia que no existe; la C confunde LAL con el criterio hipotenusa-cateto y omite una de las soluciones. El cronograma del SIEE es relleno.",
+  "recordatorio": "LAL: el ángulo va entre los lados; con LLA puede haber dos triángulos.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-028",
+  "id_situacion": "MB-s14",
+  "componente": "Matemáticas",
+  "tema": "Argumentación y demostración",
+  "situacion": "En un colegio de Curití, la docente Andrea Castellanos revisa una prueba de grado 9.°. El enunciado da dos triángulos ABC y DEF con AB = DE = 9 cm, AC = DF = 6 cm y ∠B = ∠E = 35°, y pregunta si son congruentes. Jhon escribe: «Tienen dos lados y un ángulo iguales; por LAL son congruentes». Laura dibuja en GeoGebra con esos datos y obtiene dos triángulos diferentes, uno con BC ≈ 15,6 cm y otro con BC ≈ 6,5 cm. La prueba se aplicó en la segunda semana del periodo, según el cronograma del SIEE.",
+  "pregunta": "La docente pide a los estudiantes precisar cuándo dos lados y un ángulo no comprendido sí garantizan la congruencia. ¿Qué condición es correcta?",
+  "opciones": {
+   "A": "cuando el ángulo dado es agudo y está situado frente al menor de los dos lados conocidos",
+   "B": "cuando los dos lados conocidos son iguales entre sí en cada uno de los dos triángulos comparados",
+   "C": "cuando el ángulo dado se opone al mayor de los dos lados conocidos, como en hipotenusa-cateto"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es justamente el caso ambiguo del problema: ∠B = 35° es agudo y se opone a AC = 6, el menor de los lados dados; así aparecen dos triángulos.",
+   "B": "Si los dos lados fueran iguales, el triángulo sería isósceles y la condición se cumpliría por otra vía; como regla general no responde a la pregunta y aquí 9 ≠ 6.",
+   "C": "Si el ángulo se opone al lado mayor, la ley de senos solo admite una solución para el otro ángulo, porque la segunda haría la suma mayor que 180°; el criterio hipotenusa-cateto es el caso particular con ángulo recto."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Dato de relleno",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En el caso LLA, con lados b y c y el ángulo B opuesto a b, hay solución única si b ≥ c; si b < c puede haber cero, una o dos soluciones. **Interpretación.** El criterio hipotenusa-cateto es la versión con ángulo recto de esta regla: el ángulo de 90° se opone siempre al lado mayor. **En este caso.** El ángulo de 35° se opone a AC = 6 cm, menor que AB = 9 cm, y por eso hay ambigüedad. Si ∠B se opusiera al lado de 9 cm, sen C = 6·sen 35°/9 ≈ 0,382 daría C ≈ 22,5° y el suplementario, 157,5°, no cabría con 35°. **Las trampas.** La opción A describe exactamente la situación ambigua; la B introduce una condición ajena. Este análisis combina una regla general (LLA no sirve) con su excepción (LLA con ángulo frente al lado mayor).",
+  "recordatorio": "LLA sirve solo si el ángulo se opone al lado mayor (hipotenusa-cateto incluido).",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-029",
+  "id_situacion": "MB-s15",
+  "componente": "Matemáticas",
+  "tema": "Argumentación y demostración",
+  "situacion": "En Simacota, el docente Germán Quintero propone a grado 10.° evaluar dos enunciados: (1) «Si un cuadrilátero tiene diagonales perpendiculares, es un rombo» y (2) «Si un cuadrilátero tiene diagonales iguales y perpendiculares, es un cuadrado». Para el (2), Natalia propone en el plano cartesiano el cuadrilátero A(−2, 0), B(0, −1), C(2, 0), D(0, 3) y afirma que lo refuta. Kevin opina que «si fallara, el libro no lo traería así». La clase usa papel cuadriculado entregado por la secretaría de educación.",
+  "pregunta": "¿Qué figura constituye un contraejemplo válido para el enunciado (1) propuesto por el docente?",
+  "opciones": {
+   "A": "una cometa no rómbica, con diagonales perpendiculares y lados consecutivos distintos",
+   "B": "un rectángulo no cuadrado, cuyas diagonales son iguales pero no perpendiculares",
+   "C": "un cuadrado, porque es un caso particular de rombo que tiene diagonales perpendiculares"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Una cometa con lados 5, 5, 8, 8 tiene diagonales perpendiculares (cumple la hipótesis) y no es rombo (no cumple la conclusión): refuta el enunciado.",
+   "B": "El rectángulo no cuadrado no tiene diagonales perpendiculares, de modo que no cumple la hipótesis; no puede refutar una implicación cuya hipótesis no satisface.",
+   "C": "El cuadrado cumple la hipótesis y también la conclusión (es un rombo); es un ejemplo confirmatorio, no un contraejemplo."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Dato de relleno",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Para refutar «si P, entonces Q» se necesita una figura que cumpla P y no cumpla Q. **Interpretación.** La clasificación inclusiva de cuadriláteros (el cuadrado es rombo y rectángulo) exige cuidado al elegir contraejemplos. **En este caso.** En una cometa, la diagonal que une los vértices donde se encuentran los lados iguales es mediatriz de la otra, por lo que son perpendiculares; con lados consecutivos distintos no es rombo. El rectángulo falla en la hipótesis y el cuadrado no viola la conclusión. **Las trampas.** La opinión de Kevin apela a la autoridad y no a la prueba; el papel cuadriculado es relleno.",
+  "recordatorio": "Contraejemplo: cumple la hipótesis y no la conclusión.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-030",
+  "id_situacion": "MB-s15",
+  "componente": "Matemáticas",
+  "tema": "Argumentación y demostración",
+  "situacion": "En Simacota, el docente Germán Quintero propone a grado 10.° evaluar dos enunciados: (1) «Si un cuadrilátero tiene diagonales perpendiculares, es un rombo» y (2) «Si un cuadrilátero tiene diagonales iguales y perpendiculares, es un cuadrado». Para el (2), Natalia propone en el plano cartesiano el cuadrilátero A(−2, 0), B(0, −1), C(2, 0), D(0, 3) y afirma que lo refuta. Kevin opina que «si fallara, el libro no lo traería así». La clase usa papel cuadriculado entregado por la secretaría de educación.",
+  "pregunta": "Natalia verifica que su cuadrilátero tiene diagonales de 4 unidades y perpendiculares, pero no es cuadrado. ¿Qué condición adicional sobre las diagonales sí garantiza el cuadrado?",
+  "opciones": {
+   "A": "que una de las diagonales sea eje de simetría de la figura",
+   "B": "que las diagonales se corten en su punto medio",
+   "C": "que la figura tenga dos pares de lados consecutivos iguales"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El cuadrilátero de Natalia ya tiene esa propiedad (la diagonal BD, sobre el eje y, es eje de simetría) y no es cuadrado; la condición no basta.",
+   "B": "Diagonales que se bisecan dan un paralelogramo; si además son iguales, es rectángulo, y si son perpendiculares, es rombo: rectángulo y rombo a la vez es cuadrado. En el ejemplo, BD no se corta en su punto medio.",
+   "C": "El cuadrilátero de Natalia ya tiene dos pares de lados consecutivos iguales (AB = CB = √5, AD = CD = √13), porque es una cometa, y no es cuadrado."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Un cuadrilátero cuyas diagonales se bisecan es un paralelogramo; si además son iguales es rectángulo, y si son perpendiculares es rombo; con las tres propiedades, es cuadrado. **Interpretación.** Analizar qué propiedades ya cumple el contraejemplo permite descartar las condiciones insuficientes. **En este caso.** AC va de (−2, 0) a (2, 0) y BD de (0, −1) a (0, 3): ambas miden 4 y son perpendiculares. Se cortan en (0, 0), que es punto medio de AC pero no de BD (cuyo punto medio es (0, 1)). AB = CB = √5 y AD = CD = √13: es una cometa. **Las trampas.** Las opciones A y C son propiedades que la propia figura de Natalia cumple, de modo que el contraejemplo mismo las refuta.",
+  "recordatorio": "Diagonales iguales + perpendiculares + que se bisecan = cuadrado.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-031",
+  "id_situacion": "MB-s16",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En una institución de Guadalupe (Santander), el docente Mauricio Téllez aplica a grado 8.° un problema: un jardín con forma de trapecio isósceles tiene bases de 12 m y 8 m, altura de 5 m y lados oblicuos de 6 m; se pide su área. Ximena responde (12 + 8) × 6 ÷ 2 = 60 m². Duván divide la figura en un rectángulo de 8 × 5 y dos triángulos de base 2 y altura 5, y obtiene 50 m². Sharon escribe solo «50» sin unidades ni procedimiento. El docente debe devolver las pruebas con retroalimentación antes del cierre del periodo; la institución tiene 32 estudiantes en ese curso.",
+  "pregunta": "¿Qué diagnóstico del error de Ximena es el más preciso para orientar la retroalimentación?",
+  "opciones": {
+   "A": "olvidó dividir entre 2 la suma de las bases, error de memorización de la fórmula",
+   "B": "aplicó una fórmula equivocada; debía multiplicar las dos bases y luego dividir entre la altura",
+   "C": "tomó el lado oblicuo como altura; confunde altura con distancia perpendicular entre las bases"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Ximena sí dividió entre 2: (12 + 8) × 6 ÷ 2 = 60. Su fórmula es correcta; el problema es el dato que eligió como altura.",
+   "B": "La estructura de su fórmula, (B + b)·h/2, es la correcta; proponer otra fórmula desorienta y no ataca el error conceptual sobre la altura.",
+   "C": "Con altura 5 el área es (12 + 8)·5/2 = 50 m², como obtuvo Duván. Ximena usó 6, el lado oblicuo: no identifica la altura como segmento perpendicular a las bases, error conceptual, no de cálculo."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Concepción alternativa",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El área del trapecio es (B + b)·h/2, donde h es la distancia perpendicular entre las bases; en un trapecio no rectángulo, el lado oblicuo es mayor que la altura. **Interpretación.** Un diagnóstico útil distingue el error de procedimiento del error conceptual, porque cada uno exige una retroalimentación distinta. **En este caso.** Correcto: (12 + 8)·5/2 = 50 m²; descomposición de Duván: 8·5 + 2·(2·5/2) = 40 + 10 = 50 m². Ximena: (12 + 8)·6/2 = 60 m², lo que delata la confusión entre lado y altura (6 > 5). **Las trampas.** Los distractores atribuyen el error a la memoria o a la fórmula, cuando la fórmula es correcta; el número de estudiantes del curso es relleno.",
+  "recordatorio": "Altura del trapecio: perpendicular entre bases, no el lado oblicuo.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-032",
+  "id_situacion": "MB-s16",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En una institución de Guadalupe (Santander), el docente Mauricio Téllez aplica a grado 8.° un problema: un jardín con forma de trapecio isósceles tiene bases de 12 m y 8 m, altura de 5 m y lados oblicuos de 6 m; se pide su área. Ximena responde (12 + 8) × 6 ÷ 2 = 60 m². Duván divide la figura en un rectángulo de 8 × 5 y dos triángulos de base 2 y altura 5, y obtiene 50 m². Sharon escribe solo «50» sin unidades ni procedimiento. El docente debe devolver las pruebas con retroalimentación antes del cierre del periodo; la institución tiene 32 estudiantes en ese curso.",
+  "pregunta": "Según el enfoque formativo de la evaluación, ¿qué retroalimentación a Ximena y a Sharon es la más adecuada?",
+  "opciones": {
+   "A": "pedir a Ximena que dibuje la altura y explique por qué usó 6 m, y a Sharon, que explique cómo obtuvo 50",
+   "B": "registrar 0 a Ximena y 5,0 a Sharon, pues lo que se evalúa en un examen es el resultado final correcto",
+   "C": "repetir en clase la fórmula del trapecio para todo el curso y luego aplicar otra prueba con trapecios similares"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Atiende el error específico de cada estudiante con preguntas que los hacen revisar su razonamiento: Ximena confronta la noción de altura y Sharon comunica su procedimiento, lo que permite saber si comprende.",
+   "B": "Calificar solo el resultado no da información para mejorar: no permite saber si Sharon razonó o adivinó ni ayuda a Ximena a superar la confusión entre lado y altura.",
+   "C": "Repetir la fórmula a todos no atiende el error de Ximena, cuya fórmula ya era correcta, ni pide a Sharon justificar; aplicar otra prueba similar mide sin retroalimentar."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Regla general donde rige la excepción",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** El Decreto 1290 de 2009 señala entre los propósitos de la evaluación suministrar información para implementar estrategias pedagógicas de apoyo (art. 3, num. 3) y reconoce el derecho del estudiante a recibir asesoría y acompañamiento de los docentes para superar sus debilidades (art. 12, num. 4). **Interpretación.** La retroalimentación formativa es específica, se refiere a la tarea y al razonamiento, y devuelve al estudiante la responsabilidad de revisar. **En este caso.** Ximena necesita confrontar qué es la altura (por ejemplo, dibujarla y compararla con el lado de 6 m); Sharon tiene el resultado correcto, pero sin procedimiento no es posible valorar su razonamiento ni su comunicación. **Las trampas.** La opción B reduce la evaluación a la calificación del resultado; la opción C aplaza la atención individual y trata como general un error que es particular.",
+  "recordatorio": "Retroalimentación formativa: específica, sobre el razonamiento y con una acción para el estudiante.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, art. 3, num. 3, y art. 12, num. 4",
+  "v": true
+ },
+ {
+  "id": "MB-033",
+  "id_situacion": "MB-s17",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En el aula de informática de un colegio de Confines, la docente Rocío Bautista trabaja con grado 9.° en GeoGebra. Tomás construye un «cuadrado» trazando cuatro segmentos a ojo sobre la cuadrícula; al arrastrar un vértice, la figura se deforma. Después, los equipos dibujan un cuadrilátero cualquiera, unen los puntos medios de sus lados y, al arrastrar los vértices en cientos de posiciones, observan que siempre aparece un paralelogramo. Juliana concluye: «Ya está demostrado, lo comprobamos con cientos de casos». La sala tiene conexión a internet intermitente, pero GeoGebra está instalado en cada equipo.",
+  "pregunta": "¿Qué revela la deformación de la figura de Tomás y cómo debe aprovecharla la docente?",
+  "opciones": {
+   "A": "un fallo del software, por lo que conviene pedirle que active la cuadrícula magnética",
+   "B": "que hizo un dibujo y no una construcción; debe reconstruirlo con perpendiculares y circunferencias",
+   "C": "que GeoGebra no admite cuadrados; debe usar la herramienta polígono regular y dar el tema por visto"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "No es un fallo: el programa mantiene solo las relaciones declaradas; ajustar a la cuadrícula haría que pareciera cuadrado sin garantizar las propiedades al arrastrar.",
+   "B": "La prueba del arrastre distingue el dibujo (que se ve como cuadrado) de la construcción (que conserva sus propiedades): con perpendicular por un extremo y circunferencia de radio igual al lado, el cuadrado resiste el arrastre.",
+   "C": "GeoGebra sí permite construir cuadrados; la herramienta polígono regular lo haría, pero darlo por visto pierde la oportunidad de que el estudiante explicite las relaciones que definen el cuadrado."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** En geometría dinámica, una construcción conserva sus propiedades al arrastrar sus elementos libres; un dibujo hecho a ojo solo se parece a la figura. **Interpretación.** La deformación es información didáctica valiosa: muestra qué relaciones geométricas el estudiante no ha declarado. **En este caso.** Tomás no impuso perpendicularidad ni igualdad de lados. Una construcción robusta: segmento AB, perpendicular a AB por B, circunferencia de centro B y radio AB, intersección C, y análogamente D; al arrastrar A o B, la figura sigue siendo cuadrado. **Las trampas.** La opción A atribuye el error al software y la C lo resuelve con una herramienta que oculta el razonamiento. La conexión intermitente es relleno.",
+  "recordatorio": "Prueba del arrastre: si se deforma, es dibujo; si resiste, es construcción.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-034",
+  "id_situacion": "MB-s17",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En el aula de informática de un colegio de Confines, la docente Rocío Bautista trabaja con grado 9.° en GeoGebra. Tomás construye un «cuadrado» trazando cuatro segmentos a ojo sobre la cuadrícula; al arrastrar un vértice, la figura se deforma. Después, los equipos dibujan un cuadrilátero cualquiera, unen los puntos medios de sus lados y, al arrastrar los vértices en cientos de posiciones, observan que siempre aparece un paralelogramo. Juliana concluye: «Ya está demostrado, lo comprobamos con cientos de casos». La sala tiene conexión a internet intermitente, pero GeoGebra está instalado en cada equipo.",
+  "pregunta": "Ante la conclusión de Juliana sobre el cuadrilátero de puntos medios, ¿cuál es la siguiente acción didáctica más ajustada?",
+  "opciones": {
+   "A": "dar por demostrado el resultado, porque el arrastre en cientos de posiciones equivale a todos los casos",
+   "B": "pedir que repitan la medición con regla en cinco cuadriláteros de papel para confirmar en otro medio",
+   "C": "valorar la conjetura y pedir justificarla trazando una diagonal y usando el teorema del segmento medio"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El arrastre muestra muchos casos, pero no todos ni con una razón; tomarlo como demostración confunde la evidencia empírica con la prueba deductiva.",
+   "B": "Cambiar de medio no cambia la naturaleza del argumento: cinco mediciones adicionales siguen siendo verificación de casos y además introducen error de medida.",
+   "C": "La diagonal AC divide el cuadrilátero en dos triángulos; en cada uno, el segmento que une puntos medios es paralelo a AC y mide su mitad. Así, dos lados opuestos son paralelos e iguales: es un paralelogramo."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La geometría dinámica es potente para formular conjeturas, pero la validez general requiere una justificación deductiva; el teorema del segmento medio (paralela media) afirma que el segmento que une los puntos medios de dos lados de un triángulo es paralelo al tercero y mide su mitad. **Interpretación.** El paso de la conjetura a la prueba es un objetivo del razonamiento matemático en la secundaria. **En este caso.** En ABCD con puntos medios M, N, P, Q de AB, BC, CD, DA: MN ∥ AC y MN = AC/2 (triángulo ABC); QP ∥ AC y QP = AC/2 (triángulo ACD). Luego MN y QP son paralelos e iguales y MNPQ es paralelogramo (teorema de Varignon, verificado también numéricamente). **Las trampas.** Las opciones A y B mantienen la justificación en el plano empírico; la C valora la conjetura y la lleva a la demostración.",
+  "recordatorio": "Software para conjeturar; deducción para demostrar.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py); MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-035",
+  "id_situacion": "MB-s18",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En una institución de Contratación, el docente Edwin Chaparro trabaja con grado 8.° productos notables. Varios estudiantes escriben (x + 3)² = x² + 9. El docente dispone de fichas algebraicas: cuadrados grandes de lado x (área x²), rectángulos de x por 1 (área x) y cuadrados pequeños de 1 por 1. Valeria sostiene que su igualdad «nunca» se cumple, porque al armar el cuadrado de lado x + 3 siempre sobran fichas. Las fichas fueron elaboradas por los estudiantes con cartón reciclado en la clase de artística.",
+  "pregunta": "¿Qué uso de las fichas algebraicas confronta mejor la concepción (x + 3)² = x² + 9?",
+  "opciones": {
+   "A": "armar el cuadrado de lado x + 3 y contar que su área es x² + 6x + 9, con seis rectángulos de área x",
+   "B": "armar por separado un cuadrado x² y nueve fichas unitarias, y mostrar que juntos forman (x + 3)²",
+   "C": "reemplazar x por 0 en ambas expresiones para comprobar que las dos dan 9 y así validar la igualdad"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Al construir el cuadrado de lado x + 3 aparecen x², dos franjas de 3 rectángulos x (total 6x) y 9 unidades; la representación muestra los términos 6x que la expresión del estudiante omite.",
+   "B": "Un cuadrado x² y nueve unidades no forman un cuadrado de lado x + 3: faltan los rectángulos; la actividad propuesta reforzaría la concepción en lugar de confrontarla.",
+   "C": "Con x = 0 ambas expresiones valen 9, de modo que ese caso confirma por casualidad la igualdad falsa; elegir un único valor favorable es una validación engañosa."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Concepción alternativa",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** (a + b)² = a² + 2ab + b²; con a = x y b = 3 se obtiene x² + 6x + 9. **Interpretación.** Las fichas algebraicas ofrecen un modelo de área en el que cada término tiene una pieza visible; el error de «distribuir el cuadrado» deja sin representar los productos cruzados. **En este caso.** El cuadrado de lado x + 3 se arma con 1 ficha x², 6 fichas x y 9 unidades. Con x = 4: (4 + 3)² = 49 y 4² + 9 = 25; la diferencia 24 = 6·4 corresponde a las seis fichas rectangulares. **Las trampas.** La opción B arma una figura que no es el cuadrado pedido; la C escoge justamente el único valor que hace verdadera la igualdad. El origen del material es relleno.",
+  "recordatorio": "(x + 3)²: el área muestra los 6x que se olvidan.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-036",
+  "id_situacion": "MB-s18",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En una institución de Contratación, el docente Edwin Chaparro trabaja con grado 8.° productos notables. Varios estudiantes escriben (x + 3)² = x² + 9. El docente dispone de fichas algebraicas: cuadrados grandes de lado x (área x²), rectángulos de x por 1 (área x) y cuadrados pequeños de 1 por 1. Valeria sostiene que su igualdad «nunca» se cumple, porque al armar el cuadrado de lado x + 3 siempre sobran fichas. Las fichas fueron elaboradas por los estudiantes con cartón reciclado en la clase de artística.",
+  "pregunta": "Sobre la afirmación de Valeria de que la igualdad (x + 3)² = x² + 9 «nunca» se cumple, ¿qué conclusión es correcta?",
+  "opciones": {
+   "A": "Valeria tiene razón, pues las fichas siempre muestran 6x de más para cualquier valor de x",
+   "B": "se cumple solo si x = 0, porque la diferencia es 6x; por eso no es una identidad",
+   "C": "se cumple para todo x negativo, porque entonces 6x es negativo y compensa la diferencia"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La diferencia (x + 3)² − (x² + 9) = 6x vale 0 cuando x = 0; «nunca» es falso. El modelo de áreas con longitudes positivas no muestra ese caso, lo que exige mirar la expresión algebraica.",
+   "B": "(x + 3)² − (x² + 9) = 6x, que se anula solo en x = 0: la igualdad es una ecuación con solución única, no una identidad, que debería cumplirse para todo x.",
+   "C": "Para x negativo, 6x ≠ 0, así que la igualdad falla; por ejemplo, con x = −1: (2)² = 4 frente a 1 + 9 = 10. Un término negativo no hace que la diferencia se anule."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Una identidad algebraica es una igualdad que se cumple para todos los valores de la variable; una ecuación se cumple solo para algunos. **Interpretación.** El material concreto tiene límites: las fichas representan longitudes positivas, por lo que no permiten ver el caso x = 0 ni los valores negativos; el docente debe articular el modelo con la expresión simbólica. **En este caso.** (x + 3)² − (x² + 9) = x² + 6x + 9 − x² − 9 = 6x. Se anula solo en x = 0 (verificado para enteros de −50 a 50). Por tanto, la igualdad del estudiante no es identidad, pero tampoco es falsa para todo x. **Las trampas.** La opción A extiende indebidamente lo que muestra el material; la opción C inventa una compensación inexistente.",
+  "recordatorio": "Identidad: para todo x; si solo vale en x = 0, es una ecuación.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-037",
+  "id_situacion": "MB-s19",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En la institución educativa de Galán, el área de matemáticas ajusta el plan de estudios. La docente Yolanda Prada, que orienta décimo y undécimo, propone trabajar en 10.° probabilidad condicional e independencia, y nota en un diagnóstico que muchos estudiantes no construyen espacios muestrales ni leen tablas de doble entrada. Un colega sugiere «bajar» todo el año de 10.° a los estándares de 8.° y 9.°. Además, la rúbrica actual del área asigna el 100 % de la nota de cada tarea a la respuesta numérica final. El rector pidió entregar el ajuste antes de la semana institucional de enero.",
+  "pregunta": "¿Qué decisión de planeación es más coherente con la organización de los Estándares Básicos de Competencias en Matemáticas?",
+  "opciones": {
+   "A": "planear 10.° solo con los estándares del conjunto 10.°–11.°, porque cada conjunto de grados es independiente de los anteriores",
+   "B": "sustituir durante todo el año los estándares de 10.°–11.° por los de 8.°–9.°, mientras se nivela el diagnóstico del curso completo",
+   "C": "tomar el conjunto 10.°–11.° como meta, distribuir sus estándares entre ambos grados y articular la nivelación con los de 8.°–9.°"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Ignora la coherencia vertical: los estándares de un conjunto de grados se apoyan en los de los anteriores, y el diagnóstico muestra vacíos que deben atenderse para avanzar.",
+   "B": "Atiende el diagnóstico, pero renuncia a las metas del conjunto de grados al que pertenecen los estudiantes; la nivelación es un medio para alcanzarlas, no un reemplazo.",
+   "C": "Los estándares se formulan por conjuntos de grados como metas que se alcanzan al final del conjunto; integrar el trabajo de espacios muestrales y tablas como base articula la coherencia vertical con la meta de 10.°–11.°."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Silla equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los Estándares Básicos de Competencias (MEN, 2006) se organizan por conjuntos de grados y por tipos de pensamiento matemático, con coherencia vertical (entre conjuntos de grados) y horizontal (entre pensamientos de un mismo conjunto). **Interpretación.** El plan de área debe tender a las metas del conjunto de grados del estudiante y, a la vez, reconocer y atender los vacíos de los anteriores. **En este caso.** La docente puede iniciar 10.° con tareas de construcción de espacios muestrales y lectura de tablas de doble entrada (base de conjuntos anteriores) como puente hacia la probabilidad condicional, y distribuir el resto entre 10.° y 11.°. **Las trampas.** La opción A desconoce la progresión entre conjuntos; la opción B confunde nivelación con sustitución de metas. La fecha de entrega es relleno.",
+  "recordatorio": "Estándares por conjuntos de grados: la meta es del conjunto, la base viene de los anteriores.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "MB-038",
+  "id_situacion": "MB-s19",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En la institución educativa de Galán, el área de matemáticas ajusta el plan de estudios. La docente Yolanda Prada, que orienta décimo y undécimo, propone trabajar en 10.° probabilidad condicional e independencia, y nota en un diagnóstico que muchos estudiantes no construyen espacios muestrales ni leen tablas de doble entrada. Un colega sugiere «bajar» todo el año de 10.° a los estándares de 8.° y 9.°. Además, la rúbrica actual del área asigna el 100 % de la nota de cada tarea a la respuesta numérica final. El rector pidió entregar el ajuste antes de la semana institucional de enero.",
+  "pregunta": "Respecto de la rúbrica que asigna toda la nota a la respuesta final, ¿qué ajuste es más coherente con los procesos generales de la actividad matemática?",
+  "opciones": {
+   "A": "valorar también la justificación del procedimiento y la comunicación de la conclusión en contexto",
+   "B": "aumentar los ejercicios de cálculo en cada tarea para fortalecer la ejercitación de procedimientos rutinarios",
+   "C": "suprimir la nota de las tareas y valorar solo la participación y la asistencia a las clases del periodo"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Razonar y comunicar son procesos generales que los Estándares asocian al desarrollo de la competencia; evaluarlos exige criterios explícitos sobre justificación y comunicación, además del resultado.",
+   "B": "La ejercitación de procedimientos es uno de los procesos, pero reforzar solo ese aspecto mantiene la rúbrica centrada en el resultado y deja sin valorar el razonamiento.",
+   "C": "Valorar asistencia y participación no informa sobre el aprendizaje matemático y abandona la evaluación del desempeño, en lugar de ampliarla a otros procesos."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Actuación fuera de competencia"
+  },
+  "justificacion": "**La regla.** Los Estándares (MEN, 2006) describen procesos generales de la actividad matemática: formular y resolver problemas, modelar, comunicar, razonar y formular, comparar y ejercitar procedimientos. **Interpretación.** Una evaluación coherente con ese enfoque valora la producción del estudiante en varios procesos y no solo el resultado. **En este caso.** En una tarea de probabilidad condicional, la rúbrica puede valorar la construcción del espacio muestral, la justificación del denominador elegido y la redacción de la conclusión en contexto, junto con la respuesta. **Las trampas.** La opción B refuerza solo un proceso y la C reemplaza la evaluación del aprendizaje por criterios ajenos a él.",
+  "recordatorio": "Evaluar competencias: valorar también cómo se razona y se comunica.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": false
+ },
+ {
+  "id": "MB-039",
+  "id_situacion": "MB-s20",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En un colegio de Charalá, la docente Esperanza Díaz compara los resultados de una prueba de estadística (escala de 1,0 a 5,0) en dos grupos de cinco estudiantes de un proyecto de tutorías: en 9A, 3,0; 3,5; 3,5; 3,5; 4,0, y en 9B, 1,0; 2,5; 4,0; 5,0; 5,0. Al calcular la media de cada grupo, Andrés concluye: «Los dos grupos tuvieron el mismo desempeño». La docente quiere evaluar si los estudiantes comprenden la dispersión y no solo si saben aplicar la fórmula. La prueba se aplicó en la jornada de la tarde.",
+  "pregunta": "¿Qué análisis estadístico debe proponer la docente frente a la conclusión de Andrés?",
+  "opciones": {
+   "A": "Andrés tiene razón, porque ambas medias son 3,5 y la media resume bien el desempeño de cada grupo",
+   "B": "igual media (3,5), pero la desviación típica de 9B (≈ 1,55) es casi cinco veces la de 9A (≈ 0,32)",
+   "C": "9B tuvo mejor desempeño, porque su mediana (4,0) supera la de 9A y eso es lo que decide"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Igual media no implica igual desempeño: en 9A todos están entre 3,0 y 4,0, mientras en 9B hay notas desde 1,0 hasta 5,0; omitir la dispersión oculta esa diferencia.",
+   "B": "Ambas medias son 17,5/5 = 3,5. Desviación típica poblacional: 9A, √(0,5/5) ≈ 0,32; 9B, √(12/5) ≈ 1,55; razón ≈ 4,9. 9B es mucho más heterogéneo, con dos notas por debajo de 3,0.",
+   "C": "La mediana de 9B (4,0) es mayor, pero una sola medida no «decide» el desempeño; además, 9B tiene dos estudiantes con notas bajas que 9A no tiene, lo que esa conclusión ignora."
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Para comparar distribuciones se requieren medidas de centro y de dispersión; la desviación típica cuantifica qué tan alejados están los datos de la media. **Interpretación.** Dos grupos con igual media pueden tener comportamientos muy distintos, lo que cambia las decisiones pedagógicas (por ejemplo, a quién dirigir apoyos). **En este caso.** 9A: desviaciones −0,5; 0; 0; 0; 0,5 → suma de cuadrados 0,5; σ = √0,1 ≈ 0,32. 9B: −2,5; −1; 0,5; 1,5; 1,5 → suma 12; σ = √2,4 ≈ 1,55. Razón ≈ 4,9. Medianas: 3,5 y 4,0. **Las trampas.** La opción A omite la dispersión y la C convierte una medida en criterio único. La jornada es relleno.",
+  "recordatorio": "Igual media no es igual distribución: mire la dispersión.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (MB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "MB-040",
+  "id_situacion": "MB-s20",
+  "componente": "Matemáticas",
+  "tema": "Didáctica de la matemática",
+  "situacion": "En un colegio de Charalá, la docente Esperanza Díaz compara los resultados de una prueba de estadística (escala de 1,0 a 5,0) en dos grupos de cinco estudiantes de un proyecto de tutorías: en 9A, 3,0; 3,5; 3,5; 3,5; 4,0, y en 9B, 1,0; 2,5; 4,0; 5,0; 5,0. Al calcular la media de cada grupo, Andrés concluye: «Los dos grupos tuvieron el mismo desempeño». La docente quiere evaluar si los estudiantes comprenden la dispersión y no solo si saben aplicar la fórmula. La prueba se aplicó en la jornada de la tarde.",
+  "pregunta": "¿Qué tarea evalúa mejor si los estudiantes comprenden la dispersión y no solo el algoritmo de la desviación típica?",
+  "opciones": {
+   "A": "calcular la desviación típica de tres conjuntos de datos nuevos siguiendo la fórmula paso a paso",
+   "B": "memorizar la fórmula de la desviación típica y explicar por escrito el significado de cada uno de sus símbolos",
+   "C": "crear dos grupos de cinco notas con media 3,5 y distinta dispersión, y justificar cuál es más homogéneo"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Calcular con la fórmula evalúa el procedimiento, que es necesario, pero no muestra si el estudiante interpreta qué significa una desviación mayor o menor.",
+   "B": "Explicar símbolos es conocimiento declarativo; no exige usar la idea de dispersión para producir o comparar datos, que es donde se evidencia la comprensión.",
+   "C": "Una tarea inversa obliga a controlar a la vez el centro y la variabilidad: el estudiante debe producir datos, anticipar el efecto de alejarlos de la media y argumentar, lo que evidencia comprensión."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Una tarea evalúa comprensión cuando exige usar el concepto en una situación no rutinaria y justificar, no solo reproducir un procedimiento. **Interpretación.** Las tareas inversas (dar la condición y pedir que se construyan los datos) revelan si el estudiante relaciona la media con el equilibrio de desviaciones y la desviación típica con la separación de los datos. **En este caso.** Para cumplir la media 3,5 con cinco notas, la suma debe ser 17,5; para aumentar la dispersión, hay que alejar notas en ambos sentidos sin cambiar la suma, y luego argumentar con el cálculo o con un gráfico de puntos. **Las trampas.** Las opciones A y B son actividades válidas para otros propósitos (ejercitar y recordar), pero no para el propósito declarado por la docente: evaluar comprensión.",
+  "recordatorio": "Para evaluar comprensión, pida construir y justificar, no solo calcular.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ }
+]

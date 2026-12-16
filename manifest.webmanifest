@@ -1,0 +1,30 @@
+{
+ "name": "OSYC · Concurso docente 2026",
+ "short_name": "OSYC docente",
+ "description": "Estudio sin internet para el concurso docente 2026: Ciencias Naturales y Educación Ambiental, y Matemáticas.",
+ "start_url": "./index.html#inicio",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#EEF3F8",
+ "theme_color": "#0B4F3C",
+ "lang": "es-CO",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

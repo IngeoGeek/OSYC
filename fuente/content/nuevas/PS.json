@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "PS-001",
+  "id_situacion": "PS-s01",
+  "componente": "Prueba psicotécnica",
+  "tema": "Comunicación asertiva",
+  "situacion": "La profesora Daniela Ortiz enseña Matemáticas en grado 8.° en una institución urbana de Pereira. Al publicar las notas del segundo periodo en la plataforma, el padre de Samuel escribe en el grupo de WhatsApp de acudientes del curso, que administra la directora de grupo, que la docente «raja a los muchachos por capricho» y que su hijo sacó 2,8 porque «ella no explica». Tres acudientes más respaldan el mensaje. Daniela revisa sus registros: Samuel entregó dos de cinco talleres y la rúbrica del examen se socializó al iniciar el periodo y sigue publicada en la plataforma. El colegio atiende a padres los jueves en la tarde. El curso tiene 36 estudiantes y usa la sala de informática los martes.",
+  "pregunta": "Ante el mensaje publicado en el grupo de WhatsApp de acudientes, ¿cuál es la actuación más ajustada de Daniela?",
+  "opciones": {
+   "A": "escribir en privado al padre, reconocer su inquietud y citarlo el jueves para revisar las evidencias",
+   "B": "responder en el grupo con las entregas y la rúbrica de Samuel para que los demás acudientes vean que la nota es justa",
+   "C": "pedir a la directora de grupo que borre los mensajes y advierta al padre que ese grupo no es para quejas"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Traslada la discusión a un canal privado y al espacio institucional de atención, valida la emoción del padre sin aceptar la acusación y prepara una conversación basada en evidencias.",
+   "B": "Expone públicamente el desempeño de un estudiante ante otras familias y convierte el grupo en un escenario de confrontación; la evidencia es buena, el canal es el equivocado.",
+   "C": "Le entrega el problema a otra persona y lo resuelve como un asunto de moderación del chat; el padre sigue inconforme y la docente no ha conversado con él."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** La comunicación asertiva expresa la propia posición con claridad y respeto, escucha la del otro y elige el canal y el momento adecuados; con familias, las diferencias sobre la evaluación se tratan en privado y con evidencias, no en espacios colectivos. **Interpretación.** Ser asertivo no es ganar la discusión ni evitarla: es abrir una conversación en la que el otro pueda ser escuchado y en la que la docente sostenga su criterio con datos. El canal importa tanto como el contenido, porque el desempeño de un estudiante es información que no corresponde a otras familias. **En este caso.** Daniela tiene evidencias sólidas (dos de cinco talleres entregados y una rúbrica socializada) y existe un horario institucional de atención. Lo ajustado es escribir al padre en privado, reconocer su preocupación y citarlo el jueves para revisar las evidencias. El número de estudiantes y el horario de la sala de informática no deciden nada. **Las trampas.** Responder en el grupo parece transparente, pero expone a Samuel y escala el conflicto. Pedir que se borren los mensajes delega en la directora de grupo un problema que es de la relación entre la docente y el acudiente, y deja intacta la inconformidad.",
+  "recordatorio": "Diferencia con un acudiente: canal privado, espacio institucional y evidencias; nunca el grupo del curso.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Comunicación asertiva (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-002",
+  "id_situacion": "PS-s01",
+  "componente": "Prueba psicotécnica",
+  "tema": "Comunicación asertiva",
+  "situacion": "La profesora Daniela Ortiz enseña Matemáticas en grado 8.° en una institución urbana de Pereira. Al publicar las notas del segundo periodo en la plataforma, el padre de Samuel escribe en el grupo de WhatsApp de acudientes del curso, que administra la directora de grupo, que la docente «raja a los muchachos por capricho» y que su hijo sacó 2,8 porque «ella no explica». Tres acudientes más respaldan el mensaje. Daniela revisa sus registros: Samuel entregó dos de cinco talleres y la rúbrica del examen se socializó al iniciar el periodo y sigue publicada en la plataforma. El colegio atiende a padres los jueves en la tarde. El curso tiene 36 estudiantes y usa la sala de informática los martes.",
+  "pregunta": "En la reunión del jueves, el padre acepta que faltaron talleres, pero insiste en que Samuel «sí sabe» y pide que le suban la nota. ¿Qué hace Daniela?",
+  "opciones": {
+   "A": "mantener la nota registrada y proponer que Samuel demuestre lo aprendido en la actividad de apoyo prevista por el SIEE",
+   "B": "subir la nota a 3,0 a cambio de que el padre se comprometa a vigilar la entrega de los talleres que faltan",
+   "C": "explicarle que las reclamaciones sobre notas no le corresponden a ella y remitirlo a la coordinación académica"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Sostiene una nota basada en evidencias y, a la vez, abre la vía institucional para que el estudiante muestre su aprendizaje; responde al interés de fondo del padre sin ceder en el criterio.",
+   "B": "Negocia la calificación como si fuera un acuerdo de conducta: la nota deja de reflejar el aprendizaje y se modifica sin evidencia nueva.",
+   "C": "La primera instancia para revisar una calificación es quien la asignó; enviarlo a coordinación dilata la respuesta y evita la conversación que ya estaba en curso."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** En la evaluación de aula, la nota refleja evidencias de aprendizaje frente a criterios conocidos; cuando un estudiante no alcanza los desempeños, el SIEE prevé actividades de apoyo para superarlos, no la modificación de la calificación por petición. **Interpretación.** La asertividad exige separar la posición del padre («súbale la nota») de su interés («que mi hijo no pierda y se reconozca lo que sabe»). Una salida asertiva atiende el interés con un mecanismo legítimo y mantiene firme lo que no es negociable: la nota ya sustentada. **En este caso.** El padre reconoce que faltaron talleres; no hay evidencia nueva que justifique cambiar el 2,8. Daniela mantiene la nota y ofrece que Samuel demuestre lo aprendido en la actividad de apoyo del SIEE, con fecha y criterios claros. Así el padre sale con una ruta concreta y no con un no rotundo. **Las trampas.** Subir la nota a cambio de un compromiso parece conciliador, pero rompe la validez de la evaluación. Remitirlo a coordinación aparenta respeto por el procedimiento, pero la docente es la primera responsable de explicar y revisar su calificación.",
+  "recordatorio": "La nota no se negocia; lo que se ofrece es una oportunidad legítima de demostrar el aprendizaje.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Comunicación asertiva (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-003",
+  "id_situacion": "PS-s02",
+  "componente": "Prueba psicotécnica",
+  "tema": "Trabajo en equipo",
+  "situacion": "Marcela Rojas es jefa del área de Ciencias Naturales en una institución rural de Sogamoso, donde tres docentes comparten el único laboratorio y preparan la feria de ciencias, prevista para dentro de cinco semanas. En las dos últimas reuniones, el profesor Hernán, de Física, no llevó su parte del cronograma, y Marcela y Lucía, docente de Química, la han venido completando entre ellas. Hernán llegó a la institución en febrero, tiene cuatro grupos de media y no ha faltado a ninguna clase. Lucía ya comenta en la sala de profesores que «siempre trabajan las mismas». El laboratorio cuenta con doce microscopios y una campana de extracción que se revisó en marzo.",
+  "pregunta": "Como jefa de área, ¿cuál es la primera actuación más ajustada de Marcela frente a la situación con Hernán?",
+  "opciones": {
+   "A": "conversar a solas con Hernán, preguntarle qué le impide avanzar y redistribuir con él las tareas según su carga",
+   "B": "informar al coordinador académico el incumplimiento de Hernán para que quede constancia antes de que la feria se afecte",
+   "C": "asumir con Lucía la parte de Hernán para no poner en riesgo la feria y evitar tensiones en el área"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Va a la causa: no sabe si Hernán no puede, no sabe cómo o no quiere. Una conversación directa y privada permite ajustar las tareas sin exponerlo y antes de que el problema crezca.",
+   "B": "Escala a una instancia superior un problema que la jefa de área aún no ha intentado resolver con el colega; genera desconfianza y no aclara la causa.",
+   "C": "Protege el resultado inmediato, pero sobrecarga a dos docentes, refuerza el malestar que Lucía ya expresa y deja sin resolver la participación de Hernán."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Silla equivocada",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** El trabajo en equipo supone metas compartidas, distribución equitativa de responsabilidades y conversaciones directas cuando alguien no cumple; quien coordina primero indaga la causa con la persona antes de escalar o de redistribuir de manera unilateral. **Interpretación.** Ante un incumplimiento hay tres explicaciones posibles (no puede, no sabe, no quiere) y cada una pide una respuesta distinta. Escalar o absorber la tarea sin preguntar equivale a decidir sin conocer la causa. Hernán es nuevo, tiene carga alta y cumple sus clases: hay indicios de que el problema puede ser de carga o de conocimiento, no de voluntad. **En este caso.** Faltan cinco semanas, hay tiempo para ajustar. Marcela habla a solas con Hernán, pregunta qué le impide avanzar y acuerda con él tareas acordes con su carga. Los doce microscopios y la revisión de la campana no deciden nada. **Las trampas.** Informar al coordinador parece responsable, pero se salta la conversación que le corresponde a Marcela como jefa de área. Asumir la tarea evita el conflicto hoy y lo agrava mañana, porque el malestar de Lucía ya es visible.",
+  "recordatorio": "Incumplimiento en el equipo: primero la conversación directa para conocer la causa; después, ajustar o escalar.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Trabajo en equipo (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-004",
+  "id_situacion": "PS-s02",
+  "componente": "Prueba psicotécnica",
+  "tema": "Trabajo en equipo",
+  "situacion": "Marcela Rojas es jefa del área de Ciencias Naturales en una institución rural de Sogamoso, donde tres docentes comparten el único laboratorio y preparan la feria de ciencias, prevista para dentro de cinco semanas. En las dos últimas reuniones, el profesor Hernán, de Física, no llevó su parte del cronograma, y Marcela y Lucía, docente de Química, la han venido completando entre ellas. Hernán llegó a la institución en febrero, tiene cuatro grupos de media y no ha faltado a ninguna clase. Lucía ya comenta en la sala de profesores que «siempre trabajan las mismas». El laboratorio cuenta con doce microscopios y una campana de extracción que se revisó en marzo.",
+  "pregunta": "Hernán explica que nunca ha organizado una feria y propone encargarse solo del montaje eléctrico de los stands. Lucía protesta: «eso es lo más fácil». ¿Cuál es la mejor salida?",
+  "opciones": {
+   "A": "acordar entre los tres que Hernán asuma el montaje y también la asesoría de los proyectos de Física",
+   "B": "aceptar la propuesta de Hernán tal como la planteó, porque exigirle más tareas puede romper el clima del área",
+   "C": "decidir como jefa de área una repartición idéntica de tareas para que nadie se sienta perjudicado"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Construye el acuerdo con todos, aprovecha la fortaleza de Hernán y equilibra la carga con una tarea de su especialidad, lo que responde al reclamo de equidad de Lucía.",
+   "B": "Evita la tensión inmediata, pero ignora el reclamo legítimo de Lucía y deja una distribución que el equipo percibe como injusta.",
+   "C": "Impone una igualdad formal sin considerar fortalezas ni carga real; resuelve por autoridad lo que el equipo puede acordar."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inacción o dilación",
+   "C": "Imponer en vez de concertar"
+  },
+  "justificacion": "**La regla.** En un equipo, la equidad no es dar a todos lo mismo, sino distribuir responsabilidades de peso comparable según capacidades y carga; los acuerdos construidos entre los miembros son más sostenibles que los impuestos. **Interpretación.** La propuesta de Hernán aporta algo real (una tarea que sabe hacer), y el reclamo de Lucía también es legítimo (la carga sigue desigual). La salida ajustada integra ambos intereses: mantiene lo que Hernán ofrece y le suma una responsabilidad propia de su disciplina. **En este caso.** Hernán sabe de montajes y es el docente de Física: asesorar los proyectos de su área equilibra la carga sin pedirle lo que no sabe hacer. El acuerdo se construye entre los tres, de modo que Lucía también lo reconoce como justo. **Las trampas.** Aceptar la propuesta sin cambios parece cuidar el clima, pero deja viva la queja de Lucía. Repartir todo por igual suena justo, pero desconoce fortalezas y se decide por autoridad cuando el equipo podía concertar.",
+  "recordatorio": "Equidad en el equipo: tareas de peso comparable según fortalezas, acordadas entre todos.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Trabajo en equipo (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-005",
+  "id_situacion": "PS-s03",
+  "componente": "Prueba psicotécnica",
+  "tema": "Negociación y mediación",
+  "situacion": "En una clase de Química de grado 9.° en Cartagena, Valentina y Jhon discuten a gritos porque Jhon entregó el informe de laboratorio solo con su nombre; Valentina afirma que ella hizo todas las mediciones. No hay agresión física ni amenazas, y es el primer conflicto entre ellos que conoce el profesor Rafael. El manual de convivencia de la institución indica que los conflictos entre estudiantes que no afectan el cuerpo ni la salud se atienden primero en el aula, con mediación del docente. El informe vale el 20 % de la nota del periodo y Rafael conserva las hojas de registro de datos que cada pareja diligenció durante la práctica. La clase termina en quince minutos.",
+  "pregunta": "¿Cuál es la actuación más ajustada de Rafael frente a la discusión entre Valentina y Jhon?",
+  "opciones": {
+   "A": "anular el informe y pedir un trabajo individual a cada uno para que no vuelvan a discutir por la autoría",
+   "B": "remitir de inmediato el caso a la orientadora escolar para que maneje el conflicto con los dos estudiantes",
+   "C": "calmar el grupo, reunir a ambos al final de la clase y facilitar que expongan sus versiones y busquen un acuerdo"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Elimina el motivo de la disputa, pero no resuelve el conflicto ni enseña a manejarlo; además castiga a ambos por igual sin conocer qué pasó.",
+   "B": "El manual asigna la primera atención de este tipo de conflicto al docente; enviarlo a orientación traslada el problema a otra instancia sin necesidad.",
+   "C": "Atiende el conflicto en el nivel que fija el manual, separa la emoción del momento de la conversación y deja que los estudiantes construyan la solución."
+  },
+  "tipo_por_opcion": {
+   "A": "Imponer en vez de concertar",
+   "B": "Silla equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La mediación escolar es un proceso en el que un tercero imparcial facilita que las partes expresen su versión, identifiquen intereses y construyan un acuerdo; según el manual de esta institución, los conflictos sin daño al cuerpo o a la salud se atienden primero en el aula. **Interpretación.** El docente no actúa como juez que dicta sentencia, sino como facilitador. Su primer paso es contener la escalada en el aula y luego abrir un espacio en el que ambas partes puedan hablar sin público. Remitir o sancionar sin escuchar son respuestas que se saltan el nivel de atención previsto. **En este caso.** No hay agresión física ni amenazas y es el primer conflicto conocido entre ellos: corresponde a Rafael mediar. Calma al grupo, reúne a Valentina y Jhon al terminar la clase y facilita el diálogo. El peso del informe (20 %) no cambia el tipo de conflicto. **Las trampas.** Anular el informe parece neutral, pero castiga a ambos sin escuchar y no enseña a resolver. Remitir a orientación parece prudente, pero contradice el nivel de atención que el propio manual asigna al docente.",
+  "recordatorio": "Conflicto sin daño físico entre estudiantes: primero el docente media; no remite ni sanciona sin escuchar.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Negociación y mediación (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-006",
+  "id_situacion": "PS-s03",
+  "componente": "Prueba psicotécnica",
+  "tema": "Negociación y mediación",
+  "situacion": "En una clase de Química de grado 9.° en Cartagena, Valentina y Jhon discuten a gritos porque Jhon entregó el informe de laboratorio solo con su nombre; Valentina afirma que ella hizo todas las mediciones. No hay agresión física ni amenazas, y es el primer conflicto entre ellos que conoce el profesor Rafael. El manual de convivencia de la institución indica que los conflictos entre estudiantes que no afectan el cuerpo ni la salud se atienden primero en el aula, con mediación del docente. El informe vale el 20 % de la nota del periodo y Rafael conserva las hojas de registro de datos que cada pareja diligenció durante la práctica. La clase termina en quince minutos.",
+  "pregunta": "En la mediación, Jhon admite que Valentina hizo las mediciones, pero dice que él redactó todo el informe. Valentina exige que Jhon quede con cero. Como mediador, Rafael…",
+  "opciones": {
+   "A": "acepta la exigencia de Valentina, porque Jhon reconoció haber omitido su nombre en el informe",
+   "B": "les pide revisar juntos las hojas de registro y proponer cómo valorar el aporte de cada uno",
+   "C": "propone él mismo dividir la nota por mitades para cerrar el caso antes de que termine la jornada"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Convierte la mediación en sanción y adopta la posición de una de las partes; el reconocimiento de Jhon no prueba que no haya aportado nada.",
+   "B": "Lleva la discusión a evidencias y devuelve a las partes la construcción del acuerdo, que es el sentido de mediar; ambos aportes pueden quedar reconocidos.",
+   "C": "Impone una solución rápida que ninguno construyó; puede no corresponder a los aportes reales y deja a ambos inconformes."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Imponer en vez de concertar"
+  },
+  "justificacion": "**La regla.** En la mediación el tercero no decide por las partes: las ayuda a pasar de las posiciones a los intereses y a apoyarse en hechos verificables para que el acuerdo sea de ellos y sea cumplible. **Interpretación.** La posición de Valentina es «cero para Jhon»; su interés es que se reconozca su trabajo. La de Jhon es «yo redacté»; su interés es que no se desconozca su aporte. Las hojas de registro de datos son una evidencia objetiva que permite que ambos intereses se atiendan sin que el mediador tome partido. **En este caso.** Rafael conserva las hojas de registro: les pide revisarlas juntos y proponer cómo se firma y valora el informe. Si redactó Jhon y midió Valentina, ambos aportes pueden quedar reconocidos y el acuerdo será de ellos. **Las trampas.** Aceptar el cero parece justo porque Jhon admitió la omisión, pero el mediador se vuelve juez de una sola parte. Dividir por mitades es rápido, pero lo impone Rafael y no se apoya en lo que cada uno hizo.",
+  "recordatorio": "Mediar es devolver la solución a las partes, apoyada en evidencias; no dictar el resultado.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Negociación y mediación (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-007",
+  "id_situacion": "PS-s04",
+  "componente": "Prueba psicotécnica",
+  "tema": "Confidencialidad",
+  "situacion": "Germán es docente de Matemáticas y director de grupo de 10.° en Ibagué. Después de clase, Laura le cuenta que su mamá está en tratamiento contra el cáncer, que por eso ha faltado y que no ha podido estudiar; le pide que no se lo diga a nadie «para que no me miren con lástima». Días después, en la sala de profesores, la docente de Inglés comenta frente a otros cuatro colegas que Laura «está perdida» y pregunta a Germán si sabe qué le pasa. Laura va perdiendo tres áreas a cuatro semanas del cierre del periodo. La institución tiene jornada única hasta las 3:30 p. m. y cuenta con una orientadora escolar de tiempo completo.",
+  "pregunta": "Ante la pregunta de la docente de Inglés en la sala de profesores, ¿qué responde Germán?",
+  "opciones": {
+   "A": "contarle a ella en voz baja la situación de la mamá, pues es docente de Laura y necesita entender sus ausencias",
+   "B": "decirle que no sabe nada y que lo mejor es esperar a que el caso se analice en la comisión de evaluación",
+   "C": "decirle que conoce una situación personal que explica las ausencias y pedirle flexibilidad con las entregas"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Revela una información que Laura pidió reservar y lo hace en un espacio con otros colegas; la colega puede actuar con flexibilidad sin conocer el diagnóstico.",
+   "B": "Falta a la verdad y aplaza la atención de un problema que ya está afectando el rendimiento; la reserva no exige negar que se conoce la situación.",
+   "C": "Protege la confidencialidad de Laura sin mentir, legitima la petición de flexibilidad y anuncia que el director de grupo se hará cargo del seguimiento."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Inacción o dilación",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La información que un estudiante confía sobre su vida familiar o de salud se comparte solo con quien necesita conocerla y en la medida necesaria para protegerlo o apoyarlo; la reserva no obliga a mentir, sino a no revelar detalles. **Interpretación.** La confidencialidad se aplica en grados: se puede decir que existe una situación personal y pedir apoyo sin revelar qué es. El espacio también cuenta: una sala con otros cuatro colegas no es lugar para hablar del caso de una estudiante. **En este caso.** Laura pidió reserva y no hay riesgo para su integridad que obligue a informar. Germán reconoce que conoce una situación personal, pide flexibilidad con las entregas y anuncia que propondrá ajustes. La jornada única y la presencia de la orientadora no cambian lo que debe responder en ese momento. **Las trampas.** Contarlo en voz baja parece colaborativo porque la colega es docente de Laura, pero rompe la confianza de la estudiante y lo hace frente a otros. Negar que sabe algo protege el secreto con una mentira y deja el problema sin atender.",
+  "recordatorio": "Reserva no es mentir: se dice que hay una situación y se pide apoyo, sin contar el detalle.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Confidencialidad (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-008",
+  "id_situacion": "PS-s04",
+  "componente": "Prueba psicotécnica",
+  "tema": "Confidencialidad",
+  "situacion": "Germán es docente de Matemáticas y director de grupo de 10.° en Ibagué. Después de clase, Laura le cuenta que su mamá está en tratamiento contra el cáncer, que por eso ha faltado y que no ha podido estudiar; le pide que no se lo diga a nadie «para que no me miren con lástima». Días después, en la sala de profesores, la docente de Inglés comenta frente a otros cuatro colegas que Laura «está perdida» y pregunta a Germán si sabe qué le pasa. Laura va perdiendo tres áreas a cuatro semanas del cierre del periodo. La institución tiene jornada única hasta las 3:30 p. m. y cuenta con una orientadora escolar de tiempo completo.",
+  "pregunta": "Laura va perdiendo tres áreas a cuatro semanas del cierre. ¿Cuál es el paso más ajustado de Germán como director de grupo?",
+  "opciones": {
+   "A": "presentar el caso completo en la comisión de evaluación para que todos los docentes apliquen flexibilidad",
+   "B": "pedirle a Laura permiso para hablar con su acudiente y la orientadora, y explicarle para qué",
+   "C": "respetar la petición de Laura y no hacer nada más hasta que ella vuelva a hablar del tema con él"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Divulga ante un cuerpo colegiado una información que la estudiante pidió reservar, cuando el apoyo podía gestionarse con menos detalle y menos personas.",
+   "B": "Respeta su autonomía y la confianza que depositó, y abre las vías de apoyo que el caso necesita: la familia y la orientación escolar.",
+   "C": "Confunde reserva con pasividad; con tres áreas en riesgo y el cierre cerca, la espera deja a la estudiante sin apoyo oportuno."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Correcta",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** La confidencialidad no impide actuar: cuando no hay riesgo para la integridad del estudiante, lo indicado es pedirle autorización para compartir la información mínima con quienes pueden apoyarlo y explicarle con qué fin. **Interpretación.** Germán debe equilibrar dos deberes: respetar la confianza de Laura y gestionar apoyo académico y emocional a tiempo. Pedir permiso, explicando qué se compartiría y para qué, cumple ambos y hace a la estudiante parte de la decisión. **En este caso.** Laura pierde tres áreas, faltan cuatro semanas y la institución tiene orientadora de tiempo completo. Germán le pide permiso para hablar con su acudiente y con la orientadora, y le explica qué diría. Así se activa el apoyo sin traicionar la confianza. **Las trampas.** Presentar el caso completo en la comisión parece eficaz, pero expone el diagnóstico ante muchos docentes. No hacer nada parece respetuoso, pero deja a la estudiante sola en el momento en que más necesita acompañamiento.",
+  "recordatorio": "Confidencialidad no es inacción: se pide permiso para compartir lo mínimo con quien puede ayudar.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Confidencialidad (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-009",
+  "id_situacion": "PS-s05",
+  "componente": "Prueba psicotécnica",
+  "tema": "Ética y transparencia",
+  "situacion": "En una institución rural de Silvia, Cauca, el coordinador académico, preocupado por el índice de reprobación, pide en una reunión informal que, en el tercer periodo, «ningún curso quede con más de tres estudiantes perdiendo». La profesora Natalia, de Ciencias Naturales, tiene en 7.° a nueve de treinta estudiantes por debajo de 3,0, con talleres, quices y una práctica registrados en la plataforma. El SIEE de la institución prevé actividades de apoyo antes del cierre de cada periodo. Faltan doce días para cerrar notas. Dos de los nueve estudiantes tienen promedio de 2,9. La sede está a cuarenta minutos de la cabecera municipal por carretera destapada.",
+  "pregunta": "Frente a la petición del coordinador, ¿qué hace Natalia con las notas de sus nueve estudiantes?",
+  "opciones": {
+   "A": "mantenerlas con sus evidencias y proponer actividades de apoyo antes del cierre, como prevé el SIEE",
+   "B": "ajustarlas hasta 3,0 porque la indicación viene de la coordinación y busca mejorar un indicador institucional",
+   "C": "denunciar de inmediato al coordinador ante la secretaría de educación por presionar a los docentes"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Conserva la integridad de la evaluación y responde a la preocupación institucional por la reprobación con la herramienta legítima que el SIEE ofrece.",
+   "B": "Una nota sin respaldo en evidencias falsea el registro del aprendizaje, aunque la petición venga de un superior y persiga una meta institucional.",
+   "C": "Escala a una instancia externa una petición informal que aún no se ha discutido; es desproporcionado como primer paso y no ayuda a los estudiantes."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Actuación desproporcionada"
+  },
+  "justificacion": "**La regla.** La transparencia en la evaluación exige que cada calificación corresponda a evidencias verificables; la preocupación legítima por la reprobación se atiende mejorando el aprendizaje y usando las actividades de apoyo, no cambiando registros. **Interpretación.** La meta del coordinador (menos reprobación) es razonable, pero el medio propuesto no lo es. Natalia puede coincidir en la meta y ofrecer el medio correcto: actividades de apoyo dentro de los doce días que quedan. Así protege la integridad y contribuye al propósito institucional. **En este caso.** Natalia tiene evidencias registradas en la plataforma y el SIEE prevé actividades de apoyo antes del cierre. Mantiene las notas y propone esas actividades para los nueve estudiantes; los dos con 2,9 tienen una oportunidad legítima de superar el desempeño. La distancia a la cabecera es un dato de relleno. **Las trampas.** Ajustar las notas parece obediencia institucional, pero es falsear un registro. Denunciar de inmediato parece valiente, pero salta el diálogo y no resuelve nada para los estudiantes.",
+  "recordatorio": "Meta legítima, medio legítimo: apoyo para que aprendan, no notas sin evidencia.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Ética y transparencia (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-010",
+  "id_situacion": "PS-s05",
+  "componente": "Prueba psicotécnica",
+  "tema": "Ética y transparencia",
+  "situacion": "En una institución rural de Silvia, Cauca, el coordinador académico, preocupado por el índice de reprobación, pide en una reunión informal que, en el tercer periodo, «ningún curso quede con más de tres estudiantes perdiendo». La profesora Natalia, de Ciencias Naturales, tiene en 7.° a nueve de treinta estudiantes por debajo de 3,0, con talleres, quices y una práctica registrados en la plataforma. El SIEE de la institución prevé actividades de apoyo antes del cierre de cada periodo. Faltan doce días para cerrar notas. Dos de los nueve estudiantes tienen promedio de 2,9. La sede está a cuarenta minutos de la cabecera municipal por carretera destapada.",
+  "pregunta": "Días después, el coordinador insiste en privado: «Hágalo por el colegio; nadie se va a enterar». ¿Cuál es la respuesta más ajustada de Natalia?",
+  "opciones": {
+   "A": "decirle que lo hará para cerrar la conversación y luego no modificar ninguna de las notas registradas",
+   "B": "subir solo las notas de los dos estudiantes con 2,9, porque la diferencia con el mínimo es muy pequeña",
+   "C": "explicarle con respeto que no cambiará notas sin evidencia y mostrarle el plan de apoyo que ya inició"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Evita el conflicto con una promesa falsa: las notas quedan intactas, pero la relación se basa en el engaño y el problema vuelve a aparecer.",
+   "B": "Una diferencia pequeña sigue siendo una diferencia sin evidencia; ceder en parte también es alterar registros.",
+   "C": "Es honesta y directa, no confronta a la persona sino la práctica, y muestra que comparte el propósito de reducir la reprobación por la vía correcta."
+  },
+  "tipo_por_opcion": {
+   "A": "Inacción o dilación",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La ética del servidor público se sostiene igual cuando nadie observa: no se alteran registros por presión, y la negativa se expresa con respeto y acompañada de alternativas que atiendan el propósito legítimo. **Interpretación.** «Nadie se va a enterar» apela a la falta de control externo, pero la integridad no depende de ser descubierto. La respuesta ajustada combina firmeza (no cambiará notas) con cooperación (muestra un plan de apoyo en marcha), sin humillar ni amenazar. **En este caso.** Natalia ya inició las actividades de apoyo. Le explica al coordinador que no modificará notas sin evidencia y le muestra el plan y sus fechas. Si alguno de los estudiantes con 2,9 supera el desempeño, la nota cambiará por mérito y no por presión. **Las trampas.** Prometer y no cumplir parece hábil, pero es deshonesto. Subir solo a los de 2,9 parece una concesión mínima, pero es la misma falta en menor escala.",
+  "recordatorio": "La integridad no depende de que alguien se entere: negativa respetuosa más alternativa legítima.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Ética y transparencia (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-011",
+  "id_situacion": "PS-s06",
+  "componente": "Prueba psicotécnica",
+  "tema": "Manejo del error",
+  "situacion": "El profesor Julián enseña Matemáticas en 11.° en Medellín. Publicó en la plataforma las notas del parcial de funciones y, dos días después, un estudiante le mostró que en la clave de respuestas la pregunta 7 estaba mal: la respuesta correcta era C y él había marcado B. Al revisar, encuentra que el error afecta a 14 de sus 32 estudiantes y que con la corrección tres de ellos pasarían de perder a ganar el parcial. Las notas del periodo aún no se han cerrado en el sistema y el cierre es en diez días. El parcial tenía veinte preguntas de selección y se aplicó en dos sesiones por falta de salones.",
+  "pregunta": "¿Cuál es la actuación más ajustada de Julián ante el error en la clave de la pregunta 7?",
+  "opciones": {
+   "A": "anular la pregunta 7 para todos, de modo que nadie gane ni pierda puntos por un error del docente",
+   "B": "corregir la clave, recalificar a todos, explicar el error en clase y publicar las notas ajustadas",
+   "C": "ajustar la nota del estudiante que reclamó y la de quienes presenten reclamo antes del cierre del periodo"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Parece neutral, pero quita el punto a quienes respondieron bien (C) y premia de hecho a quienes se equivocaron; no corrige el error, lo reparte.",
+   "B": "Repara el error para todos los afectados, de forma completa y antes del cierre, y lo hace de manera abierta ante el grupo.",
+   "C": "Hace depender la corrección de que cada estudiante reclame; quienes no revisen su examen quedan con una nota que el docente sabe que es incorrecta."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Actuación incompleta"
+  },
+  "justificacion": "**La regla.** Manejar bien el error propio implica reconocerlo, corregirlo para todos los afectados y comunicarlo, sin trasladar el costo a quienes no lo cometieron; cuanto antes se corrige, menor es el daño. **Interpretación.** El error no es de los estudiantes sino de la clave. La corrección correcta es la que deja a cada estudiante con la nota que habría tenido sin el error: quien marcó C gana el punto, quien marcó B lo pierde. Esa corrección no puede depender de que cada uno reclame. **En este caso.** Son 14 de 32 estudiantes afectados, tres cambian de perder a ganar y el periodo no se ha cerrado: Julián recalifica a todo el grupo con la clave corregida, explica en clase lo que pasó y publica las notas ajustadas. El número de preguntas y las dos sesiones de aplicación son datos de relleno. **Las trampas.** Anular la pregunta parece igualitario, pero perjudica a quienes acertaron. Corregir solo a quien reclama parece suficiente, pero deja notas erróneas a sabiendas.",
+  "recordatorio": "Error en la clave: se recalifica a todos con la clave correcta y se dice abiertamente.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Manejo del error (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-012",
+  "id_situacion": "PS-s06",
+  "componente": "Prueba psicotécnica",
+  "tema": "Manejo del error",
+  "situacion": "El profesor Julián enseña Matemáticas en 11.° en Medellín. Publicó en la plataforma las notas del parcial de funciones y, dos días después, un estudiante le mostró que en la clave de respuestas la pregunta 7 estaba mal: la respuesta correcta era C y él había marcado B. Al revisar, encuentra que el error afecta a 14 de sus 32 estudiantes y que con la corrección tres de ellos pasarían de perder a ganar el parcial. Las notas del periodo aún no se han cerrado en el sistema y el cierre es en diez días. El parcial tenía veinte preguntas de selección y se aplicó en dos sesiones por falta de salones.",
+  "pregunta": "Un colega le aconseja a Julián cambiar las notas en silencio y no comentar nada en clase «para no perder autoridad». ¿Cuál es la razón más sólida para informar del error al grupo?",
+  "opciones": {
+   "A": "el reglamento obliga a informar por escrito a la coordinación cualquier cambio de nota ya publicada",
+   "B": "informar al grupo evita que los padres presenten quejas formales ante la secretaría de educación",
+   "C": "admitir el error ante el grupo modela la revisión de resultados y hace creíble la evaluación"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Apoya la decisión en una supuesta obligación formal que el caso no menciona; aunque existiera, no explica por qué decirlo al grupo.",
+   "B": "La razón es autoprotectora: busca evitar consecuencias para el docente, no el propósito formativo ni la confianza de los estudiantes.",
+   "C": "Es la razón pedagógica y ética de fondo: la autoridad del docente se apoya en la credibilidad de su evaluación, y admitir un error enseña lo que se espera de los estudiantes."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La autoridad pedagógica descansa en la coherencia y la credibilidad; reconocer públicamente un error propio no la debilita, sino que muestra a los estudiantes que los resultados se revisan y se corrigen. **Interpretación.** La pregunta pide la razón más sólida, no cualquier razón a favor. Dos de las opciones llegan a la misma conclusión (informar) por motivos débiles: una invoca una norma que el caso no trae y otra protege al docente. Solo una conecta la decisión con el propósito de la evaluación. **En este caso.** Un estudiante detectó el error; si las notas cambian sin explicación, el grupo no sabrá por qué ni podrá confiar en la próxima calificación. Explicarlo muestra que revisar resultados es parte del trabajo matemático. **Las trampas.** Las dos opciones distractoras comparten la conclusión correcta con una razón equivocada: la obligación escrita no aparece en el caso y evitar quejas es un motivo autoprotector.",
+  "recordatorio": "Admitir el error en público no resta autoridad: la sostiene, porque hace creíble la evaluación.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Manejo del error (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-013",
+  "id_situacion": "PS-s07",
+  "componente": "Prueba psicotécnica",
+  "tema": "Sensibilidad y trato al estudiante",
+  "situacion": "Yuliannys, de 13 años, llegó en abril desde Venezuela a grado 7.° en una institución de Cúcuta. Su familia aún tramita los certificados del grado anterior y la institución la matriculó mientras tanto. En la clase de Matemáticas del profesor Andrés casi no habla, y en la segunda semana dos compañeros la llaman «veneca» en voz alta mientras ella pasa al tablero; varios se ríen. En una actividad diagnóstica, Andrés observa que Yuliannys resuelve con soltura operaciones con fracciones, pero no ha trabajado ecuaciones lineales, que el grupo vio en el primer periodo. El curso tiene 38 estudiantes y la clase dura cincuenta y cinco minutos.",
+  "pregunta": "Cuando los compañeros llaman «veneca» a Yuliannys y el grupo se ríe, ¿qué hace Andrés en ese momento?",
+  "opciones": {
+   "A": "no intervenir en el momento para no avergonzarla y anotar lo sucedido en el observador al final de la jornada",
+   "B": "detener la actividad, señalar con calma que ese apodo es discriminatorio y no se acepta, y seguir sin exponerla",
+   "C": "pedirle a Yuliannys que cuente al grupo su historia de migración para que sus compañeros desarrollen empatía"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Deja que la burla quede validada ante el grupo; el registro posterior es útil, pero llega tarde y no protege a la estudiante en el momento.",
+   "B": "Interrumpe la conducta en el momento, fija un límite claro para todo el grupo y evita convertir a Yuliannys en el centro de la escena.",
+   "C": "Pone sobre ella la carga de resolver la discriminación y la expone ante quienes se burlan, justo cuando casi no habla en clase."
+  },
+  "tipo_por_opcion": {
+   "A": "Inacción o dilación",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** El trato digno al estudiante incluye intervenir de inmediato ante expresiones discriminatorias, fijar límites para todo el grupo y proteger a quien las recibe, sin exponerlo ni cargarlo con la tarea de educar a los demás. **Interpretación.** La sensibilidad no es solo empatía hacia Yuliannys: es leer que, si el docente calla, el grupo entiende que la burla es aceptable. La intervención eficaz es inmediata, breve y dirigida a la conducta, no a la víctima; el seguimiento con los responsables puede venir después. **En este caso.** La burla ocurre en voz alta y el grupo se ríe: Andrés detiene la actividad, nombra el apodo como discriminatorio, deja claro que no se acepta y continúa. Después podrá hablar con los dos estudiantes. Los 38 estudiantes y los 55 minutos de clase no cambian la decisión. **Las trampas.** Esperar y anotar en el observador parece prudente, pero deja sin respuesta la conducta. Pedirle que cuente su historia parece empático, pero la expone y le traslada una responsabilidad que es del docente.",
+  "recordatorio": "Ante una burla discriminatoria: límite inmediato a la conducta, sin poner en escena a la víctima.",
+  "dificultad": 2,
+  "fuente": "Competencia comportamental evaluada: Sensibilidad y trato al estudiante (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-014",
+  "id_situacion": "PS-s07",
+  "componente": "Prueba psicotécnica",
+  "tema": "Sensibilidad y trato al estudiante",
+  "situacion": "Yuliannys, de 13 años, llegó en abril desde Venezuela a grado 7.° en una institución de Cúcuta. Su familia aún tramita los certificados del grado anterior y la institución la matriculó mientras tanto. En la clase de Matemáticas del profesor Andrés casi no habla, y en la segunda semana dos compañeros la llaman «veneca» en voz alta mientras ella pasa al tablero; varios se ríen. En una actividad diagnóstica, Andrés observa que Yuliannys resuelve con soltura operaciones con fracciones, pero no ha trabajado ecuaciones lineales, que el grupo vio en el primer periodo. El curso tiene 38 estudiantes y la clase dura cincuenta y cinco minutos.",
+  "pregunta": "Para que Yuliannys avance en ecuaciones lineales, ¿cuál es la decisión más ajustada de Andrés?",
+  "opciones": {
+   "A": "esperar a que la familia entregue los certificados del grado anterior antes de diseñarle un plan de apoyo",
+   "B": "incluirla en el plan de nivelación general del grado junto con los estudiantes que perdieron el primer periodo",
+   "C": "diseñar con ella actividades de ecuaciones apoyadas en su dominio de fracciones, con fechas de seguimiento"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "La falta de documentos no impide atender su aprendizaje; ya está matriculada y la espera la deja rezagada mientras el grupo avanza.",
+   "B": "Trata como igual una situación distinta: ella no perdió el periodo, no vio el tema; un plan genérico no parte de lo que sí domina.",
+   "C": "Parte de lo que la estudiante ya sabe, atiende su vacío concreto y la hace partícipe del plan, lo que también favorece su participación."
+  },
+  "tipo_por_opcion": {
+   "A": "Inacción o dilación",
+   "B": "Generalización indebida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La atención diferenciada parte del diagnóstico de cada estudiante: se construye sobre lo que domina, se enfoca en lo que le falta y se acuerda con él un seguimiento; la situación documental no condiciona el derecho a aprender. **Interpretación.** El diagnóstico de Andrés dice dos cosas: domina fracciones y no ha visto ecuaciones. Un buen apoyo usa la primera para abordar la segunda (por ejemplo, ecuaciones con coeficientes fraccionarios) y no la mezcla con estudiantes cuyo problema es distinto. **En este caso.** Yuliannys está matriculada y su vacío es puntual. Andrés diseña con ella actividades de ecuaciones apoyadas en fracciones y fija fechas para revisar su avance. Que los certificados estén en trámite no cambia lo que necesita aprender. **Las trampas.** Esperar los certificados parece ordenado, pero confunde un trámite administrativo con una condición para enseñar. El plan general parece eficiente, pero ignora que ella no perdió nada: no ha tenido la oportunidad de aprender el tema.",
+  "recordatorio": "Apoyo diferenciado: parte de lo que el estudiante domina y apunta a su vacío concreto.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Sensibilidad y trato al estudiante (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-015",
+  "id_situacion": "PS-s08",
+  "componente": "Prueba psicotécnica",
+  "tema": "Orientación al logro",
+  "situacion": "Mónica lidera el área de Matemáticas en una institución de Montería. Al analizar los resultados de las pruebas Saber 11 del último año, el área encuentra que el promedio bajó y que el componente aleatorio (estadística y probabilidad) es el de peor desempeño. Revisando el plan de área, Mónica nota que la estadística aparece en el cuarto periodo de cada grado y que, por los cierres de año, casi nunca se alcanza a trabajar. La institución tiene dos jornadas y cuatro grupos de 11.°. Un colega propone contratar simulacros externos; otro sostiene que «los resultados dependen del nivel con que llegan los muchachos».",
+  "pregunta": "Con base en el análisis de resultados, ¿cuál es la propuesta más ajustada de Mónica al área?",
+  "opciones": {
+   "A": "dedicar las últimas seis semanas de 11.° a simulacros tipo Saber con preguntas de todos los componentes",
+   "B": "redistribuir el plan de área para trabajar estadística en todos los grados, con proyectos de datos",
+   "C": "solicitar a rectoría la contratación de un preuniversitario externo para los cuatro grupos de 11.°"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Entrena el formato de la prueba al final del ciclo, pero no corrige la causa encontrada: la estadística no se enseña a lo largo de los grados.",
+   "B": "Ataca la causa identificada en el análisis (el componente queda al final y no se alcanza) y sostiene el aprendizaje a lo largo de la escolaridad.",
+   "C": "Busca fuera de la institución la solución a un problema de organización del currículo que le corresponde al área."
+  },
+  "tipo_por_opcion": {
+   "A": "Actuación incompleta",
+   "B": "Correcta",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** La orientación al logro implica fijar metas a partir del análisis de resultados y actuar sobre las causas que están en el propio ámbito de decisión, con acciones sostenidas en el tiempo y no solo con medidas de última hora. **Interpretación.** El análisis ya identificó la causa: el componente aleatorio está ubicado en el cuarto periodo y casi nunca se trabaja. Una propuesta orientada al logro actúa sobre esa causa; las medidas centradas en el examen de 11.° atienden el síntoma y llegan tarde. **En este caso.** Mónica propone redistribuir la estadística a lo largo de los periodos y grados, con proyectos de datos que la integren a otros pensamientos. Que la institución tenga dos jornadas y cuatro grupos de 11.° no cambia la decisión. **Las trampas.** Los simulacros parecen orientados al resultado, pero no corrigen lo que no se enseña. El preuniversitario delega fuera un problema curricular del área. La idea de que todo depende del nivel de entrada desconoce lo que el área sí puede controlar.",
+  "recordatorio": "Resultado bajo con causa curricular identificada: se corrige el plan, no solo el entrenamiento final.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Orientación al logro (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-016",
+  "id_situacion": "PS-s08",
+  "componente": "Prueba psicotécnica",
+  "tema": "Orientación al logro",
+  "situacion": "Mónica lidera el área de Matemáticas en una institución de Montería. Al analizar los resultados de las pruebas Saber 11 del último año, el área encuentra que el promedio bajó y que el componente aleatorio (estadística y probabilidad) es el de peor desempeño. Revisando el plan de área, Mónica nota que la estadística aparece en el cuarto periodo de cada grado y que, por los cierres de año, casi nunca se alcanza a trabajar. La institución tiene dos jornadas y cuatro grupos de 11.°. Un colega propone contratar simulacros externos; otro sostiene que «los resultados dependen del nivel con que llegan los muchachos».",
+  "pregunta": "Un colega objeta que el cambio «no garantiza nada». ¿Cómo debería el área hacer seguimiento al efecto de la propuesta?",
+  "opciones": {
+   "A": "definir indicadores por periodo sobre tareas de estadística y revisarlos en cada reunión de área",
+   "B": "esperar los resultados de las pruebas Saber 11 del próximo año para saber si el cambio dio resultado",
+   "C": "comparar el promedio de las notas finales de matemáticas del año anterior con las de este año"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Permite ver avances o tropiezos durante el año, ajustar a tiempo y responder a la objeción con datos del propio trabajo.",
+   "B": "Usa un único dato anual y tardío, que además depende de otros factores; no permite corregir el rumbo durante el año.",
+   "C": "El promedio global mezcla todos los componentes y criterios de calificación; no aísla el efecto sobre la estadística."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Actuación tardía",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Una meta de mejora necesita indicadores intermedios, específicos y revisados con frecuencia, para tomar decisiones durante el proceso y no solo al final. **Interpretación.** La objeción del colega es razonable: ningún cambio garantiza resultados. La respuesta orientada al logro no es prometer, sino medir pronto y con precisión lo que se quiere mejorar. Un indicador global o un único dato anual no permite saber qué funcionó. **En este caso.** El área define, por periodo, tareas de estadística comunes y registra el desempeño; en cada reunión las revisa y ajusta. Así, antes de la siguiente prueba Saber ya sabrá si los estudiantes avanzan en el componente débil. **Las trampas.** Esperar el Saber 11 parece riguroso, pero es tardío y no permite ajustar. Comparar notas finales parece objetivo, pero mezcla componentes y criterios, y no mide lo que se cambió.",
+  "recordatorio": "Para seguir una mejora: indicadores específicos y frecuentes, no un dato global ni anual.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Orientación al logro (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-017",
+  "id_situacion": "PS-s09",
+  "componente": "Prueba psicotécnica",
+  "tema": "Iniciativa",
+  "situacion": "Óscar es docente de Ciencias Naturales en una sede rural de Chaparral, Tolima, que atiende de 6.° a 9.° en aulas multigrado y no tiene laboratorio. A doscientos metros pasa una quebrada; aguas arriba hay bosque y, más abajo, una finca cafetera con beneficio húmedo vierte aguas mieles en la temporada de cosecha. La secretaría de educación aún no responde la solicitud de dotación que la sede envió hace un año. La conexión a internet funciona unas dos horas al día. Óscar quiere que los estudiantes comprendan cómo se evalúa la calidad del agua y que puedan sustentar conclusiones con datos propios en la muestra pedagógica de fin de año.",
+  "pregunta": "Para enseñar cómo se evalúa la calidad del agua, ¿cuál es la decisión más ajustada de Óscar?",
+  "opciones": {
+   "A": "esperar la dotación de laboratorio solicitada y, mientras llega, trabajar el tema con videos descargados",
+   "B": "organizar con la comunidad una campaña para que la finca deje de verter aguas mieles en la quebrada",
+   "C": "planear salidas a la quebrada con mediciones sencillas y de bajo costo, con permiso de los acudientes"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Aplaza lo esencial (que los estudiantes produzcan datos) a una respuesta que lleva un año sin llegar; los videos solo muestran datos ajenos.",
+   "B": "Puede ser una causa legítima, pero no resuelve el propósito pedagógico y anticipa una conclusión que los estudiantes aún no han sustentado.",
+   "C": "Usa el entorno como laboratorio, permite que los estudiantes produzcan sus propios datos y respeta los procedimientos de la institución para las salidas."
+  },
+  "tipo_por_opcion": {
+   "A": "Inacción o dilación",
+   "B": "Silla equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La iniciativa del docente consiste en proponer y ejecutar soluciones con los recursos disponibles para cumplir el propósito de aprendizaje, sin esperar condiciones ideales y respetando los procedimientos institucionales. **Interpretación.** La carencia de laboratorio limita algunas pruebas, pero no impide medir: temperatura, turbidez con un disco casero o muestreo de macroinvertebrados se pueden hacer con materiales sencillos. La iniciativa ajustada convierte la quebrada en el escenario de aprendizaje y no en un tema de denuncia previa. **En este caso.** Hay una quebrada a doscientos metros con tramos de bosque y de finca: Óscar planea salidas con mediciones sencillas en varios puntos y gestiona los permisos de los acudientes. La conexión de dos horas no es decisiva para esta actividad. **Las trampas.** Esperar la dotación parece prudente, pero detiene el aprendizaje. La campaña parece comprometida, pero sustituye el trabajo con datos por una conclusión anticipada y desborda el propósito de la clase.",
+  "recordatorio": "Sin laboratorio, el entorno es el laboratorio: datos propios con materiales sencillos.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Iniciativa (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-018",
+  "id_situacion": "PS-s09",
+  "componente": "Prueba psicotécnica",
+  "tema": "Iniciativa",
+  "situacion": "Óscar es docente de Ciencias Naturales en una sede rural de Chaparral, Tolima, que atiende de 6.° a 9.° en aulas multigrado y no tiene laboratorio. A doscientos metros pasa una quebrada; aguas arriba hay bosque y, más abajo, una finca cafetera con beneficio húmedo vierte aguas mieles en la temporada de cosecha. La secretaría de educación aún no responde la solicitud de dotación que la sede envió hace un año. La conexión a internet funciona unas dos horas al día. Óscar quiere que los estudiantes comprendan cómo se evalúa la calidad del agua y que puedan sustentar conclusiones con datos propios en la muestra pedagógica de fin de año.",
+  "pregunta": "Los estudiantes encuentran muchos menos macroinvertebrados aguas abajo del vertimiento. Uno concluye: «La finca está envenenando la quebrada». ¿Qué hace Óscar?",
+  "opciones": {
+   "A": "confirmar la conclusión y proponer al grupo redactar una denuncia ante la autoridad ambiental",
+   "B": "ayudarles a muestrear más puntos y fechas y a distinguir asociación de causa antes de concluir",
+   "C": "descartar la conclusión porque dos muestreos de estudiantes no tienen validez científica"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Da por probada una causa con un solo contraste y lleva al grupo a una actuación externa que no le corresponde decidir en clase.",
+   "B": "Valora el hallazgo y enseña lo que le falta para ser una conclusión: más datos, otras variables y la diferencia entre coincidir y causar.",
+   "C": "Desestima un dato real y desmotiva; el problema no es que los datos no valgan, sino que aún no bastan para atribuir una causa."
+  },
+  "tipo_por_opcion": {
+   "A": "Correlación no es causalidad",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** En ciencias escolares, una diferencia entre dos puntos es una asociación que abre una hipótesis; para atribuir una causa se necesitan más observaciones, control de otras variables y explicación del mecanismo. **Interpretación.** El hallazgo es valioso y la hipótesis es razonable, pero no está demostrada: aguas abajo pueden cambiar también el sustrato, la velocidad del agua o la sombra. El docente debe reconocer el dato y mostrar el paso que falta, no confirmar ni descartar de plano. **En este caso.** Óscar propone muestrear más puntos y en fechas con y sin cosecha (cuando hay y cuando no hay vertimiento), y registrar otras variables. Así el grupo podrá sustentar en la muestra pedagógica una conclusión con datos propios. **Las trampas.** Confirmar y denunciar parece coherente con el dato, pero confunde asociación con causa. Descartar la conclusión parece riguroso, pero menosprecia datos reales en lugar de enseñar a completarlos.",
+  "recordatorio": "Dos puntos distintos sugieren una hipótesis; la causa exige más datos y otras variables.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Iniciativa (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-019",
+  "id_situacion": "PS-s10",
+  "componente": "Prueba psicotécnica",
+  "tema": "Compromiso institucional",
+  "situacion": "En una institución de Neiva, tras un año de discusiones, el consejo directivo aprobó en la actualización del PEI que cada periodo incluya un proyecto interdisciplinario por grado. Ricardo, docente de Matemáticas de 9.° y 10.°, defendió en las reuniones que el enfoque reduce el tiempo para el álgebra, pero su posición no fue la mayoritaria. El consejo académico definió que las propuestas de ajuste se presentan por las áreas al finalizar cada semestre. Ricardo tiene 17 años de servicio, es reconocido por sus resultados en olimpiadas y varios colegas le han dicho en privado que comparten sus dudas.",
+  "pregunta": "Aprobada la actualización del PEI, ¿cuál es la actuación más ajustada de Ricardo en sus cursos?",
+  "opciones": {
+   "A": "mantener su plan anterior en sus cursos hasta que se demuestre que el nuevo enfoque mejora los resultados",
+   "B": "aplicar los proyectos en sus cursos y registrar lo que funciona y lo que no, para proponer ajustes por el área",
+   "C": "promover entre los acudientes de sus cursos una carta para que el consejo directivo revise la decisión"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Desconoce una decisión adoptada por el órgano competente y convierte un desacuerdo legítimo en incumplimiento.",
+   "B": "Cumple la decisión institucional sin renunciar a su criterio: produce evidencia y la llevará por el canal previsto.",
+   "C": "Lleva un desacuerdo técnico interno a las familias, fuera del canal definido, y lo convierte en presión."
+  },
+  "tipo_por_opcion": {
+   "A": "Incumplimiento",
+   "B": "Correcta",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** El compromiso institucional implica cumplir las decisiones adoptadas por los órganos de gobierno escolar aun cuando se haya votado en contra, y canalizar el desacuerdo por los mecanismos previstos, con argumentos y evidencias. **Interpretación.** Disentir es legítimo y útil; lo que cambia tras la decisión es la forma de hacerlo. La posición de Ricardo gana fuerza si se apoya en datos de la aplicación real del enfoque, presentados donde la institución lo definió: el área, al finalizar el semestre. **En este caso.** El consejo directivo aprobó el enfoque y el consejo académico fijó el canal de ajustes. Ricardo aplica los proyectos y registra resultados, en especial los de álgebra, para presentarlos en el área. Sus 17 años de servicio y sus logros en olimpiadas no lo eximen de la decisión. **Las trampas.** Seguir con el plan anterior parece coherente con sus convicciones, pero es incumplir. La carta de los padres parece democrática, pero sale del canal y presiona desde fuera.",
+  "recordatorio": "Decisión adoptada: se cumple y el desacuerdo se tramita con evidencias por el canal previsto.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Compromiso institucional (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-020",
+  "id_situacion": "PS-s10",
+  "componente": "Prueba psicotécnica",
+  "tema": "Compromiso institucional",
+  "situacion": "En una institución de Neiva, tras un año de discusiones, el consejo directivo aprobó en la actualización del PEI que cada periodo incluya un proyecto interdisciplinario por grado. Ricardo, docente de Matemáticas de 9.° y 10.°, defendió en las reuniones que el enfoque reduce el tiempo para el álgebra, pero su posición no fue la mayoritaria. El consejo académico definió que las propuestas de ajuste se presentan por las áreas al finalizar cada semestre. Ricardo tiene 17 años de servicio, es reconocido por sus resultados en olimpiadas y varios colegas le han dicho en privado que comparten sus dudas.",
+  "pregunta": "A mitad de año, los registros de Ricardo muestran que en dos de tres proyectos sus estudiantes no alcanzaron los objetivos de álgebra. ¿Qué hace?",
+  "opciones": {
+   "A": "comentar los resultados en la sala de profesores para sumar colegas a su posición antes de la reunión de área",
+   "B": "suspender los proyectos en el componente de álgebra y volver en ese tema a su forma anterior de enseñar",
+   "C": "presentar los datos en el área con una propuesta concreta para integrar mejor el álgebra en los proyectos"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Convierte la evidencia en un argumento para ganar una disputa y deteriora el clima institucional, fuera del espacio previsto.",
+   "B": "Adopta en solitario un cambio a una decisión colectiva, antes de que el área analice los datos.",
+   "C": "Usa el canal institucional, aporta evidencia y propone una mejora del enfoque aprobado en lugar de pedir su eliminación."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Imponer en vez de concertar",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El compromiso con la institución se expresa en mejorar las decisiones colectivas desde adentro: con evidencias, por los canales definidos y con propuestas que fortalezcan el propósito común. **Interpretación.** Los datos le dan razón parcial a Ricardo, pero no lo autorizan a cambiar solo la decisión ni a hacer campaña. La respuesta comprometida transforma el hallazgo en una propuesta de ajuste, que es justo lo que el consejo académico previó al finalizar cada semestre. **En este caso.** Ricardo tiene evidencia de dos proyectos con bajo logro en álgebra. La lleva al área junto con una propuesta concreta (por ejemplo, momentos explícitos de práctica algebraica dentro de los proyectos), para que el ajuste se presente al consejo académico. **Las trampas.** Comentarlo en la sala parece transparente, pero busca aliados y no soluciones. Suspender los proyectos en álgebra parece pragmático, pero es una decisión unilateral sobre algo que se decidió en colectivo.",
+  "recordatorio": "Evidencia contra una decisión colectiva: se lleva al canal previsto con una propuesta de ajuste.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Compromiso institucional (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-021",
+  "id_situacion": "PS-s11",
+  "componente": "Prueba psicotécnica",
+  "tema": "Confidencialidad",
+  "situacion": "Paola, docente de Ciencias Naturales de 6.° en Villavicencio, encontró una aplicación gratuita de cuestionarios que, para crear el grupo, pide nombre completo, fecha de nacimiento y una foto de cada estudiante, y guarda todo en la cuenta personal de la docente. También quiere publicar en su perfil público de Facebook las fotos del proyecto de huerta escolar, en las que se ven los rostros y los uniformes de los estudiantes. La institución tiene página web y un correo institucional para cada docente, y al inicio del año pidió a los acudientes diligenciar un formato de autorización de uso de imagen, que no todos devolvieron. El grupo tiene 34 estudiantes y la huerta ocupa un lote de 60 m².",
+  "pregunta": "Sobre la aplicación de cuestionarios, ¿cuál es la decisión más ajustada de Paola?",
+  "opciones": {
+   "A": "consultar si la institución autoriza la herramienta y usarla con códigos, sin datos personales",
+   "B": "usarla solo con nombre completo y fecha de nacimiento, sin las fotos, para disminuir el riesgo",
+   "C": "pedir que cada estudiante acepte los términos de la aplicación al registrarse con sus propios datos"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Reduce al mínimo los datos de menores que se entregan a un tercero y respeta las reglas de la institución sobre herramientas y cuentas.",
+   "B": "Disminuye el riesgo, pero sigue entregando datos personales que la actividad no necesita a una cuenta personal sin aval institucional.",
+   "C": "Traslada a menores de edad una decisión sobre sus datos que no les corresponde tomar solos; el aval de la institución y de los acudientes sigue faltando."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Actuación incompleta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** El tratamiento de datos personales de niños y adolescentes exige finalidad clara, uso mínimo de datos y autorización de quien corresponde; las herramientas que el docente adopta deben ajustarse a las reglas de la institución, que es la responsable de esos datos. **Interpretación.** La pregunta clave no es si la aplicación es útil, sino qué datos necesita la actividad. Un cuestionario funciona con un código por estudiante; nombre completo, fecha de nacimiento y foto sobran. Además, guardarlo todo en una cuenta personal saca la información del control institucional. **En este caso.** Paola tiene correo institucional y la institución define qué herramientas se usan. Consulta si la aplicación está autorizada y la configura sin datos personales, con códigos. El tamaño de la huerta y el número de estudiantes son datos de relleno. **Las trampas.** Quitar solo la foto parece suficiente, pero los demás datos tampoco se necesitan. Que los estudiantes acepten los términos parece respetar su autonomía, pero son menores y la decisión no es solo suya.",
+  "recordatorio": "Datos de estudiantes en herramientas digitales: solo los necesarios, con aval institucional.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Confidencialidad (juicio situacional del docente de aula). Ley 1581 de 2012 (protección de datos personales), citada sin artículo porque no fue posible leer la fuente oficial en esta revisión.",
+  "v": false
+ },
+ {
+  "id": "PS-022",
+  "id_situacion": "PS-s11",
+  "componente": "Prueba psicotécnica",
+  "tema": "Confidencialidad",
+  "situacion": "Paola, docente de Ciencias Naturales de 6.° en Villavicencio, encontró una aplicación gratuita de cuestionarios que, para crear el grupo, pide nombre completo, fecha de nacimiento y una foto de cada estudiante, y guarda todo en la cuenta personal de la docente. También quiere publicar en su perfil público de Facebook las fotos del proyecto de huerta escolar, en las que se ven los rostros y los uniformes de los estudiantes. La institución tiene página web y un correo institucional para cada docente, y al inicio del año pidió a los acudientes diligenciar un formato de autorización de uso de imagen, que no todos devolvieron. El grupo tiene 34 estudiantes y la huerta ocupa un lote de 60 m².",
+  "pregunta": "Sobre las fotos del proyecto de huerta escolar que Paola quiere difundir, ¿cuál es la actuación más ajustada?",
+  "opciones": {
+   "A": "publicarlas en su perfil porque muestran un proyecto positivo y las familias suelen agradecer esa difusión",
+   "B": "usar el canal institucional, con fotos autorizadas por los acudientes o sin rostros reconocibles",
+   "C": "renunciar a mostrar el proyecto, porque cualquier fotografía de estudiantes menores está prohibida"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Que el contenido sea positivo no sustituye la autorización de los acudientes ni justifica usar un perfil personal y público.",
+   "B": "Permite mostrar el proyecto respetando la imagen de los menores y la autorización que la institución ya gestiona.",
+   "C": "Generaliza una restricción: la imagen de menores puede usarse con autorización y finalidad adecuada, o sin rostros identificables."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** La imagen de un estudiante es un dato personal; su uso requiere autorización de su representante y una finalidad legítima, y se prefiere el canal institucional sobre el perfil personal del docente. **Interpretación.** La decisión no es entre publicar todo o no publicar nada. La institución ya tiene un formato de autorización y una página web: el canal y el filtro existen. Lo que debe decidir Paola es qué fotos cumplen y dónde se publican. **En este caso.** No todos los acudientes devolvieron el formato. Paola selecciona fotos de estudiantes con autorización o en las que no se reconozcan rostros, y las publica en la página de la institución, no en su perfil público. **Las trampas.** Publicar porque es positivo confunde el propósito con la autorización. Renunciar a toda foto parece prudente, pero exagera la restricción y priva al proyecto de una difusión legítima.",
+  "recordatorio": "Fotos de estudiantes: con autorización o sin rostros, y por el canal institucional.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Confidencialidad (juicio situacional del docente de aula). Ley 1581 de 2012 (protección de datos personales), citada sin artículo porque no fue posible leer la fuente oficial en esta revisión.",
+  "v": false
+ },
+ {
+  "id": "PS-023",
+  "id_situacion": "PS-s12",
+  "componente": "Prueba psicotécnica",
+  "tema": "Comunicación asertiva",
+  "situacion": "Carolina, docente de Matemáticas con dos años en una institución de Pasto, comparte el grado 6.° con Jairo, colega con veinticinco años de servicio y muy apreciado por las familias. Dos estudiantes le cuentan a Carolina que Jairo dijo en clase, «en tono de chiste», que «las niñas no son tan buenas para las matemáticas» y que desde entonces algunas no quieren pasar al tablero. Carolina no presenció la clase. La institución tiene un plan de convivencia que promueve la equidad de género y un comité de área que se reúne cada quince días. Carolina y Jairo preparan juntos las evaluaciones bimestrales del grado.",
+  "pregunta": "Tras escuchar a las estudiantes, ¿cuál es la actuación más ajustada de Carolina?",
+  "opciones": {
+   "A": "reforzar en sus propias clases el mensaje contrario con ejemplos de mujeres matemáticas, sin hablar con Jairo",
+   "B": "informar al rector para que sea él quien llame la atención a Jairo, dada la diferencia de antigüedad entre ambos",
+   "C": "hablar en privado con Jairo, contarle lo que le reportaron sin acusarlo y describir el efecto en las estudiantes"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Compensa en parte el daño, pero no aborda la fuente: el comentario se puede repetir y las estudiantes de Jairo siguen expuestas.",
+   "B": "Delega en un superior una conversación que puede tener ella como colega; la antigüedad no impide hablar con respeto.",
+   "C": "Va a la persona, separa el hecho reportado de un juicio sobre ella y pone el foco en el efecto, que es lo que puede motivar el cambio."
+  },
+  "tipo_por_opcion": {
+   "A": "Actuación incompleta",
+   "B": "Silla equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La comunicación asertiva entre colegas expresa una preocupación de forma directa, privada y respetuosa, describiendo hechos y efectos en lugar de juicios; la diferencia jerárquica o de antigüedad no la reemplaza por la queja ante terceros. **Interpretación.** Carolina no presenció la clase, así que debe hablar de lo que le reportaron, no afirmar lo que pasó. Describir el efecto (las niñas no quieren pasar al tablero) es más útil que calificar a Jairo, porque abre la posibilidad de que él reconsidere sin sentirse atacado. **En este caso.** Carolina y Jairo preparan juntos las evaluaciones: tienen un espacio natural de trabajo. Ella le cuenta en privado lo que le dijeron dos estudiantes, sin acusarlo, y le explica que algunas niñas no quieren pasar al tablero. El aprecio de las familias por Jairo no cambia la decisión. **Las trampas.** Reforzar en sus clases parece constructivo, pero esquiva la conversación necesaria. Acudir al rector parece seguro, pero delega lo que ella puede abordar como par y deteriora la confianza.",
+  "recordatorio": "Preocupación sobre un colega: en privado, con hechos y efectos, sin juicios sobre la persona.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Comunicación asertiva (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-024",
+  "id_situacion": "PS-s12",
+  "componente": "Prueba psicotécnica",
+  "tema": "Comunicación asertiva",
+  "situacion": "Carolina, docente de Matemáticas con dos años en una institución de Pasto, comparte el grado 6.° con Jairo, colega con veinticinco años de servicio y muy apreciado por las familias. Dos estudiantes le cuentan a Carolina que Jairo dijo en clase, «en tono de chiste», que «las niñas no son tan buenas para las matemáticas» y que desde entonces algunas no quieren pasar al tablero. Carolina no presenció la clase. La institución tiene un plan de convivencia que promueve la equidad de género y un comité de área que se reúne cada quince días. Carolina y Jairo preparan juntos las evaluaciones bimestrales del grado.",
+  "pregunta": "Jairo responde molesto: «Usted lleva dos años; no me venga a enseñar cómo dar clase». ¿Cómo continúa Carolina?",
+  "opciones": {
+   "A": "reconocer su experiencia, sostener con calma el punto sobre las niñas y proponer retomarlo luego",
+   "B": "dar por terminada la conversación para no dañar la relación y no volver a mencionar el tema",
+   "C": "responderle que la antigüedad no da derecho a discriminar y anunciar que lo reportará a rectoría"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Valida a Jairo sin abandonar el mensaje, baja la tensión y deja abierta la conversación para cuando él pueda escuchar.",
+   "B": "Cede ante la reacción defensiva; la relación se conserva en apariencia, pero el problema de las estudiantes queda sin atender.",
+   "C": "Pasa de la asertividad a la confrontación: el contenido puede ser cierto, pero cierra el diálogo y lo convierte en amenaza."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inacción o dilación",
+   "C": "Imponer en vez de concertar"
+  },
+  "justificacion": "**La regla.** Asertividad es sostener el propio mensaje con calma frente a una reacción defensiva, sin someterse ni atacar; validar la emoción o la trayectoria del otro no significa renunciar al punto. **Interpretación.** La reacción de Jairo desplaza la conversación de lo que pasó en clase a quién tiene autoridad para hablar. La respuesta asertiva devuelve el foco al efecto en las estudiantes, reconoce lo que él aporta y no exige una respuesta inmediata. **En este caso.** Carolina reconoce la trayectoria de Jairo, repite con calma que lo que le preocupa es que algunas niñas no quieran pasar al tablero y propone retomarlo en la reunión de preparación de evaluaciones. Si el comportamiento persiste, podrá considerar otras instancias. **Las trampas.** Retirarse parece prudente, pero deja el problema intacto. Confrontar y amenazar parece firme, pero convierte una conversación entre colegas en una disputa de poder.",
+  "recordatorio": "Ante la reacción defensiva: valida, sostiene el punto con calma y deja la puerta abierta.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Comunicación asertiva (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-025",
+  "id_situacion": "PS-s13",
+  "componente": "Prueba psicotécnica",
+  "tema": "Negociación y mediación",
+  "situacion": "Felipe, docente de Ciencias Naturales de 10.° en una institución de Bucaramanga, organizó una salida de campo al páramo para estudiar el ciclo del agua; el consejo directivo la aprobó y la institución exige autorización firmada de cada acudiente. El costo por estudiante es de 35 000 pesos y 8 de las 30 familias dicen que no pueden pagarlo. Además, un padre se niega a firmar porque el año anterior el bus de otra salida se varó en la vía. Felipe contrató, con apoyo de la coordinación, una empresa de transporte habilitada y tiene listo un protocolo de seguridad con dos acompañantes y un plan de evacuación. La salida está prevista para dentro de un mes.",
+  "pregunta": "Frente a las ocho familias que no pueden pagar la salida, ¿cuál es la actuación más ajustada de Felipe?",
+  "opciones": {
+   "A": "hacer la salida con quienes pagaron y autorizaron, y dejar a los demás con un taller sobre el mismo tema en el aula",
+   "B": "reunirse con los acudientes, escuchar sus razones y buscar juntos opciones: actividades de recaudo, apoyos o ajustes de costo",
+   "C": "cancelar la salida para no generar desigualdad entre los estudiantes ni conflictos con los acudientes"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Resuelve la logística, pero excluye por razones económicas a un grupo de estudiantes de una actividad pedagógica del curso.",
+   "B": "Atiende el interés común (que todos puedan ir) y construye la solución con las familias en lugar de decidir por ellas.",
+   "C": "Evita el conflicto a costa del aprendizaje de todo el grupo; la desigualdad se resuelve buscando opciones, no suprimiendo la actividad."
+  },
+  "tipo_por_opcion": {
+   "A": "Actuación incompleta",
+   "B": "Correcta",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** Negociar con las familias supone identificar intereses comunes, generar opciones antes de decidir y construir acuerdos viables; una actividad pedagógica del curso no debería quedar condicionada a la capacidad de pago de cada familia. **Interpretación.** El interés de Felipe y el de las familias coinciden: que los estudiantes aprendan sin cargas que no pueden asumir. Hay tiempo (un mes) para explorar alternativas. Decidir antes de explorar, ya sea excluyendo o cancelando, cierra la negociación antes de abrirla. **En este caso.** Felipe cita a los acudientes, escucha y propone opciones con ellos: actividades de recaudo, apoyos de la institución o de terceros, o ajustes que bajen el costo. La aprobación del consejo directivo no resuelve el problema del pago. **Las trampas.** Ir solo con quienes pagaron parece práctico, pero excluye. Cancelar parece equitativo, pero nivela hacia abajo y priva a todos de la experiencia.",
+  "recordatorio": "Si el costo excluye a algunos, se negocian opciones con las familias antes de decidir.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Negociación y mediación (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-026",
+  "id_situacion": "PS-s13",
+  "componente": "Prueba psicotécnica",
+  "tema": "Negociación y mediación",
+  "situacion": "Felipe, docente de Ciencias Naturales de 10.° en una institución de Bucaramanga, organizó una salida de campo al páramo para estudiar el ciclo del agua; el consejo directivo la aprobó y la institución exige autorización firmada de cada acudiente. El costo por estudiante es de 35 000 pesos y 8 de las 30 familias dicen que no pueden pagarlo. Además, un padre se niega a firmar porque el año anterior el bus de otra salida se varó en la vía. Felipe contrató, con apoyo de la coordinación, una empresa de transporte habilitada y tiene listo un protocolo de seguridad con dos acompañantes y un plan de evacuación. La salida está prevista para dentro de un mes.",
+  "pregunta": "El padre que se niega a firmar recuerda que el año anterior se varó el bus de otra salida. ¿Cómo procede Felipe?",
+  "opciones": {
+   "A": "presentarle el protocolo de seguridad y la empresa habilitada, e invitarlo a acompañar la salida si lo desea",
+   "B": "recordarle que la salida fue aprobada por el consejo directivo y que la firma es solo un trámite",
+   "C": "aceptar su negativa de inmediato y programar al estudiante para trabajar en la biblioteca ese día"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Responde al temor concreto del padre con información verificable y le ofrece una forma de participar; la decisión final sigue siendo suya.",
+   "B": "Usa la autoridad institucional para presionar una decisión que pertenece al acudiente; la firma no es un trámite, es su consentimiento.",
+   "C": "Respetar la decisión es correcto, pero hacerlo sin responder a su temor renuncia a la negociación cuando hay información que podría cambiarla."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Imponer en vez de concertar",
+   "C": "Actuación prematura"
+  },
+  "justificacion": "**La regla.** En una negociación, la objeción del otro suele esconder un interés legítimo; se atiende con información y opciones, y se respeta la decisión de quien tiene el derecho de tomarla, después de haberle dado elementos para decidir. **Interpretación.** La negativa del padre se apoya en un temor concreto (fallas del transporte). Felipe tiene justo la información que responde a ese temor. Ofrecerle acompañar la salida convierte al opositor en participante, sin presionarlo. **En este caso.** Felipe muestra la empresa habilitada, los dos acompañantes y el plan de evacuación, y lo invita a ir con el grupo. Si aun así no firma, el estudiante no asiste y se le asigna una actividad alternativa; la firma es del acudiente. **Las trampas.** Invocar la aprobación del consejo directivo parece firme, pero desconoce que el consentimiento es del acudiente. Aceptar de inmediato parece respetuoso, pero se omite el paso de informar que podía resolver el temor.",
+  "recordatorio": "Objeción con temor concreto: información verificable y una opción de participar; la decisión es del acudiente.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Negociación y mediación (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-027",
+  "id_situacion": "PS-s14",
+  "componente": "Prueba psicotécnica",
+  "tema": "Sensibilidad y trato al estudiante",
+  "situacion": "Diana es docente de Ciencias Naturales en una institución rural de Ovejas, Sucre. Desde hace tres semanas nota que Mateo, de 8.°, llega con moretones en los brazos y dice que «se cayó». En la tutoría de hoy, Mateo le cuenta, llorando, que su padrastro le pega con una correa cuando toma y le ruega que no se lo diga a nadie porque «me van a sacar de la casa». El manual de convivencia de la institución, ajustado a la Ley 1620 de 2013, establece que ante hechos que puedan constituir un delito contra un estudiante se informa de inmediato al rector para activar la ruta de atención. La sede tiene orientadora dos días a la semana; hoy no está.",
+  "pregunta": "Después de escuchar el relato de Mateo en la tutoría, y sin la orientadora en la sede, ¿cuál es la actuación más ajustada de Diana?",
+  "opciones": {
+   "A": "informar de inmediato al rector para activar la ruta y registrar lo que Mateo dijo, con sus propias palabras",
+   "B": "citar a la mamá y al padrastro para escuchar su versión antes de reportar, para no acusar a nadie sin pruebas",
+   "C": "esperar a que la orientadora vuelva a la sede para que confirme si hay maltrato antes de activar la ruta"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Cumple el procedimiento previsto para hechos que pueden constituir delito y deja un registro fiel, sin investigar ni confrontar a la familia.",
+   "B": "Investiga, que no le corresponde, y puede poner en mayor riesgo a Mateo al alertar a la persona señalada.",
+   "C": "Condiciona el reporte a una confirmación que no se exige y aplaza la protección cuando el riesgo puede ser actual."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Actuación fuera de competencia",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** Ante hechos que pueden constituir un delito contra un estudiante, el docente no investiga ni verifica: informa de inmediato a quien el manual de convivencia designa para activar la ruta de atención, y deja constancia de lo que el estudiante relató. **Interpretación.** La responsabilidad del docente es reportar con oportunidad, no probar. Confirmar la versión con la familia o esperar a la orientadora parecen precauciones, pero retrasan la protección y pueden aumentar el riesgo. El registro textual evita interpretar o añadir. **En este caso.** Hay moretones repetidos durante tres semanas y un relato directo de golpes. Diana informa hoy al rector para activar la ruta y escribe lo que Mateo dijo con sus palabras. Que la orientadora no esté hoy no cambia la obligación de informar. **Las trampas.** Citar a la familia parece justo con los adultos, pero excede la función docente y expone al estudiante. Esperar a la orientadora parece técnico, pero convierte en requisito algo que no lo es.",
+  "recordatorio": "Posible maltrato: se informa de inmediato y se registra el relato; el docente no investiga.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Sensibilidad y trato al estudiante (juicio situacional del docente de aula). Ley 1620 de 2013 (convivencia escolar), citada sin artículo porque no fue posible leer la fuente oficial en esta revisión.",
+  "v": false
+ },
+ {
+  "id": "PS-028",
+  "id_situacion": "PS-s14",
+  "componente": "Prueba psicotécnica",
+  "tema": "Sensibilidad y trato al estudiante",
+  "situacion": "Diana es docente de Ciencias Naturales en una institución rural de Ovejas, Sucre. Desde hace tres semanas nota que Mateo, de 8.°, llega con moretones en los brazos y dice que «se cayó». En la tutoría de hoy, Mateo le cuenta, llorando, que su padrastro le pega con una correa cuando toma y le ruega que no se lo diga a nadie porque «me van a sacar de la casa». El manual de convivencia de la institución, ajustado a la Ley 1620 de 2013, establece que ante hechos que puedan constituir un delito contra un estudiante se informa de inmediato al rector para activar la ruta de atención. La sede tiene orientadora dos días a la semana; hoy no está.",
+  "pregunta": "Mateo le ruega a Diana que no le cuente a nadie porque «me van a sacar de la casa». ¿Qué le responde?",
+  "opciones": {
+   "A": "prometerle que guardará el secreto para no perder su confianza, y estar atenta a cualquier nuevo moretón",
+   "B": "decirle que lo pensará y, sin volver a hablar con él, informar después en rectoría",
+   "C": "explicarle con honestidad que debe informar para protegerlo, quiénes lo sabrán y que lo acompañará"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Antepone la confianza a la protección; la promesa no se puede cumplir sin dejarlo en riesgo.",
+   "B": "El reporte se hace, pero se le oculta a Mateo, lo que rompe su confianza y lo deja sin preparación para lo que viene.",
+   "C": "No promete lo que no puede cumplir, le da información para reducir su miedo y le asegura acompañamiento."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Actuación incompleta",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Ante un relato de maltrato, el docente no promete confidencialidad absoluta: explica al estudiante que debe informar para protegerlo, le dice quiénes conocerán la información y le ofrece acompañamiento. **Interpretación.** La confidencialidad tiene un límite: el riesgo para la integridad del estudiante. Pero cruzar ese límite no exige hacerlo a sus espaldas. Explicarle por qué, a quién y qué sigue reduce la sensación de traición y aumenta la probabilidad de que vuelva a pedir ayuda. **En este caso.** Mateo teme que lo saquen de la casa. Diana le dice la verdad: tiene que informar para que esté seguro, solo lo sabrán las personas encargadas de protegerlo, y ella lo acompañará. No le promete un resultado que no depende de ella. **Las trampas.** Prometer el secreto parece cuidar el vínculo, pero lo deja expuesto. Informar sin decírselo cumple la obligación, pero de forma incompleta: rompe la confianza que permitió el relato.",
+  "recordatorio": "No se promete un secreto que no se puede guardar: se explica por qué, a quién y que no estará solo.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Sensibilidad y trato al estudiante (juicio situacional del docente de aula). Ley 1620 de 2013 (convivencia escolar), citada sin artículo porque no fue posible leer la fuente oficial en esta revisión.",
+  "v": false
+ },
+ {
+  "id": "PS-029",
+  "id_situacion": "PS-s15",
+  "componente": "Prueba psicotécnica",
+  "tema": "Ética y transparencia",
+  "situacion": "Esteban es docente de Matemáticas de 9.° y 11.° en una institución de Armenia. La familia de Sofía, estudiante suya de 11.° que va perdiendo la asignatura, le propone pagarle clases particulares los sábados en su casa para preparar los exámenes que él mismo diseña y califica. Esteban también integra la comisión de evaluación y promoción de 9.°, que esta semana estudiará la situación de Tomás, su sobrino, quien podría no ser promovido. La institución ofrece tutorías gratuitas por las tardes a cargo de estudiantes de servicio social. Esteban necesita ingresos adicionales porque paga un crédito educativo.",
+  "pregunta": "¿Cómo responde Esteban a la propuesta de clases particulares pagadas para Sofía?",
+  "opciones": {
+   "A": "aceptar, siempre que las clases sean fuera de la jornada escolar y no se dicten en la sede",
+   "B": "declinar con cortesía, explicar el motivo y orientar a la familia hacia las tutorías gratuitas",
+   "C": "aceptar y, para ser transparente, informar a los demás acudientes del curso que da clases particulares"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El horario y el lugar no eliminan el conflicto: quien cobra la preparación es el mismo que diseña y califica los exámenes.",
+   "B": "Evita el conflicto de interés, explica su decisión y no deja a la estudiante sin apoyo, pues existen tutorías gratuitas.",
+   "C": "Hacer público el conflicto no lo elimina; sigue cobrando por preparar los exámenes que él mismo diseña y califica."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Misma conclusión, razón equivocada"
+  },
+  "justificacion": "**La regla.** Hay conflicto de interés cuando un interés particular del servidor, como un ingreso, puede afectar o parecer que afecta su imparcialidad en una función pública; la salida ajustada es abstenerse, no solo declararlo. **Interpretación.** La necesidad económica de Esteban es real, pero no cambia la estructura del problema: él diseña y califica los exámenes que la familia quiere pagar para preparar. Ninguna condición de horario o publicidad separa ambos roles. **En este caso.** Esteban declina, explica que no puede cobrar por preparar a una estudiante a quien él evalúa, y orienta a la familia hacia las tutorías gratuitas de la institución y los espacios de apoyo del SIEE. El crédito educativo es un dato que explica la tentación, no la decisión. **Las trampas.** Las dos opciones de aceptar se apoyan en salvaguardas (fuera de la sede o informando) que no tocan el núcleo del conflicto: el mismo docente cobra por preparar y luego evalúa.",
+  "recordatorio": "Conflicto de interés: se evita, no se maquilla con horarios ni avisos.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Ética y transparencia (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-030",
+  "id_situacion": "PS-s15",
+  "componente": "Prueba psicotécnica",
+  "tema": "Ética y transparencia",
+  "situacion": "Esteban es docente de Matemáticas de 9.° y 11.° en una institución de Armenia. La familia de Sofía, estudiante suya de 11.° que va perdiendo la asignatura, le propone pagarle clases particulares los sábados en su casa para preparar los exámenes que él mismo diseña y califica. Esteban también integra la comisión de evaluación y promoción de 9.°, que esta semana estudiará la situación de Tomás, su sobrino, quien podría no ser promovido. La institución ofrece tutorías gratuitas por las tardes a cargo de estudiantes de servicio social. Esteban necesita ingresos adicionales porque paga un crédito educativo.",
+  "pregunta": "En la comisión de evaluación y promoción de 9.° se estudiará la situación de Tomás, sobrino de Esteban. ¿Qué hace Esteban?",
+  "opciones": {
+   "A": "declarar a la comisión su parentesco con Tomás y no participar en la decisión de ese caso",
+   "B": "participar y votar en contra de la promoción de Tomás para que nadie piense que lo favoreció",
+   "C": "participar sin mencionar el parentesco, porque su voto es solo uno entre varios miembros"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Declara el conflicto y se aparta de la decisión concreta en la que su imparcialidad puede verse afectada, sin abandonar el resto de su función.",
+   "B": "Intenta demostrar imparcialidad con un sesgo en sentido contrario; su parentesco sigue influyendo en la decisión.",
+   "C": "El peso de un voto no elimina el conflicto; ocultar el parentesco afecta la transparencia de toda la decisión."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** Quien tiene un interés personal en un caso, como un parentesco cercano, debe declararlo y apartarse de la deliberación y decisión de ese caso, aunque participe en las demás. **Interpretación.** No basta con decidir bien: el proceso también debe ser visiblemente imparcial. Votar en contra para no parecer parcial sigue siendo decidir por el parentesco, solo que en dirección opuesta. Callar porque su voto pesa poco confunde influencia con conflicto. **En este caso.** Esteban informa a la comisión que Tomás es su sobrino y se retira de la deliberación y la votación de ese caso; sigue participando en los demás. Que la comisión tenga varios miembros no cambia su deber. **Las trampas.** El voto en contra parece una prueba de rectitud, pero es otro sesgo. El silencio parece irrelevante por el número de votos, pero compromete la transparencia de la decisión.",
+  "recordatorio": "Parentesco en un caso: se declara y se aparta de esa decisión; ni a favor ni en contra.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Ética y transparencia (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-031",
+  "id_situacion": "PS-s16",
+  "componente": "Prueba psicotécnica",
+  "tema": "Manejo del error",
+  "situacion": "Sandra, docente de Química de 10.° en Barranquilla, dirigía una práctica de neutralización con ácido clorhídrico diluido. Por falta de tiempo omitió la lista de verificación inicial de su guía, que incluye revisar gafas de seguridad, y uno de los estudiantes trabajaba sin ellas. Una gota le salpicó cerca del ojo; Sandra lo llevó al lavaojos y le enjuagó con agua abundante durante quince minutos, como indica el protocolo. El estudiante quedó sin molestias y siguió en clase. La institución tiene un formato de reporte de incidentes y un comité de seguridad que se reúne una vez por periodo. Era la tercera práctica del año y el grupo tiene 28 estudiantes.",
+  "pregunta": "El estudiante está bien y la práctica puede continuar. ¿Qué más debe hacer Sandra respecto al incidente?",
+  "opciones": {
+   "A": "seguir con la práctica y mencionar lo sucedido a la familia solo si alguien pregunta por el incidente",
+   "B": "suspender las prácticas de laboratorio de su grupo durante el resto del año para evitar nuevos riesgos",
+   "C": "informar al acudiente y a la coordinación, diligenciar el reporte del incidente y explicar qué falló"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Minimiza un incidente con riesgo para el ojo; la familia debe saberlo y la institución necesita el registro para prevenir.",
+   "B": "Sobrerreacciona y castiga el aprendizaje de todos; el problema fue un paso omitido, no la práctica en sí.",
+   "C": "Reconoce el error ante quienes deben conocerlo, deja constancia en el formato institucional y abre la puerta a corregir la causa."
+  },
+  "tipo_por_opcion": {
+   "A": "Inacción o dilación",
+   "B": "Generalización indebida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Manejar el error propio en seguridad escolar implica atender la emergencia, informar a la familia y a la institución, registrar el incidente por el medio previsto e identificar la causa para que no se repita. **Interpretación.** La atención inmediata fue correcta, pero no cierra el asunto. El incidente ocurrió por una omisión de la docente; ocultarlo impide aprender de él, y exagerar la respuesta castiga a los estudiantes por un error que no cometieron. **En este caso.** Sandra informa hoy al acudiente y a la coordinación, diligencia el formato de reporte y explica que omitió la verificación de gafas. Que el comité de seguridad se reúna una vez por periodo no la exime de reportar ahora. **Las trampas.** Callar parece razonable porque el estudiante quedó bien, pero el riesgo existió y la familia tiene derecho a saberlo. Suspender las prácticas parece responsable, pero no corrige la causa y priva al grupo del aprendizaje experimental.",
+  "recordatorio": "Incidente por error propio: atender, informar, registrar y explicar la causa.",
+  "dificultad": 2,
+  "fuente": "Competencia comportamental evaluada: Manejo del error (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-032",
+  "id_situacion": "PS-s16",
+  "componente": "Prueba psicotécnica",
+  "tema": "Manejo del error",
+  "situacion": "Sandra, docente de Química de 10.° en Barranquilla, dirigía una práctica de neutralización con ácido clorhídrico diluido. Por falta de tiempo omitió la lista de verificación inicial de su guía, que incluye revisar gafas de seguridad, y uno de los estudiantes trabajaba sin ellas. Una gota le salpicó cerca del ojo; Sandra lo llevó al lavaojos y le enjuagó con agua abundante durante quince minutos, como indica el protocolo. El estudiante quedó sin molestias y siguió en clase. La institución tiene un formato de reporte de incidentes y un comité de seguridad que se reúne una vez por periodo. Era la tercera práctica del año y el grupo tiene 28 estudiantes.",
+  "pregunta": "Al analizar lo que falló, Sandra reconoce que omitió la lista de verificación por falta de tiempo. ¿Cuál es la mejora más ajustada?",
+  "opciones": {
+   "A": "delegar en un estudiante monitor la verificación de las gafas al comienzo de cada práctica",
+   "B": "hacer de la lista un paso obligatorio, aunque acorte la práctica, y compartir lo aprendido con el área",
+   "C": "pedir a los estudiantes que firmen un compromiso de uso de gafas para que la responsabilidad recaiga en ellos"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Ayuda, pero traslada a un estudiante la responsabilidad de seguridad que es de la docente y no resuelve la presión del tiempo.",
+   "B": "Corrige la causa (el paso que se salta por tiempo), asume el costo y extiende el aprendizaje a quienes enfrentan el mismo riesgo.",
+   "C": "Desplaza la responsabilidad hacia los estudiantes en lugar de corregir la omisión de la docente."
+  },
+  "tipo_por_opcion": {
+   "A": "Silla equivocada",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Una buena corrección del error ataca su causa, no solo sus síntomas, y se comparte con el equipo cuando el riesgo es común; la responsabilidad de seguridad en el aula no se transfiere a los estudiantes. **Interpretación.** La causa fue la presión del tiempo, que llevó a omitir un paso que ya existía en la guía. La mejora que funciona es la que hace imposible saltarse ese paso, aunque cueste minutos de práctica. Las otras opciones buscan a quién trasladar el control. **En este caso.** Sandra decide que ninguna práctica empieza sin la lista, recorta si hace falta la parte final y cuenta el incidente y la medida en la reunión de área. El número de prácticas y de estudiantes no modifica la decisión. **Las trampas.** El monitor parece una buena idea pedagógica, pero no sustituye la verificación de la docente. El compromiso firmado parece formal, pero no corrige la omisión que causó el incidente.",
+  "recordatorio": "Si el error fue saltarse un paso por tiempo, el paso se vuelve obligatorio aunque cueste tiempo.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Manejo del error (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-033",
+  "id_situacion": "PS-s17",
+  "componente": "Prueba psicotécnica",
+  "tema": "Trabajo en equipo",
+  "situacion": "En una institución de Tunja, Alejandra (Matemáticas, jornada de la mañana) y Mauricio (Ciencias Naturales, jornada de la tarde) dirigen un proyecto de 9.° para medir el consumo de agua del colegio. Sin consultarla, Mauricio cambió el método: sus grupos registran litros por semana en cada baño, mientras los de la mañana registran litros por día en cada grifo, y los datos no se pueden comparar directamente. Los docentes no coinciden en horario y se comunican por mensajes cortos. Dentro de tres semanas presentarán los resultados al rector, que evalúa financiar ahorradores para los grifos. El colegio tiene catorce baños y 1 100 estudiantes.",
+  "pregunta": "Ante el cambio de método que hizo Mauricio sin consultarla, ¿cuál es la actuación más ajustada de Alejandra?",
+  "opciones": {
+   "A": "proponerle a Mauricio acordar un protocolo común en un documento compartido, con reglas para decidir y avisar cambios",
+   "B": "repetir las mediciones de la mañana con el método de Mauricio para no perder tiempo antes de la presentación",
+   "C": "separar el proyecto para que cada jornada analice sus datos y los presente por aparte ante el rector"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Resuelve el problema inmediato y la causa: la falta de un acuerdo sobre cómo se decide en un equipo que no coincide en horario.",
+   "B": "Arregla los datos de esta vez, pero deja intacta la forma de trabajar que causó el problema y le asigna a ella todo el costo.",
+   "C": "Evita la coordinación en lugar de mejorarla; el rector recibe dos estudios no comparables sobre el mismo colegio."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Actuación incompleta",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** En un equipo que trabaja en horarios distintos, la coordinación depende de acuerdos explícitos: un protocolo común, quién puede proponer cambios y cómo se comunican, de modo que las decisiones se tomen entre todos. **Interpretación.** El problema de fondo no son los datos incompatibles, sino que un cambio importante se hizo sin acuerdo. Si solo se arreglan los datos, la próxima decisión unilateral repetirá el problema. El acuerdo protege también el resultado ante el rector. **En este caso.** Alejandra le escribe a Mauricio para fijar un protocolo único (qué se mide, en qué unidad y con qué frecuencia) en un documento compartido y acordar que cualquier cambio se avisa antes. Los catorce baños y los 1 100 estudiantes son datos de relleno. **Las trampas.** Repetir mediciones parece eficiente, pero no evita el siguiente cambio unilateral. Separar el proyecto parece práctico, pero renuncia al trabajo conjunto y entrega resultados no comparables.",
+  "recordatorio": "Choque por un cambio unilateral: además de arreglar los datos, se acuerda cómo se decide.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Trabajo en equipo (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-034",
+  "id_situacion": "PS-s17",
+  "componente": "Prueba psicotécnica",
+  "tema": "Trabajo en equipo",
+  "situacion": "En una institución de Tunja, Alejandra (Matemáticas, jornada de la mañana) y Mauricio (Ciencias Naturales, jornada de la tarde) dirigen un proyecto de 9.° para medir el consumo de agua del colegio. Sin consultarla, Mauricio cambió el método: sus grupos registran litros por semana en cada baño, mientras los de la mañana registran litros por día en cada grifo, y los datos no se pueden comparar directamente. Los docentes no coinciden en horario y se comunican por mensajes cortos. Dentro de tres semanas presentarán los resultados al rector, que evalúa financiar ahorradores para los grifos. El colegio tiene catorce baños y 1 100 estudiantes.",
+  "pregunta": "En la presentación ante el rector, Mauricio expone el proyecto como si fuera solo suyo. ¿Cuál es la actuación más ajustada de Alejandra?",
+  "opciones": {
+   "A": "interrumpir la presentación para aclarar ante el rector que el proyecto es de las dos jornadas",
+   "B": "no decir nada, porque lo importante es que el proyecto beneficie a los estudiantes y no quién figure",
+   "C": "aportar en las preguntas lo que hicieron sus grupos y hablar luego con Mauricio sobre el crédito"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Defiende un reconocimiento legítimo, pero en el peor momento: confronta en público y deja una mala impresión del equipo ante quien decide la financiación.",
+   "B": "Evita la tensión, pero deja sin reconocimiento a ella y a los estudiantes de la mañana, y permite que el patrón se repita.",
+   "C": "Hace visible el trabajo de la mañana sin confrontar y aborda la diferencia en privado, para acordar un reconocimiento conjunto."
+  },
+  "tipo_por_opcion": {
+   "A": "Actuación desproporcionada",
+   "B": "Inacción o dilación",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En el trabajo en equipo, el reconocimiento compartido se cuida en el momento sin confrontar y se negocia en privado después; callar o enfrentar en público son extremos que dañan al equipo. **Interpretación.** Alejandra tiene dos intereses legítimos: que el proyecto se financie y que el trabajo de su jornada se reconozca. La actuación ajustada los atiende a la vez: participa con naturalidad en la presentación y deja la conversación sobre el reconocimiento para un espacio privado. **En este caso.** En la ronda de preguntas, Alejandra explica qué midieron los grupos de la mañana y cómo se integraron los datos. Después conversa con Mauricio para acordar que en adelante se presenten juntos, con los estudiantes. **Las trampas.** Interrumpir parece justo, pero expone al equipo ante el rector. Callar parece generoso, pero deja sin reconocimiento a los estudiantes de la mañana y no corrige la conducta.",
+  "recordatorio": "Crédito no reconocido: se aporta sin confrontar en el momento y se negocia en privado después.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Trabajo en equipo (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-035",
+  "id_situacion": "PS-s18",
+  "componente": "Prueba psicotécnica",
+  "tema": "Orientación al logro",
+  "situacion": "Inés es docente de Ciencias Naturales de 6.° en una institución de Riohacha. Al cerrar el primer periodo, 16 de sus 40 estudiantes pierden la asignatura; casi todos fallaron la prueba escrita final, aunque obtuvieron buenos resultados en las prácticas y en las explicaciones orales en clase. Al revisar las respuestas, Inés nota que los errores se concentran en preguntas con enunciados largos, y que once de esos estudiantes son wayuu y tienen el wayuunaiki como primera lengua. El SIEE fija el peso de cada tipo de evaluación y prevé actividades de apoyo. La institución cuenta con un docente etnoeducador que acompaña a los grados de primaria.",
+  "pregunta": "Al cerrar el periodo con 16 de 40 estudiantes perdiendo, ¿cuál es la primera actuación más ajustada de Inés?",
+  "opciones": {
+   "A": "aplicar de nuevo la misma prueba después de un repaso general para que los estudiantes la recuperen",
+   "B": "revisar en qué preguntas se concentran los errores y si la prueba medía lo trabajado en clase",
+   "C": "aumentar el peso de las prácticas en la nota para que más estudiantes aprueben el periodo"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Ofrece una segunda oportunidad, pero sin identificar por qué fallaron; si la dificultad estaba en la prueba, el resultado se repetirá.",
+   "B": "Busca la causa antes de actuar; el contraste entre prácticas buenas y prueba escrita deficiente sugiere un problema de la prueba o de la lectura.",
+   "C": "Modifica por su cuenta una ponderación que fija el SIEE y mejora el indicador sin entender el problema."
+  },
+  "tipo_por_opcion": {
+   "A": "Actuación incompleta",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** La orientación al logro en la evaluación de aula parte de analizar los resultados para identificar la causa del bajo desempeño antes de decidir; los ajustes se hacen dentro de lo que el SIEE permite. **Interpretación.** Los datos son contradictorios: los estudiantes explican bien oralmente y les va bien en las prácticas, pero fallan por escrito. Esa contradicción es la pista: puede que la prueba esté midiendo comprensión lectora más que ciencias. Repetir la prueba o cambiar el peso ignora la pista. **En este caso.** Inés revisa las respuestas por tipo de pregunta y confirma que los errores se concentran en enunciados largos. Esa información orienta la siguiente decisión. Que el docente etnoeducador acompañe primaria no cambia el primer paso. **Las trampas.** Repetir la prueba parece una oportunidad justa, pero puede repetir el problema. Subir el peso de las prácticas parece favorable a los estudiantes, pero contradice el SIEE y oculta la causa.",
+  "recordatorio": "Resultados contradictorios: primero se busca la causa en los datos; después se ajusta.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Orientación al logro (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-036",
+  "id_situacion": "PS-s18",
+  "componente": "Prueba psicotécnica",
+  "tema": "Orientación al logro",
+  "situacion": "Inés es docente de Ciencias Naturales de 6.° en una institución de Riohacha. Al cerrar el primer periodo, 16 de sus 40 estudiantes pierden la asignatura; casi todos fallaron la prueba escrita final, aunque obtuvieron buenos resultados en las prácticas y en las explicaciones orales en clase. Al revisar las respuestas, Inés nota que los errores se concentran en preguntas con enunciados largos, y que once de esos estudiantes son wayuu y tienen el wayuunaiki como primera lengua. El SIEE fija el peso de cada tipo de evaluación y prevé actividades de apoyo. La institución cuenta con un docente etnoeducador que acompaña a los grados de primaria.",
+  "pregunta": "El análisis muestra que los errores se concentran en enunciados largos y que once de los estudiantes que pierden tienen el wayuunaiki como primera lengua. ¿Cuál es la decisión más pertinente de Inés?",
+  "opciones": {
+   "A": "mantener las pruebas iguales, porque las pruebas externas también se presentan en español",
+   "B": "evaluar a esos estudiantes solo de forma oral durante todo el resto del año escolar",
+   "C": "trabajar el vocabulario científico, acortar enunciados y usar apoyos visuales, sin bajar la exigencia"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Aplica una regla general (todos en español) donde el diagnóstico muestra una barrera concreta que se puede reducir sin bajar la exigencia.",
+   "B": "Elimina la barrera, pero también deja de desarrollar la lectura de textos científicos que van a necesitar; el ajuste es excesivo.",
+   "C": "Reduce la barrera de lengua que el análisis identificó y conserva la exigencia en ciencias, de modo que la prueba mida lo que pretende."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Generalización indebida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La sensibilidad hacia la diversidad lingüística pide ajustar la forma de enseñar y evaluar para que la lengua no sea una barrera que oculte el aprendizaje, sin rebajar la exigencia conceptual ni dejar de desarrollar la lectura en español. **Interpretación.** El diagnóstico separa dos cosas: lo que los estudiantes saben de ciencias (que muestran en prácticas y explicaciones) y su lectura de textos largos en una segunda lengua. El ajuste correcto actúa sobre la segunda sin renunciar a la primera ni a seguir fortaleciendo la lectura. **En este caso.** Inés trabaja el vocabulario científico antes de evaluar, redacta enunciados más breves y añade esquemas o imágenes. Si quiere, puede consultar al docente etnoeducador. La exigencia sobre los conceptos se mantiene. **Las trampas.** Mantener todo igual parece riguroso, pero ignora la barrera identificada. Evaluar solo oralmente parece inclusivo, pero sobrecorrige y deja sin desarrollar una competencia que los estudiantes necesitan.",
+  "recordatorio": "Barrera de lengua: se ajusta la forma (vocabulario, enunciados, apoyos), no el nivel conceptual.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Orientación al logro (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-037",
+  "id_situacion": "PS-s19",
+  "componente": "Prueba psicotécnica",
+  "tema": "Iniciativa",
+  "situacion": "En una institución de Quibdó, quince tabletas donadas hace un año permanecen guardadas en coordinación porque «nadie ha recibido capacitación». La conexión a internet es intermitente. Yeison, docente de Matemáticas de 8.°, sabe usar aplicaciones de geometría dinámica que funcionan sin conexión y quiere aprovecharlas para trabajar transformaciones en el plano. El coordinador es quien custodia los equipos y el inventario está a su nombre. Varios colegas dicen que no tienen tiempo para aprender herramientas nuevas. El grupo de Yeison tiene 36 estudiantes y las tabletas tienen batería para unas tres horas.",
+  "pregunta": "Para aprovechar las tabletas guardadas, ¿cuál es la actuación más ajustada de Yeison?",
+  "opciones": {
+   "A": "proponer al coordinador un piloto con su grupo, con aplicaciones sin conexión, y luego capacitar a colegas",
+   "B": "solicitar a la secretaría de educación una capacitación formal para los docentes antes de que alguien use las tabletas",
+   "C": "retirar las tabletas de coordinación y empezar a usarlas en su salón, ya que llevan un año sin uso"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Toma la iniciativa dentro del procedimiento: respeta la custodia del coordinador, prueba con su grupo y extiende lo aprendido.",
+   "B": "Repite la condición que tiene los equipos guardados desde hace un año; aplaza el uso cuando Yeison ya sabe cómo hacerlo.",
+   "C": "Resuelve rápido, pero sin la autorización de quien las custodia y tiene el inventario a su nombre."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inacción o dilación",
+   "C": "Actuación fuera de procedimiento"
+  },
+  "justificacion": "**La regla.** La iniciativa consiste en proponer y poner en marcha soluciones a problemas que otros han dejado quietos, aprovechando las propias capacidades y respetando las responsabilidades y procedimientos de la institución. **Interpretación.** Yeison tiene lo que faltaba (sabe usar herramientas que no requieren internet). La iniciativa ajustada no espera más capacitación ni actúa por su cuenta: propone a quien custodia los equipos un piloto acotado, con un plan, y se compromete a compartir lo aprendido. **En este caso.** Yeison presenta al coordinador un piloto de transformaciones en el plano con su grupo de 8.°, usando una aplicación sin conexión, y ofrece una sesión a colegas al terminar. La batería de tres horas es suficiente para una clase y no cambia la decisión. **Las trampas.** Pedir capacitación formal parece ordenado, pero repite la razón por la que las tabletas siguen guardadas. Tomarlas sin permiso parece decidido, pero pasa por encima de la responsabilidad del coordinador.",
+  "recordatorio": "Iniciativa con procedimiento: propone un piloto a quien custodia los recursos y luego comparte.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Iniciativa (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-038",
+  "id_situacion": "PS-s19",
+  "componente": "Prueba psicotécnica",
+  "tema": "Iniciativa",
+  "situacion": "En una institución de Quibdó, quince tabletas donadas hace un año permanecen guardadas en coordinación porque «nadie ha recibido capacitación». La conexión a internet es intermitente. Yeison, docente de Matemáticas de 8.°, sabe usar aplicaciones de geometría dinámica que funcionan sin conexión y quiere aprovecharlas para trabajar transformaciones en el plano. El coordinador es quien custodia los equipos y el inventario está a su nombre. Varios colegas dicen que no tienen tiempo para aprender herramientas nuevas. El grupo de Yeison tiene 36 estudiantes y las tabletas tienen batería para unas tres horas.",
+  "pregunta": "Tras un buen piloto, varios colegas siguen diciendo que no tienen tiempo para aprender a usar las tabletas. ¿Qué hace Yeison?",
+  "opciones": {
+   "A": "proponer al rector que el uso de las tabletas sea obligatorio en todas las áreas desde el próximo periodo",
+   "B": "compartir resultados del piloto y ofrecer acompañamiento breve a quienes quieran probar",
+   "C": "pedir que las tabletas queden asignadas de forma permanente a su grupo, ya que los demás no las usan"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Impone una adopción que no ha sido construida con los colegas, lo que suele generar resistencia y uso de baja calidad.",
+   "B": "Responde a la objeción del tiempo con evidencias y un apoyo de bajo costo, y deja que la adopción crezca de forma voluntaria.",
+   "C": "Resuelve su necesidad, pero reduce el beneficio institucional de los equipos y abandona el propósito de que otros las aprovechen."
+  },
+  "tipo_por_opcion": {
+   "A": "Imponer en vez de concertar",
+   "B": "Correcta",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** La iniciativa con proyección institucional busca que una buena práctica se extienda; para ello se comparten resultados y se ofrece acompañamiento, en lugar de imponer o de quedarse con el recurso. **Interpretación.** La objeción de los colegas es el tiempo, no la utilidad. Una respuesta ajustada baja el costo de entrada (acompañamiento breve) y muestra el beneficio con datos del piloto. Imponer desconoce la objeción; apropiarse del recurso renuncia al propósito. **En este caso.** Yeison muestra en una reunión lo que lograron sus estudiantes y ofrece acompañar una clase a quien quiera intentarlo. La conectividad intermitente ya no es un obstáculo porque las aplicaciones funcionan sin conexión. **Las trampas.** La obligatoriedad parece eficaz, pero suele producir un uso forzado. Quedarse con las tabletas parece práctico, pero contradice el sentido de la iniciativa.",
+  "recordatorio": "Extender una buena práctica: resultados a la vista y apoyo voluntario; no imposición ni apropiación.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Iniciativa (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-039",
+  "id_situacion": "PS-s20",
+  "componente": "Prueba psicotécnica",
+  "tema": "Compromiso institucional",
+  "situacion": "Liliana es docente de Matemáticas y directora de grupo de 9.° en una institución rural de Pitalito, Huila. Cada año, entre octubre y diciembre, la asistencia del grupo baja cerca del 30 % porque varios estudiantes acompañan a sus familias en la recolección de café. El SIEE establece que las fallas injustificadas por encima de cierto porcentaje afectan la promoción, y dos estudiantes ya están cerca de ese límite. Las familias valoran el estudio, pero dicen que la cosecha es el principal ingreso del año. La sede tiene acceso a radio comunitaria y la junta de acción comunal se reúne el primer domingo de cada mes.",
+  "pregunta": "Ante la baja asistencia en temporada de cosecha, ¿cuál es la actuación más ajustada de Liliana como directora de grupo?",
+  "opciones": {
+   "A": "dejar de registrar las fallas en la temporada de cosecha, porque es parte de la vida económica de la región",
+   "B": "reportar las fallas a coordinación y aplicar lo que establece el SIEE para los estudiantes que superen el límite",
+   "C": "acordar con las familias y la coordinación estrategias para la temporada, como guías y tareas flexibles, con seguimiento"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Falsea el registro de asistencia y no resuelve el problema de aprendizaje; los estudiantes siguen perdiendo clases.",
+   "B": "Cumple el procedimiento, pero se limita a constatar el problema sin buscar formas de que los estudiantes sigan aprendiendo.",
+   "C": "Atiende la realidad de las familias y el derecho a la educación a la vez, y lo hace con la institución y no por su cuenta."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Actuación incompleta",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El compromiso social e institucional del docente se expresa en articular las normas de la institución con la realidad de las familias, buscando acuerdos que protejan la continuidad del aprendizaje sin falsear registros. **Interpretación.** La asistencia baja por una causa previsible y cíclica. Limitarse a aplicar la regla de fallas o, en el extremo opuesto, ignorarla, son dos maneras de no atender el problema. La salida comprometida busca que el estudiante siga aprendiendo durante la cosecha. **En este caso.** Liliana se reúne con las familias y la coordinación, propone guías para la temporada y fechas de entrega flexibles, y acuerda un seguimiento para los dos estudiantes cercanos al límite. La radio comunitaria y la junta pueden servir para difundir, pero no deciden. **Las trampas.** Aplicar solo el SIEE parece correcto, pero es incompleto: constata la pérdida sin evitarla. Dejar de registrar parece comprensivo, pero falsea la información y no protege el aprendizaje.",
+  "recordatorio": "Inasistencia previsible por contexto: acuerdos con familias e institución para que el aprendizaje continúe.",
+  "dificultad": 3,
+  "fuente": "Competencia comportamental evaluada: Compromiso institucional (juicio situacional del docente de aula).",
+  "v": true
+ },
+ {
+  "id": "PS-040",
+  "id_situacion": "PS-s20",
+  "componente": "Prueba psicotécnica",
+  "tema": "Compromiso institucional",
+  "situacion": "Liliana es docente de Matemáticas y directora de grupo de 9.° en una institución rural de Pitalito, Huila. Cada año, entre octubre y diciembre, la asistencia del grupo baja cerca del 30 % porque varios estudiantes acompañan a sus familias en la recolección de café. El SIEE establece que las fallas injustificadas por encima de cierto porcentaje afectan la promoción, y dos estudiantes ya están cerca de ese límite. Las familias valoran el estudio, pero dicen que la cosecha es el principal ingreso del año. La sede tiene acceso a radio comunitaria y la junta de acción comunal se reúne el primer domingo de cada mes.",
+  "pregunta": "Liliana prepara la guía de Matemáticas para la temporada de cosecha. ¿Qué enfoque es el más ajustado?",
+  "opciones": {
+   "A": "plantear problemas de proporcionalidad y estadística con datos de la cosecha, como el pago por kilo",
+   "B": "usar los mismos ejercicios del libro de texto que el grupo trabajaría en clase, para que todos vean igual",
+   "C": "reducir la guía a repasos de temas ya vistos para no exigir contenidos nuevos durante la temporada"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Contextualiza el aprendizaje en la experiencia de los estudiantes, hace viable la guía durante la temporada y conserva los contenidos del grado.",
+   "B": "Mantiene la igualdad formal, pero desaprovecha el contexto y dificulta el trabajo autónomo durante la cosecha.",
+   "C": "Baja la exigencia y frena el avance del grupo; los estudiantes pueden aprender temas nuevos si la guía está bien diseñada."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** El compromiso con la comunidad incluye contextualizar el currículo: usar situaciones del entorno de los estudiantes para desarrollar las competencias del grado, sin rebajar la exigencia. **Interpretación.** La guía debe cumplir dos condiciones: ser realizable durante la cosecha y avanzar en lo que el grado necesita. Los datos de la cosecha permiten trabajar proporcionalidad, porcentajes y estadística con sentido para los estudiantes. **En este caso.** Liliana diseña problemas con kilos recogidos por día, pago por kilo y comparaciones entre semanas, que los estudiantes pueden resolver con datos de su propia familia. La reunión de la junta de acción comunal no interviene en esta decisión. **Las trampas.** Usar el libro tal cual parece equitativo, pero ignora el contexto que facilitaría el trabajo. Reducir la guía a repasos parece considerado, pero rebaja la exigencia sin necesidad.",
+  "recordatorio": "Guía en contexto: problemas del grado con datos de la vida de los estudiantes.",
+  "dificultad": 2,
+  "fuente": "Competencia comportamental evaluada: Compromiso institucional (juicio situacional del docente de aula).",
+  "v": true
+ }
+]

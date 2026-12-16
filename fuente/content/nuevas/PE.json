@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "PE-001",
+  "id_situacion": "PE-s01",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Evaluación y SIEE",
+  "situacion": "En una institución oficial de Tunja, la docente Rubiela Cárdenas orienta Matemáticas en grado 9.°. El SIEE adoptado por el consejo directivo fija la escala 1,0 a 5,0 (bajo 1,0-2,9; básico 3,0-3,9; alto 4,0-4,5; superior 4,6-5,0) y establece que la nota final del área se obtiene ponderando los cuatro periodos con 20 %, 20 %, 25 % y 35 %, en ese orden, y se expresa con un decimal redondeando al más cercano. Julián obtuvo 2,2; 2,6; 3,3 y 3,6. Su padre, que trabaja en una mina de carbón de Samacá y asistió a todas las reuniones, sostiene que «sacando el promedio» su hijo perdió el área y anuncia que irá directamente a la Secretaría de Educación para que le corrijan la nota.",
+  "pregunta": "De acuerdo con el SIEE de la institución, ¿cuál es la valoración final de Julián en Matemáticas y por qué?",
+  "opciones": {
+   "A": "2,9: desempeño bajo, porque la nota del área es el promedio simple de los cuatro periodos",
+   "B": "3,0: desempeño básico, porque el SIEE pondera más los periodos finales del año",
+   "C": "2,8: desempeño bajo, porque el 35 % se aplica al primer periodo del año"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El promedio simple (11,7 ÷ 4 = 2,925 ≈ 2,9) desconoce la ponderación que el propio SIEE fijó; la regla institucional prevalece sobre la intuición del padre",
+   "B": "Con los pesos del SIEE: 0,20·2,2 + 0,20·2,6 + 0,25·3,3 + 0,35·3,6 = 0,44 + 0,52 + 0,825 + 1,26 = 3,045, que con un decimal es 3,0 y cae en el rango básico",
+   "C": "Invertir el orden de los pesos (35 %, 25 %, 20 %, 20 %) da 2,80, pero el SIEE asigna el 35 % al cuarto periodo, no al primero"
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Correcta",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** El Decreto 1290 de 2009 (art. 4, num. 1 y 2) ordena que el SIEE contenga los criterios de evaluación y promoción y la escala institucional con su equivalencia en la escala nacional (art. 5: superior, alto, básico, bajo). Los criterios de cálculo de la nota son los que el establecimiento adoptó, no los que cada actor prefiera. **Interpretación.** Si el SIEE define una ponderación, la nota final se obtiene con esa ponderación; el promedio simple solo vale cuando el SIEE lo establece. **En este caso.** 0,20 × 2,2 = 0,44; 0,20 × 2,6 = 0,52; 0,25 × 3,3 = 0,825; 0,35 × 3,6 = 1,26. Suma = 3,045 → 3,0, rango básico (3,0-3,9). **Las trampas.** El promedio simple da 2,925 ≈ 2,9 (bajo) y es el error del padre; invertir los pesos da 2,80. El dato de que el padre trabaja en Samacá y asistió a las reuniones no cambia el cálculo.",
+  "recordatorio": "La nota final se calcula con la regla del SIEE (aquí, ponderada), no con el promedio que cada uno imagine.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, arts. 4 y 5; cálculo verificado con Python (pe_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "PE-002",
+  "id_situacion": "PE-s01",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Evaluación y SIEE",
+  "situacion": "En una institución oficial de Tunja, la docente Rubiela Cárdenas orienta Matemáticas en grado 9.°. El SIEE adoptado por el consejo directivo fija la escala 1,0 a 5,0 (bajo 1,0-2,9; básico 3,0-3,9; alto 4,0-4,5; superior 4,6-5,0) y establece que la nota final del área se obtiene ponderando los cuatro periodos con 20 %, 20 %, 25 % y 35 %, en ese orden, y se expresa con un decimal redondeando al más cercano. Julián obtuvo 2,2; 2,6; 3,3 y 3,6. Su padre, que trabaja en una mina de carbón de Samacá y asistió a todas las reuniones, sostiene que «sacando el promedio» su hijo perdió el área y anuncia que irá directamente a la Secretaría de Educación para que le corrijan la nota.",
+  "pregunta": "Si el padre insiste en que hay un error en la valoración, ¿cuál es el trámite que corresponde según el Decreto 1290 de 2009 y el SIEE?",
+  "opciones": {
+   "A": "acudir a la Secretaría de Educación, que es la instancia externa que resuelve las reclamaciones sobre notas",
+   "B": "pedir al rector que corrija la nota por resolución, pues preside el gobierno escolar",
+   "C": "reclamar ante las instancias del SIEE en su orden, cuya decisión final corresponde al consejo directivo"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El art. 10, num. 4 del Decreto 1290 asigna a las secretarías resolver reclamaciones sobre traslados de estudiantes entre establecimientos, no sobre notas de un área",
+   "B": "El rector no modifica valoraciones por resolución; las reclamaciones siguen las instancias y procedimientos que el SIEE fijó, y decide el consejo directivo",
+   "C": "El SIEE debe prever instancias y procedimientos de reclamación (art. 4, num. 10) y el consejo directivo es la instancia decisoria institucional (art. 11, num. 7)"
+  },
+  "tipo_por_opcion": {
+   "A": "Silla equivocada",
+   "B": "Actuación fuera de competencia",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El SIEE debe contener «las instancias, procedimientos y mecanismos de atención y resolución de reclamaciones de padres de familia y estudiantes» (Decreto 1290 de 2009, art. 4, num. 10), y el establecimiento, a través del consejo directivo, sirve de instancia decisoria sobre reclamaciones de evaluación y promoción (art. 11, num. 7). **Interpretación.** La reclamación se tramita dentro del establecimiento y en el orden previsto (por lo común docente, comisión o coordinación, consejo directivo). La secretaría tiene otra competencia: resolver reclamaciones por traslados (art. 10, num. 4). **En este caso.** El padre tiene derecho a recibir respuesta oportuna (art. 14, num. 4); la vía es el procedimiento del SIEE, y el cálculo ya muestra 3,0 (básico). **Las trampas.** Ir directo a la secretaría confunde su competencia sobre traslados con una sobre notas; pedir al rector que «corrija» la nota salta las instancias.",
+  "recordatorio": "Reclamación de notas: instancias del SIEE y decisión final del consejo directivo; la secretaría resuelve traslados.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, arts. 4 (num. 10), 10 (num. 4), 11 (num. 7) y 14",
+  "v": true
+ },
+ {
+  "id": "PE-003",
+  "id_situacion": "PE-s02",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Evaluación y SIEE",
+  "situacion": "El docente Hernán Quiroga, de Ciencias Naturales en grado 7.° de un colegio de Duitama, planeó la unidad de mezclas con este objetivo: «diseñar y justificar un procedimiento para separar una mezcla según las propiedades de sus componentes». En la práctica, los grupos siguieron una guía paso a paso para separar agua y arena; al final, aplicó un cuestionario de diez preguntas de definición (qué es filtrar, decantar, evaporar). En su informe, Mariana escribió: «usé filtración para separar la sal del agua y funcionó porque el agua salió limpia». El laboratorio tiene dos mecheros y el grupo es de 38 estudiantes, lo que obligó a turnos de 15 minutos.",
+  "pregunta": "Para que el instrumento de evaluación sea coherente con el objetivo planeado, la decisión más ajustada del docente es…",
+  "opciones": {
+   "A": "pedir que cada grupo diseñe y justifique cómo separar arena, sal y limaduras, valorado con una rúbrica",
+   "B": "conservar el cuestionario y ampliarlo a veinte preguntas de definición para que la medición sea más confiable",
+   "C": "mantener el cuestionario y sumar puntos por el orden y la presentación del informe de laboratorio"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El objetivo pide diseñar y justificar; una mezcla nueva obliga a decidir según propiedades (solubilidad, magnetismo, tamaño), y la rúbrica hace visibles los criterios",
+   "B": "Más preguntas de definición aumentan la cantidad de evidencia sobre memoria, pero no evalúan el diseño ni la justificación que exige el objetivo",
+   "C": "El orden del informe no es lo que el objetivo declara aprender; sumar esos puntos no corrige la incoherencia entre objetivo e instrumento"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** La evaluación institucional es un proceso permanente y objetivo (Decreto 1290 de 2009, art. 1) y el SIEE debe incluir estrategias de valoración integral de los desempeños (art. 4, num. 3). Pedagógicamente, el instrumento debe pedir el mismo desempeño que declara el objetivo (alineación objetivo-actividad-instrumento). **Interpretación.** Si el objetivo usa verbos de diseño y justificación, el instrumento debe exigir producir un procedimiento y argumentarlo con propiedades, no reconocer definiciones. **En este caso.** La guía paso a paso y el cuestionario evalúan seguir instrucciones y recordar términos; una mezcla nueva con tres componentes obliga a elegir métodos y justificarlos, y la rúbrica hace explícitos los criterios. **Las trampas.** Ampliar el cuestionario mejora la confiabilidad de una medición equivocada; puntuar la presentación agrega un criterio ajeno. Los turnos de 15 minutos son un dato logístico que no decide.",
+  "recordatorio": "Verbo del objetivo = verbo del instrumento: si se pide diseñar y justificar, se evalúa diseñando y justificando.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, arts. 1 y 4; MEN, Estándares Básicos de Competencias en Ciencias Naturales (2006)",
+  "v": true
+ },
+ {
+  "id": "PE-004",
+  "id_situacion": "PE-s02",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Evaluación y SIEE",
+  "situacion": "El docente Hernán Quiroga, de Ciencias Naturales en grado 7.° de un colegio de Duitama, planeó la unidad de mezclas con este objetivo: «diseñar y justificar un procedimiento para separar una mezcla según las propiedades de sus componentes». En la práctica, los grupos siguieron una guía paso a paso para separar agua y arena; al final, aplicó un cuestionario de diez preguntas de definición (qué es filtrar, decantar, evaporar). En su informe, Mariana escribió: «usé filtración para separar la sal del agua y funcionó porque el agua salió limpia». El laboratorio tiene dos mecheros y el grupo es de 38 estudiantes, lo que obligó a turnos de 15 minutos.",
+  "pregunta": "Ante lo que escribió Mariana sobre la sal y el agua, ¿cuál retroalimentación es la más formativa?",
+  "opciones": {
+   "A": "anotar «incorrecto, era evaporación» junto a la nota del informe, para que identifique el error de inmediato",
+   "B": "preguntarle qué pasa con la sal disuelta al cruzar el filtro y cómo comprobarlo, y dejarla reentregar",
+   "C": "explicar en el tablero a todo el grupo los métodos correctos y repetir la práctica con la misma guía"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Da la respuesta y una nota, pero no ataca la idea de que «agua limpia» equivale a agua sin sal; Mariana puede corregir sin entender la solubilidad",
+   "B": "La pregunta apunta a la concepción alternativa (lo disuelto no se ve), la invita a diseñar una comprobación y la reentrega permite usar la retroalimentación",
+   "C": "Una explicación general y la misma guía no atienden la concepción concreta de Mariana ni le exigen revisar su propio razonamiento"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** El SIEE debe prever acciones de seguimiento para el mejoramiento de los desempeños durante el año (Decreto 1290 de 2009, art. 4, num. 4) y el estudiante tiene derecho a recibir asesoría y acompañamiento de los docentes para superar sus debilidades (art. 12, num. 4). **Interpretación.** La retroalimentación formativa describe la brecha entre lo producido y el criterio, y da una acción para cerrarla que el estudiante debe ejecutar. **En este caso.** El error de Mariana es conceptual: cree que la sal se retiene porque el agua se ve limpia. Preguntarle qué ocurre con lo disuelto y cómo comprobarlo (por ejemplo, evaporando una muestra) la obliga a revisar la idea, y la reentrega cierra el ciclo. **Las trampas.** Escribir «era evaporación» es correcto en el contenido pero no formativo; la explicación al grupo es válida, pero no atiende su concepción ni le exige actuar.",
+  "recordatorio": "Retroalimentar es abrir la brecha y dar una tarea para cerrarla, no solo dar la respuesta correcta.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, arts. 4 (num. 4) y 12 (num. 4)",
+  "v": true
+ },
+ {
+  "id": "PE-005",
+  "id_situacion": "PE-s03",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Evaluación y SIEE",
+  "situacion": "En un colegio de Barrancabermeja, la docente Liliana Ortiz es directora del grado 10.°B. Brayan repite 10.° porque el año anterior no fue promovido; al cierre del primer periodo tiene desempeño superior en todas las áreas y su madre pide que «lo pasen a once». En el mismo grupo, Camila faltó a 26 de las 120 sesiones anuales de Matemáticas; 10 de esas faltas tienen excusa médica aceptada. El SIEE establece que un estudiante no aprueba un área si su inasistencia injustificada es igual o superior al 15 % de las sesiones programadas. El grupo tiene 35 estudiantes y la docente orienta también Estadística en 11.°.",
+  "pregunta": "Frente a la solicitud de la madre de Brayan, la actuación que se ajusta al Decreto 1290 de 2009 es…",
+  "opciones": {
+   "A": "descartarla, porque la promoción anticipada no procede para estudiantes que repiten el grado",
+   "B": "que la comisión de evaluación y promoción la decida directamente y la comunique a la familia en ese mismo periodo",
+   "C": "que el consejo académico, previo consentimiento materno, la recomiende en el primer periodo al consejo directivo"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El decreto no excluye a los repitentes; por el contrario, ordena adoptar criterios y procesos para facilitar la promoción de quienes no la obtuvieron el año anterior",
+   "B": "La comisión no es la instancia que el art. 7 señala: recomienda el consejo académico y decide el consejo directivo, que consigna la decisión en su acta",
+   "C": "El art. 7 fija el primer periodo, el consentimiento de los padres, la recomendación del consejo académico y la decisión en acta del consejo directivo"
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Silla equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Durante el primer periodo del año escolar, el consejo académico, previo consentimiento de los padres, recomienda ante el consejo directivo la promoción anticipada del estudiante con rendimiento superior; la decisión se consigna en el acta del consejo directivo y, si es positiva, en el registro escolar (Decreto 1290 de 2009, art. 7). El mismo artículo exige criterios y procesos para facilitar la promoción de quienes no la obtuvieron el año anterior. **Interpretación.** Los repitentes no están excluidos; el propio decreto ordena facilitar su promoción. **En este caso.** Brayan repite 10.° y tiene desempeño superior al cierre del primer periodo; procede estudiar su caso por la vía del art. 7. **Las trampas.** Negar por ser repitente invierte la regla; dejar la decisión a la comisión cambia la instancia. La cantidad de estudiantes y la otra asignatura de la docente son datos de relleno.",
+  "recordatorio": "Promoción anticipada: primer periodo, padres consienten, consejo académico recomienda, consejo directivo decide.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, art. 7",
+  "v": true
+ },
+ {
+  "id": "PE-006",
+  "id_situacion": "PE-s03",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Evaluación y SIEE",
+  "situacion": "En un colegio de Barrancabermeja, la docente Liliana Ortiz es directora del grado 10.°B. Brayan repite 10.° porque el año anterior no fue promovido; al cierre del primer periodo tiene desempeño superior en todas las áreas y su madre pide que «lo pasen a once». En el mismo grupo, Camila faltó a 26 de las 120 sesiones anuales de Matemáticas; 10 de esas faltas tienen excusa médica aceptada. El SIEE establece que un estudiante no aprueba un área si su inasistencia injustificada es igual o superior al 15 % de las sesiones programadas. El grupo tiene 35 estudiantes y la docente orienta también Estadística en 11.°.",
+  "pregunta": "Aplicando el criterio del SIEE, ¿qué ocurre con Camila en Matemáticas por inasistencia?",
+  "opciones": {
+   "A": "no se configura la causal: las 16 faltas injustificadas son el 13,3 % de las 120 sesiones",
+   "B": "se configura la causal: sus 26 faltas equivalen al 21,7 % de las 120 sesiones",
+   "C": "no se configura la causal: las 16 faltas injustificadas son el 14,5 % de 110 sesiones"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El SIEE cuenta solo la inasistencia injustificada sobre las sesiones programadas: (26 − 10) ÷ 120 = 0,133, es decir 13,3 %, por debajo del 15 %",
+   "B": "Incluye las 10 faltas con excusa aceptada, que el criterio institucional excluye; por eso llega al 21,7 % y concluye mal",
+   "C": "Llega a la conclusión correcta, pero resta las faltas excusadas del denominador; el SIEE toma como base todas las sesiones programadas"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Paso omitido",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** Cada establecimiento define en el SIEE los criterios de promoción y «el porcentaje de asistencia que incida en la promoción del estudiante» (Decreto 1290 de 2009, art. 6). No hay un porcentaje nacional: rige el que fijó el SIEE, con sus condiciones. **Interpretación.** Aquí el SIEE habla de inasistencia injustificada y la mide sobre las sesiones programadas. **En este caso.** Faltas injustificadas = 26 − 10 = 16. Porcentaje = 16 ÷ 120 = 13,3 %, menor que 15 %: la causal no se configura. **Las trampas.** Contar las 26 faltas da 21,7 % y lleva a la conclusión opuesta; dividir 16 entre 110 da 14,5 %, misma conclusión con una base que el SIEE no usa. Que la docente oriente Estadística en 11.° no influye.",
+  "recordatorio": "Asistencia: rige el porcentaje y la base que fijó el SIEE; las faltas excusadas no cuentan si el criterio dice «injustificada».",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, art. 6; cálculo verificado con Python (pe_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "PE-007",
+  "id_situacion": "PE-s04",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Evaluación y SIEE",
+  "situacion": "La docente Marcela Peñuela orienta Química en 10.° en una institución de Fusagasugá. Sus estudiantes analizan el pH y la turbidez de la quebrada vecina y presentan un informe. Su rúbrica tiene cuatro criterios (procedimiento, datos, conclusiones, presentación) y tres niveles descritos como «bueno», «regular» y «malo». El SIEE asigna a la autoevaluación el 10 % de la nota del periodo. Andrés se autoevaluó con 5,0, aunque su informe no relaciona el pH medido con la presencia de vertimientos y sus datos no tienen unidades. La salida de campo se hizo un sábado con apoyo de la junta de acción comunal.",
+  "pregunta": "¿Qué ajuste a la rúbrica mejora más su valor formativo y su coherencia con el propósito del informe?",
+  "opciones": {
+   "A": "agregar un quinto nivel, «excelente», para distinguir mejor los informes sobresalientes de los demás del grupo",
+   "B": "cambiar «bueno, regular, malo» por descriptores observables, como relacionar el pH con posibles vertimientos",
+   "C": "dar más peso al criterio de presentación, porque es el que los estudiantes controlan mejor"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Un nivel más con otra etiqueta valorativa no dice qué distingue un desempeño de otro; la rúbrica sigue sin criterios observables",
+   "B": "Los descriptores observables dicen al estudiante qué debe hacer para pasar de nivel y permiten valorar de manera objetiva y comparable",
+   "C": "Aumentar el peso de la presentación desplaza el foco del propósito científico (interpretar datos) hacia un aspecto formal"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** La evaluación institucional debe ser permanente y objetiva (Decreto 1290 de 2009, art. 1), y el estudiante tiene derecho a conocer desde el inicio los criterios, procedimientos e instrumentos (art. 12, num. 2). **Interpretación.** Una rúbrica es objetiva y formativa cuando sus niveles describen evidencias observables; las etiquetas valorativas («bueno», «malo») no dicen qué se espera. **En este caso.** Descriptores como «relaciona el pH medido con posibles vertimientos y reporta datos con unidades» permiten valorar a Andrés y le indican qué mejorar. **Las trampas.** Un nivel adicional con otra etiqueta mantiene el problema; ponderar más la presentación premia lo formal sobre lo científico. El apoyo de la junta de acción comunal no decide nada sobre la rúbrica.",
+  "recordatorio": "Rúbrica útil = descriptores observables por nivel, no adjetivos.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, arts. 1 y 12",
+  "v": true
+ },
+ {
+  "id": "PE-008",
+  "id_situacion": "PE-s04",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Evaluación y SIEE",
+  "situacion": "La docente Marcela Peñuela orienta Química en 10.° en una institución de Fusagasugá. Sus estudiantes analizan el pH y la turbidez de la quebrada vecina y presentan un informe. Su rúbrica tiene cuatro criterios (procedimiento, datos, conclusiones, presentación) y tres niveles descritos como «bueno», «regular» y «malo». El SIEE asigna a la autoevaluación el 10 % de la nota del periodo. Andrés se autoevaluó con 5,0, aunque su informe no relaciona el pH medido con la presencia de vertimientos y sus datos no tienen unidades. La salida de campo se hizo un sábado con apoyo de la junta de acción comunal.",
+  "pregunta": "Sobre la autoevaluación de 5,0 que registró Andrés, ¿qué actuación es la más ajustada al Decreto 1290 y al SIEE?",
+  "opciones": {
+   "A": "suprimir la autoevaluación del periodo, porque resultó poco confiable frente a la evidencia del informe",
+   "B": "registrar el 5,0 sin discusión, porque la autoevaluación es un derecho del estudiante que no puede revisarse",
+   "C": "contrastar con Andrés su autoevaluación frente a la rúbrica y mantener el 10 % que fija el SIEE"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El SIEE debe incluir procesos de autoevaluación de los estudiantes; el docente no puede eliminarlos por su cuenta porque un resultado no coincida",
+   "B": "Que la autoevaluación esté prevista no impide usarla como ejercicio de reflexión con criterios; registrarla sin diálogo pierde su sentido formativo",
+   "C": "El diálogo con criterios convierte la autoevaluación en aprendizaje y respeta el peso que el SIEE le asignó, sin que la docente lo modifique"
+  },
+  "tipo_por_opcion": {
+   "A": "Actuación fuera de competencia",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El SIEE debe contener «los procesos de autoevaluación de los estudiantes» (Decreto 1290 de 2009, art. 4, num. 5) y las acciones para que directivos y docentes cumplan los procesos evaluativos estipulados (num. 7). **Interpretación.** La autoevaluación es parte obligatoria del sistema y su peso lo fija el SIEE; su valor está en que el estudiante compare su trabajo con criterios explícitos. **En este caso.** La docente revisa con Andrés la rúbrica (pH sin relación con vertimientos, datos sin unidades), le pide justificar su valoración y conserva el 10 % que el SIEE asigna. **Las trampas.** Suprimirla viola el SIEE; aceptarla sin diálogo la vuelve un trámite. Ninguna de las dos usa la autoevaluación para aprender. El día de la salida de campo es irrelevante.",
+  "recordatorio": "La autoevaluación es obligatoria en el SIEE: se dialoga con criterios y se respeta el peso fijado.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, art. 4 (num. 5 y 7)",
+  "v": true
+ },
+ {
+  "id": "PE-009",
+  "id_situacion": "PE-s05",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Planeación y currículo",
+  "situacion": "El docente Wilmer Ardila prepara la secuencia de función lineal para 8.° en un colegio de Sogamoso. Su plan inicia con la definición y = mx + b, sigue con veinte ejercicios de graficar a partir de la ecuación y cierra con un problema de tarifas de mototaxi. La coordinadora le pide alinear la secuencia con los referentes nacionales y le comenta que «los DBA reemplazaron a los estándares, así que planee solo con los DBA de octavo». El aula tiene un video beam y los estudiantes llevan cuaderno cuadriculado. En el grupo hay dos estudiantes que llegaron trasladados de otro municipio en marzo.",
+  "pregunta": "¿Qué reorganización de la secuencia es la más coherente con el enfoque por competencias de los estándares de matemáticas?",
+  "opciones": {
+   "A": "iniciar con las tarifas de mototaxi para tabular, graficar y hallar la tasa constante, formalizar después y transferir a otro plan tarifario",
+   "B": "mantener el orden previsto y duplicar los ejercicios de graficación, porque la fluidez algebraica es previa a la modelación",
+   "C": "sustituir el problema final por una aplicación de graficación proyectada en el video beam, para mostrar muchas rectas en poco tiempo"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Partir de la situación permite modelar la variación, reconocer la razón de cambio constante y luego formalizar; la transferencia final evidencia la competencia",
+   "B": "Más ejercicios refuerzan procedimientos, pero dejan la modelación como apéndice; los estándares proponen el problema como contexto y fuente de los conceptos",
+   "C": "La herramienta muestra gráficas, pero sin una situación que modelar no se trabaja la relación entre fenómeno, tabla, gráfica y ecuación"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Los Estándares Básicos de Competencias en Matemáticas (MEN, 2006) se organizan en pensamientos (entre ellos, el variacional) y procesos generales (formular y resolver problemas, modelar, comunicar, razonar, ejercitar procedimientos); el problema es el contexto desde el que se construyen los conceptos. **Interpretación.** Una secuencia por competencias parte de una situación, pasa por varias representaciones y formaliza después; la transferencia a un caso nuevo muestra si el estudiante comprendió. **En este caso.** Las tarifas permiten tabular, graficar, encontrar la tasa constante (m) y el cobro fijo (b), formalizar y comparar con otro plan. **Las trampas.** Duplicar ejercicios mantiene el problema al final; la aplicación sin situación es tecnología sin modelación. El video beam y los estudiantes trasladados no deciden la secuencia.",
+  "recordatorio": "Competencias: situación → representaciones → formalización → transferencia.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+  "v": true
+ },
+ {
+  "id": "PE-010",
+  "id_situacion": "PE-s05",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Planeación y currículo",
+  "situacion": "El docente Wilmer Ardila prepara la secuencia de función lineal para 8.° en un colegio de Sogamoso. Su plan inicia con la definición y = mx + b, sigue con veinte ejercicios de graficar a partir de la ecuación y cierra con un problema de tarifas de mototaxi. La coordinadora le pide alinear la secuencia con los referentes nacionales y le comenta que «los DBA reemplazaron a los estándares, así que planee solo con los DBA de octavo». El aula tiene un video beam y los estudiantes llevan cuaderno cuadriculado. En el grupo hay dos estudiantes que llegaron trasladados de otro municipio en marzo.",
+  "pregunta": "Sobre el comentario de la coordinadora acerca de los DBA y los estándares, la respuesta mejor fundamentada es que…",
+  "opciones": {
+   "A": "los estándares solo orientan las pruebas Saber, de modo que el plan de aula debe construirse con los DBA",
+   "B": "los DBA son de obligatorio cumplimiento literal y sustituyen los estándares y lineamientos curriculares",
+   "C": "los DBA precisan aprendizajes por grado en coherencia con los estándares, que siguen siendo referente"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Los estándares no se limitan a las pruebas: el Decreto 1290 los toma como referente del desempeño básico en la evaluación institucional",
+   "B": "El MEN presenta los DBA como una herramienta articulada con los lineamientos y los estándares, no como su reemplazo ni como currículo completo",
+   "C": "Los DBA detallan por grado lo que plantean los estándares por grupos de grados; el desempeño básico se define con referencia a los estándares (Decreto 1290, art. 5)"
+  },
+  "tipo_por_opcion": {
+   "A": "Silla equivocada",
+   "B": "Concepción alternativa",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El Decreto 1290 de 2009 (art. 5) define el desempeño básico como la superación de los desempeños necesarios en las áreas obligatorias «teniendo como referente los estándares básicos, las orientaciones y lineamientos expedidos por el Ministerio» y lo establecido en el PEI. La Ley 115 de 1994 (art. 78) asigna al MEN el diseño de los lineamientos generales del currículo. **Interpretación.** Los DBA, publicados por el MEN, explicitan aprendizajes por grado y se articulan con los estándares (formulados por grupos de grados) y los lineamientos; no los derogan. **En este caso.** Wilmer planea con los estándares del grupo 8.°-9.° y usa los DBA de 8.° para precisar evidencias. **Las trampas.** Decir que los estándares solo sirven para las pruebas ignora su papel en el SIEE; decir que los DBA sustituyen todo es una concepción común pero errada.",
+  "recordatorio": "DBA precisan por grado; estándares y lineamientos siguen siendo referente.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, art. 5; Ley 115 de 1994, art. 78; MEN, Derechos Básicos de Aprendizaje",
+  "v": true
+ },
+ {
+  "id": "PE-011",
+  "id_situacion": "PE-s06",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Planeación y currículo",
+  "situacion": "En una institución de básica secundaria de Chiquinquirá, el plan de estudios de 9.° tiene 30 horas semanales: 25 de áreas obligatorias y fundamentales y 5 de asignaturas optativas. Tras un incendio forestal cercano, el rector propone crear una «Cátedra ambiental» de 2 horas. Se discuten tres opciones: (1) crearla como optativa tomando 2 horas de Ciencias Naturales; (2) crearla como asignatura del área de Ciencias Naturales y Educación Ambiental, con esas mismas 2 horas; (3) añadirla como optativa ampliando la semana a 32 horas. La docente Yamile Rincón, de Biología, lidera el PRAE desde hace tres años y el colegio tiene un vivero.",
+  "pregunta": "¿Cuál de las tres opciones respeta el mínimo que la Ley 115 de 1994 fija para las áreas obligatorias y fundamentales en la básica?",
+  "opciones": {
+   "A": "la opción 3, porque no quita horas a ninguna área y las fundamentales conservan sus 25 horas",
+   "B": "la opción 2, porque las áreas fundamentales mantienen 25 de 30 horas, es decir, el 83,3 %",
+   "C": "la opción 1, porque la educación ambiental es un tema de enseñanza obligatoria según el artículo 14"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Conserva las 25 horas, pero sobre 32 horas totales representan 78,1 %, por debajo del 80 % que exige el art. 23",
+   "B": "Al quedar dentro del área de Ciencias Naturales y Educación Ambiental, las fundamentales siguen en 25 ÷ 30 = 83,3 % ≥ 80 %",
+   "C": "Como optativa, las fundamentales bajan a 23 ÷ 30 = 76,7 %; que el tema sea obligatorio no lo convierte en área fundamental"
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** En la educación básica, las áreas obligatorias y fundamentales comprenden un mínimo del 80 % del plan de estudios, y una de ellas es Ciencias Naturales y Educación Ambiental (Ley 115 de 1994, art. 23). La protección del ambiente es enseñanza obligatoria, pero no exige asignatura específica: se incorpora al currículo y se desarrolla en todo el plan de estudios (art. 14, parágrafo 1). **Interpretación.** La comparación se hace sobre el total de horas del plan. **En este caso.** Opción 1: 23 ÷ 30 = 76,7 % (incumple). Opción 2: 25 ÷ 30 = 83,3 % (cumple). Opción 3: 25 ÷ 32 = 78,1 % (incumple). **Las trampas.** La opción 3 parece inocua porque «no quita horas», pero cambia la base; la opción 1 confunde tema obligatorio con área fundamental. El vivero y la antigüedad del PRAE son relleno.",
+  "recordatorio": "El 80 % de áreas fundamentales se mide sobre el total del plan: si crece la base, también cuenta.",
+  "dificultad": 3,
+  "fuente": "Ley 115 de 1994, arts. 14 y 23; cálculo verificado con Python (pe_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "PE-012",
+  "id_situacion": "PE-s06",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Planeación y currículo",
+  "situacion": "En una institución de básica secundaria de Chiquinquirá, el plan de estudios de 9.° tiene 30 horas semanales: 25 de áreas obligatorias y fundamentales y 5 de asignaturas optativas. Tras un incendio forestal cercano, el rector propone crear una «Cátedra ambiental» de 2 horas. Se discuten tres opciones: (1) crearla como optativa tomando 2 horas de Ciencias Naturales; (2) crearla como asignatura del área de Ciencias Naturales y Educación Ambiental, con esas mismas 2 horas; (3) añadirla como optativa ampliando la semana a 32 horas. La docente Yamile Rincón, de Biología, lidera el PRAE desde hace tres años y el colegio tiene un vivero.",
+  "pregunta": "Para cumplir la enseñanza ambiental como la plantea el parágrafo del artículo 14 de la Ley 115, la propuesta más ajustada de Yamile es…",
+  "opciones": {
+   "A": "un problema común (el riesgo de incendio) que cada área aborde desde sus competencias, con criterios propios de evaluación",
+   "B": "asignar la educación ambiental solo a Ciencias Naturales, porque el nombre del área la incluye expresamente",
+   "C": "programar una semana ambiental anual con jornadas de siembra en el vivero y una feria de carteles"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Desarrolla el tema a través del plan de estudios: Matemáticas modela datos de incendios, Sociales analiza usos del suelo y cada área evalúa lo suyo",
+   "B": "El nombre del área no agota la obligación; el parágrafo pide incorporar el tema al currículo y desarrollarlo a través de todo el plan de estudios",
+   "C": "Las jornadas son valiosas, pero un evento anual aislado no incorpora el tema al currículo ni a la evaluación de las áreas"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** La protección del ambiente es de enseñanza obligatoria (Ley 115 de 1994, art. 14, lit. c) y, según el parágrafo 1, no exige asignatura específica: debe incorporarse al currículo y desarrollarse a través de todo el plan de estudios. **Interpretación.** Transversalizar es organizar el trabajo de varias áreas alrededor de un problema real, con aportes y evaluación de cada una, no delegarlo en un área ni reducirlo a eventos. **En este caso.** El riesgo de incendio permite que Matemáticas trabaje estadística de datos, Ciencias el ciclo del fuego y los ecosistemas, Lenguaje la argumentación y Sociales el ordenamiento del territorio, cada una con sus criterios. **Las trampas.** Encargarlo solo a Ciencias contradice «todo el plan de estudios»; la semana ambiental es una buena actividad, pero no basta para cumplir el parágrafo.",
+  "recordatorio": "Transversal = un problema real trabajado y evaluado por varias áreas, no un evento ni una sola materia.",
+  "dificultad": 3,
+  "fuente": "Ley 115 de 1994, art. 14 (lit. c y parágrafo 1)",
+  "v": true
+ },
+ {
+  "id": "PE-013",
+  "id_situacion": "PE-s07",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Planeación y currículo",
+  "situacion": "En una institución rural de San Vicente de Chucurí, el docente Óscar Mendivelso orienta Matemáticas en 10.°. Muchas familias cultivan cacao y venden a intermediarios. Óscar quiere un proyecto con la pregunta «¿cuánto nos cuesta producir un kilo de cacao seco y a qué precio conviene vender?», en el que los estudiantes recojan datos de sus fincas, calculen costos unitarios y presenten sus conclusiones a la asociación de productores. Los grupos serán de cuatro. En una experiencia anterior, en un grupo de cuatro una sola estudiante hizo todos los cálculos y los demás recibieron la misma nota. El colegio queda a 40 minutos de la cabecera municipal.",
+  "pregunta": "¿Qué decisión de planeación hace que la propuesta funcione como aprendizaje basado en proyectos y no como una actividad de aplicación?",
+  "opciones": {
+   "A": "dar a los grupos una ficha con datos ya calculados de una finca modelo para que el resultado sea comparable",
+   "B": "dejar el proyecto para la última semana del periodo, cuando ya se hayan visto todos los temas del plan",
+   "C": "mantener la pregunta auténtica, la recolección de datos reales y un producto presentado a la asociación"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Unificar datos facilita comparar, pero elimina la indagación y la toma de decisiones con información real, que son el núcleo del proyecto",
+   "B": "Ubicarlo al final lo convierte en aplicación de lo ya enseñado; en ABP el proyecto es el contexto donde se construyen los aprendizajes",
+   "C": "Pregunta auténtica, indagación con datos propios y un producto con audiencia real son los rasgos que distinguen el ABP de un ejercicio de aplicación"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El currículo comprende criterios, planes, metodologías y procesos que contribuyen a la formación integral y a la identidad cultural nacional, regional y local (Ley 115 de 1994, art. 76), y el PEI debe responder a las necesidades de la comunidad y la región (art. 73, parágrafo). **Interpretación.** El aprendizaje basado en proyectos organiza la enseñanza alrededor de una pregunta auténtica, exige indagación con información real, decisiones de los estudiantes y un producto que se comunica a una audiencia. **En este caso.** Costos del cacao con datos de las fincas y presentación a la asociación cumplen esos rasgos y conectan con proporcionalidad y estadística. **Las trampas.** La ficha con datos dados suprime la indagación; dejarlo para el final lo convierte en aplicación. La distancia a la cabecera es un dato de contexto que no decide.",
+  "recordatorio": "ABP: pregunta auténtica, datos reales, decisiones del grupo y producto para una audiencia real.",
+  "dificultad": 3,
+  "fuente": "Ley 115 de 1994, arts. 73 y 76",
+  "v": true
+ },
+ {
+  "id": "PE-014",
+  "id_situacion": "PE-s07",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Planeación y currículo",
+  "situacion": "En una institución rural de San Vicente de Chucurí, el docente Óscar Mendivelso orienta Matemáticas en 10.°. Muchas familias cultivan cacao y venden a intermediarios. Óscar quiere un proyecto con la pregunta «¿cuánto nos cuesta producir un kilo de cacao seco y a qué precio conviene vender?», en el que los estudiantes recojan datos de sus fincas, calculen costos unitarios y presenten sus conclusiones a la asociación de productores. Los grupos serán de cuatro. En una experiencia anterior, en un grupo de cuatro una sola estudiante hizo todos los cálculos y los demás recibieron la misma nota. El colegio queda a 40 minutos de la cabecera municipal.",
+  "pregunta": "Para que el proyecto permita valorar el aprendizaje matemático de cada estudiante, y no solo el producto del grupo, conviene…",
+  "opciones": {
+   "A": "asignar la misma nota a los cuatro integrantes, porque en el trabajo cooperativo el resultado es siempre de todos",
+   "B": "combinar el producto grupal con evidencias individuales, como explicar un cálculo propio o llevar una bitácora",
+   "C": "sustituir la valoración del proyecto por un examen individual de proporcionalidad al final del periodo"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La interdependencia no elimina la responsabilidad individual; la experiencia anterior muestra que la nota común ocultó quién aprendió",
+   "B": "Las evidencias individuales permiten valorar a cada estudiante con los criterios del área sin perder el producto colectivo",
+   "C": "Un examen desconectado del proyecto evalúa algo distinto de lo trabajado y desaprovecha la evidencia del proceso"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** El estudiante tiene derecho a ser evaluado de manera integral en sus aspectos académicos, personales y sociales (Decreto 1290 de 2009, art. 12, num. 1), y el SIEE debe definir estrategias de valoración integral de los desempeños (art. 4, num. 3). **Interpretación.** El trabajo cooperativo requiere interdependencia y responsabilidad individual; por eso la evaluación combina producto grupal y evidencias de cada integrante. **En este caso.** Si cada estudiante explica oralmente un costo unitario, registra su parte en una bitácora y responde preguntas sobre la tabla de su finca, el docente sabe quién domina la proporcionalidad. **Las trampas.** La nota común repite el problema ya vivido; el examen final desconectado cambia el objeto de evaluación. Que los grupos sean de cuatro no decide la respuesta.",
+  "recordatorio": "Trabajo en grupo, valoración también individual: producto común más evidencias de cada uno.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, arts. 4 (num. 3) y 12 (num. 1)",
+  "v": true
+ },
+ {
+  "id": "PE-015",
+  "id_situacion": "PE-s08",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Planeación y currículo",
+  "situacion": "La docente Daniela Suescún llega a orientar Química en 11.° en una institución de Málaga (Santander) cuyo PEI tiene énfasis en formación agroambiental. Trae el plan de su colegio anterior, urbano y de enfoque preuniversitario. El plan de estudios institucional de 11.° fija desempeños sobre estequiometría y soluciones, contextualizados en suelos y fertilizantes. En agosto, el rector le pide dedicar todo el tercer periodo a resolver simulacros tipo Saber 11 «para subir el puntaje del colegio». El laboratorio fue dotado el año pasado con una balanza analítica y el grupo tiene 29 estudiantes.",
+  "pregunta": "Respecto del plan que trae de su colegio anterior, la actuación más ajustada de Daniela es…",
+  "opciones": {
+   "A": "alinear su planeación con el plan de estudios y el PEI de la institución, contextualizando con suelos y fertilizantes",
+   "B": "conservar su plan, porque los estándares son nacionales y garantizan los mismos aprendizajes en cualquier colegio del país",
+   "C": "sustituir los contenidos de química por actividades productivas de la granja, para responder al énfasis del PEI"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El plan de estudios de cada institución, conforme a su PEI y a los lineamientos, fija objetivos, metodología, tiempos y criterios de evaluación; la docente planea dentro de él",
+   "B": "Los estándares son referente común, pero cada institución concreta su plan de estudios según su PEI; traer un plan ajeno desconoce esa autonomía",
+   "C": "El énfasis del PEI contextualiza el área, no la reemplaza: la química sigue siendo área obligatoria con sus desempeños"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Cada establecimiento elabora su plan de estudios conforme a los lineamientos del MEN y a su PEI, y en él define objetivos por niveles, grados y áreas, metodología, distribución del tiempo y criterios de evaluación (Ley 115 de 1994, arts. 78 y 79). La autonomía escolar se ejerce dentro de los límites de la ley y del PEI (art. 77). **Interpretación.** El docente no trae un plan propio: aterriza el plan institucional en su aula, con los estándares como referente. **En este caso.** Daniela trabaja estequiometría y soluciones con problemas de dosificación de fertilizantes y análisis de suelos, como pide el plan. **Las trampas.** «Los estándares son nacionales» es cierto, pero no anula el plan institucional; sustituir química por granja confunde contextualizar con reemplazar. La balanza y el tamaño del grupo son relleno.",
+  "recordatorio": "El docente concreta el plan de estudios de su institución; el PEI contextualiza, no reemplaza el área.",
+  "dificultad": 3,
+  "fuente": "Ley 115 de 1994, arts. 77, 78 y 79",
+  "v": true
+ },
+ {
+  "id": "PE-016",
+  "id_situacion": "PE-s08",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Planeación y currículo",
+  "situacion": "La docente Daniela Suescún llega a orientar Química en 11.° en una institución de Málaga (Santander) cuyo PEI tiene énfasis en formación agroambiental. Trae el plan de su colegio anterior, urbano y de enfoque preuniversitario. El plan de estudios institucional de 11.° fija desempeños sobre estequiometría y soluciones, contextualizados en suelos y fertilizantes. En agosto, el rector le pide dedicar todo el tercer periodo a resolver simulacros tipo Saber 11 «para subir el puntaje del colegio». El laboratorio fue dotado el año pasado con una balanza analítica y el grupo tiene 29 estudiantes.",
+  "pregunta": "Frente a la solicitud del rector sobre los simulacros, ¿cuál es la respuesta pedagógica mejor fundamentada?",
+  "opciones": {
+   "A": "negarse a usar ítems tipo Saber, porque la prueba es externa y no forma parte del plan de estudios",
+   "B": "dedicar el tercer periodo a los simulacros, porque los resultados externos también evalúan a la institución",
+   "C": "integrar ítems tipo Saber en las unidades del plan como evaluación formativa y ajustar con sus resultados"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Desaprovecha una herramienta útil: los resultados externos sirven para mejorar, y el MEN y el ICFES evalúan con base en los estándares",
+   "B": "Los resultados externos importan, pero sustituir un periodo por simulacros desplaza los desempeños del plan de estudios que deben valorarse",
+   "C": "Usar ítems de ese formato dentro de las unidades prepara para la prueba sin abandonar el plan, y el análisis de errores orienta el mejoramiento"
+  },
+  "tipo_por_opcion": {
+   "A": "Inacción o dilación",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La evaluación nacional la realizan el MEN y el ICFES con base en los estándares (Decreto 1290 de 2009, art. 1), y el establecimiento debe analizar periódicamente sus resultados para identificar prácticas que afecten el desempeño e introducir modificaciones (art. 11, num. 8). La Ley 115 (art. 79) exige que el plan de estudios tenga objetivos, metodología y criterios de evaluación por grado y área. **Interpretación.** La preparación para la prueba externa se hace integrándola al plan, no reemplazándolo. **En este caso.** Daniela incluye ítems contextualizados de estequiometría en cada unidad, analiza los errores frecuentes y ajusta la enseñanza. **Las trampas.** Rechazar los ítems por ser «externos» desconoce el uso de los resultados; convertir el periodo en simulacros sacrifica los desempeños del plan.",
+  "recordatorio": "Saber 11 se prepara dentro del plan de estudios y con análisis de resultados, no en su lugar.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, arts. 1 y 11 (num. 8); Ley 115 de 1994, art. 79",
+  "v": true
+ },
+ {
+  "id": "PE-017",
+  "id_situacion": "PE-s09",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Inclusión y diversidad",
+  "situacion": "Samuel, de 12 años y con baja visión certificada, se matricula en mayo en el grado 6.° de una institución oficial de Pamplona, al llegar con su familia desde Cúcuta. El docente de Matemáticas, Fabio Romero, está iniciando la unidad de geometría (clasificación de polígonos y cálculo de perímetros). La coordinadora le comenta que «el PIAR se hace en el primer trimestre, así que para Samuel toca esperar al otro año». El colegio cuenta con una docente de apoyo que atiende tres sedes, y Samuel trae un informe pedagógico de su colegio anterior. Su hermana menor ingresó a 2.° en la misma sede.",
+  "pregunta": "Sobre la elaboración del PIAR de Samuel, ¿qué establece el Decreto 1421 de 2017?",
+  "opciones": {
+   "A": "que debe esperar al primer trimestre del año siguiente, porque el PIAR se elabora únicamente durante ese periodo",
+   "B": "que, por matricularse en el transcurso del año, el PIAR debe elaborarse en un término no mayor a 30 días",
+   "C": "que la docente de apoyo lo elabora sola cuando su agenda en las tres sedes se lo permita"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Aplica la regla general (primer trimestre) donde el decreto prevé una excepción para quienes llegan en el transcurso del año",
+   "B": "El parágrafo 1 del art. 2.3.3.5.2.3.5 prevé un término no mayor a 30 días para los estudiantes que se matriculan durante el año",
+   "C": "El PIAR lo lideran los docentes de aula con la docente de apoyo, la familia y el estudiante; la agenda no suspende el plazo"
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Correcta",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** El PIAR se elabora durante el primer trimestre del año escolar y se actualiza anualmente; para quienes se matriculan en el transcurso del año se contempla un término no mayor a treinta días (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5 y su parágrafo 1, modificado por el Decreto 1421 de 2017). Su diseño lo lideran los docentes de aula con el docente de apoyo, la familia y el estudiante. **Interpretación.** El primer trimestre es la regla general; la matrícula tardía activa la excepción del plazo de 30 días, sin aplazamiento al año siguiente. **En este caso.** Samuel llegó en mayo: Fabio y los demás docentes de aula, con la docente de apoyo y la familia, elaboran el PIAR en no más de 30 días, usando el informe pedagógico que trae. **Las trampas.** La coordinadora aplica la regla general; dejarlo solo a la docente de apoyo cambia el responsable. La hermana en 2.° es un dato de relleno.",
+  "recordatorio": "PIAR: primer trimestre como regla; matrícula durante el año, máximo 30 días.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017 (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, parágrafo 1)",
+  "v": true
+ },
+ {
+  "id": "PE-018",
+  "id_situacion": "PE-s09",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Inclusión y diversidad",
+  "situacion": "Samuel, de 12 años y con baja visión certificada, se matricula en mayo en el grado 6.° de una institución oficial de Pamplona, al llegar con su familia desde Cúcuta. El docente de Matemáticas, Fabio Romero, está iniciando la unidad de geometría (clasificación de polígonos y cálculo de perímetros). La coordinadora le comenta que «el PIAR se hace en el primer trimestre, así que para Samuel toca esperar al otro año». El colegio cuenta con una docente de apoyo que atiende tres sedes, y Samuel trae un informe pedagógico de su colegio anterior. Su hermana menor ingresó a 2.° en la misma sede.",
+  "pregunta": "En la unidad de geometría, ¿qué ajuste razonable responde mejor a la situación de Samuel?",
+  "opciones": {
+   "A": "mantener los objetivos de la unidad y ofrecer figuras en relieve, macrotipo y geoplano para medir y clasificar",
+   "B": "eximirlo de la geometría y asignarle solo ejercicios de aritmética, que puede resolver de manera oral",
+   "C": "aprobarle la unidad con una exigencia menor que la del grupo, para no afectar su promedio general del periodo"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El currículo flexible conserva los objetivos y ofrece otras formas de alcanzarlos; el material táctil y ampliado elimina la barrera de acceso visual",
+   "B": "Suprimir la geometría recorta los objetivos sin que una valoración pedagógica lo justifique; la barrera es de acceso, no de capacidad",
+   "C": "Bajar la exigencia sin un ajuste evaluativo pactado en el PIAR no garantiza el aprendizaje y desconoce el derecho a una educación de calidad"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Los ajustes razonables son acciones, adaptaciones o apoyos basados en las necesidades específicas de cada estudiante que facilitan su participación; el currículo flexible mantiene los mismos objetivos generales para todos y da diferentes oportunidades de acceder a ellos (Decreto 1421 de 2017, definiciones). **Interpretación.** Primero se eliminan barreras de acceso; los objetivos solo se modifican cuando la valoración pedagógica lo justifica y queda en el PIAR. **En este caso.** La barrera de Samuel es visual: figuras en relieve, macrotipo y geoplano le permiten clasificar polígonos y medir perímetros como el resto. **Las trampas.** Eximirlo de geometría o bajarle la exigencia parecen gestos de apoyo, pero recortan su derecho a aprender lo mismo con los apoyos adecuados.",
+  "recordatorio": "Ajuste razonable: quitar la barrera y mantener el objetivo, salvo que la valoración del PIAR diga otra cosa.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017 (definiciones de ajustes razonables y currículo flexible)",
+  "v": true
+ },
+ {
+  "id": "PE-019",
+  "id_situacion": "PE-s10",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Inclusión y diversidad",
+  "situacion": "En una institución de Bello, la docente Gloria Patiño orienta Ciencias Naturales en 8.°. Tomás se distrae con facilidad, pierde los pasos de los procedimientos de laboratorio y entrega informes incompletos, aunque explica oralmente con precisión lo que observó. La madre cuenta que tiene cita con neuropediatría en cuatro meses. El coordinador le indica a Gloria que «sin diagnóstico médico no se pueden hacer ajustes». En la práctica de densidad, Gloria ofrece al grupo la explicación en texto, video y demostración, y permite entregar el informe como texto, esquema o audio. El grupo tiene 36 estudiantes y la práctica dura dos horas.",
+  "pregunta": "Frente a la indicación del coordinador, la actuación más ajustada al Decreto 1421 de 2017 es…",
+  "opciones": {
+   "A": "esperar la cita de neuropediatría para no hacer ajustes sin soporte y evitar reclamos posteriores",
+   "B": "remitir a Tomás a orientación y suspender su participación en el laboratorio hasta que llegue el diagnóstico médico",
+   "C": "aplicar apoyos según la valoración pedagógica y activar con la docente de apoyo y la familia la ruta"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Aplaza apoyos que pueden darse ya; el decreto señala que la realización de los ajustes no depende de un diagnóstico médico de deficiencia",
+   "B": "Excluirlo del laboratorio crea una barrera adicional; ningún establecimiento puede negar ajustes razonables ni discontinuar el proceso por esa razón",
+   "C": "Los ajustes dependen de las barreras observadas, no de un diagnóstico médico; la ruta con apoyo y familia formaliza el proceso"
+  },
+  "tipo_por_opcion": {
+   "A": "Inacción o dilación",
+   "B": "Actuación fuera de competencia",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los ajustes razonables se basan en las necesidades específicas del estudiante y «su realización no depende de un diagnóstico médico de deficiencia, sino de las barreras visibles e invisibles» que se puedan presentar (Decreto 1421 de 2017, definiciones). Ningún establecimiento puede negar los ajustes razonables (art. 2.3.3.5.2.3.10 del Decreto 1075 de 2015, modificado). **Interpretación.** La valoración pedagógica basta para empezar a eliminar barreras; el diagnóstico, cuando llegue, complementa el proceso. **En este caso.** Gloria puede fraccionar el procedimiento en listas de chequeo y aprovechar la explicación oral de Tomás, y con la docente de apoyo y la familia avanzar en la ruta institucional. **Las trampas.** Esperar cuatro meses deja sin apoyo a Tomás; suspenderlo del laboratorio lo excluye. El tamaño del grupo y la duración de la práctica no deciden.",
+  "recordatorio": "Los ajustes razonables responden a barreras observadas; no esperan diagnóstico médico.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017 (definición de ajustes razonables; art. 2.3.3.5.2.3.10 del Decreto 1075 de 2015)",
+  "v": true
+ },
+ {
+  "id": "PE-020",
+  "id_situacion": "PE-s10",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Inclusión y diversidad",
+  "situacion": "En una institución de Bello, la docente Gloria Patiño orienta Ciencias Naturales en 8.°. Tomás se distrae con facilidad, pierde los pasos de los procedimientos de laboratorio y entrega informes incompletos, aunque explica oralmente con precisión lo que observó. La madre cuenta que tiene cita con neuropediatría en cuatro meses. El coordinador le indica a Gloria que «sin diagnóstico médico no se pueden hacer ajustes». En la práctica de densidad, Gloria ofrece al grupo la explicación en texto, video y demostración, y permite entregar el informe como texto, esquema o audio. El grupo tiene 36 estudiantes y la práctica dura dos horas.",
+  "pregunta": "Tomás entrega su informe de densidad como audio. Si el objetivo es relacionar masa y volumen para explicar por qué un objeto flota, Gloria debe…",
+  "opciones": {
+   "A": "descontar puntos por no entregarlo por escrito, porque el informe científico exige siempre un texto formal",
+   "B": "valorarlo con los mismos criterios conceptuales de la rúbrica, porque el formato es un medio de expresión",
+   "C": "asignarle la nota máxima por haber entregado, para reforzar su motivación con el laboratorio"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La escritura no es el objetivo declarado; además, Gloria ya ofreció el audio a todo el grupo como forma válida de entrega",
+   "B": "El diseño universal ofrece múltiples formas de expresión; lo que se valora es la relación masa-volumen, no el soporte",
+   "C": "Una nota sin criterios no informa qué aprendió Tomás y desconoce que la evaluación debe ser objetiva"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** El diseño universal del aprendizaje propone entornos, programas y materiales que todas las personas puedan usar en la mayor medida posible (Decreto 1421 de 2017, definiciones), lo que incluye múltiples formas de representación y de expresión. La evaluación institucional debe ser objetiva (Decreto 1290 de 2009, art. 1). **Interpretación.** Si el formato de entrega no es lo que el objetivo pretende evaluar, se valora la evidencia con los mismos criterios conceptuales en cualquier soporte permitido. **En este caso.** El objetivo es explicar la flotación con la relación masa-volumen; Gloria escucha el audio y aplica la rúbrica conceptual igual que a un texto. **Las trampas.** Descontar por el formato contradice la opción que ella misma ofreció; la nota máxima por entregar confunde motivar con evaluar.",
+  "recordatorio": "DUA: el formato cambia, el criterio de evaluación no.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017 (definición de diseño universal del aprendizaje); Decreto 1290 de 2009, art. 1",
+  "v": true
+ },
+ {
+  "id": "PE-021",
+  "id_situacion": "PE-s11",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Inclusión y diversidad",
+  "situacion": "El docente Andrés Cuéllar llega a una institución etnoeducativa de un resguardo nasa en el norte del Cauca para orientar Matemáticas en 7.°. La mayoría de estudiantes son bilingües (nasa yuwe y castellano) y las familias trabajan en el tul, la huerta tradicional. El cabildo y el consejo de padres participaron en la construcción del proyecto educativo de la institución. Andrés planea la unidad de proporcionalidad. En una tarea sobre semillas, Yuli resolvió «si 3 surcos llevan 45 semillas, ¿cuántas llevan 12?» con una tabla: 3→45, 6→90, 12→180, sin usar regla de tres, y explicó su procedimiento en nasa yuwe a un compañero. La sede no tiene conexión a internet.",
+  "pregunta": "Para planear la unidad conforme a los principios de la etnoeducación de la Ley 115 de 1994, la decisión más ajustada es…",
+  "opciones": {
+   "A": "construir las situaciones con sabedores y familias a partir del tul, con materiales bilingües, sin perder las competencias del área",
+   "B": "seguir el texto escolar nacional en castellano, porque las pruebas externas se presentan en esa lengua",
+   "C": "reemplazar la proporcionalidad por saberes tradicionales del tul, porque la etnoeducación prioriza lo propio"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Atiende la interculturalidad, la diversidad lingüística y la participación comunitaria, y mantiene los aprendizajes matemáticos",
+   "B": "Ignora la diversidad lingüística y la vinculación con los procesos culturales que la ley exige a la etnoeducación",
+   "C": "La etnoeducación vincula lo propio con los fines generales de la educación; no suprime los aprendizajes del área"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inacción o dilación",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** La etnoeducación se ofrece a grupos con cultura, lengua y tradiciones propias, debe estar ligada al ambiente y a los procesos productivos, sociales y culturales, y se rige por los principios generales de la educación y por criterios de integralidad, interculturalidad, diversidad lingüística, participación comunitaria, flexibilidad y progresividad (Ley 115 de 1994, arts. 55 y 56). **Interpretación.** Lo intercultural articula lo propio con los aprendizajes generales; no los sustituye ni los ignora. **En este caso.** Situaciones de siembra en el tul, construidas con sabedores y familias, materiales en nasa yuwe y castellano y las competencias de proporcionalidad. **Las trampas.** El texto nacional sin adaptación desconoce la diversidad lingüística; reemplazar la proporcionalidad confunde pertinencia cultural con renuncia al área. La falta de internet es un dato de relleno.",
+  "recordatorio": "Etnoeducación: lo propio y lo general juntos, con la comunidad y en las lenguas del grupo.",
+  "dificultad": 3,
+  "fuente": "Ley 115 de 1994, arts. 55 y 56",
+  "v": true
+ },
+ {
+  "id": "PE-022",
+  "id_situacion": "PE-s11",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Inclusión y diversidad",
+  "situacion": "El docente Andrés Cuéllar llega a una institución etnoeducativa de un resguardo nasa en el norte del Cauca para orientar Matemáticas en 7.°. La mayoría de estudiantes son bilingües (nasa yuwe y castellano) y las familias trabajan en el tul, la huerta tradicional. El cabildo y el consejo de padres participaron en la construcción del proyecto educativo de la institución. Andrés planea la unidad de proporcionalidad. En una tarea sobre semillas, Yuli resolvió «si 3 surcos llevan 45 semillas, ¿cuántas llevan 12?» con una tabla: 3→45, 6→90, 12→180, sin usar regla de tres, y explicó su procedimiento en nasa yuwe a un compañero. La sede no tiene conexión a internet.",
+  "pregunta": "¿Cómo debería valorar Andrés el procedimiento de Yuli en la tarea de las semillas?",
+  "opciones": {
+   "A": "descontarle puntos por no usar regla de tres, porque es el algoritmo que fija la unidad de proporcionalidad",
+   "B": "pedirle que repita la tarea en castellano, porque la explicación al compañero no puede verificarse",
+   "C": "reconocer la tabla de duplicaciones como razonamiento proporcional y conectarla luego con la constante 15"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Penaliza una estrategia correcta (180 semillas) por no seguir un algoritmo; los estándares valoran el razonamiento y las representaciones, no un único método",
+   "B": "La lengua de la explicación no invalida el procedimiento escrito, que es verificable; exigir el castellano desconoce la diversidad lingüística",
+   "C": "La tabla muestra que el número de semillas crece en la misma razón (45 ÷ 3 = 15 por surco); reconocerla y conectarla con la constante formaliza sin descalificar"
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los Estándares Básicos de Competencias en Matemáticas (MEN, 2006) valoran el razonamiento, la comunicación y el uso de diversas representaciones; la etnoeducación se rige, entre otros, por el criterio de diversidad lingüística (Ley 115 de 1994, art. 56). **Interpretación.** Una estrategia correcta propia es evidencia de razonamiento proporcional; el docente la reconoce y la conecta con la representación formal. **En este caso.** 3 → 45, 6 → 90, 12 → 180: cada duplicación conserva la razón, y 45 ÷ 3 = 15 semillas por surco, así que 12 × 15 = 180. La respuesta y el razonamiento son correctos. **Las trampas.** Penalizar por no usar regla de tres confunde algoritmo con competencia; exigir que repita en castellano desconoce que su procedimiento escrito es verificable.",
+  "recordatorio": "Una estrategia propia correcta es razonamiento proporcional: se reconoce y luego se conecta con la constante.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Matemáticas (2006); Ley 115 de 1994, art. 56; cálculo verificado con Python (pe_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "PE-023",
+  "id_situacion": "PE-s12",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Inclusión y diversidad",
+  "situacion": "Juan Pablo, estudiante de 10.° en un colegio de Girardot, usa silla de ruedas por una discapacidad motora; su PIAR incluye ajustes en tiempos de las prácticas y en la forma de presentar las evaluaciones escritas. El laboratorio de Física está en el segundo piso y la sede no tiene ascensor. La docente Carolina Bayona prepara una práctica de movimiento con planos inclinados. Al cierre del año, el coordinador le dice que «a Juan Pablo se le entrega el mismo boletín que a todos y ya». La familia firmó el acta de acuerdo en marzo y el estudiante es representante de grupo.",
+  "pregunta": "Para la práctica de planos inclinados en el laboratorio del segundo piso, la decisión más ajustada de Carolina es…",
+  "opciones": {
+   "A": "que Juan Pablo observe un video de la práctica mientras sus compañeros la realizan en el segundo piso",
+   "B": "trasladar la práctica a un espacio accesible y adaptar la altura del montaje para que participe en ella",
+   "C": "calificarle la práctica con la nota del informe teórico, para no exponerlo al traslado por las escaleras"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Ofrece un sustituto pasivo: lo separa de la experiencia que viven los demás y mantiene la barrera física sin resolverla",
+   "B": "Elimina la barrera física (accesibilidad) y le permite manipular el montaje en igualdad de oportunidades con el grupo",
+   "C": "Lo exime de una experiencia de aprendizaje en lugar de quitar la barrera; cambia el objetivo sin justificación pedagógica"
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** La accesibilidad comprende las medidas para asegurar el acceso al entorno físico en igualdad de condiciones con las demás personas, y los ajustes razonables facilitan la participación del estudiante; ningún establecimiento puede negarlos (Decreto 1421 de 2017, definiciones). **Interpretación.** Ante una barrera de infraestructura, la primera decisión es mover o adaptar el entorno, no apartar al estudiante de la experiencia. **En este caso.** La práctica puede hacerse en un aula del primer piso con mesas a la altura adecuada; Juan Pablo mide tiempos y ángulos como sus compañeros, con los tiempos que prevé su PIAR. **Las trampas.** El video y la nota del informe teórico parecen soluciones prácticas, pero sustituyen la participación por un sucedáneo. Que sea representante de grupo es un dato de relleno.",
+  "recordatorio": "Ante una barrera física, se adapta el espacio, no se aparta al estudiante.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017 (definiciones de accesibilidad y ajustes razonables)",
+  "v": true
+ },
+ {
+  "id": "PE-024",
+  "id_situacion": "PE-s12",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Inclusión y diversidad",
+  "situacion": "Juan Pablo, estudiante de 10.° en un colegio de Girardot, usa silla de ruedas por una discapacidad motora; su PIAR incluye ajustes en tiempos de las prácticas y en la forma de presentar las evaluaciones escritas. El laboratorio de Física está en el segundo piso y la sede no tiene ascensor. La docente Carolina Bayona prepara una práctica de movimiento con planos inclinados. Al cierre del año, el coordinador le dice que «a Juan Pablo se le entrega el mismo boletín que a todos y ya». La familia firmó el acta de acuerdo en marzo y el estudiante es representante de grupo.",
+  "pregunta": "Frente a lo que dice el coordinador sobre el cierre del año, ¿qué corresponde según el Decreto 1421 de 2017?",
+  "opciones": {
+   "A": "además del boletín común, un informe anual de competencias anexo al boletín final y a la historia escolar",
+   "B": "solo el boletín común, porque todos los estudiantes reciben los mismos informes que fija el SIEE",
+   "C": "un certificado de la EPS sobre su condición, que sustituye la valoración de los docentes para la promoción"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Como su PIAR tiene ajustes en la evaluación, recibe también el informe anual de competencias, elaborado por el docente de aula con el docente de apoyo",
+   "B": "Aplica la regla general (mismos informes del SIEE) sin la excepción para quienes tienen ajustes evaluativos en el PIAR",
+   "C": "La promoción se decide con la valoración pedagógica y el SIEE; un certificado de salud no reemplaza la evaluación de los docentes"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Regla general donde rige la excepción",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** Todos los estudiantes reciben los informes de seguimiento que fija el SIEE; además, quienes tienen PIAR con ajustes en la evaluación reciben un informe anual de competencias, elaborado por el docente de aula con el docente de apoyo, que se anexa al boletín final y a la historia escolar y sirve para el PIAR del año siguiente (Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, modificado por el Decreto 1421 de 2017). **Interpretación.** El boletín común es la regla; el informe anual se suma cuando hay ajustes evaluativos. **En este caso.** El PIAR de Juan Pablo prevé ajustes en las evaluaciones escritas, de modo que Carolina, con la docente de apoyo, elabora el informe anual. **Las trampas.** «El mismo boletín y ya» aplica la regla general donde rige la excepción; el certificado de la EPS no decide la promoción. Que la familia firmó el acta en marzo no cambia esta obligación.",
+  "recordatorio": "PIAR con ajustes evaluativos: boletín común más informe anual de competencias.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017 (Decreto 1075 de 2015, art. 2.3.3.5.2.3.7)",
+  "v": true
+ },
+ {
+  "id": "PE-025",
+  "id_situacion": "PE-s13",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Convivencia escolar",
+  "situacion": "El docente Pedro Gamboa, de Matemáticas y director de 9.°A en un colegio de Villavicencio, observa en el descanso que Kevin y Duván se empujan y se insultan por un balón; ninguno resulta lesionado y es la primera vez que ocurre. Dos semanas después, la madre de Duván le muestra que Kevin y otros tres compañeros publican desde hace tres semanas, casi a diario, memes burlándose del aspecto de Duván en el grupo de WhatsApp del curso. Los memes no contienen imágenes íntimas ni amenazas. El colegio tiene mediadores escolares capacitados de 10.° y 11.°, y Pedro dicta además Estadística en 8.°.",
+  "pregunta": "¿Cómo debe tratarse el empujón con insultos que Pedro observó en el descanso entre Kevin y Duván?",
+  "opciones": {
+   "A": "como situación tipo II, porque hubo agresión física y verbal entre estudiantes en el colegio",
+   "B": "como situación tipo III, porque los empujones constituyen agresión física que se debe reportar a la Policía",
+   "C": "como situación tipo I: reunir a las partes, mediar pedagógicamente, dejar constancia y hacer seguimiento"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El tipo II exige repetición o sistematicidad, o daño al cuerpo o a la salud; un empujón único sin lesión no cumple ninguna de las dos",
+   "B": "El tipo III requiere un presunto delito; un conflicto esporádico sin lesión no lo es, y el reporte a la Policía no corresponde",
+   "C": "Es un conflicto manejado inadecuadamente, esporádico y sin daño al cuerpo; el protocolo tipo I permite incluso apoyarse en mediadores escolares"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Generalización indebida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Son situaciones tipo I los conflictos manejados inadecuadamente y las situaciones esporádicas que afectan el clima escolar y que en ningún caso generan daños al cuerpo o a la salud (Decreto 1965 de 2013, art. 40, num. 1). Su protocolo es reunir de inmediato a las partes, mediar de manera pedagógica, fijar una solución imparcial dejando constancia y hacer seguimiento; pueden participar mediadores capacitados (art. 42). **Interpretación.** El tipo II requiere reiteración o daño al cuerpo sin incapacidad; el tipo III, un presunto delito. **En este caso.** Hecho único, sin lesión, entre dos estudiantes: tipo I, con posible apoyo de los mediadores de 10.° y 11.°. **Las trampas.** Confundir «agresión física» con daño al cuerpo lleva al tipo II; llamarlo delito lleva al tipo III. Que Pedro dicte Estadística es relleno.",
+  "recordatorio": "Tipo I: esporádico y sin daño al cuerpo; se media, se deja constancia y se hace seguimiento.",
+  "dificultad": 3,
+  "fuente": "Decreto 1965 de 2013, arts. 40 y 42",
+  "v": true
+ },
+ {
+  "id": "PE-026",
+  "id_situacion": "PE-s13",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Convivencia escolar",
+  "situacion": "El docente Pedro Gamboa, de Matemáticas y director de 9.°A en un colegio de Villavicencio, observa en el descanso que Kevin y Duván se empujan y se insultan por un balón; ninguno resulta lesionado y es la primera vez que ocurre. Dos semanas después, la madre de Duván le muestra que Kevin y otros tres compañeros publican desde hace tres semanas, casi a diario, memes burlándose del aspecto de Duván en el grupo de WhatsApp del curso. Los memes no contienen imágenes íntimas ni amenazas. El colegio tiene mediadores escolares capacitados de 10.° y 11.°, y Pedro dicta además Estadística en 8.°.",
+  "pregunta": "Frente a los memes repetidos en el grupo de WhatsApp, ¿cuál es la clasificación y la actuación de Pedro?",
+  "opciones": {
+   "A": "tipo I, porque no hay daño al cuerpo; Pedro media entre Kevin y Duván en la dirección de grupo",
+   "B": "tipo II, por ser agresión electrónica repetida que no constituye delito; Pedro la reporta al comité",
+   "C": "tipo III, porque ocurre en redes sociales; Pedro la denuncia directamente ante la Policía de Infancia"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La ausencia de daño al cuerpo no basta: la repetición sistemática ya configura tipo II aunque no haya lesión",
+   "B": "Es ciberacoso repetido sin delito (tipo II); el docente que conoce intimidación por medios electrónicos debe reportarla al comité para activar el protocolo",
+   "C": "Que ocurra en redes no la convierte en delito; además, en tipo III es el presidente del comité quien informa a la Policía"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Actuación fuera de competencia"
+  },
+  "justificacion": "**La regla.** Son tipo II las situaciones de agresión escolar, acoso o ciberacoso que no tengan características de delito y que se presenten de manera repetida o sistemática, o que causen daño al cuerpo o a la salud sin incapacidad (Decreto 1965 de 2013, art. 40, num. 2). El docente debe identificar, reportar y hacer seguimiento, y si la intimidación ocurre por medios electrónicos, reportarla al comité de convivencia para activar el protocolo (Ley 1620 de 2013, art. 19, num. 1). **Interpretación.** Basta una de las dos condiciones del tipo II. **En este caso.** Memes burlones casi a diario durante tres semanas, sin imágenes íntimas ni amenazas: ciberacoso repetido sin delito, tipo II. **Las trampas.** «No hubo lesión» lleva al tipo I; «es en redes» lleva al tipo III, y saltarse al presidente del comité cambia quién actúa.",
+  "recordatorio": "Repetición o sistematicidad, aun sin lesión, ya es tipo II; si es por medios electrónicos, se reporta al comité.",
+  "dificultad": 3,
+  "fuente": "Decreto 1965 de 2013, art. 40; Ley 1620 de 2013, art. 19",
+  "v": true
+ },
+ {
+  "id": "PE-027",
+  "id_situacion": "PE-s14",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Convivencia escolar",
+  "situacion": "Durante una práctica de Química en 11.° en un colegio de Neiva, dos estudiantes de 16 años discuten y uno golpea al otro con una gradilla metálica. La docente Natalia Pinzón detiene la clase; el estudiante agredido tiene una herida en la ceja. En urgencias lo suturan y Medicina Legal le dictamina una incapacidad de ocho días. Los compañeros graban el hecho con sus celulares. El agresor no tenía antecedentes disciplinarios y es monitor de la clase de Física. El rector preside el comité escolar de convivencia, que según el manual se cita con un día hábil de antelación.",
+  "pregunta": "Con los datos del caso, ¿cómo se clasifica la situación de la gradilla y cuál es la primera actuación que corresponde?",
+  "opciones": {
+   "A": "tipo III: garantizar atención en salud, informar a las familias y que el presidente del comité informe a la Policía",
+   "B": "tipo II: atender la herida e informar a las familias, porque hubo daño al cuerpo en un hecho no repetido",
+   "C": "tipo III: que Natalia denuncie ante la Fiscalía y se abstenga de informar a las familias para no alertar"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La lesión con incapacidad sale del tipo II y puede constituir delito; el protocolo tipo III inicia con salud, familias e información inmediata a la Policía",
+   "B": "El tipo II solo admite daño al cuerpo sin incapacidad; la incapacidad de ocho días saca el caso de esa categoría",
+   "C": "Clasifica bien, pero el decreto ordena informar de inmediato a los padres de todos los involucrados y asigna al presidente del comité el aviso a la Policía"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Regla general donde rige la excepción",
+   "C": "Actuación fuera de competencia"
+  },
+  "justificacion": "**La regla.** El tipo II incluye agresiones que causen daño al cuerpo o a la salud sin generar incapacidad alguna; el tipo III corresponde a agresiones que sean constitutivas de presuntos delitos (Decreto 1965 de 2013, art. 40). El protocolo tipo III exige atención inmediata en salud, información inmediata a los padres de todos los involucrados y que el presidente del comité ponga la situación en conocimiento de la Policía Nacional por el medio más expedito (art. 44, num. 1 a 3). **Interpretación.** La incapacidad es el dato que separa el tipo II del III cuando hay lesión. **En este caso.** Herida suturada con ocho días de incapacidad: se activa el protocolo tipo III. **Las trampas.** «Hecho no repetido» no lo deja en tipo II; omitir a las familias contradice el protocolo. La falta de antecedentes y la monitoría son datos de relleno.",
+  "recordatorio": "Lesión con incapacidad: tipo III. Salud, familias y el presidente del comité informa a la Policía.",
+  "dificultad": 3,
+  "fuente": "Decreto 1965 de 2013, arts. 40 y 44",
+  "v": true
+ },
+ {
+  "id": "PE-028",
+  "id_situacion": "PE-s14",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Convivencia escolar",
+  "situacion": "Durante una práctica de Química en 11.° en un colegio de Neiva, dos estudiantes de 16 años discuten y uno golpea al otro con una gradilla metálica. La docente Natalia Pinzón detiene la clase; el estudiante agredido tiene una herida en la ceja. En urgencias lo suturan y Medicina Legal le dictamina una incapacidad de ocho días. Los compañeros graban el hecho con sus celulares. El agresor no tenía antecedentes disciplinarios y es monitor de la clase de Física. El rector preside el comité escolar de convivencia, que según el manual se cita con un día hábil de antelación.",
+  "pregunta": "Una vez el rector informa a la Policía, la madre del agresor afirma que «el colegio ya no tiene nada que hacer». Según el protocolo, ¿qué sigue?",
+  "opciones": {
+   "A": "no citar al comité, porque al conocer la autoridad el caso la competencia del colegio termina",
+   "B": "que el comité escuche primero a las partes y luego decida si mantiene o retira el reporte a la Policía",
+   "C": "citar al comité, que adopta medidas de protección para la víctima, el presunto agresor y quienes informaron"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El protocolo ordena citar al comité «no obstante» el reporte; el conocimiento de la autoridad no extingue las medidas del establecimiento",
+   "B": "El reporte a la Policía no está sujeto a deliberación posterior del comité: es inmediato, y la autoridad asume el caso en lo de su competencia",
+   "C": "El comité se cita según el manual y, aunque la autoridad conozca el caso, adopta de inmediato medidas propias para proteger a todos los involucrados"
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Inacción o dilación",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En el protocolo tipo III, pese al aviso a la Policía, se cita a los integrantes del comité en los términos del manual de convivencia; el presidente informa los hechos guardando reserva de lo que afecte la intimidad, y el comité adopta de inmediato las medidas propias del establecimiento para proteger a la víctima, al presunto agresor y a quienes informaron, sin perjuicio de la actuación de la autoridad (Decreto 1965 de 2013, art. 44, num. 4 a 6). El caso se reporta al Sistema de Información Unificado y tiene seguimiento (num. 7 y 8). **Interpretación.** La autoridad asume lo penal y lo de restablecimiento; la escuela conserva su deber de protección y seguimiento. **En este caso.** El rector cita al comité con un día hábil de antelación, como dice el manual, y se adoptan medidas de protección. **Las trampas.** Creer que el colegio «ya no tiene nada que hacer» o poner a deliberar el reporte ya hecho.",
+  "recordatorio": "Tipo III: aviso a la Policía y, aun así, comité citado con medidas de protección para todos.",
+  "dificultad": 3,
+  "fuente": "Decreto 1965 de 2013, art. 44",
+  "v": true
+ },
+ {
+  "id": "PE-029",
+  "id_situacion": "PE-s15",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Convivencia escolar",
+  "situacion": "La docente Ingrid Sandoval orienta Matemáticas en 6.° en una sede urbana de Yopal. Mientras revisa ejercicios de fracciones, nota que Kevin Andrés, de 11 años, tiene marcas alargadas en los brazos; al preguntarle, él dice en voz baja que su padrastro lo castiga «con el cable» cuando pierde tareas. Al día siguiente, la madre llega a la sede, le pide que «no le cuente a nadie para no empeorar las cosas» y le solicita copia de lo que Ingrid anotó. En la reunión de docentes de la tarde, un colega pregunta en voz alta qué le pasó al niño. El colegio tiene orientadora escolar dos días por semana y Kevin Andrés tiene buen desempeño en fracciones.",
+  "pregunta": "Ante lo que observó y le contó Kevin Andrés, la actuación más ajustada de Ingrid es…",
+  "opciones": {
+   "A": "citar a la madre y al padrastro para acordar en la sede otras formas de corrección y luego hacer seguimiento",
+   "B": "informar de inmediato al rector y a orientación para que el caso se reporte a la autoridad de protección",
+   "C": "esperar a observar nuevas marcas durante una semana para tener evidencia suficiente antes de reportar"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Trata como conflicto escolar mediable una posible vulneración de derechos en el hogar, que requiere reporte para el restablecimiento de derechos",
+   "B": "La institución debe detectar y reportar a las autoridades competentes el maltrato; la ruta interna lleva el caso al ICBF o a la Comisaría de Familia",
+   "C": "Aplaza un reporte urgente y expone al niño; el deber es detectar oportunamente y reportar, no probar el maltrato"
+  },
+  "tipo_por_opcion": {
+   "A": "Silla equivocada",
+   "B": "Correcta",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** Las instituciones educativas deben establecer la detección oportuna, el apoyo y la orientación en casos de maltrato, abuso, violencia intrafamiliar y explotación, y reportar a las autoridades competentes las situaciones de abuso o maltrato que detecten (Ley 1098 de 2006, art. 44, num. 2 y 9). La ruta de atención integral se activa cuando se afectan los derechos humanos de los estudiantes (Ley 1620 de 2013, art. 29), y su restablecimiento compete a autoridades administrativas como el ICBF o la Comisaría de Familia. **Interpretación.** El docente no investiga ni concilia con la familia: activa la ruta para que actúe la autoridad. **En este caso.** Ingrid informa de inmediato al rector y a orientación, deja constancia de lo observado y de lo que dijo el niño, y el caso se reporta. **Las trampas.** Conciliar con la familia es asumir una competencia ajena; esperar más evidencia expone al niño. El desempeño en fracciones es relleno.",
+  "recordatorio": "Posible maltrato en el hogar: se informa de inmediato por la ruta para que la autoridad de protección actúe.",
+  "dificultad": 3,
+  "fuente": "Ley 1098 de 2006, art. 44 (num. 2 y 9); Ley 1620 de 2013, art. 29",
+  "v": true
+ },
+ {
+  "id": "PE-030",
+  "id_situacion": "PE-s15",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Convivencia escolar",
+  "situacion": "La docente Ingrid Sandoval orienta Matemáticas en 6.° en una sede urbana de Yopal. Mientras revisa ejercicios de fracciones, nota que Kevin Andrés, de 11 años, tiene marcas alargadas en los brazos; al preguntarle, él dice en voz baja que su padrastro lo castiga «con el cable» cuando pierde tareas. Al día siguiente, la madre llega a la sede, le pide que «no le cuente a nadie para no empeorar las cosas» y le solicita copia de lo que Ingrid anotó. En la reunión de docentes de la tarde, un colega pregunta en voz alta qué le pasó al niño. El colegio tiene orientadora escolar dos días por semana y Kevin Andrés tiene buen desempeño en fracciones.",
+  "pregunta": "¿Cómo debe manejar Ingrid la solicitud de la madre y la pregunta del colega en la reunión de docentes?",
+  "opciones": {
+   "A": "no comprometerse a guardar silencio ni entregar sus notas, y compartir la información solo con quienes activan la ruta",
+   "B": "acceder a no contar nada si la madre se compromete a cambiar la forma de corrección en casa",
+   "C": "responder al colega para que todos los docentes estén atentos y entregar la copia a la madre, que tiene derecho a verla"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El reporte no es negociable, y la intimidad del niño exige restringir la información a quienes intervienen en la ruta",
+   "B": "Condicionar el reporte a un compromiso familiar incumple el deber de reportar y deja al niño sin protección",
+   "C": "Difundirlo en la reunión vulnera la intimidad y la confidencialidad; entregar las notas puede exponer al niño ante quien lo maltrata"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inacción o dilación",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** La institución debe reportar a las autoridades competentes las situaciones de maltrato que detecte (Ley 1098 de 2006, art. 44, num. 9). Los protocolos deben incluir mecanismos para proteger la intimidad y la confidencialidad de documentos e informaciones, y para proteger a quien informe de posibles represalias (Decreto 1965 de 2013, art. 41, num. 2 y 3). **Interpretación.** El deber de reportar y el de confidencialidad van juntos: se reporta por la ruta y se comparte solo lo necesario con quienes intervienen. **En este caso.** Ingrid explica a la madre con respeto que está obligada a informar, no le entrega sus notas, y en la reunión responde que el caso se maneja por la ruta. **Las trampas.** Callar a cambio de un compromiso incumple la ley; contar a todos «para que estén atentos» parece protector, pero expone la intimidad del niño.",
+  "recordatorio": "Reportar y guardar reserva no se contradicen: se informa solo a quienes activan la ruta.",
+  "dificultad": 3,
+  "fuente": "Ley 1098 de 2006, art. 44 (num. 9); Decreto 1965 de 2013, art. 41",
+  "v": true
+ },
+ {
+  "id": "PE-031",
+  "id_situacion": "PE-s16",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Convivencia escolar",
+  "situacion": "En un colegio de Montería, la docente de Ciencias Naturales Luz Dary Ospina reporta que Valentina, de 8.°, es excluida de los equipos de laboratorio y recibe burlas por su peso y por su ropa de parte de cuatro compañeros, de forma reiterada desde hace dos meses; no hay lesiones ni amenazas. El comité escolar de convivencia asume el caso como tipo II. En la reunión con las familias, el padre de Valentina exige la expulsión inmediata de los cuatro estudiantes. El comité invita a Luz Dary porque presenció varios episodios; el docente que lidera los procesos de convivencia es otro profesor. El colegio celebra cada año una feria de la ciencia en octubre.",
+  "pregunta": "Frente a la exigencia del padre, ¿cuál es la decisión del comité más ajustada al protocolo tipo II?",
+  "opciones": {
+   "A": "acceder a la expulsión inmediata de los cuatro, porque la exclusión y las burlas reiteradas son conductas graves",
+   "B": "aplazar toda medida hasta que los cuatro estudiantes acepten haber hecho las burlas por escrito",
+   "C": "fijar acciones restaurativas y consecuencias proporcionales del manual, y medidas de protección para Valentina"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "La gravedad es real, pero el protocolo exige consecuencias proporcionales según el manual y con debido proceso, no una expulsión inmediata",
+   "B": "La protección y la definición de acciones no dependen de una confesión; aplazar deja a Valentina expuesta a represalias",
+   "C": "El protocolo tipo II ordena proteger de represalias, determinar acciones restaurativas y aplicar consecuencias proporcionales, dejando constancia"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Inacción o dilación",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En el protocolo tipo II se adoptan medidas para proteger a los involucrados de posibles represalias, se informa de inmediato a los padres de todos, se abren espacios para que expongan lo sucedido preservando la intimidad, y se determinan acciones restaurativas y las consecuencias para quienes participaron (Decreto 1965 de 2013, art. 43, num. 3 a 6). Las consecuencias deben ser proporcionales a la situación (art. 41, num. 5). **Interpretación.** El comité no elige entre castigo máximo e inacción: combina reparación, consecuencias previstas en el manual y protección. **En este caso.** Burlas y exclusión reiteradas por su peso y su ropa, sin lesiones ni amenazas: tipo II, con acciones restaurativas, consecuencias del manual y medidas para Valentina. **Las trampas.** La expulsión inmediata salta la proporcionalidad y el debido proceso; esperar una confesión deja sin protección a la víctima. La feria de la ciencia es relleno.",
+  "recordatorio": "Tipo II: protección, restauración y consecuencias proporcionales según el manual, no castigo inmediato máximo.",
+  "dificultad": 3,
+  "fuente": "Decreto 1965 de 2013, arts. 41 y 43",
+  "v": true
+ },
+ {
+  "id": "PE-032",
+  "id_situacion": "PE-s16",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Convivencia escolar",
+  "situacion": "En un colegio de Montería, la docente de Ciencias Naturales Luz Dary Ospina reporta que Valentina, de 8.°, es excluida de los equipos de laboratorio y recibe burlas por su peso y por su ropa de parte de cuatro compañeros, de forma reiterada desde hace dos meses; no hay lesiones ni amenazas. El comité escolar de convivencia asume el caso como tipo II. En la reunión con las familias, el padre de Valentina exige la expulsión inmediata de los cuatro estudiantes. El comité invita a Luz Dary porque presenció varios episodios; el docente que lidera los procesos de convivencia es otro profesor. El colegio celebra cada año una feria de la ciencia en octubre.",
+  "pregunta": "¿Con qué alcance participa Luz Dary en la sesión del comité escolar de convivencia?",
+  "opciones": {
+   "A": "como integrante con voto, porque es docente de la institución y fue quien reportó la situación",
+   "B": "como invitada con voz y sin voto, para ampliar la información sobre los hechos que presenció",
+   "C": "no puede participar, porque la confidencialidad del caso restringe la sesión a los integrantes"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El voto corresponde a quienes integran el comité; el docente que lidera los procesos de convivencia es otro profesor, no Luz Dary",
+   "B": "La ley permite invitar con voz pero sin voto a un miembro de la comunidad educativa conocedor de los hechos para ampliar información",
+   "C": "La confidencialidad limita la difusión de la información, pero la ley prevé expresamente invitar a quien conoce los hechos"
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** El comité escolar de convivencia lo integran el rector, que lo preside, el personero estudiantil, el docente con función de orientación, el coordinador cuando exista, el presidente del consejo de padres, el presidente del consejo de estudiantes y un docente que lidere procesos o estrategias de convivencia; el comité puede invitar con voz pero sin voto a un miembro de la comunidad educativa conocedor de los hechos, para ampliar información (Ley 1620 de 2013, art. 12 y parágrafo). **Interpretación.** Ser docente no da voto: el voto es de los integrantes. **En este caso.** Luz Dary no es la docente que lidera convivencia; asiste como invitada, con voz y sin voto. **Las trampas.** Creer que haber reportado le da voto, o que la confidencialidad impide invitar a quien presenció los hechos.",
+  "recordatorio": "Invitado conocedor de los hechos: voz sí, voto no.",
+  "dificultad": 2,
+  "fuente": "Ley 1620 de 2013, art. 12",
+  "v": true
+ },
+ {
+  "id": "PE-033",
+  "id_situacion": "PE-s17",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Gestión de aula",
+  "situacion": "El docente Camilo Barrera orienta Matemáticas en 10.° en un colegio de Ibagué, con 34 estudiantes. Al preguntar «¿quién me dice cuál es el seno de 30°?», responden siempre los mismos cinco, y él da la respuesta si nadie levanta la mano en dos o tres segundos. En una clase, Sofía responde que sen 30° = 0,5 «porque 30 es la mitad de 60 y sen 60° = 1»; varios compañeros se ríen y ella no vuelve a participar. Camilo tiene un tablero digital que usa poco y el salón queda junto a la cancha, por lo que hay ruido en los descansos de primaria.",
+  "pregunta": "Para ampliar la participación de todo el grupo, la estrategia más ajustada de Camilo es…",
+  "opciones": {
+   "A": "dar tiempo de espera, pedir que cada uno piense y discuta en parejas, y luego llamar a cualquiera a explicar",
+   "B": "premiar con décimas a quienes levanten la mano primero, para motivar a los que no participan",
+   "C": "hacer las preguntas solo a los cinco que responden, para no exponer a quienes sienten inseguridad"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El tiempo de espera y el «pensar-parejas-compartir» dan a todos ocasión de elaborar una respuesta antes de que alguien la diga",
+   "B": "Premiar la rapidez refuerza a los mismos cinco y castiga a quien necesita más tiempo para pensar",
+   "C": "Proteger evitando preguntar mantiene la desigualdad en la participación y no da evidencia del aprendizaje de los demás"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** La Ley 1620 de 2013 (art. 19, num. 2) asigna a los docentes transformar las prácticas pedagógicas para construir ambientes de aprendizaje democráticos y tolerantes que potencien la participación. **Interpretación.** En el aula, la participación equitativa se logra con estructuras que dan a todos tiempo y ocasión de pensar (tiempo de espera, discusión en parejas, selección no voluntaria tras la preparación), no con premios a la velocidad. **En este caso.** Si Camilo da 10 o 15 segundos, pide que cada pareja acuerde una respuesta y luego llama a cualquiera, obtiene evidencia de muchos estudiantes. **Las trampas.** Las décimas por velocidad parecen motivar, pero favorecen a los mismos; preguntar solo a los seguros parece cuidado, pero excluye. El tablero digital y el ruido de la cancha no deciden la respuesta.",
+  "recordatorio": "Participación amplia: tiempo para pensar, discutir en parejas y luego cualquiera responde.",
+  "dificultad": 2,
+  "fuente": "Ley 1620 de 2013, art. 19 (num. 2)",
+  "v": true
+ },
+ {
+  "id": "PE-034",
+  "id_situacion": "PE-s17",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Gestión de aula",
+  "situacion": "El docente Camilo Barrera orienta Matemáticas en 10.° en un colegio de Ibagué, con 34 estudiantes. Al preguntar «¿quién me dice cuál es el seno de 30°?», responden siempre los mismos cinco, y él da la respuesta si nadie levanta la mano en dos o tres segundos. En una clase, Sofía responde que sen 30° = 0,5 «porque 30 es la mitad de 60 y sen 60° = 1»; varios compañeros se ríen y ella no vuelve a participar. Camilo tiene un tablero digital que usa poco y el salón queda junto a la cancha, por lo que hay ruido en los descansos de primaria.",
+  "pregunta": "Ante la respuesta de Sofía y la risa de sus compañeros, la intervención más ajustada de Camilo es…",
+  "opciones": {
+   "A": "corregir de inmediato que sen 30° = 0,5 y continuar la clase, para no prolongar la incomodidad que siente Sofía",
+   "B": "remitir a los estudiantes que se rieron al comité escolar de convivencia por agresión verbal",
+   "C": "detener las risas, recordar el acuerdo de respeto y pedir al grupo verificar si sen 60° es 1 con el triángulo"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Corrige el contenido, pero deja sin atender la burla y el razonamiento: Sofía no sabe por qué su argumento falla",
+   "B": "Una risa esporádica en clase se maneja en el aula como conflicto menor; el comité y su ruta no son la primera respuesta",
+   "C": "Protege el clima, convierte el error en objeto de análisis y lo verifica: sen 60° = √3/2 ≈ 0,866, y el seno no es proporcional al ángulo"
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Actuación fuera de competencia",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La institución debe proteger a los estudiantes contra la humillación y la burla de compañeros (Ley 1098 de 2006, art. 44, num. 5), y las situaciones esporádicas que afectan el clima sin daño al cuerpo se atienden con mediación pedagógica en el ámbito escolar (Decreto 1965 de 2013, arts. 40 y 42). **Interpretación.** Un clima de aula seguro hace del error un insumo; el docente frena la burla y redirige la atención al razonamiento. **En este caso.** Sofía concluyó bien con una razón falsa: sen 60° = √3/2 ≈ 0,866, no 1, y el seno no es proporcional al ángulo (sen 30° no es la mitad de sen 60°). Revisarlo con el triángulo 30-60-90 muestra el paso que falla. **Las trampas.** Dar la respuesta y seguir deja intacta la idea errónea y la burla; remitir al comité una risa aislada desproporciona la respuesta.",
+  "recordatorio": "Error en público: frenar la burla y analizar el razonamiento con el grupo.",
+  "dificultad": 3,
+  "fuente": "Ley 1098 de 2006, art. 44 (num. 5); Decreto 1965 de 2013, arts. 40 y 42; cálculo verificado con Python (pe_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "PE-035",
+  "id_situacion": "PE-s18",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Gestión de aula",
+  "situacion": "La docente Lorena Gutiérrez orienta Física en 9.° en una sede rural de Rionegro (Antioquia), con 36 estudiantes, 12 tabletas y conexión a internet intermitente. Quiere trabajar circuitos en serie y en paralelo con una simulación descargable que funciona sin conexión. En el periodo anterior, al pedir un informe sobre energías renovables, recibió varios textos casi idénticos copiados de internet o de un asistente de inteligencia artificial. La sede tiene paneles solares instalados por la gobernación y el grupo comparte el aula con 8.° en algunas horas.",
+  "pregunta": "Para usar la simulación con los recursos disponibles, la decisión pedagógica más ajustada es…",
+  "opciones": {
+   "A": "proyectar la simulación desde el computador de la docente y explicar cada circuito mientras el grupo toma apuntes",
+   "B": "organizar grupos de tres con roles, pedir predicciones antes de simular y contrastar luego con un circuito real",
+   "C": "aplazar la actividad hasta que la sede tenga una tableta por estudiante y conexión estable"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Usa la tecnología como pizarra: el estudiante no manipula variables ni formula predicciones, y la simulación pierde su valor de indagación",
+   "B": "Con 12 tabletas y 36 estudiantes, grupos de tres con roles permiten manipular; predecir, observar y explicar convierte la herramienta en indagación",
+   "C": "Espera condiciones ideales que no dependen de la docente; la simulación ya funciona sin conexión y las tabletas alcanzan para grupos de tres"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** El uso pedagógico de las TIC se justifica cuando sirve al propósito de aprendizaje; los Estándares de Ciencias Naturales (MEN, 2006) piden que el estudiante se aproxime al conocimiento como científico natural: formular preguntas, predecir, observar y explicar. **Interpretación.** Una simulación es valiosa si el estudiante manipula variables y contrasta predicciones; proyectarla para copiar desaprovecha esa ventaja. **En este caso.** 36 ÷ 12 = 3 estudiantes por tableta: grupos de tres con roles (operador, registrador, vocero), predicción del brillo de bombillos en serie y en paralelo, simulación sin conexión y contraste con un circuito real. **Las trampas.** Proyectar es usar la tecnología sin cambiar la práctica; esperar una tableta por estudiante aplaza el aprendizaje sin necesidad. Los paneles solares y el aula compartida son relleno.",
+  "recordatorio": "TIC con sentido: manipular, predecir y contrastar, no proyectar para copiar.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Ciencias Naturales (2006); cálculo verificado con Python (pe_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "PE-036",
+  "id_situacion": "PE-s18",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Gestión de aula",
+  "situacion": "La docente Lorena Gutiérrez orienta Física en 9.° en una sede rural de Rionegro (Antioquia), con 36 estudiantes, 12 tabletas y conexión a internet intermitente. Quiere trabajar circuitos en serie y en paralelo con una simulación descargable que funciona sin conexión. En el periodo anterior, al pedir un informe sobre energías renovables, recibió varios textos casi idénticos copiados de internet o de un asistente de inteligencia artificial. La sede tiene paneles solares instalados por la gobernación y el grupo comparte el aula con 8.° en algunas horas.",
+  "pregunta": "Para evitar que se repita lo ocurrido con los informes copiados, ¿qué ajuste de la tarea es el más eficaz?",
+  "opciones": {
+   "A": "pedir que el informe use los datos que cada grupo midió en su propio montaje y defenderlo en una breve explicación oral",
+   "B": "prohibir el uso de celulares y tabletas en todas las actividades del área durante el resto del año",
+   "C": "mantener la tarea y revisar los informes con un detector de plagio antes de asignar la nota"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Una tarea con datos propios y explicación oral no puede resolverse copiando, y produce evidencia directa de comprensión",
+   "B": "Prohibir los dispositivos impide también el uso pedagógico planeado (la simulación) y no cambia la tarea copiable",
+   "C": "El detector solo identifica lo copiado después; la tarea sigue siendo fácil de resolver sin aprender"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** La evaluación institucional debe ser objetiva y dar cuenta de los desempeños del estudiante (Decreto 1290 de 2009, arts. 1 y 3), lo que exige tareas cuyas evidencias reflejen el aprendizaje de quien las presenta. **Interpretación.** Frente a la copia y a la inteligencia artificial, el diseño de la tarea es la medida más eficaz: datos propios, contexto local y explicación del razonamiento. **En este caso.** Si cada grupo reporta las mediciones de su montaje y explica en dos minutos por qué los bombillos en paralelo brillan distinto que en serie, la copia pierde utilidad y la docente obtiene evidencia de comprensión. **Las trampas.** La prohibición general elimina también el uso planeado de la simulación; el detector castiga después, pero deja intacta una tarea copiable.",
+  "recordatorio": "Contra la copia, mejor rediseñar la tarea: datos propios y explicación oral.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, arts. 1 y 3",
+  "v": true
+ },
+ {
+  "id": "PE-037",
+  "id_situacion": "PE-s19",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Gestión de aula",
+  "situacion": "El docente Javier Montaña orienta Matemáticas en 7.° en una institución de Puerto Boyacá. Muchas familias trabajan en turnos de la industria petrolera o en pesca, y varios acudientes cursaron solo la primaria. Javier observa que pocos estudiantes practican en casa los números enteros y que los acudientes solo aparecen cuando hay notas bajas. El padre de Esteban, que trabaja turnos de 14 días en un campo petrolero, avisa que no podrá asistir a la entrega de informes del segundo periodo; la coordinación responde que «el boletín solo se entrega en la reunión». Javier tiene un grupo de WhatsApp con los acudientes y el colegio está a una cuadra del río.",
+  "pregunta": "Para que las familias acompañen el aprendizaje de los enteros, la estrategia más ajustada de Javier es…",
+  "opciones": {
+   "A": "enviar tareas que los acudientes deban resolver con sus hijos, para que repasen juntos las reglas de los signos",
+   "B": "citar a las familias solo cuando un estudiante tenga desempeño bajo, para no recargar sus horarios",
+   "C": "enviar guías breves para que el acudiente pida al hijo explicar un ejercicio y revise la rutina de estudio"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Supone que los acudientes dominan el tema; con escolaridad básica, la tarea recae sobre ellos o se abandona",
+   "B": "Mantiene el contacto solo reactivo que Javier ya identificó como problema; la familia llega cuando ya hay dificultad",
+   "C": "El acudiente acompaña sin necesidad de saber el tema: pedir que el hijo explique favorece el aprendizaje y la rutina se puede verificar en casa"
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Inacción o dilación",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El establecimiento debe garantizar el diálogo permanente con padres y estudiantes sobre el proceso evaluativo (Decreto 1290 de 2009, art. 11, num. 4), y los padres deben hacer seguimiento permanente al proceso evaluativo de sus hijos (art. 15). La Ley 1098 de 2006 (art. 42, num. 5) pide abrir espacios de comunicación con los padres. **Interpretación.** El trabajo con familias es eficaz cuando les asigna un papel que pueden cumplir: acompañar, preguntar y sostener rutinas, no enseñar el contenido. **En este caso.** Una guía de media página con tres preguntas («explícame cómo restaste −3 − 5») y un horario de estudio, enviada por el grupo de WhatsApp, es viable para familias con turnos y escolaridad básica. **Las trampas.** Exigir que el acudiente resuelva las tareas supone saberes que no tiene; citar solo ante notas bajas mantiene la relación reactiva. La cercanía del río es relleno.",
+  "recordatorio": "Familias: darles un papel posible (preguntar, sostener rutinas), no el de enseñar el contenido.",
+  "dificultad": 2,
+  "fuente": "Decreto 1290 de 2009, arts. 11 y 15; Ley 1098 de 2006, art. 42 (num. 5)",
+  "v": true
+ },
+ {
+  "id": "PE-038",
+  "id_situacion": "PE-s19",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Gestión de aula",
+  "situacion": "El docente Javier Montaña orienta Matemáticas en 7.° en una institución de Puerto Boyacá. Muchas familias trabajan en turnos de la industria petrolera o en pesca, y varios acudientes cursaron solo la primaria. Javier observa que pocos estudiantes practican en casa los números enteros y que los acudientes solo aparecen cuando hay notas bajas. El padre de Esteban, que trabaja turnos de 14 días en un campo petrolero, avisa que no podrá asistir a la entrega de informes del segundo periodo; la coordinación responde que «el boletín solo se entrega en la reunión». Javier tiene un grupo de WhatsApp con los acudientes y el colegio está a una cuadra del río.",
+  "pregunta": "Frente a la respuesta de la coordinación al padre de Esteban, la posición mejor fundamentada de Javier es…",
+  "opciones": {
+   "A": "respaldar a la coordinación, porque la asistencia a la reunión es un deber del acudiente previsto en el SIEE",
+   "B": "proponer otro canal u horario para entregar y explicar el informe, pues recibirlo es un derecho del padre",
+   "C": "entregar el boletín solo a Esteban, porque como estudiante tiene derecho a conocer sus resultados"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El deber de acompañar no convierte la reunión en condición para el derecho a recibir los informes periódicos",
+   "B": "Los padres tienen derecho a recibir los informes periódicos, y la institución debe mantener el diálogo con ellos; un canal alterno cumple ambas cosas",
+   "C": "El estudiante tiene derecho a conocer sus resultados, pero eso no sustituye el derecho del padre a recibir el informe y una explicación"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** Los padres tienen derecho a recibir los informes periódicos de evaluación y respuestas oportunas sobre el proceso de sus hijos (Decreto 1290 de 2009, art. 14, num. 3 y 4), y el establecimiento debe garantizar el diálogo con padres y estudiantes sobre los informes periódicos (art. 11, num. 4). Los padres, a su vez, deben analizar los informes y hacer seguimiento (art. 15). **Interpretación.** El deber de los padres no condiciona su derecho; la institución busca la forma de cumplir ambos. **En este caso.** Javier propone entregar el informe en otro horario o por un canal acordado (por ejemplo, una llamada al regreso del turno) y explicar los resultados de Esteban. **Las trampas.** Respaldar la regla de «solo en la reunión» convierte un deber en requisito; entregarlo solo al estudiante resuelve la situación del hijo, no la del padre.",
+  "recordatorio": "El derecho del padre a recibir informes no depende de asistir a una reunión: se busca otro canal.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, arts. 11, 14 y 15",
+  "v": true
+ },
+ {
+  "id": "PE-039",
+  "id_situacion": "PE-s20",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Gestión de aula",
+  "situacion": "La docente Sandra Mesa orienta Biología en 11.° en un colegio de Manizales. El grupo interrumpe con frecuencia, llega tarde al laboratorio y deja el material sin lavar. Sandra ha cambiado varias veces las reglas según el día. Santiago usa el celular durante las explicaciones pese a los llamados de atención; una tarde ella decide quitárselo «hasta final de año». El manual de convivencia prevé que el celular retirado en clase se entrega al finalizar la jornada al estudiante o, si reincide, a su acudiente. El grupo obtuvo el primer lugar en la feria de ciencias del año anterior.",
+  "pregunta": "Para mejorar el clima del grupo de 11.° y reducir las interrupciones, la acción con mayor respaldo pedagógico es…",
+  "opciones": {
+   "A": "construir con el grupo pocos acuerdos de aula ligados al manual, con rutinas de laboratorio y consecuencias consistentes",
+   "B": "imponer un reglamento extenso redactado por la docente y aplicar sanciones más fuertes desde la siguiente clase",
+   "C": "dejar pasar las interrupciones para no afectar la relación con el grupo y concentrarse en los que atienden"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Los acuerdos construidos con los estudiantes, pocos y claros, con rutinas y consecuencias aplicadas siempre, corrigen justamente la inconsistencia que hubo",
+   "B": "Más reglas y sanciones sin participación ni consistencia repiten el problema de normas cambiantes y erosionan la legitimidad",
+   "C": "Tolerar las interrupciones deteriora el ambiente de aprendizaje de todos y no forma en convivencia"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Inacción o dilación"
+  },
+  "justificacion": "**La regla.** Los docentes deben transformar las prácticas pedagógicas para construir ambientes de aprendizaje democráticos y tolerantes, y contribuir a la construcción y aplicación del manual de convivencia (Ley 1620 de 2013, art. 19, num. 2 y 4). **Interpretación.** Las normas tienen efecto cuando son pocas, claras, construidas con el grupo, coherentes con el manual y aplicadas de manera consistente; la inconsistencia es en sí misma una causa del desorden. **En este caso.** Sandra acuerda con 11.° tres o cuatro normas (puntualidad, turnos para hablar, lavado del material), define rutinas de inicio y cierre del laboratorio y aplica siempre las mismas consecuencias. **Las trampas.** El reglamento impuesto con sanciones mayores repite la lógica que falló; dejar pasar es inacción. El primer lugar en la feria de ciencias es relleno.",
+  "recordatorio": "Clima de aula: pocos acuerdos construidos con el grupo y aplicados siempre igual.",
+  "dificultad": 3,
+  "fuente": "Ley 1620 de 2013, art. 19",
+  "v": true
+ },
+ {
+  "id": "PE-040",
+  "id_situacion": "PE-s20",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Gestión de aula",
+  "situacion": "La docente Sandra Mesa orienta Biología en 11.° en un colegio de Manizales. El grupo interrumpe con frecuencia, llega tarde al laboratorio y deja el material sin lavar. Sandra ha cambiado varias veces las reglas según el día. Santiago usa el celular durante las explicaciones pese a los llamados de atención; una tarde ella decide quitárselo «hasta final de año». El manual de convivencia prevé que el celular retirado en clase se entrega al finalizar la jornada al estudiante o, si reincide, a su acudiente. El grupo obtuvo el primer lugar en la feria de ciencias del año anterior.",
+  "pregunta": "Respecto del celular que Sandra retiró a Santiago anunciando que lo devolvería a final de año, ¿qué debe hacer ella?",
+  "opciones": {
+   "A": "retenerlo hasta final de año como anunció, porque cambiar la decisión debilitaría su autoridad frente al grupo",
+   "B": "devolverlo de inmediato y no intervenir, porque el celular es propiedad del estudiante y la docente no puede retirarlo",
+   "C": "aplicar el procedimiento del manual, entregándolo al final de la jornada y, si reincide, a su acudiente"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "La coherencia que necesita el grupo es con el manual, no con una medida desproporcionada que el manual no prevé",
+   "B": "El manual sí prevé retirar el celular en clase; renunciar a aplicarlo es inacción y contradice la consistencia que el grupo necesita",
+   "C": "Aplica la consecuencia prevista y proporcional, con la gradualidad del manual para la reincidencia, y da consistencia a la norma"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Inacción o dilación",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Las consecuencias aplicables a quienes promueven o participan en situaciones que afectan la convivencia deben ser proporcionales a la situación (Decreto 1965 de 2013, art. 41, num. 5), y los docentes contribuyen a aplicar el manual de convivencia (Ley 1620 de 2013, art. 19, num. 4). **Interpretación.** El docente aplica las consecuencias previstas en el manual; una medida más gravosa, inventada en el momento, carece de sustento y es desproporcionada. **En este caso.** El manual dice que el celular se entrega al final de la jornada al estudiante y, si reincide, al acudiente; Sandra lo aplica tal cual y registra la reincidencia. **Las trampas.** Sostener la retención anual «para no perder autoridad» confunde firmeza con arbitrariedad; devolverlo sin más ignora que el manual sí prevé el retiro.",
+  "recordatorio": "La consecuencia es la del manual y proporcional, no la que se anuncia en el enojo.",
+  "dificultad": 3,
+  "fuente": "Decreto 1965 de 2013, art. 41 (num. 5); Ley 1620 de 2013, art. 19",
+  "v": true
+ }
+]

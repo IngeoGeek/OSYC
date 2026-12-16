@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "CA-001",
+  "id_situacion": "CA-s01",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno vivo",
+  "situacion": "En grado 9.° de una institución de Barbosa (Santander), la docente Marcela Rueda trabaja herencia con dos conjuntos de datos. El equipo 1 cultivó la F2 de un cruce entre plantas de arveja heterocigotas para el color de la semilla (amarilla, A, dominante sobre verde) y para la forma (lisa, B, dominante sobre rugosa) y contó 178 amarillas lisas, 62 amarillas rugosas, 57 verdes lisas y 23 verdes rugosas. El equipo 2 analizó un cruce de prueba en moscas entre una hembra heterocigota para dos genes autosómicos (color del cuerpo y forma de las alas) y un macho doble recesivo: obtuvo 72 descendientes silvestres para ambos caracteres, 71 mutantes para ambos, 9 con solo el cuerpo mutante y 8 con solo las alas mutantes. Las moscas se mantuvieron a 25 °C en frascos con banano.",
+  "pregunta": "Un estudiante del equipo 1 elige al azar una planta amarilla y lisa de la F2 para obtener semillas que conserven ambos caracteres sin segregar. ¿Qué probabilidad tiene de que sea homocigota para los dos genes?",
+  "opciones": {
+   "A": "1/16",
+   "B": "1/9",
+   "C": "1/3"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "1/16 es la frecuencia de AABB en toda la F2; la pregunta ya restringe el universo a las plantas amarillas y lisas, que son 9/16",
+   "B": "Dentro de las plantas amarillas y lisas (9/16 de la F2), solo 1/16 es AABB; la probabilidad condicional es (1/16)/(9/16) = 1/9",
+   "C": "1/3 es la probabilidad de AA entre las amarillas para un solo gen; al exigir los dos genes hay que multiplicar 1/3 × 1/3"
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** En un cruce dihíbrido AaBb × AaBb con segregación independiente, la F2 presenta la proporción fenotípica 9:3:3:1, y la probabilidad de cada genotipo es el producto de las probabilidades de cada gen (1/4 AA, 1/2 Aa, 1/4 aa). **Interpretación.** Cuando el enunciado ya fija el fenotipo, la probabilidad es condicional: la frecuencia del genotipo buscado se divide entre la del fenotipo observado. **En este caso.** Los conteos del equipo (178:62:57:23) se ajustan a 9:3:3:1 (chi cuadrado ≈ 0,69 con 3 grados de libertad). P(AABB) = 1/4 × 1/4 = 1/16; P(A_B_) = 9/16; P(AABB | A_B_) = (1/16)/(9/16) = 1/9 ≈ 0,111, que coincide con 1/3 (AA dentro de A_) × 1/3 (BB dentro de B_). **Las trampas.** 1/16 usa como base toda la F2; 1/3 resuelve un solo gen; los datos de las moscas del equipo 2 pertenecen a otro cruce y no intervienen.",
+  "recordatorio": "Fenotipo dado = probabilidad condicional: 1/3 × 1/3 = 1/9 para el doble homocigoto dominante.",
+  "dificultad": 3,
+  "fuente": "Genética mendeliana y no mendeliana (texto universitario estándar); cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-002",
+  "id_situacion": "CA-s01",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno vivo",
+  "situacion": "En grado 9.° de una institución de Barbosa (Santander), la docente Marcela Rueda trabaja herencia con dos conjuntos de datos. El equipo 1 cultivó la F2 de un cruce entre plantas de arveja heterocigotas para el color de la semilla (amarilla, A, dominante sobre verde) y para la forma (lisa, B, dominante sobre rugosa) y contó 178 amarillas lisas, 62 amarillas rugosas, 57 verdes lisas y 23 verdes rugosas. El equipo 2 analizó un cruce de prueba en moscas entre una hembra heterocigota para dos genes autosómicos (color del cuerpo y forma de las alas) y un macho doble recesivo: obtuvo 72 descendientes silvestres para ambos caracteres, 71 mutantes para ambos, 9 con solo el cuerpo mutante y 8 con solo las alas mutantes. Las moscas se mantuvieron a 25 °C en frascos con banano.",
+  "pregunta": "Con los datos del equipo 2, un estudiante afirma que, como aparecieron las cuatro clases de descendientes, los genes se transmiten de forma independiente. ¿Qué conclusión es la adecuada?",
+  "opciones": {
+   "A": "los genes están ligados y la frecuencia de recombinación es cercana al 10,6 %",
+   "B": "los genes segregan de forma independiente porque aparecen las cuatro clases de descendientes",
+   "C": "los genes están ligados y la frecuencia de recombinación es cercana al 5,3 %"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Hay 143 parentales y 17 recombinantes de 160; la frecuencia de recombinación es 17/160 = 10,6 %, unas 10,6 unidades de mapa",
+   "B": "Con segregación independiente el cruce de prueba daría 1:1:1:1 (unos 40 por clase); el gran exceso de parentales indica ligamiento",
+   "C": "5,3 % resulta de tomar una sola clase recombinante o de dividir entre dos; deben sumarse ambas clases recombinantes (9 + 8)"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** En un cruce de prueba con un doble heterocigoto, la segregación independiente produce cuatro clases en proporción 1:1:1:1; si los genes están ligados, predominan las clases parentales y las recombinantes aparecen por entrecruzamiento. **Interpretación.** La frecuencia de recombinación es el número de recombinantes dividido entre el total, y el 1 % equivale a una unidad de mapa (centimorgan). La sola presencia de las cuatro clases no prueba independencia: el entrecruzamiento también las genera. **En este caso.** Las clases más numerosas (72 y 71) son las parentales; las recombinantes suman 9 + 8 = 17. Total = 160; FR = 17/160 = 0,10625 ≈ 10,6 %, es decir, unos 10,6 cM entre los genes. **Las trampas.** Confundir «aparecen las cuatro clases» con «aparecen en proporciones iguales»; contar una sola clase recombinante o dividir entre dos (≈ 5,3 %); la temperatura y el medio de cultivo no deciden nada.",
+  "recordatorio": "Exceso de parentales = ligamiento; FR = recombinantes/total.",
+  "dificultad": 3,
+  "fuente": "Ligamiento y recombinación (genética de texto universitario); cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-003",
+  "id_situacion": "CA-s02",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno vivo",
+  "situacion": "En grado 9.°, el docente Julián Castellanos presenta un caso ficticio para trabajar herencia no mendeliana. Una pareja tiene una hija de grupo sanguíneo O; la madre es de grupo A y el padre de grupo B. La madre es portadora del alelo recesivo del daltonismo, ligado al cromosoma X (su propio padre era daltónico), y el padre tiene visión normal de los colores. En la discusión, Valeria afirma: «Si la mamá es A y el papá es B, la niña no puede ser O; tendría que ser A, B o AB por codominancia». Tomás agrega que el daltonismo «lo heredan igual hombres y mujeres, porque es un gen como cualquier otro». La pareja planea un segundo hijo; el caso aclara que ambos tienen 34 años y factor Rh positivo.",
+  "pregunta": "¿Cuál es la respuesta del docente que corrige con mayor precisión el razonamiento de Valeria sobre el grupo sanguíneo de la hija?",
+  "opciones": {
+   "A": "la hija O es posible porque en la codominancia los alelos IA e IB se anulan y dan el fenotipo O",
+   "B": "la hija O no es posible con padres A y B, de modo que hubo un error en la tipificación del grupo",
+   "C": "la hija O es posible si los padres son IAi e IBi y cada uno le transmitió el alelo recesivo i"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Codominancia significa que IA e IB se expresan ambos en el heterocigoto (fenotipo AB); no se anulan, y el O exige genotipo ii",
+   "B": "Ignora que A y B son fenotipos que pueden ocultar el alelo i; con IAi × IBi, la cuarta parte de los hijos esperados es O",
+   "C": "El fenotipo A puede ser IAIA o IAi, y el B, IBIB o IBi; una hija ii obliga a que ambos padres sean heterocigotos con i"
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El sistema ABO es un caso de alelos múltiples: IA e IB son codominantes entre sí y ambos son dominantes sobre i. Así, el fenotipo A corresponde a IAIA o IAi; el B, a IBIB o IBi; el AB, a IAIB, y el O, solo a ii. **Interpretación.** La codominancia es la excepción que explica el grupo AB, pero no se aplica a la relación de IA o IB con i, que es de dominancia completa. Valeria aplica la codominancia donde rige la dominancia. **En este caso.** La hija es ii, de modo que recibió un i de cada progenitor: madre IAi y padre IBi. El cruce IAi × IBi produce 1/4 AB, 1/4 A, 1/4 B y 1/4 O, todos posibles. **Las trampas.** Pensar que la codominancia «mezcla» o anula alelos; declarar imposible un resultado que el modelo predice; la edad y el factor Rh son datos de relleno.",
+  "recordatorio": "ABO: IA = IB > i; el grupo O exige ii, posible con padres A y B heterocigotos.",
+  "dificultad": 3,
+  "fuente": "Herencia del sistema ABO (genética de texto universitario estándar)",
+  "v": true
+ },
+ {
+  "id": "CA-004",
+  "id_situacion": "CA-s02",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno vivo",
+  "situacion": "En grado 9.°, el docente Julián Castellanos presenta un caso ficticio para trabajar herencia no mendeliana. Una pareja tiene una hija de grupo sanguíneo O; la madre es de grupo A y el padre de grupo B. La madre es portadora del alelo recesivo del daltonismo, ligado al cromosoma X (su propio padre era daltónico), y el padre tiene visión normal de los colores. En la discusión, Valeria afirma: «Si la mamá es A y el papá es B, la niña no puede ser O; tendría que ser A, B o AB por codominancia». Tomás agrega que el daltonismo «lo heredan igual hombres y mujeres, porque es un gen como cualquier otro». La pareja planea un segundo hijo; el caso aclara que ambos tienen 34 años y factor Rh positivo.",
+  "pregunta": "Con los genotipos que se deducen del caso, ¿cuál es la probabilidad de que el segundo hijo sea de grupo O y, además, un varón daltónico?",
+  "opciones": {
+   "A": "1/8",
+   "B": "1/16",
+   "C": "1/2"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "1/8 usa 1/2 para el daltonismo, que es la probabilidad condicionada a que ya se sepa que es varón; aquí el sexo no está dado",
+   "B": "P(O) = 1/4 por IAi × IBi; P(varón daltónico) = 1/2 × 1/2 = 1/4 por XDXd × XDY; por independencia, 1/4 × 1/4 = 1/16",
+   "C": "1/2 suma 1/4 + 1/4; para que ocurran ambos sucesos independientes a la vez se multiplica, no se suma"
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Para genes en cromosomas distintos que se heredan de forma independiente, la probabilidad de que ocurran dos sucesos a la vez es el producto de sus probabilidades. En la herencia ligada al X, el varón es hemicigoto: expresa el único alelo X que recibe de la madre. **Interpretación.** «Varón daltónico» exige dos condiciones sobre la descendencia total: ser varón y recibir el Xd materno. Es distinto de «daltónico, sabiendo que es varón». **En este caso.** Grupo: IAi × IBi, P(O) = 1/4. Visión: XDXd × XDY da 1/4 XDXD, 1/4 XDXd, 1/4 XDY y 1/4 XdY; P(varón daltónico) = 1/4. Probabilidad conjunta = 1/4 × 1/4 = 1/16. **Las trampas.** Usar la probabilidad condicional 1/2 como si el sexo estuviera dado (1/8); sumar en lugar de multiplicar (1/2); la idea de Tomás falla porque las hijas de este cruce no pueden ser daltónicas.",
+  "recordatorio": "Suceso conjunto e independiente: multiplicar; ligado al X, el varón expresa el alelo materno.",
+  "dificultad": 3,
+  "fuente": "Genética mendeliana y no mendeliana (texto universitario estándar); cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-005",
+  "id_situacion": "CA-s03",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno vivo",
+  "situacion": "La docente Liliana Ortiz, de grado 11.° en Duitama, trabaja evolución con dos insumos. Primero, un conteo hecho por los estudiantes en una población modelo de escarabajos de la huerta: de 500 individuos, 80 presentan el fenotipo recesivo de élitros verdes (aa) y el resto son pardos; la docente indica que, para ese gen, la población puede tratarse como en equilibrio de Hardy-Weinberg. Segundo, una noticia sobre bacterias resistentes a un antibiótico en un hospital, frente a la cual tres estudiantes escriben. Sara: «Las bacterias se adaptaron porque necesitaban sobrevivir al medicamento». Andrés: «Ya había bacterias con variantes resistentes; el antibiótico eliminó a las sensibles y las resistentes se reprodujeron». Felipe: «El antibiótico produjo en cada bacteria las mutaciones de resistencia que ella requería». La huerta mide 12 m².",
+  "pregunta": "Si se acepta el equilibrio de Hardy-Weinberg, ¿qué porcentaje de la población de escarabajos se espera que sea heterocigoto (Aa)?",
+  "opciones": {
+   "A": "27 %",
+   "B": "24 %",
+   "C": "48 %"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "27 % resulta de tomar 0,16 como frecuencia del alelo a; 0,16 es la frecuencia del genotipo aa, y q es su raíz cuadrada",
+   "B": "24 % corresponde a pq; la fórmula de heterocigotos es 2pq, porque el genotipo Aa se forma por dos combinaciones de gametos",
+   "C": "q² = 80/500 = 0,16, así que q = 0,4 y p = 0,6; la frecuencia esperada de heterocigotos es 2pq = 2(0,6)(0,4) = 0,48"
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En una población en equilibrio de Hardy-Weinberg, las frecuencias genotípicas son p², 2pq y q², con p + q = 1. Solo el homocigoto recesivo es identificable por su fenotipo cuando hay dominancia completa. **Interpretación.** Primero se obtiene q a partir de la frecuencia del fenotipo recesivo (q²), después p, y finalmente 2pq. Confundir la frecuencia de un genotipo con la de un alelo es el error más común. **En este caso.** q² = 80/500 = 0,16; q = √0,16 = 0,4; p = 1 − 0,4 = 0,6; 2pq = 2 × 0,6 × 0,4 = 0,48, es decir, 48 % de heterocigotos (240 de 500 escarabajos). **Las trampas.** Tomar q = 0,16 lleva a 2(0,16)(0,84) ≈ 27 %; omitir el factor 2 da 24 %; el área de la huerta es dato de relleno.",
+  "recordatorio": "Del fenotipo recesivo sale q²; raíz, p = 1 − q y luego 2pq.",
+  "dificultad": 3,
+  "fuente": "Principio de Hardy-Weinberg (genética de poblaciones, texto universitario); cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-006",
+  "id_situacion": "CA-s03",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno vivo",
+  "situacion": "La docente Liliana Ortiz, de grado 11.° en Duitama, trabaja evolución con dos insumos. Primero, un conteo hecho por los estudiantes en una población modelo de escarabajos de la huerta: de 500 individuos, 80 presentan el fenotipo recesivo de élitros verdes (aa) y el resto son pardos; la docente indica que, para ese gen, la población puede tratarse como en equilibrio de Hardy-Weinberg. Segundo, una noticia sobre bacterias resistentes a un antibiótico en un hospital, frente a la cual tres estudiantes escriben. Sara: «Las bacterias se adaptaron porque necesitaban sobrevivir al medicamento». Andrés: «Ya había bacterias con variantes resistentes; el antibiótico eliminó a las sensibles y las resistentes se reprodujeron». Felipe: «El antibiótico produjo en cada bacteria las mutaciones de resistencia que ella requería». La huerta mide 12 m².",
+  "pregunta": "¿Qué decisión de retroalimentación es la más ajustada al modelo de selección natural que la docente quiere consolidar con las tres explicaciones?",
+  "opciones": {
+   "A": "validar la de Andrés y contrastar las de Sara y Felipe con la idea de variación previa no dirigida",
+   "B": "validar la de Sara, pues adaptarse al ambiente es la definición misma de evolución por selección",
+   "C": "validar las de Andrés y Felipe, pues ambas atribuyen la resistencia a variantes genéticas heredables"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Andrés describe variación preexistente, supervivencia diferencial y reproducción; Sara y Felipe atribuyen el cambio a la necesidad o a mutaciones dirigidas",
+   "B": "Sara plantea una explicación teleológica: la necesidad como causa del cambio; la selección actúa sobre variación que ya existía",
+   "C": "Felipe menciona mutaciones, pero las supone causadas a la medida de la necesidad de cada bacteria, idea de corte lamarckiano"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Concepción alternativa",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** La selección natural requiere variación heredable previa en la población, supervivencia y reproducción diferenciales según esa variación, y cambio en las frecuencias a lo largo de generaciones. Las mutaciones surgen al azar respecto a su utilidad. **Interpretación.** La «adaptación por necesidad» y la «mutación dirigida» son concepciones alternativas frecuentes: ubican el cambio en el individuo y lo hacen depender de un propósito. El nivel de análisis correcto es la población. **En este caso.** Andrés explica que las variantes resistentes ya existían y que el antibiótico actuó como presión selectiva. Sara recurre a la necesidad; Felipe usa vocabulario genético, pero con un mecanismo dirigido. La retroalimentación debe contrastar ambas con la variación previa no dirigida. **Las trampas.** Aceptar una explicación porque menciona genes o mutaciones (misma conclusión, razón equivocada); confundir «adaptarse» en sentido cotidiano con adaptación evolutiva.",
+  "recordatorio": "Selección: variación previa al azar + supervivencia diferencial; no hay mutaciones por necesidad.",
+  "dificultad": 3,
+  "fuente": "Teoría de la evolución por selección natural (biología evolutiva de texto universitario)",
+  "v": true
+ },
+ {
+  "id": "CA-007",
+  "id_situacion": "CA-s04",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno vivo",
+  "situacion": "En grado 10.°, el docente Hernán Pinzón entrega una tabla con datos ilustrativos de dos adultos, X y Y, a quienes se les midió la glucosa y la insulina en sangre en ayunas y dos horas después de una comida rica en carbohidratos. X: glucosa de 130 a 250 mg/dL, con insulina muy baja en ambos momentos. Y: glucosa de 125 a 210 mg/dL, con insulina alta en ayunas y aún más alta después de comer. Incluye además la curva de una persona sin alteraciones: glucosa de 85, 120 y 90 mg/dL a las 0, 1 y 3 horas, con un pico de insulina poco después del pico de glucosa. Al leer la curva, Mariana concluye: «Como la insulina sube cuando sube la glucosa, la insulina es la que eleva el azúcar». La tabla trae el logotipo de una EPS, que no aporta datos.",
+  "pregunta": "¿Qué explicación debe construir el docente con el grupo, a partir de la curva normal, para corregir la conclusión de Mariana?",
+  "opciones": {
+   "A": "la insulina se libera antes de la comida y por eso es la causa directa del aumento posterior de la glucosa",
+   "B": "la glucosa elevada estimula la liberación de insulina, que favorece su captación y la devuelve al nivel basal",
+   "C": "la insulina y la glucosa suben juntas porque ambas provienen de la digestión de los carbohidratos"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Contradice la curva, en la que el pico de insulina sigue al de glucosa; además, que suban juntas no significa que una cause la otra",
+   "B": "Es una retroalimentación negativa: la glucosa sube por la absorción intestinal, el páncreas responde con insulina y la glucemia baja hacia 90 mg/dL",
+   "C": "La insulina es una hormona sintetizada por las células beta del páncreas; no proviene de los alimentos digeridos"
+  },
+  "tipo_por_opcion": {
+   "A": "Correlación no es causalidad",
+   "B": "Correcta",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** La glucemia se regula por retroalimentación negativa: un aumento de la glucosa estimula a las células beta del páncreas a liberar insulina, que promueve la captación de glucosa por el músculo y el tejido adiposo y su almacenamiento como glucógeno; al bajar la glucosa, disminuye el estímulo. **Interpretación.** Que dos variables suban juntas no establece la dirección causal; el orden temporal y el mecanismo permiten decidirla. **En este caso.** En la curva normal, la glucosa sube de 85 a 120 mg/dL por la absorción de la comida, el pico de insulina aparece poco después y a las 3 horas la glucosa regresa a 90 mg/dL. La insulina es la respuesta que corrige la subida, no su causa. **Las trampas.** Leer la covariación como causalidad invertida; creer que la hormona llega con el alimento; el logotipo de la EPS no aporta información.",
+  "recordatorio": "Glucosa alta → insulina → glucosa baja: retroalimentación negativa, no causa del alza.",
+  "dificultad": 3,
+  "fuente": "Fisiología humana (texto universitario): regulación endocrina de la glucemia",
+  "v": true
+ },
+ {
+  "id": "CA-008",
+  "id_situacion": "CA-s04",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno vivo",
+  "situacion": "En grado 10.°, el docente Hernán Pinzón entrega una tabla con datos ilustrativos de dos adultos, X y Y, a quienes se les midió la glucosa y la insulina en sangre en ayunas y dos horas después de una comida rica en carbohidratos. X: glucosa de 130 a 250 mg/dL, con insulina muy baja en ambos momentos. Y: glucosa de 125 a 210 mg/dL, con insulina alta en ayunas y aún más alta después de comer. Incluye además la curva de una persona sin alteraciones: glucosa de 85, 120 y 90 mg/dL a las 0, 1 y 3 horas, con un pico de insulina poco después del pico de glucosa. Al leer la curva, Mariana concluye: «Como la insulina sube cuando sube la glucosa, la insulina es la que eleva el azúcar». La tabla trae el logotipo de una EPS, que no aporta datos.",
+  "pregunta": "Con los datos de X y Y, ¿qué interpretación es la más coherente con la fisiología de la regulación de la glucosa?",
+  "opciones": {
+   "A": "X sugiere un déficit en la producción de insulina y Y, una respuesta reducida de los tejidos a ella",
+   "B": "X sugiere una respuesta reducida de los tejidos a la insulina y Y, un déficit en la producción de ella",
+   "C": "X y Y presentan el mismo trastorno, pues en ambos la glucosa supera los valores de referencia"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "En X la glucosa sube con insulina muy baja (falla la producción); en Y sube pese a insulina alta (los tejidos responden menos)",
+   "B": "Invierte los casos: la resistencia a la insulina cursa con insulina normal o alta, y el déficit de producción, con insulina baja",
+   "C": "La hiperglucemia es común a ambos, pero la insulina distingue dos mecanismos diferentes; generaliza a partir de un solo dato"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** La glucemia elevada puede deberse a que el páncreas no produce suficiente insulina o a que los tejidos responden menos a ella (resistencia), caso en el que el páncreas suele compensar secretando más insulina. **Interpretación.** Para distinguir los mecanismos se combina el dato de glucosa con el de insulina: la glucosa alta por sí sola no basta. Se habla de lo que los datos «sugieren», sin diagnosticar personas reales. **En este caso.** X: glucosa 130 → 250 mg/dL con insulina muy baja en ayunas y después de comer, compatible con déficit de producción. Y: glucosa 125 → 210 mg/dL con insulina alta y creciente, compatible con resistencia de los tejidos. **Las trampas.** Invertir la lectura de la insulina; agrupar los dos casos por un rasgo común (la hiperglucemia) e ignorar el dato que los separa.",
+  "recordatorio": "Glucosa alta + insulina baja: falla la producción; glucosa alta + insulina alta: falla la respuesta.",
+  "dificultad": 3,
+  "fuente": "Fisiología humana (texto universitario): regulación endocrina de la glucemia",
+  "v": true
+ },
+ {
+  "id": "CA-009",
+  "id_situacion": "CA-s05",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno vivo",
+  "situacion": "En el laboratorio de grado 10.°, la docente Paola Guerrero prepara cuatro tubos con agua y azul de bromotimol, indicador que vira a amarillo cuando aumenta el CO₂ disuelto y a azul cuando disminuye. Tubo 1: ramita de Elodea a la luz; tubo 2: Elodea en oscuridad; tubo 3: sin planta, a la luz; tubo 4: sin planta, en oscuridad. Todos parten de color verde. Tras tres horas, el tubo 1 está azul, el 2 amarillo y los tubos 3 y 4 siguen verdes. Juan David concluye: «La planta solo respira de noche y de día solo hace fotosíntesis». Luego la docente plantea un problema: una planta fija 13,2 g de CO₂ en un día y se debe calcular la masa de glucosa que puede formarse (C = 12, H = 1, O = 16). Los tubos eran de 20 mL.",
+  "pregunta": "Según la ecuación global de la fotosíntesis, ¿qué masa máxima de glucosa (C₆H₁₂O₆) puede formarse con los 13,2 g de CO₂ fijados?",
+  "opciones": {
+   "A": "54,0 g",
+   "B": "2,2 g",
+   "C": "9,0 g"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "54,0 g multiplica 0,30 mol por 180 g/mol sin aplicar la relación estequiométrica de seis moles de CO₂ por mol de glucosa",
+   "B": "2,2 g divide la masa de CO₂ entre 6 sin convertir a moles; la relación 6:1 es entre moles, no entre gramos",
+   "C": "13,2 g ÷ 44 g/mol = 0,30 mol de CO₂; por la relación 6 CO₂ : 1 C₆H₁₂O₆ se forman 0,05 mol × 180 g/mol = 9,0 g"
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Base equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La ecuación global de la fotosíntesis es 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂. Los coeficientes expresan relaciones entre moles, por lo que las masas deben convertirse a moles con las masas molares. **Interpretación.** El cálculo exige tres pasos: gramos de CO₂ a moles, moles de CO₂ a moles de glucosa con la relación 6:1, y moles de glucosa a gramos. **En este caso.** M(CO₂) = 12 + 2 × 16 = 44 g/mol; n = 13,2/44 = 0,30 mol. n(glucosa) = 0,30/6 = 0,05 mol. M(C₆H₁₂O₆) = 6 × 12 + 12 × 1 + 6 × 16 = 180 g/mol; m = 0,05 × 180 = 9,0 g. **Las trampas.** Omitir la relación 6:1 (54 g); aplicar la relación a los gramos (2,2 g); el volumen de los tubos es un dato de relleno.",
+  "recordatorio": "Estequiometría: gramos → moles → relación molar → gramos.",
+  "dificultad": 2,
+  "fuente": "Estequiometría de la fotosíntesis (química general); cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-010",
+  "id_situacion": "CA-s05",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno vivo",
+  "situacion": "En el laboratorio de grado 10.°, la docente Paola Guerrero prepara cuatro tubos con agua y azul de bromotimol, indicador que vira a amarillo cuando aumenta el CO₂ disuelto y a azul cuando disminuye. Tubo 1: ramita de Elodea a la luz; tubo 2: Elodea en oscuridad; tubo 3: sin planta, a la luz; tubo 4: sin planta, en oscuridad. Todos parten de color verde. Tras tres horas, el tubo 1 está azul, el 2 amarillo y los tubos 3 y 4 siguen verdes. Juan David concluye: «La planta solo respira de noche y de día solo hace fotosíntesis». Luego la docente plantea un problema: una planta fija 13,2 g de CO₂ en un día y se debe calcular la masa de glucosa que puede formarse (C = 12, H = 1, O = 16). Los tubos eran de 20 mL.",
+  "pregunta": "¿Qué interpretación de los cuatro tubos, coherente con los datos y con el metabolismo vegetal, permite refutar la conclusión de Juan David?",
+  "opciones": {
+   "A": "la planta respira solo en la oscuridad, porque a la luz el tubo 1 se tornó azul y no amarillo",
+   "B": "el cambio de color se debe a la luz sobre el indicador, como lo muestra el contraste de los tubos 1 y 2",
+   "C": "la planta respira siempre; a la luz, la fotosíntesis consume más CO₂ del que la respiración libera"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Repite la concepción del estudiante: el azul indica un balance neto negativo de CO₂, no que la respiración se detenga",
+   "B": "Los controles sin planta (tubos 3 y 4) no cambian ni a la luz ni en oscuridad, lo que descarta un efecto directo de la luz",
+   "C": "El color refleja el balance neto de CO₂: en oscuridad solo hay respiración (amarillo) y a la luz domina la fotosíntesis (azul)"
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Las células vegetales respiran de manera continua, con luz o sin ella; la fotosíntesis ocurre solo con luz. El intercambio neto de CO₂ con el medio es la diferencia entre lo que la fotosíntesis fija y lo que la respiración libera. **Interpretación.** El indicador mide un balance, no un proceso aislado; los tubos sin planta son controles que permiten atribuir el cambio a la Elodea y no a la luz o al tiempo. **En este caso.** Tubo 2 (oscuridad): el CO₂ aumenta por respiración y el indicador vira a amarillo. Tubo 1 (luz): el CO₂ disminuye porque la fotosíntesis supera la respiración, y vira a azul. Tubos 3 y 4: sin cambio, de modo que la luz no altera el indicador. **Las trampas.** Concluir que «a la luz no hay respiración» porque el balance es negativo; olvidar el papel de los controles; el volumen de los tubos no decide nada.",
+  "recordatorio": "Las plantas respiran siempre; el indicador muestra el balance neto de CO₂.",
+  "dificultad": 3,
+  "fuente": "Fotosíntesis y respiración celular (biología general, texto universitario)",
+  "v": true
+ },
+ {
+  "id": "CA-011",
+  "id_situacion": "CA-s06",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ecología y educación ambiental",
+  "situacion": "En grado 11.° de un colegio de Puerto Wilches, la docente Diana Cárdenas presenta los datos de un modelo didáctico de un humedal, en kcal/m² al año: productores, 20 000; consumidores primarios, 1 800; consumidores secundarios, 150; consumidores terciarios, 12. Pide calcular las eficiencias de transferencia entre niveles. Kevin escribe en su cuaderno: «La energía que no pasa al siguiente nivel vuelve al suelo con los descomponedores y las plantas la reutilizan, como pasa con el nitrógeno». La docente menciona que el humedal recibe del orden de un millón de kcal/m² al año de radiación solar, dato que no se requiere para las eficiencias entre consumidores.",
+  "pregunta": "Con los datos del modelo, ¿cuál es la eficiencia de transferencia de energía de los consumidores primarios a los consumidores secundarios?",
+  "opciones": {
+   "A": "0,75 %",
+   "B": "8,3 %",
+   "C": "9,0 %"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "0,75 % divide 150 entre la energía de los productores; la eficiencia se calcula respecto al nivel inmediatamente anterior",
+   "B": "Eficiencia = energía del nivel superior / energía del nivel inmediatamente inferior = 150/1 800 = 0,083, es decir, 8,3 %",
+   "C": "9,0 % es la eficiencia de productores a consumidores primarios (1 800/20 000); corresponde a otra transferencia"
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Caso vecino"
+  },
+  "justificacion": "**La regla.** La eficiencia ecológica de transferencia entre dos niveles tróficos consecutivos es el cociente entre la energía (o producción) del nivel superior y la del nivel inmediatamente inferior, expresado en porcentaje. Suele estar en el orden del 10 %, con amplia variación. **Interpretación.** Cada transferencia tiene su propia eficiencia; la base del cociente cambia según el par de niveles que se compara. **En este caso.** C1 → C2: 150/1 800 = 0,0833 ≈ 8,3 %. Como comparación, P → C1 = 1 800/20 000 = 9,0 % y C2 → C3 = 12/150 = 8,0 %. La radiación solar no interviene en este cálculo. **Las trampas.** Dividir entre los productores (0,75 %); reportar la transferencia vecina (9,0 %); usar la radiación solar incidente como base.",
+  "recordatorio": "Eficiencia trófica = nivel superior / nivel inmediatamente inferior.",
+  "dificultad": 2,
+  "fuente": "Ecología de ecosistemas (flujo de energía, texto universitario); cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-012",
+  "id_situacion": "CA-s06",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ecología y educación ambiental",
+  "situacion": "En grado 11.° de un colegio de Puerto Wilches, la docente Diana Cárdenas presenta los datos de un modelo didáctico de un humedal, en kcal/m² al año: productores, 20 000; consumidores primarios, 1 800; consumidores secundarios, 150; consumidores terciarios, 12. Pide calcular las eficiencias de transferencia entre niveles. Kevin escribe en su cuaderno: «La energía que no pasa al siguiente nivel vuelve al suelo con los descomponedores y las plantas la reutilizan, como pasa con el nitrógeno». La docente menciona que el humedal recibe del orden de un millón de kcal/m² al año de radiación solar, dato que no se requiere para las eficiencias entre consumidores.",
+  "pregunta": "¿Qué retroalimentación a Kevin integra mejor el flujo de energía y el ciclo de la materia en el ecosistema?",
+  "opciones": {
+   "A": "la materia se recicla con los descomponedores, pero la energía se disipa como calor y se repone con la luz",
+   "B": "la energía y la materia se reciclan por igual, aunque la energía tarda más en volver a los productores",
+   "C": "la energía no se pierde porque se conserva, así que cada nivel recibe toda la energía que captó el nivel inferior"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Los descomponedores devuelven nutrientes al suelo, pero la energía química que usan en la respiración termina como calor no aprovechable",
+   "B": "La energía no cicla: fluye en una sola dirección y se degrada en calor; solo los elementos químicos recorren ciclos",
+   "C": "La energía se conserva en el universo, pero la mayor parte se transforma en calor por la respiración y deja de estar disponible"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Concepción alternativa",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** En los ecosistemas, la materia circula en ciclos biogeoquímicos (carbono, nitrógeno, fósforo), mientras que la energía fluye en un solo sentido: entra como luz, se transforma en energía química y se disipa como calor en cada nivel, de acuerdo con la segunda ley de la termodinámica. **Interpretación.** Conservación de la energía (primera ley) no significa que la energía siga disponible para el siguiente nivel; la degradación a calor explica por qué las cadenas son cortas. **En este caso.** De 1 800 kcal/m² al año en C1 solo 150 pasan a C2; el resto se gasta en respiración, se pierde como calor o pasa a los descomponedores, que también la disipan. Los descomponedores reciclan el nitrógeno, pero no la energía. **Las trampas.** Extender la idea de ciclo a la energía; confundir conservación con disponibilidad.",
+  "recordatorio": "La materia cicla; la energía fluye y se disipa como calor.",
+  "dificultad": 3,
+  "fuente": "Ecología de ecosistemas y termodinámica (texto universitario)",
+  "v": true
+ },
+ {
+  "id": "CA-013",
+  "id_situacion": "CA-s07",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ecología y educación ambiental",
+  "situacion": "En la huerta escolar de una institución rural de Guane, el docente Óscar Mantilla compara dos parcelas sin abono: una sembrada con fríjol y otra con maíz. Al arrancar las plantas de fríjol, los estudiantes observan nódulos rosados en las raíces. Un sector de la parcela de maíz quedó encharcado durante dos semanas, y una prueba colorimétrica sencilla de nitratos dio allí valores más bajos que en el sector bien drenado. En el informe, Daniela escribe: «El fríjol toma el nitrógeno del aire por las hojas, porque el aire tiene 78 % de nitrógeno», y Samuel propone que «el agua estancada disolvió los nitratos y los evaporó hacia la atmósfera». La huerta tiene un letrero con el nombre del PRAE.",
+  "pregunta": "¿Qué explicación debe orientar el docente sobre los nódulos y el aporte del fríjol al nitrógeno de la parcela?",
+  "opciones": {
+   "A": "las hojas del fríjol absorben el N₂ del aire y luego lo envían hacia la raíz, donde se acumula en forma de nódulos",
+   "B": "bacterias simbióticas de los nódulos transforman el N₂ del aire del suelo en amonio, que la planta incorpora",
+   "C": "los nódulos son reservas de nitratos que la planta toma del suelo y almacena para la época de floración"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Las plantas no pueden asimilar el N₂ directamente por el triple enlace; que el aire tenga 78 % de nitrógeno no lo hace disponible",
+   "B": "En los nódulos viven bacterias fijadoras (como Rhizobium) que, con la enzima nitrogenasa, reducen el N₂ a amonio aprovechable",
+   "C": "Los nódulos no son depósitos de nitratos sino estructuras donde viven bacterias fijadoras en simbiosis con la planta"
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** La fijación biológica del nitrógeno convierte el N₂ atmosférico en amonio mediante la nitrogenasa, presente solo en ciertos procariotas. En las leguminosas, bacterias del grupo de Rhizobium viven en nódulos radicales y entregan nitrógeno fijado a la planta a cambio de compuestos de carbono. **Interpretación.** La abundancia de N₂ en el aire no equivale a disponibilidad: la planta absorbe nitrógeno en forma de amonio o nitrato. La presencia de nódulos es la evidencia observable de la simbiosis. **En este caso.** Los nódulos rosados del fríjol indican fijación activa; por eso las leguminosas pueden enriquecer el suelo en nitrógeno, idea útil para la rotación con el maíz de la huerta. **Las trampas.** Suponer que las hojas absorben N₂; interpretar los nódulos como reservas; el letrero del PRAE no aporta información.",
+  "recordatorio": "Leguminosa + Rhizobium: el N₂ se fija en los nódulos, no por las hojas.",
+  "dificultad": 2,
+  "fuente": "Ciclo del nitrógeno y fijación biológica (ecología y microbiología, texto universitario)",
+  "v": true
+ },
+ {
+  "id": "CA-014",
+  "id_situacion": "CA-s07",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ecología y educación ambiental",
+  "situacion": "En la huerta escolar de una institución rural de Guane, el docente Óscar Mantilla compara dos parcelas sin abono: una sembrada con fríjol y otra con maíz. Al arrancar las plantas de fríjol, los estudiantes observan nódulos rosados en las raíces. Un sector de la parcela de maíz quedó encharcado durante dos semanas, y una prueba colorimétrica sencilla de nitratos dio allí valores más bajos que en el sector bien drenado. En el informe, Daniela escribe: «El fríjol toma el nitrógeno del aire por las hojas, porque el aire tiene 78 % de nitrógeno», y Samuel propone que «el agua estancada disolvió los nitratos y los evaporó hacia la atmósfera». La huerta tiene un letrero con el nombre del PRAE.",
+  "pregunta": "¿Qué explicación de los valores más bajos de nitratos en el sector encharcado es la más ajustada al ciclo del nitrógeno?",
+  "opciones": {
+   "A": "el agua estancada disuelve los nitratos y luego los evapora directamente hacia la atmósfera, como propuso Samuel",
+   "B": "la falta de oxígeno estimula la nitrificación, que convierte los nitratos en amonio retenido en el suelo",
+   "C": "la falta de oxígeno favorece bacterias desnitrificantes que transforman los nitratos en N₂ que escapa al aire"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Los nitratos son sales no volátiles: se pierden por lixiviación o por desnitrificación, no por evaporación directa del agua",
+   "B": "La nitrificación es aerobia y va de amonio a nitrato; la opción invierte el sentido del proceso y su requerimiento de oxígeno",
+   "C": "En suelos saturados de agua predominan condiciones anaerobias en las que bacterias desnitrificantes usan el nitrato y liberan N₂"
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En el ciclo del nitrógeno, la nitrificación (amonio → nitrito → nitrato) la realizan bacterias aerobias, mientras que la desnitrificación (nitrato → N₂ y óxidos de nitrógeno) ocurre en condiciones de poco oxígeno y devuelve el nitrógeno a la atmósfera. **Interpretación.** El encharcamiento desplaza el aire de los poros del suelo; por eso cambia qué procesos microbianos predominan. La explicación debe ser coherente con el requerimiento de oxígeno de cada proceso. **En este caso.** El sector encharcado durante dos semanas tiene condiciones anaerobias que favorecen la desnitrificación y frenan la nitrificación, de modo que la prueba colorimétrica muestra menos nitrato que en el sector drenado. **Las trampas.** Suponer que las sales se evaporan con el agua; atribuir a la nitrificación un papel anaerobio e invertido; un solo ensayo colorimétrico es indicativo, no concluyente.",
+  "recordatorio": "Sin oxígeno: desnitrificación (nitrato → N₂); con oxígeno: nitrificación (amonio → nitrato).",
+  "dificultad": 3,
+  "fuente": "Ciclo del nitrógeno (ecología y microbiología del suelo, texto universitario)",
+  "v": true
+ },
+ {
+  "id": "CA-015",
+  "id_situacion": "CA-s08",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ecología y educación ambiental",
+  "situacion": "Estudiantes de grado 11.° de Charalá, con el docente Fabián Ardila, monitorean una quebrada que recibe la descarga de una porqueriza. Con un oxímetro prestado miden el oxígeno disuelto (OD) el mismo día y a la misma hora: 50 m aguas arriba de la descarga, 7,8 mg/L; 200 m aguas abajo, 3,1 mg/L; 1 km aguas abajo, 5,9 mg/L. Cerca de la descarga encuentran abundantes larvas rojas de quironómidos y lombrices acuáticas, y casi no hay ninfas de efemerópteros, que sí abundaban aguas arriba. La temperatura del agua fue de 19 °C en los tres puntos. Uno de los grupos quiere enviar sus conclusiones al periódico escolar.",
+  "pregunta": "¿Qué explicación del patrón de oxígeno disuelto y de macroinvertebrados es la más coherente con los datos de los estudiantes?",
+  "opciones": {
+   "A": "la materia orgánica vertida la descomponen microorganismos aerobios que consumen el oxígeno, y la quebrada se recupera aguas abajo",
+   "B": "las excretas de los cerdos contienen sustancias que reaccionan con el oxígeno y lo eliminan del agua de la quebrada de forma permanente",
+   "C": "el agua aguas abajo está más caliente por la descarga, por lo cual disuelve menos oxígeno que el agua de aguas arriba"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La demanda biológica de oxígeno de la carga orgánica explica la caída a 3,1 mg/L, la recuperación a 5,9 mg/L y el cambio de bioindicadores",
+   "B": "El valor de 5,9 mg/L a 1 km muestra recuperación por autodepuración y reaireación; el descenso no es permanente",
+   "C": "La temperatura fue de 19 °C en los tres puntos, de modo que no explica las diferencias de oxígeno disuelto"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** La materia orgánica que llega a un cuerpo de agua es degradada por microorganismos aerobios que consumen oxígeno disuelto (demanda biológica de oxígeno). Aguas abajo, a medida que la carga se degrada y el agua se reairea, el oxígeno se recupera (autodepuración). **Interpretación.** Los macroinvertebrados son bioindicadores: las larvas de quironómidos y los oligoquetos toleran poco oxígeno, mientras que los efemerópteros son sensibles a la contaminación orgánica. **En este caso.** OD: 7,8 mg/L arriba, 3,1 mg/L a 200 m y 5,9 mg/L a 1 km; la temperatura se mantuvo en 19 °C. El patrón de caída y recuperación, junto con el reemplazo de efemerópteros por organismos tolerantes, es la firma de una carga orgánica. **Las trampas.** Afirmar un efecto permanente que los datos contradicen; proponer una causa (temperatura) que el dato medido descarta.",
+  "recordatorio": "Carga orgánica → consumo microbiano de O₂ → caída y recuperación aguas abajo.",
+  "dificultad": 3,
+  "fuente": "Ecología acuática y calidad del agua (limnología, texto universitario)",
+  "v": true
+ },
+ {
+  "id": "CA-016",
+  "id_situacion": "CA-s08",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ecología y educación ambiental",
+  "situacion": "Estudiantes de grado 11.° de Charalá, con el docente Fabián Ardila, monitorean una quebrada que recibe la descarga de una porqueriza. Con un oxímetro prestado miden el oxígeno disuelto (OD) el mismo día y a la misma hora: 50 m aguas arriba de la descarga, 7,8 mg/L; 200 m aguas abajo, 3,1 mg/L; 1 km aguas abajo, 5,9 mg/L. Cerca de la descarga encuentran abundantes larvas rojas de quironómidos y lombrices acuáticas, y casi no hay ninfas de efemerópteros, que sí abundaban aguas arriba. La temperatura del agua fue de 19 °C en los tres puntos. Uno de los grupos quiere enviar sus conclusiones al periódico escolar.",
+  "pregunta": "Para el periódico escolar, ¿en qué porcentaje disminuyó el oxígeno disuelto entre el punto aguas arriba y el punto a 200 m aguas abajo?",
+  "opciones": {
+   "A": "39,7 %",
+   "B": "151,6 %",
+   "C": "60,3 %"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "39,7 % es 3,1/7,8: la fracción de oxígeno que permanece, no la que se perdió respecto al valor aguas arriba",
+   "B": "151,6 % divide la diferencia entre el valor final (3,1); el cambio porcentual se calcula sobre el valor inicial",
+   "C": "Disminución relativa = (7,8 − 3,1)/7,8 = 4,7/7,8 = 0,603, es decir, el oxígeno bajó un 60,3 % respecto al valor de referencia"
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Base equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El cambio porcentual se calcula como (valor final − valor inicial)/valor inicial × 100. La base es el valor de referencia, en este caso el punto aguas arriba de la descarga. **Interpretación.** Una disminución nunca puede superar el 100 %; si el resultado lo supera, se usó la base equivocada. Tampoco debe confundirse lo que queda con lo que se perdió. **En este caso.** Diferencia = 7,8 − 3,1 = 4,7 mg/L; 4,7/7,8 = 0,6026 ≈ 60,3 %. Lo que permanece es 3,1/7,8 ≈ 39,7 % del valor inicial. **Las trampas.** Reportar la fracción remanente como disminución; dividir entre el valor final (151,6 %); el dato de 1 km y la temperatura no intervienen en este cálculo.",
+  "recordatorio": "Cambio porcentual: diferencia sobre el valor inicial; una disminución no pasa de 100 %.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-017",
+  "id_situacion": "CA-s09",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ecología y educación ambiental",
+  "situacion": "En una vereda de Sutatausa, el grado 9.° de la docente Clara Beltrán visita un potrero que se dejó de pastorear hace 15 años. Los estudiantes describen tres sectores: uno con pastos y hierbas, otro con arbustos nativos y helechos, y un borde con árboles jóvenes junto a un relicto de bosque. En una ladera vecina, tras un incendio, domina el retamo espinoso, planta exótica invasora que, según la lectura de clase, forma matorrales densos, produce semillas que perduran años en el suelo y rebrota y germina con fuerza después del fuego. Nicolás sostiene que el potrero vive una sucesión primaria «porque antes no había bosque». Para el PRAE, un grupo propone traer cabras de otra región para que se coman el retamo. El bus de la salida costó $ 350 000.",
+  "pregunta": "¿Qué respuesta a Nicolás sobre el tipo de sucesión que vive el potrero es la más precisa desde la ecología?",
+  "opciones": {
+   "A": "es primaria, porque la comunidad de bosque se forma por primera vez en ese terreno después del pastoreo",
+   "B": "es secundaria, porque comienza sobre un suelo ya formado, con semillas y propágulos, tras una perturbación",
+   "C": "es secundaria, porque la sucesión secundaria se reconoce por avanzar más despacio que la primaria"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La sucesión primaria ocurre sobre sustratos sin suelo (roca desnuda, lava, depósitos nuevos); no depende de que antes hubiera bosque",
+   "B": "El criterio es el sustrato: el potrero conserva suelo, banco de semillas y fuentes de propágulos, como el relicto de bosque vecino",
+   "C": "Acierta en la conclusión con una razón falsa: la secundaria suele ser más rápida, justamente porque ya existe suelo"
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** La sucesión primaria se inicia en sustratos sin suelo ni organismos previos; la secundaria ocurre después de una perturbación que elimina la vegetación pero conserva el suelo, su banco de semillas y fuentes cercanas de propágulos. **Interpretación.** La clasificación depende del punto de partida (sustrato), no de la comunidad que existía antes ni de la que se formará. Por partir de un suelo desarrollado, la secundaria suele avanzar más rápido. **En este caso.** El potrero tiene suelo formado y un relicto de bosque como fuente de semillas; la secuencia de pastos, arbustos y árboles jóvenes es típica de una sucesión secundaria. **Las trampas.** Tomar como criterio la ausencia previa de bosque; llegar a la respuesta correcta con una razón falsa sobre la velocidad; el costo del bus es dato de relleno.",
+  "recordatorio": "Con suelo y banco de semillas: secundaria; sin suelo: primaria.",
+  "dificultad": 3,
+  "fuente": "Ecología de comunidades: sucesión ecológica (texto universitario)",
+  "v": true
+ },
+ {
+  "id": "CA-018",
+  "id_situacion": "CA-s09",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ecología y educación ambiental",
+  "situacion": "En una vereda de Sutatausa, el grado 9.° de la docente Clara Beltrán visita un potrero que se dejó de pastorear hace 15 años. Los estudiantes describen tres sectores: uno con pastos y hierbas, otro con arbustos nativos y helechos, y un borde con árboles jóvenes junto a un relicto de bosque. En una ladera vecina, tras un incendio, domina el retamo espinoso, planta exótica invasora que, según la lectura de clase, forma matorrales densos, produce semillas que perduran años en el suelo y rebrota y germina con fuerza después del fuego. Nicolás sostiene que el potrero vive una sucesión primaria «porque antes no había bosque». Para el PRAE, un grupo propone traer cabras de otra región para que se coman el retamo. El bus de la salida costó $ 350 000.",
+  "pregunta": "¿Qué propuesta para el manejo del retamo espinoso en el PRAE está mejor sustentada ecológicamente?",
+  "opciones": {
+   "A": "retirarlo de forma manual y continua, con seguimiento del banco de semillas y siembra de especies nativas",
+   "B": "introducir cabras de otra región para que lo consuman, pues son herbívoros eficaces y de bajo costo",
+   "C": "quemar la ladera para eliminarlo de una sola vez, ya que el fuego destruye las plantas adultas y las semillas"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Ataca el banco de semillas con persistencia y ocupa el espacio con nativas, lo que reduce la reinvasión según los rasgos descritos",
+   "B": "Introducir otro organismo exótico puede afectar a las nativas y no elimina el banco de semillas; traslada el problema",
+   "C": "Según la lectura, el retamo rebrota y germina con fuerza tras el fuego; la quema favorecería a la invasora"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Regla general donde rige la excepción"
+  },
+  "justificacion": "**La regla.** El manejo de una especie invasora debe partir de sus rasgos: si deja un banco de semillas persistente y responde bien a la perturbación, se requiere control sostenido, seguimiento y restauración con especies nativas que compitan por el espacio. **Interpretación.** Introducir otra especie para controlar una invasora es riesgoso cuando no es selectiva; y una medida que en general destruye plantas, como el fuego, puede favorecer a una especie adaptada a él. **En este caso.** La lectura de clase señala que el retamo forma matorrales densos, deja semillas que perduran años y rebrota y germina con fuerza después del fuego. La quema y las cabras no atacan el banco de semillas y abren espacio a la invasora. **Las trampas.** Elegir la solución rápida o barata sin considerar los rasgos de la especie; aplicar la regla general del fuego donde rige la excepción.",
+  "recordatorio": "Invasora con banco de semillas y tolerante al fuego: control sostenido y restauración con nativas.",
+  "dificultad": 3,
+  "fuente": "Ecología de invasiones biológicas y restauración (texto universitario)",
+  "v": true
+ },
+ {
+  "id": "CA-019",
+  "id_situacion": "CA-s10",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ecología y educación ambiental",
+  "situacion": "En una institución educativa de Mogotes, el consejo directivo pide ajustar el PRAE. El rector propone que lo asuma solo el docente de Ciencias Naturales, como una campaña de reciclaje en el segundo periodo. La docente Yaneth Prada presenta un diagnóstico hecho con estudiantes: la microcuenca que surte el acueducto veredal tiene deforestación en la parte alta, y las familias reportan que en verano el caudal baja mucho y en invierno el agua llega turbia. Los estudiantes clasifican los beneficios de la microcuenca así: agua para consumo (aprovisionamiento); regulación del caudal y control de la erosión por la cobertura vegetal (regulación); y el uso del charco para paseos y celebraciones religiosas (cultural). La institución tiene 620 estudiantes.",
+  "pregunta": "De acuerdo con el Decreto 1743 de 1994, ¿qué decisión sobre el PRAE es la más ajustada a la norma y al diagnóstico de la docente?",
+  "opciones": {
+   "A": "asignarlo al docente de Ciencias Naturales y ejecutarlo como campaña de reciclaje durante un periodo",
+   "B": "incluirlo en el PEI como asignatura de educación ambiental a cargo del área de Ciencias Naturales",
+   "C": "incluirlo en el PEI a partir del diagnóstico de la microcuenca, con varias áreas y la comunidad educativa"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Contraría los principios de interdisciplinariedad y participación, y la responsabilidad de toda la comunidad educativa",
+   "B": "Lo incluye en el PEI, pero lo reduce a una asignatura de un área, cuando la norma pide presencia en todos los componentes del currículo",
+   "C": "El decreto exige incluir el proyecto en el PEI con base en diagnósticos ambientales, con interdisciplinariedad y responsabilidad compartida"
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El Decreto 1743 de 1994 ordena que los establecimientos de educación formal incluyan proyectos ambientales escolares en sus PEI, en el marco de diagnósticos ambientales (art. 1); que la educación ambiental se rija, entre otros, por la interdisciplinariedad y la participación y esté presente en todos los componentes del currículo (art. 2), y que su diseño y desarrollo sean responsabilidad compartida de la comunidad educativa (art. 3). **Interpretación.** El PRAE no es una actividad aislada ni una asignatura de un área: es un proyecto transversal que responde a un problema ambiental del contexto. **En este caso.** El diagnóstico identifica la deforestación de la microcuenca que surte el acueducto; esa problemática local, trabajada por varias áreas con estudiantes, familias y docentes, debe estructurar el proyecto dentro del PEI. **Las trampas.** Reducir el PRAE a una campaña genérica de un solo docente; cumplir el requisito formal del PEI pero desconocer la transversalidad; el número de estudiantes no decide nada.",
+  "recordatorio": "PRAE: en el PEI, desde el diagnóstico local, interdisciplinario y con toda la comunidad educativa.",
+  "dificultad": 3,
+  "fuente": "Decreto 1743 de 1994, arts. 1, 2 y 3",
+  "v": true
+ },
+ {
+  "id": "CA-020",
+  "id_situacion": "CA-s10",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ecología y educación ambiental",
+  "situacion": "En una institución educativa de Mogotes, el consejo directivo pide ajustar el PRAE. El rector propone que lo asuma solo el docente de Ciencias Naturales, como una campaña de reciclaje en el segundo periodo. La docente Yaneth Prada presenta un diagnóstico hecho con estudiantes: la microcuenca que surte el acueducto veredal tiene deforestación en la parte alta, y las familias reportan que en verano el caudal baja mucho y en invierno el agua llega turbia. Los estudiantes clasifican los beneficios de la microcuenca así: agua para consumo (aprovisionamiento); regulación del caudal y control de la erosión por la cobertura vegetal (regulación); y el uso del charco para paseos y celebraciones religiosas (cultural). La institución tiene 620 estudiantes.",
+  "pregunta": "Al revisar la clasificación de los estudiantes, ¿qué ajuste conceptual es el más pertinente para el diagnóstico del PRAE?",
+  "opciones": {
+   "A": "la regulación del caudal debe pasar a aprovisionamiento, porque su resultado final es el agua de consumo",
+   "B": "la clasificación es adecuada, y debe añadirse que la deforestación reduce sobre todo los servicios de regulación",
+   "C": "el uso religioso del charco no es un servicio ecosistémico, porque no le da a la comunidad ningún bien material concreto"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Confunde el proceso de regulación con el bien final que se obtiene; regular el caudal es un servicio distinto de proveer agua",
+   "B": "Las categorías están bien asignadas, y la pérdida de cobertura explica los caudales bajos en verano y la turbiedad en invierno",
+   "C": "Los servicios culturales son beneficios no materiales (recreativos, espirituales, estéticos) y sí son servicios ecosistémicos"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** Los servicios ecosistémicos suelen agruparse en aprovisionamiento (bienes como agua o alimentos), regulación (control de caudales, erosión, clima), soporte (formación de suelo, ciclos de nutrientes) y culturales (beneficios no materiales, recreativos y espirituales). **Interpretación.** Un mismo elemento, el agua, interviene en varios servicios: el volumen que se capta es aprovisionamiento; la estabilidad del caudal a lo largo del año es regulación. **En este caso.** Las familias reportan menos caudal en verano y agua turbia en invierno, señales de pérdida de regulación hídrica y de control de erosión por la deforestación de la parte alta. Ese vínculo convierte la clasificación en un diagnóstico útil para el PRAE. **Las trampas.** Reducir todo a bienes materiales; reclasificar un servicio de regulación por su producto final; el número de estudiantes no interviene.",
+  "recordatorio": "Agua captada: aprovisionamiento; caudal estable: regulación; recreación y culto: culturales.",
+  "dificultad": 3,
+  "fuente": "Evaluación de los Ecosistemas del Milenio (2005), clasificación de servicios ecosistémicos; Decreto 1743 de 1994, art. 1",
+  "v": true
+ },
+ {
+  "id": "CA-021",
+  "id_situacion": "CA-s11",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Indagación científica",
+  "situacion": "En grado 10.°, los estudiantes de la docente Ingrid Sepúlveda sumergen durante 2 horas tiras de papa en soluciones de sacarosa y registran el porcentaje de cambio de masa: 0,0 M, +12 %; 0,2 M, +5 %; 0,4 M, −3 %; 0,6 M, −9 %; 0,8 M, −14 %. Cada tubo contenía una sola tira, y las tiras se cortaron de papas distintas que trajo cada estudiante de su casa. Antes de pesarlas, algunos las secaron con papel absorbente y otros no. La docente pide estimar la concentración de sacarosa isotónica con el tejido y proponer mejoras al diseño. El laboratorio se hizo un viernes en la última hora de clase.",
+  "pregunta": "Si se asume un comportamiento lineal entre los dos puntos en que el cambio de masa pasa de positivo a negativo, ¿cuál es la concentración aproximadamente isotónica?",
+  "opciones": {
+   "A": "0,40 M",
+   "B": "0,30 M",
+   "C": "0,33 M"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "0,40 M es el primer valor con pérdida de masa; el punto isotónico es donde el cambio vale cero, antes de llegar a 0,4 M",
+   "B": "0,30 M es el punto medio del intervalo; supone que +5 % y −3 % están a igual distancia de cero, lo que no ocurre",
+   "C": "Interpolación entre (0,2 M; +5 %) y (0,4 M; −3 %): 0,2 + 0,2 × 5/8 = 0,325 M, que se aproxima a 0,33 M"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Una solución isotónica con el tejido no produce flujo neto de agua por ósmosis, de modo que el cambio de masa es cero. Ese punto se estima interpolando entre las dos concentraciones donde el cambio cambia de signo. **Interpretación.** La interpolación lineal pondera la distancia de cada valor a cero: x = x₀ + (0 − y₀)(x₁ − x₀)/(y₁ − y₀). **En este caso.** x₀ = 0,2 M, y₀ = +5 %; x₁ = 0,4 M, y₁ = −3 %. x = 0,2 + (−5)(0,2)/(−8) = 0,2 + 0,125 = 0,325 M ≈ 0,33 M. Con una tira por concentración y sin control del secado, la estimación es poco confiable. **Las trampas.** Tomar el primer valor negativo; usar el punto medio sin ponderar; atribuir importancia al horario de la práctica.",
+  "recordatorio": "Isotónico: cambio de masa cero; interpolar ponderando la distancia a cero.",
+  "dificultad": 3,
+  "fuente": "Ósmosis en células vegetales (biología celular); cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-022",
+  "id_situacion": "CA-s11",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Indagación científica",
+  "situacion": "En grado 10.°, los estudiantes de la docente Ingrid Sepúlveda sumergen durante 2 horas tiras de papa en soluciones de sacarosa y registran el porcentaje de cambio de masa: 0,0 M, +12 %; 0,2 M, +5 %; 0,4 M, −3 %; 0,6 M, −9 %; 0,8 M, −14 %. Cada tubo contenía una sola tira, y las tiras se cortaron de papas distintas que trajo cada estudiante de su casa. Antes de pesarlas, algunos las secaron con papel absorbente y otros no. La docente pide estimar la concentración de sacarosa isotónica con el tejido y proponer mejoras al diseño. El laboratorio se hizo un viernes en la última hora de clase.",
+  "pregunta": "¿Qué mejora del diseño aumenta más la validez de la estimación sin cambiar la pregunta de investigación?",
+  "opciones": {
+   "A": "usar varias tiras por concentración, del mismo tubérculo y con igual secado, y promediar los resultados",
+   "B": "ampliar el rango de concentraciones hasta 2,0 M para observar pérdidas de masa mucho más notorias",
+   "C": "registrar la masa final de cada tira en lugar del porcentaje, para evitar operaciones que causen errores"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Las réplicas reducen el efecto de la variación aleatoria, y un mismo tubérculo y un secado uniforme controlan dos variables extrañas",
+   "B": "El punto isotónico está entre 0,2 y 0,4 M; ampliar el rango no mejora la resolución allí, como sí lo harían más puntos en ese intervalo",
+   "C": "Las tiras no tienen la misma masa inicial; el porcentaje normaliza el cambio, y la masa final sola no es comparable"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** La validez de una estimación experimental depende de controlar las variables extrañas (origen del tejido, secado, tamaño) y de reducir el error aleatorio con réplicas; el porcentaje de cambio permite comparar muestras de masa inicial distinta. **Interpretación.** Una mejora pertinente actúa sobre las fuentes de error que se identificaron, no sobre aspectos que no afectan la pregunta. **En este caso.** Hay una sola tira por tubo, papas de distinto origen y secado irregular: tres fuentes de variación que no se relacionan con la concentración. Réplicas del mismo tubérculo, con un secado estandarizado y promedio, corrigen las tres. **Las trampas.** Ampliar el rango lejos de la zona de interés; abandonar la normalización por porcentaje; el día y la hora del laboratorio son datos de relleno.",
+  "recordatorio": "Réplicas + control de variables extrañas; normalizar con el porcentaje.",
+  "dificultad": 3,
+  "fuente": "Diseño experimental (métodos de investigación en ciencias)",
+  "v": true
+ },
+ {
+  "id": "CA-023",
+  "id_situacion": "CA-s12",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Indagación científica",
+  "situacion": "Para la feria de ciencias, un equipo de grado 7.° del docente Rafael Quintero quiere saber si la luz afecta la germinación del fríjol. Siembran 20 semillas en una bandeja junto a la ventana, regada con 10 mL de agua al día, y 20 semillas en una caja cerrada dentro del armario, regada con 20 mL al día porque «en el armario la tierra se veía más seca». A los 7 días germinaron 14 semillas en la ventana (70 %) y 17 en el armario (85 %). En el póster escriben: «La oscuridad aumenta la germinación en un 15 %». Usaron semillas de la misma bolsa y el mismo tipo de tierra. El póster ganó el premio a la mejor presentación visual.",
+  "pregunta": "¿Cuál es la principal limitación que el docente debe señalar antes de aceptar la conclusión del póster?",
+  "opciones": {
+   "A": "las semillas debieron ser de bolsas distintas, para representar la variedad de fríjoles de la región",
+   "B": "la luz y el volumen de riego cambiaron a la vez, de modo que no se puede atribuir la diferencia a la luz",
+   "C": "la muestra es pequeña, pero una diferencia de 15 % basta para atribuir el efecto a la oscuridad"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Usar semillas de la misma bolsa es un acierto, porque controla la variación genética; cambiarlas añadiría otra variable extraña",
+   "B": "Hay variables confundidas: el grupo del armario recibió oscuridad y el doble de agua; además, la temperatura pudo diferir",
+   "C": "Con 20 semillas por grupo y dos variables cambiadas, la diferencia no puede atribuirse a la oscuridad"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Para atribuir un efecto a una variable independiente, solo ella debe cambiar entre los grupos; las demás variables (riego, temperatura, suelo, tipo de semilla) deben mantenerse constantes. Si dos variables cambian a la vez, sus efectos quedan confundidos. **Interpretación.** Un diseño con variables confundidas no permite conclusión causal, por grande que sea la diferencia; el tamaño de la muestra es un problema adicional, no el principal. **En este caso.** El armario combinó oscuridad, 20 mL de riego (frente a 10 mL) y quizá otra temperatura. La diferencia de 14 frente a 17 semillas puede deberse al agua. El acierto del equipo fue usar la misma bolsa y la misma tierra. **Las trampas.** Confundir un buen control con una limitación; aceptar la conclusión por el tamaño de la diferencia; el premio a la presentación visual es dato de relleno.",
+  "recordatorio": "Una sola variable cambia; si cambian dos, el efecto queda confundido.",
+  "dificultad": 3,
+  "fuente": "Diseño experimental: variables y control (métodos de investigación en ciencias)",
+  "v": true
+ },
+ {
+  "id": "CA-024",
+  "id_situacion": "CA-s12",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Indagación científica",
+  "situacion": "Para la feria de ciencias, un equipo de grado 7.° del docente Rafael Quintero quiere saber si la luz afecta la germinación del fríjol. Siembran 20 semillas en una bandeja junto a la ventana, regada con 10 mL de agua al día, y 20 semillas en una caja cerrada dentro del armario, regada con 20 mL al día porque «en el armario la tierra se veía más seca». A los 7 días germinaron 14 semillas en la ventana (70 %) y 17 en el armario (85 %). En el póster escriben: «La oscuridad aumenta la germinación en un 15 %». Usaron semillas de la misma bolsa y el mismo tipo de tierra. El póster ganó el premio a la mejor presentación visual.",
+  "pregunta": "Sobre la cifra «aumenta la germinación en un 15 %», ¿qué corrección es la más precisa?",
+  "opciones": {
+   "A": "la diferencia es de 15 puntos porcentuales, que equivalen a un aumento relativo cercano al 21 %",
+   "B": "la diferencia es de 15 % relativo, porque 85 % menos 70 % da exactamente quince por ciento",
+   "C": "la diferencia es de 3 semillas, que sobre las 20 sembradas equivale a un aumento relativo cercano al 15 %"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "85 % − 70 % = 15 puntos porcentuales; el aumento relativo respecto al 70 % es 15/70 = 0,214, es decir, cerca del 21 %",
+   "B": "Restar dos porcentajes da puntos porcentuales; el cambio relativo exige dividir la diferencia entre el valor de referencia",
+   "C": "3/20 = 15 % vuelve a dar los puntos porcentuales sobre el total sembrado; la base del aumento relativo es lo germinado a la luz"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** La diferencia entre dos porcentajes se expresa en puntos porcentuales; el cambio relativo es esa diferencia dividida entre el valor de referencia. **Interpretación.** Ambas cifras son legítimas, pero no son intercambiables: confundirlas es un error frecuente en informes escolares y en medios de comunicación. **En este caso.** Ventana: 14/20 = 70 %; armario: 17/20 = 85 %. Diferencia = 15 puntos porcentuales; cambio relativo = 15/70 ≈ 0,214, cerca del 21 %. Aun corregida, la cifra no puede atribuirse a la oscuridad, porque el riego también cambió. **Las trampas.** Llamar «15 %» a una resta de porcentajes; usar como base el total de semillas; olvidar que la corrección numérica no resuelve el problema del diseño.",
+  "recordatorio": "Resta de porcentajes = puntos porcentuales; cambio relativo = diferencia / referencia.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-025",
+  "id_situacion": "CA-s13",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Indagación científica",
+  "situacion": "En grado 11.°, el docente Mauricio Vargas propone medir la actividad de la catalasa de hígado de pollo sobre peróxido de hidrógeno a distintas temperaturas, recogiendo el oxígeno liberado en 60 s. Se hicieron tres réplicas por temperatura. Los promedios fueron: 10 °C, 6 mL; 20 °C, 11 mL; 30 °C, 18 mL; 40 °C, 21 mL; 50 °C, 9 mL; 60 °C, 2 mL. Las réplicas de 30 °C dieron 15, 18 y 21 mL, y las de 40 °C, 19, 21 y 23 mL. Lucía concluye que «la temperatura óptima de la catalasa es exactamente 40 °C», y Brayan propone un diagrama de barras con una barra por equipo para ver quién obtuvo más oxígeno. El hígado se compró en la plaza de mercado.",
+  "pregunta": "¿Qué inferencia sobre la temperatura óptima de la catalasa es válida a partir de los datos de los estudiantes?",
+  "opciones": {
+   "A": "la temperatura óptima de la catalasa es exactamente 40 °C, porque allí se obtuvo el mayor promedio",
+   "B": "la actividad aumenta con la temperatura, de modo que a 70 °C se liberaría más oxígeno que a 40 °C",
+   "C": "la mayor actividad entre las temperaturas probadas se dio a 40 °C, y el óptimo real está entre 30 y 50 °C"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "La resolución de 10 °C no permite fijar el óptimo exacto, y los rangos de 15-21 mL y 19-23 mL se solapan",
+   "B": "Extrapola una tendencia que se invierte desde 50 °C; la caída a 9 y 2 mL indica desnaturalización de la enzima",
+   "C": "Con pasos de 10 °C, el máximo verdadero puede estar en cualquier punto entre 30 y 50 °C; además, las réplicas de 30 y 40 °C se solapan"
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Concepción alternativa",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Una inferencia válida no va más allá de lo que permiten el rango, la resolución y la variabilidad de los datos. La actividad enzimática aumenta con la temperatura hasta un óptimo y luego cae por desnaturalización. **Interpretación.** Si las temperaturas se probaron cada 10 °C, el óptimo solo puede acotarse a un intervalo alrededor del máximo observado; extrapolar fuera del rango, contra la tendencia, carece de sustento. **En este caso.** Promedios: 18 mL a 30 °C, 21 mL a 40 °C y 9 mL a 50 °C; las réplicas de 30 °C (15-21) y 40 °C (19-23) se solapan. Se puede afirmar que el máximo observado está en 40 °C y que el óptimo se encuentra entre 30 y 50 °C. **Las trampas.** Confundir el máximo observado con el óptimo exacto; extrapolar a 70 °C; el origen del hígado no decide nada.",
+  "recordatorio": "El óptimo se acota al intervalo alrededor del máximo observado; no se extrapola.",
+  "dificultad": 3,
+  "fuente": "Cinética enzimática (bioquímica, texto universitario); cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-026",
+  "id_situacion": "CA-s13",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Indagación científica",
+  "situacion": "En grado 11.°, el docente Mauricio Vargas propone medir la actividad de la catalasa de hígado de pollo sobre peróxido de hidrógeno a distintas temperaturas, recogiendo el oxígeno liberado en 60 s. Se hicieron tres réplicas por temperatura. Los promedios fueron: 10 °C, 6 mL; 20 °C, 11 mL; 30 °C, 18 mL; 40 °C, 21 mL; 50 °C, 9 mL; 60 °C, 2 mL. Las réplicas de 30 °C dieron 15, 18 y 21 mL, y las de 40 °C, 19, 21 y 23 mL. Lucía concluye que «la temperatura óptima de la catalasa es exactamente 40 °C», y Brayan propone un diagrama de barras con una barra por equipo para ver quién obtuvo más oxígeno. El hígado se compró en la plaza de mercado.",
+  "pregunta": "¿Qué representación gráfica es la más adecuada para comunicar los resultados del experimento?",
+  "opciones": {
+   "A": "un diagrama de barras con una barra por equipo, porque permite comparar qué equipo obtuvo más oxígeno",
+   "B": "un gráfico de puntos unidos con la temperatura en el eje x, el promedio en el eje y y el rango de las réplicas",
+   "C": "un diagrama circular con el porcentaje de oxígeno que aportó cada temperatura al total liberado"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Cambia la pregunta: compara equipos en lugar de temperaturas, y oculta la relación que se quiere mostrar",
+   "B": "La variable independiente es continua y la pregunta es cómo cambia la actividad con ella; el rango muestra la variabilidad",
+   "C": "El total de oxígeno de todas las temperaturas no tiene sentido físico; el diagrama circular sirve para partes de un todo"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** La elección de una gráfica depende de la pregunta y del tipo de variables: para mostrar cómo una variable dependiente cambia con una independiente continua, se usa un gráfico de dispersión o de puntos unidos, con la independiente en el eje x. La variabilidad de las réplicas se comunica con barras de error o rangos. **Interpretación.** Un diagrama circular representa partes de un todo con sentido; uno de barras por equipo responde otra pregunta. **En este caso.** La pregunta es el efecto de la temperatura (10 a 60 °C) sobre el oxígeno liberado en 60 s; el gráfico debe mostrar la subida hasta 40 °C, la caída posterior y el solapamiento de las réplicas de 30 y 40 °C. **Las trampas.** Elegir la gráfica por su atractivo o por comparar equipos; sumar mediciones que no forman un todo.",
+  "recordatorio": "Variable independiente continua: puntos en x-y con la variabilidad de las réplicas.",
+  "dificultad": 3,
+  "fuente": "Comunicación de datos científicos (métodos de investigación en ciencias)",
+  "v": true
+ },
+ {
+  "id": "CA-027",
+  "id_situacion": "CA-s14",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Indagación científica",
+  "situacion": "Para una unidad sobre salud, el grado 8.° de la docente Natalia Herrera aplica una encuesta en su colegio de Málaga (Santander): pregunta a estudiantes de otros cursos si se lavan las manos antes de comer y si tuvieron diarrea en el último mes. De 60 respuestas, 40 dicen lavárselas siempre, y 8 de ellos reportan diarrea; 20 dicen no hacerlo siempre, y 9 reportan diarrea. Las encuestas se repartieron en el descanso a quienes quisieron responder, con el nombre escrito, y las recogieron los mismos estudiantes del proyecto, que llevaban carteles de la campaña «Manos limpias». Los gráficos se hicieron en una hoja de cálculo.",
+  "pregunta": "¿Qué conclusión sobre el lavado de manos y la diarrea pueden sostener los estudiantes con los datos de la encuesta?",
+  "opciones": {
+   "A": "lavarse las manos reduce la diarrea en un 25 %, pues esa es la diferencia entre los dos porcentajes obtenidos",
+   "B": "la proporción con diarrea fue menor entre quienes dicen lavarse (20 % frente a 45 %), sin probar causa",
+   "C": "no hay diferencia apreciable, pues los casos de diarrea fueron 8 y 9 en uno y otro grupo"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Hace una afirmación causal que un estudio observacional no sostiene, y además llama «25 %» a 25 puntos porcentuales",
+   "B": "8/40 = 20 % y 9/20 = 45 %: hay asociación, pero el estudio es observacional, con autorreporte y muestra voluntaria",
+   "C": "Compara números absolutos de grupos de distinto tamaño (40 y 20); deben compararse proporciones"
+  },
+  "tipo_por_opcion": {
+   "A": "Correlación no es causalidad",
+   "B": "Correcta",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** Para comparar grupos de distinto tamaño se usan proporciones. En un estudio observacional, una asociación entre dos variables no prueba causalidad, porque pueden intervenir variables de confusión y sesgos. **Interpretación.** La conclusión válida describe la asociación con sus cifras y declara el alcance del diseño; no convierte una diferencia de proporciones en un efecto causal. **En este caso.** Lavado frecuente: 8/40 = 20 %; lavado no frecuente: 9/20 = 45 %. La diferencia es de 25 puntos porcentuales. Como las respuestas son autorreportadas y la muestra es voluntaria, no se puede afirmar que el lavado cause la reducción. **Las trampas.** Comparar 8 con 9 sin considerar los tamaños; afirmar causalidad; el uso de la hoja de cálculo no decide nada.",
+  "recordatorio": "Grupos desiguales: comparar proporciones; observacional: asociación, no causa.",
+  "dificultad": 3,
+  "fuente": "Estadística descriptiva e inferencia en estudios observacionales; cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-028",
+  "id_situacion": "CA-s14",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Indagación científica",
+  "situacion": "Para una unidad sobre salud, el grado 8.° de la docente Natalia Herrera aplica una encuesta en su colegio de Málaga (Santander): pregunta a estudiantes de otros cursos si se lavan las manos antes de comer y si tuvieron diarrea en el último mes. De 60 respuestas, 40 dicen lavárselas siempre, y 8 de ellos reportan diarrea; 20 dicen no hacerlo siempre, y 9 reportan diarrea. Las encuestas se repartieron en el descanso a quienes quisieron responder, con el nombre escrito, y las recogieron los mismos estudiantes del proyecto, que llevaban carteles de la campaña «Manos limpias». Los gráficos se hicieron en una hoja de cálculo.",
+  "pregunta": "¿Qué cambio en la recolección de datos reduce más los sesgos que afectan la credibilidad de las respuestas?",
+  "opciones": {
+   "A": "duplicar el número de encuestas en el descanso, manteniendo el mismo procedimiento de entrega",
+   "B": "pedir a cada encuestado que firme la encuesta para comprometerlo con la veracidad de lo que responde",
+   "C": "aplicarla de forma anónima, con encuestadores neutrales y a una muestra elegida al azar"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Más datos con el mismo procedimiento reducen el error aleatorio, pero no los sesgos sistemáticos de autoselección y deseabilidad",
+   "B": "Identificarse ante los promotores de la campaña aumenta la presión para responder lo socialmente aceptable",
+   "C": "El anonimato y los encuestadores neutrales reducen la deseabilidad social, y el muestreo aleatorio reduce la autoselección"
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los sesgos son errores sistemáticos que no disminuyen al aumentar la muestra. En encuestas sobre conductas valoradas socialmente, la deseabilidad social se reduce con anonimato y encuestadores neutrales; el sesgo de autoselección, con muestreo aleatorio. **Interpretación.** Una mejora debe atacar las fuentes concretas de sesgo del procedimiento, no solo el tamaño de la muestra. **En este caso.** Los encuestados escribieron su nombre, respondieron ante estudiantes con carteles de «Manos limpias» y participaron solo quienes quisieron: tres fuentes de sesgo. Aplicar la encuesta de forma anónima, con encuestadores neutrales y a una muestra al azar, atiende las tres. **Las trampas.** Creer que más datos corrigen el sesgo; suponer que identificarse mejora la veracidad.",
+  "recordatorio": "Sesgo sistemático: no se corrige con más datos, sino cambiando el procedimiento.",
+  "dificultad": 3,
+  "fuente": "Metodología de encuestas: sesgos de deseabilidad social y autoselección",
+  "v": true
+ },
+ {
+  "id": "CA-029",
+  "id_situacion": "CA-s15",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Indagación científica",
+  "situacion": "En grado 9.°, el grupo de la docente Sandra Moreno evalúa un abono orgánico preparado en el colegio. Siembran 10 plántulas de rábano de igual tamaño en macetas iguales: 5 con abono (tratamiento) y 5 sin abono (control), con el mismo riego y ubicación. A los 21 días registran el crecimiento en altura (cm). Control: 10, 11, 12, 11, 11. Tratamiento: 12, 13, 11, 12, 31. En la planilla, junto al 31, alguien anotó «¿medida con la regla del otro grupo?». El informe dice: «El abono aumentó el crecimiento en 43,6 %, pues el promedio pasó de 11 a 15,8 cm». La compostera se construyó con estibas recicladas.",
+  "pregunta": "¿Qué actuación del docente frente al valor de 31 cm es la más ajustada a la práctica científica?",
+  "opciones": {
+   "A": "revisar el registro y la medición; si no se aclara, reportar con y sin el dato y usar la mediana",
+   "B": "eliminar el 31 sin más, porque se aleja de los demás valores y altera el promedio del tratamiento",
+   "C": "conservar el promedio de 15,8 cm, porque todos los datos medidos deben pesar igual en la conclusión"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Un valor atípico se investiga antes de decidir; la mediana (12 cm) es resistente a él y el reporte con y sin el dato es transparente",
+   "B": "Excluir datos sin justificación documentada es una práctica incorrecta, aunque el valor parezca un error",
+   "C": "Ignora la nota que sugiere un error de medición y la sensibilidad de la media a un solo valor extremo"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Ante un valor atípico, primero se verifica si hubo un error de medición o de registro; si lo hubo, se corrige o se excluye con justificación documentada. Si no puede aclararse, se informa el análisis con y sin el dato y se usan estadísticos resistentes, como la mediana. **Interpretación.** La media es sensible a los extremos; la mediana no. La transparencia sobre las decisiones con los datos es parte de la honestidad científica. **En este caso.** Tratamiento: 12, 13, 11, 12 y 31 cm; media 15,8 cm, mediana 12 cm y media sin el 31 de 12 cm. La nota «¿medida con la regla del otro grupo?» obliga a revisar antes de concluir. **Las trampas.** Borrar el dato porque estorba; conservar un promedio inflado por un posible error; la compostera reciclada no interviene.",
+  "recordatorio": "Valor atípico: verificar, documentar y usar la mediana; ni borrar ni ignorar.",
+  "dificultad": 3,
+  "fuente": "Estadística descriptiva y manejo de datos experimentales; cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-030",
+  "id_situacion": "CA-s15",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Indagación científica",
+  "situacion": "En grado 9.°, el grupo de la docente Sandra Moreno evalúa un abono orgánico preparado en el colegio. Siembran 10 plántulas de rábano de igual tamaño en macetas iguales: 5 con abono (tratamiento) y 5 sin abono (control), con el mismo riego y ubicación. A los 21 días registran el crecimiento en altura (cm). Control: 10, 11, 12, 11, 11. Tratamiento: 12, 13, 11, 12, 31. En la planilla, junto al 31, alguien anotó «¿medida con la regla del otro grupo?». El informe dice: «El abono aumentó el crecimiento en 43,6 %, pues el promedio pasó de 11 a 15,8 cm». La compostera se construyó con estibas recicladas.",
+  "pregunta": "Si se comparan las medianas de ambos grupos, ¿cuál es el aumento relativo del crecimiento con abono respecto al control?",
+  "opciones": {
+   "A": "9,1 %",
+   "B": "43,6 %",
+   "C": "8,3 %"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Mediana del control = 11 cm y del tratamiento = 12 cm; (12 − 11)/11 = 0,091, es decir, 9,1 %",
+   "B": "43,6 % compara las medias e incluye el valor atípico: (15,8 − 11)/11; no son las medianas",
+   "C": "8,3 % divide la diferencia entre la mediana del tratamiento (12); la referencia es el control"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Paso omitido",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** La mediana es el valor central de los datos ordenados. El aumento relativo de un tratamiento se calcula respecto al grupo control: (tratamiento − control)/control. **Interpretación.** Cuando hay un valor atípico, la comparación de medianas da una imagen más robusta del efecto. Con 5 plantas por grupo, una diferencia de 1 cm es pequeña frente a la variación del control (10 a 12 cm). **En este caso.** Control ordenado: 10, 11, 11, 11, 12 → mediana 11 cm. Tratamiento ordenado: 11, 12, 12, 13, 31 → mediana 12 cm. Aumento = (12 − 11)/11 = 0,0909 ≈ 9,1 %. **Las trampas.** Usar las medias infladas por el 31 (43,6 %); dividir entre el tratamiento (8,3 %); presentar el 9,1 % como prueba del efecto con una muestra tan pequeña.",
+  "recordatorio": "Medianas ordenando los datos; cambio relativo sobre el control.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-031",
+  "id_situacion": "CA-s16",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "Al iniciar la unidad de nutrición vegetal en grado 7.°, el docente Germán Rojas pregunta de dónde sale la masa de un árbol. De 30 estudiantes, 18 responden que «del suelo», 8 que «del agua» y 4 que «del sol». Para la clase siguiente dispone de los datos de un experimento hecho por el curso anterior: en una maceta con 2 000 g de suelo seco se cultivaron rábanos durante seis semanas, solo con riego de agua; al final, la masa seca de las plantas fue de 12,0 g y el suelo seco perdió 0,4 g. También tiene un video corto con una animación de la fotosíntesis. El colegio tiene una huerta con 14 eras.",
+  "pregunta": "¿Qué secuencia didáctica es la más ajustada para promover el cambio conceptual sobre el origen de la masa de las plantas?",
+  "opciones": {
+   "A": "proyectar el video de la fotosíntesis y luego aplicar un cuestionario de selección sobre la ecuación",
+   "B": "explicar que la respuesta «del suelo» es un error y dictar la ecuación de la fotosíntesis completa",
+   "C": "pedir predicciones, contrastarlas con los datos de la maceta y construir con el grupo el papel del CO₂"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Transmite la explicación sin hacer visibles ni confrontar las ideas previas; el cuestionario mide recuerdo, no cambio conceptual",
+   "B": "Descalifica la idea sin evidencia que la ponga en duda; la concepción tiende a persistir junto a la ecuación memorizada",
+   "C": "Explicita las ideas previas, genera conflicto con datos (el suelo perdió solo 0,4 g) y construye la nueva explicación con el grupo"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Concepción alternativa",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Desde los modelos de cambio conceptual, las concepciones alternativas son resistentes y se modifican cuando el estudiante las hace explícitas, encuentra evidencia que no puede explicar con ellas (insatisfacción) y dispone de una explicación nueva inteligible, plausible y fructífera. **Interpretación.** La secuencia predicción-contraste-construcción aprovecha los datos como fuente de conflicto cognitivo; el video o la explicación directa pueden servir después, no como punto de partida. **En este caso.** 18 de 30 estudiantes creen que la masa viene del suelo. Los datos de la maceta muestran 12,0 g de masa seca ganada frente a 0,4 g de suelo perdido: el suelo explica como máximo 3,3 %. Esa discrepancia abre paso al CO₂ como fuente principal del carbono. **Las trampas.** Confundir exposición con cambio conceptual; corregir sin evidencia; el número de eras de la huerta es dato de relleno.",
+  "recordatorio": "Cambio conceptual: explicitar la idea, confrontarla con datos y construir la nueva.",
+  "dificultad": 3,
+  "fuente": "Didáctica de las ciencias: modelo de cambio conceptual (Posner y otros, 1982)",
+  "v": true
+ },
+ {
+  "id": "CA-032",
+  "id_situacion": "CA-s16",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "Al iniciar la unidad de nutrición vegetal en grado 7.°, el docente Germán Rojas pregunta de dónde sale la masa de un árbol. De 30 estudiantes, 18 responden que «del suelo», 8 que «del agua» y 4 que «del sol». Para la clase siguiente dispone de los datos de un experimento hecho por el curso anterior: en una maceta con 2 000 g de suelo seco se cultivaron rábanos durante seis semanas, solo con riego de agua; al final, la masa seca de las plantas fue de 12,0 g y el suelo seco perdió 0,4 g. También tiene un video corto con una animación de la fotosíntesis. El colegio tiene una huerta con 14 eras.",
+  "pregunta": "Tras la actividad, Manuela concluye: «Entonces la masa de la planta sale del agua, porque fue lo único que le echamos». ¿Qué retroalimentación es la más precisa?",
+  "opciones": {
+   "A": "tiene razón, pues el suelo apenas perdió 0,4 g y el riego fue la única entrada de materia en la maceta",
+   "B": "el agua aporta hidrógeno y buena parte de la masa fresca, pero la mayor parte de la masa seca procede del CO₂",
+   "C": "no es así, porque la masa seca de la planta procede en su mayor parte de la luz solar que la planta capta en sus hojas"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Ignora que la maceta estaba expuesta al aire, otra entrada de materia: el CO₂ que la planta fija en la fotosíntesis",
+   "B": "La masa seca está formada sobre todo por compuestos de carbono fijado del CO₂; el agua aporta hidrógeno y es la mayor parte de la masa fresca",
+   "C": "La luz es energía, no materia: impulsa la fotosíntesis, pero no aporta átomos a la masa de la planta"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** En la fotosíntesis, el carbono de los compuestos orgánicos procede del CO₂ atmosférico, y el hidrógeno, del agua; por eso la mayor parte de la masa seca de una planta procede del CO₂. La luz aporta la energía, no materia. **Interpretación.** Distinguir masa fresca (con agua) y masa seca (sin agua) permite precisar la retroalimentación: la idea de Manuela es parcialmente correcta para el agua contenida en los tejidos, pero no explica la materia orgánica. **En este caso.** La masa seca ganada fue de 12,0 g; el suelo perdió 0,4 g (como máximo, 3,3 %). La maceta recibió agua y aire; el CO₂ del aire es la entrada que Manuela no considera. **Las trampas.** Validar la idea porque descarta el suelo; reemplazarla por otra concepción alternativa (la luz como materia).",
+  "recordatorio": "Masa seca vegetal: sobre todo carbono del CO₂; la luz es energía, no materia.",
+  "dificultad": 3,
+  "fuente": "Fotosíntesis (biología vegetal); didáctica de concepciones alternativas; cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-033",
+  "id_situacion": "CA-s17",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "En grado 9.°, la docente Luz Marina Peña pide explicar por qué los hijos de un levantador de pesas no nacen con los músculos desarrollados del padre. Tres respuestas escritas: Camila: «Sí nacen más fuertes, porque el padre les pasa la fuerza que ganó entrenando». Jhon: «Los músculos que ganó el padre están en su cuerpo, pero a los hijos pasa la información de los espermatozoides y óvulos, que el entrenamiento no cambia». Laura: «No nacen fuertes porque el entrenamiento solo se hereda si el padre entrena durante muchos años». La docente encuentra la descripción del experimento clásico de August Weismann, que cortó la cola a ratones durante varias generaciones sin que sus descendientes dejaran de nacer con cola. La clase dura 55 minutos.",
+  "pregunta": "¿Qué diagnóstico de las ideas previas que expresan las respuestas de los tres estudiantes es el más preciso?",
+  "opciones": {
+   "A": "Camila y Laura sostienen la herencia de caracteres adquiridos; Jhon distingue células somáticas y germinales",
+   "B": "solo Camila sostiene la herencia de caracteres adquiridos; Laura la rechaza, pues dice que los hijos no nacen fuertes",
+   "C": "Jhon y Laura responden de forma correcta, porque ambos concluyen que los hijos no nacen más fuertes"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Laura acepta la herencia de lo adquirido con una condición (entrenar muchos años); solo Jhon da la razón biológica",
+   "B": "Laura llega a la conclusión correcta con una razón que mantiene la idea de que lo adquirido puede heredarse",
+   "C": "Coinciden en la conclusión, pero la razón de Laura es lamarckiana; se debe evaluar la explicación, no solo la respuesta"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Los caracteres adquiridos por el uso o el entrenamiento modifican células somáticas y no se transmiten a la descendencia; lo que se hereda es la información de las células germinales. La creencia contraria (herencia de caracteres adquiridos) es una concepción alternativa frecuente. **Interpretación.** Para diagnosticar ideas previas se examina la razón, no solo la conclusión: una respuesta puede acertar en el resultado con una explicación errónea. **En este caso.** Camila afirma que se transmite la fuerza ganada; Laura dice que no se hereda «salvo que entrene muchos años», con lo cual acepta el mecanismo; Jhon distingue cuerpo (somático) y gametos (germinal). **Las trampas.** Clasificar por la conclusión; pasar por alto la condición de Laura; la duración de la clase es dato de relleno.",
+  "recordatorio": "Se diagnostica la razón, no la conclusión: lo adquirido en el cuerpo no pasa a los gametos.",
+  "dificultad": 3,
+  "fuente": "Didáctica de la biología: concepciones alternativas sobre herencia",
+  "v": true
+ },
+ {
+  "id": "CA-034",
+  "id_situacion": "CA-s17",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "En grado 9.°, la docente Luz Marina Peña pide explicar por qué los hijos de un levantador de pesas no nacen con los músculos desarrollados del padre. Tres respuestas escritas: Camila: «Sí nacen más fuertes, porque el padre les pasa la fuerza que ganó entrenando». Jhon: «Los músculos que ganó el padre están en su cuerpo, pero a los hijos pasa la información de los espermatozoides y óvulos, que el entrenamiento no cambia». Laura: «No nacen fuertes porque el entrenamiento solo se hereda si el padre entrena durante muchos años». La docente encuentra la descripción del experimento clásico de August Weismann, que cortó la cola a ratones durante varias generaciones sin que sus descendientes dejaran de nacer con cola. La clase dura 55 minutos.",
+  "pregunta": "¿Cuál es el uso más potente del experimento de Weismann para el cambio conceptual de Camila y Laura?",
+  "opciones": {
+   "A": "presentarlo como prueba definitiva de que el ambiente no influye en ningún aspecto de los organismos",
+   "B": "asignarlo como lectura para la casa y calificar un resumen con las ideas principales del experimento",
+   "C": "pedirles predecir el resultado con su idea, contrastarlo con los datos y discutir qué células se alteraron"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Generaliza en exceso: el ambiente influye en el fenotipo; el experimento solo muestra que una mutilación no se hereda",
+   "B": "Sin predicción ni discusión, la lectura no confronta la idea previa, y el resumen evalúa comprensión del texto",
+   "C": "Pone a prueba la idea previa con un resultado que la contradice y conduce a la distinción entre células somáticas y germinales"
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Un experimento histórico es más potente para el cambio conceptual cuando los estudiantes predicen con su propia idea, comparan la predicción con los resultados y discuten qué explica la discrepancia. **Interpretación.** El alcance del experimento debe declararse: Weismann mostró que una mutilación repetida durante generaciones no se hereda; eso apoya la separación entre línea somática y germinal, pero no prueba que el ambiente no influya en los organismos, y tampoco es lo mismo cortar una cola que ejercitar un músculo. **En este caso.** Si la idea de Camila y Laura fuera correcta, los ratones deberían nacer con colas más cortas; no ocurrió. La discusión sobre qué células cambió la intervención lleva a la explicación de Jhon. **Las trampas.** Exagerar la conclusión del experimento; reducir su uso a una lectura sin confrontación.",
+  "recordatorio": "Predecir, contrastar y explicar; declarar el alcance del experimento.",
+  "dificultad": 3,
+  "fuente": "Didáctica de las ciencias: cambio conceptual e historia de la biología",
+  "v": true
+ },
+ {
+  "id": "CA-035",
+  "id_situacion": "CA-s18",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "En grado 9.°, el docente Alexander Parra evalúa un laboratorio de densidad de sólidos. Su rúbrica asigna 4 de 5 puntos a «obtener el valor de la tabla» y 1 punto a la presentación. Un equipo reporta: un cilindro metálico de 54,0 g, al sumergirse en una probeta, elevó el nivel del agua de 32,5 mL a 40,0 mL; densidad calculada, 7,2 g/cm³. El docente informa que el cilindro es de hierro (7,87 g/cm³). En el análisis, el equipo escribe: «Pudo quedar una burbuja de aire pegada al cilindro, y leímos el nivel por encima del menisco». Otro equipo copió el valor de la tabla y obtuvo 5,0. La práctica se hizo con probetas de 50 mL.",
+  "pregunta": "¿Cuál es el porcentaje de error de la densidad obtenida por el equipo respecto al valor de referencia del hierro?",
+  "opciones": {
+   "A": "9,3 %",
+   "B": "8,5 %",
+   "C": "82,8 %"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "9,3 % divide la diferencia entre el valor medido (7,2); el error relativo se calcula sobre el valor de referencia",
+   "B": "V = 40,0 − 32,5 = 7,5 mL = 7,5 cm³; ρ = 54,0/7,5 = 7,2 g/cm³; error = |7,87 − 7,2|/7,87 = 0,085, es decir, 8,5 %",
+   "C": "82,8 % usa 40,0 mL como volumen del cilindro (ρ = 1,35); el volumen es el desplazamiento, la diferencia de lecturas"
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** La densidad es masa sobre volumen; el volumen de un sólido irregular o sumergido se obtiene por desplazamiento (lectura final − lectura inicial). El porcentaje de error es |valor de referencia − valor medido|/valor de referencia × 100. **Interpretación.** El error calculado debe relacionarse con las fuentes de error que el propio equipo identifica: una burbuja de aire o una lectura por encima del menisco aumentan el volumen aparente y reducen la densidad. **En este caso.** V = 7,5 cm³; ρ = 54,0/7,5 = 7,2 g/cm³; error = 0,67/7,87 = 0,0851 ≈ 8,5 %. El signo (densidad menor que la de referencia) es coherente con las dos fuentes que el equipo propone. **Las trampas.** Dividir entre el valor medido; tomar la lectura final como volumen; la capacidad de las probetas es dato de relleno.",
+  "recordatorio": "Volumen por desplazamiento; error relativo sobre el valor de referencia.",
+  "dificultad": 3,
+  "fuente": "Medición y análisis de error (física y química general); cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-036",
+  "id_situacion": "CA-s18",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "En grado 9.°, el docente Alexander Parra evalúa un laboratorio de densidad de sólidos. Su rúbrica asigna 4 de 5 puntos a «obtener el valor de la tabla» y 1 punto a la presentación. Un equipo reporta: un cilindro metálico de 54,0 g, al sumergirse en una probeta, elevó el nivel del agua de 32,5 mL a 40,0 mL; densidad calculada, 7,2 g/cm³. El docente informa que el cilindro es de hierro (7,87 g/cm³). En el análisis, el equipo escribe: «Pudo quedar una burbuja de aire pegada al cilindro, y leímos el nivel por encima del menisco». Otro equipo copió el valor de la tabla y obtuvo 5,0. La práctica se hizo con probetas de 50 mL.",
+  "pregunta": "¿Qué ajuste de la evaluación es el más coherente con el enfoque de competencias de los Estándares de Ciencias Naturales del MEN?",
+  "opciones": {
+   "A": "valorar el procedimiento, el cálculo y el análisis de las fuentes de error, además de la cercanía al valor",
+   "B": "mantener la rúbrica, porque el objetivo de la práctica es obtener la densidad del hierro de la tabla",
+   "C": "dar la misma nota a ambos equipos, porque los dos llegaron a un valor numérico de la densidad del cilindro metálico"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Reconoce la indagación: los Estándares de 8.° a 9.° piden sacar conclusiones de los experimentos aunque no se obtengan los resultados esperados",
+   "B": "La rúbrica premia al equipo que copió el valor y castiga al que midió y analizó sus errores; evalúa un dato, no una competencia",
+   "C": "Iguala un proceso real de medición y análisis con una copia del valor; desconoce la evidencia de aprendizaje de cada equipo"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Los Estándares Básicos de Competencias en Ciencias Naturales organizan cada grupo de grados en tres columnas: «me aproximo al conocimiento como científico(a) natural», «manejo conocimientos propios de las ciencias naturales» y «desarrollo compromisos personales y sociales». Para 8.° a 9.° incluyen la acción «Saco conclusiones de los experimentos que realizo, aunque no obtenga los resultados esperados». **Interpretación.** Una práctica de laboratorio evalúa procesos de indagación: procedimiento, registro, cálculo y análisis de error, no solo la coincidencia con un valor tabulado. **En este caso.** El equipo midió, calculó 7,2 g/cm³ (8,5 % de error) y propuso fuentes de error coherentes con el signo del error; otro equipo copió el valor. La rúbrica actual premia la copia. **Las trampas.** Confundir el resultado esperado con el objetivo de aprendizaje; igualar procesos distintos.",
+  "recordatorio": "Evaluar la indagación (proceso y análisis), no solo el valor de la tabla.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Ciencias Naturales y Ciencias Sociales, Guía n.º 7 (2004)",
+  "v": true
+ },
+ {
+  "id": "CA-037",
+  "id_situacion": "CA-s19",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "La docente Johana Duarte planea una unidad de grado 8.° sobre reproducción y herencia. Su primer borrador incluye solo una lista de contenidos (mitosis, meiosis, leyes de Mendel) y un examen final de definiciones. La coordinadora le pide revisar la coherencia con los Estándares Básicos de Competencias en Ciencias Naturales del MEN. La docente quiere, además, evaluar el trabajo en un proyecto de cruces simulados con fichas, en el que cada estudiante cumple un rol (registrador, vocero o verificador) y los equipos discuten sus resultados con los demás. La institución tiene un convenio con una universidad que le presta microscopios una vez al año.",
+  "pregunta": "¿Qué ajuste del borrador lo hace más coherente con la estructura de los Estándares para el grupo de grados 8.° a 9.°?",
+  "opciones": {
+   "A": "ampliar la lista de contenidos con genética molecular, para adelantar lo que se exige en 10.° y 11.°",
+   "B": "conservar los contenidos y cambiar el examen de definiciones por uno de selección múltiple sobre ellas",
+   "C": "articular los contenidos del entorno vivo con acciones de indagación y de compromiso personal y social"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Agrega contenidos de otro grupo de grados y deja intacto el problema: el plan sigue siendo una lista sin acciones de pensamiento",
+   "B": "Cambia el formato del examen, pero sigue evaluando definiciones sin indagación ni compromisos personales y sociales",
+   "C": "Los Estándares combinan, en cada grupo de grados, la aproximación científica, el manejo de conocimientos y los compromisos personales y sociales"
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Generalización indebida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los Estándares Básicos de Competencias en Ciencias Naturales del MEN (2004) se organizan por grupos de grados (1.° a 3.°, 4.° a 5.°, 6.° a 7.°, 8.° a 9.° y 10.° a 11.°) y, en cada uno, en tres columnas de acciones de pensamiento y de producción: «me aproximo al conocimiento como científico(a) natural», «manejo conocimientos propios de las ciencias naturales» (entorno vivo, entorno físico y ciencia, tecnología y sociedad) y «desarrollo compromisos personales y sociales». **Interpretación.** Un plan coherente no es una lista de temas: los conocimientos se trabajan mediante acciones de indagación y de compromiso. **En este caso.** El borrador solo tiene contenidos del entorno vivo y un examen de definiciones; el proyecto de cruces simulados puede articular las tres columnas. **Las trampas.** Añadir contenidos; cambiar solo el formato de la prueba; el préstamo de microscopios es dato de relleno.",
+  "recordatorio": "Estándares: tres columnas por grupo de grados, no una lista de temas.",
+  "dificultad": 2,
+  "fuente": "MEN, Estándares Básicos de Competencias en Ciencias Naturales y Ciencias Sociales, Guía n.º 7 (2004)",
+  "v": true
+ },
+ {
+  "id": "CA-038",
+  "id_situacion": "CA-s19",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "La docente Johana Duarte planea una unidad de grado 8.° sobre reproducción y herencia. Su primer borrador incluye solo una lista de contenidos (mitosis, meiosis, leyes de Mendel) y un examen final de definiciones. La coordinadora le pide revisar la coherencia con los Estándares Básicos de Competencias en Ciencias Naturales del MEN. La docente quiere, además, evaluar el trabajo en un proyecto de cruces simulados con fichas, en el que cada estudiante cumple un rol (registrador, vocero o verificador) y los equipos discuten sus resultados con los demás. La institución tiene un convenio con una universidad que le presta microscopios una vez al año.",
+  "pregunta": "La docente redacta tres indicadores para el proyecto de cruces simulados. ¿Cuál corresponde a la columna «desarrollo compromisos personales y sociales» y no a la de indagación?",
+  "opciones": {
+   "A": "el estudiante predice la proporción de fenotipos de un cruce antes de lanzar las fichas y luego la contrasta",
+   "B": "el estudiante cumple el rol asignado y atiende las objeciones de sus compañeros sobre los datos del equipo",
+   "C": "el estudiante explica, con el modelo de Mendel, por qué la proporción obtenida difiere de la esperada"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Corresponde a «me aproximo al conocimiento como científico(a) natural»: proponer modelos para predecir los resultados",
+   "B": "Recoge dos acciones de esa columna para 8.° a 9.°: cumplir la función en el grupo y aceptar el escepticismo de los compañeros",
+   "C": "Es una acción de indagación: sacar conclusiones de los experimentos aunque no se obtengan los resultados esperados"
+  },
+  "tipo_por_opcion": {
+   "A": "Caso vecino",
+   "B": "Correcta",
+   "C": "Caso vecino"
+  },
+  "justificacion": "**La regla.** En los Estándares de Ciencias Naturales para 8.° a 9.°, la columna «desarrollo compromisos personales y sociales» incluye, entre otras, «Reconozco y acepto el escepticismo de mis compañeros y compañeras ante la información que presento» y «Cumplo mi función cuando trabajo en grupo y respeto las funciones de las demás personas». La columna «me aproximo…» incluye «Propongo modelos para predecir los resultados de mis experimentos» y «Saco conclusiones de los experimentos que realizo, aunque no obtenga los resultados esperados». **Interpretación.** Un mismo proyecto puede evaluarse con indicadores de varias columnas; lo importante es que cada indicador corresponda a la columna que dice evaluar. **En este caso.** Los roles (registrador, vocero, verificador) y la discusión con otros equipos son el lugar natural de los compromisos personales y sociales; predecir y explicar discrepancias son acciones de indagación. **Las trampas.** Elegir un indicador valioso pero de otra columna; confundir trabajo en equipo con cualquier actividad hecha en grupo.",
+  "recordatorio": "Compromisos personales y sociales: rol en el grupo y apertura al escepticismo ajeno.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Ciencias Naturales y Ciencias Sociales, Guía n.º 7 (2004)",
+  "v": true
+ },
+ {
+  "id": "CA-039",
+  "id_situacion": "CA-s20",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "En grado 6.°, el docente Iván Sarmiento pregunta qué pasa con la masa cuando se disuelve azúcar en agua. La mayoría predice que la masa total disminuye «porque el azúcar desaparece». En una balanza digital de resolución 0,1 g coloca un vaso con 200,0 g de agua y, al lado, 20,0 g de azúcar; luego disuelve el azúcar en el vaso, sin retirar nada del plato, y la balanza marca 219,8 g después de varios minutos de agitación. Sebastián exclama: «¿Ven? Se perdió masa». Otra estudiante nota que el nivel final del líquido es menor que la suma del volumen de agua y del volumen que ocupaba el azúcar granulado en una probeta. El laboratorio tiene las ventanas abiertas y hace calor.",
+  "pregunta": "¿Cómo debe orientar el docente la interpretación de la diferencia de 0,2 g entre la masa esperada y la medida?",
+  "opciones": {
+   "A": "es una prueba de que parte del azúcar desaparece al disolverse, como lo predijo antes la mayoría del grupo",
+   "B": "es una prueba de que la masa disminuye, porque el volumen de la mezcla también resultó menor",
+   "C": "es del orden de 0,1 %, atribuible a evaporación o a pérdidas al manipular; la masa total se conserva"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Confirma la concepción alternativa: el azúcar no desaparece, se dispersa en partículas que siguen teniendo masa",
+   "B": "Confunde masa con volumen: el nivel baja porque se ocupan espacios entre granos y partículas, no porque se pierda materia",
+   "C": "0,2 g de 220,0 g es cerca del 0,09 %; con calor y ventanas abiertas, la evaporación durante la agitación lo explica"
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En un sistema en el que no entra ni sale materia, la masa total se conserva en una disolución. El volumen, en cambio, no tiene por qué ser aditivo: las partículas de soluto ocupan espacios entre las del disolvente, y el azúcar granulado incluye aire entre los granos. **Interpretación.** Una diferencia pequeña debe compararse con la magnitud medida y con las fuentes de error posibles antes de concluir. **En este caso.** Masa esperada = 200,0 + 20,0 = 220,0 g; medida = 219,8 g; diferencia = 0,2 g ≈ 0,09 %. Con varios minutos de agitación en un laboratorio caluroso y abierto, la evaporación es una explicación plausible; el modelo de partículas explica que el azúcar se dispersa sin desaparecer. **Las trampas.** Tomar una diferencia mínima como prueba; deducir la masa a partir del volumen.",
+  "recordatorio": "Disolver conserva la masa, no necesariamente el volumen.",
+  "dificultad": 3,
+  "fuente": "Conservación de la masa y disoluciones (química general); cálculo verificado con Python",
+  "v": true
+ },
+ {
+  "id": "CA-040",
+  "id_situacion": "CA-s20",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "En grado 6.°, el docente Iván Sarmiento pregunta qué pasa con la masa cuando se disuelve azúcar en agua. La mayoría predice que la masa total disminuye «porque el azúcar desaparece». En una balanza digital de resolución 0,1 g coloca un vaso con 200,0 g de agua y, al lado, 20,0 g de azúcar; luego disuelve el azúcar en el vaso, sin retirar nada del plato, y la balanza marca 219,8 g después de varios minutos de agitación. Sebastián exclama: «¿Ven? Se perdió masa». Otra estudiante nota que el nivel final del líquido es menor que la suma del volumen de agua y del volumen que ocupaba el azúcar granulado en una probeta. El laboratorio tiene las ventanas abiertas y hace calor.",
+  "pregunta": "¿Qué ajuste del montaje hace más concluyente la actividad de predecir, observar y explicar para este grupo?",
+  "opciones": {
+   "A": "usar un recipiente tapado con el azúcar dentro y pesar el sistema cerrado antes y después de disolver",
+   "B": "repetir la actividad con más azúcar, para que la pérdida de masa sea más visible y fácil de medir en la balanza",
+   "C": "reemplazar la balanza por la lectura del volumen, que los estudiantes de 6.° comprenden mejor"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Un sistema cerrado elimina la evaporación como fuente de diferencia, de modo que el resultado confronta la predicción sin ambigüedad",
+   "B": "Presupone que hay pérdida de masa y refuerza la concepción alternativa en lugar de ponerla a prueba",
+   "C": "El volumen no se conserva en la disolución; cambiar de magnitud reforzaría la idea de que «algo se pierde»"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Concepción alternativa",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** En la estrategia predecir-observar-explicar (POE), la observación debe ser capaz de confrontar la predicción de los estudiantes sin dejar explicaciones alternativas abiertas; por eso se controlan las fuentes de error que podrían favorecer la concepción previa. **Interpretación.** Si la balanza muestra una pequeña disminución, los estudiantes la leen como confirmación de que «el azúcar desaparece»; un sistema cerrado reduce esa ambigüedad. **En este caso.** Con 220,0 g esperados y 219,8 g medidos en un vaso abierto, la evaporación deja abierta la duda. Con un frasco tapado que contenga el agua y el azúcar, la masa antes y después debería coincidir dentro de la resolución de 0,1 g. **Las trampas.** Diseñar para confirmar la concepción; cambiar a una magnitud que no se conserva.",
+  "recordatorio": "POE: controlar el montaje para que el dato confronte la predicción sin ambigüedad.",
+  "dificultad": 3,
+  "fuente": "Didáctica de las ciencias: estrategia predecir-observar-explicar (White y Gunstone, 1992)",
+  "v": true
+ }
+]

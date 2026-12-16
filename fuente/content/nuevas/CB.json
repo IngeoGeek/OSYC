@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "CB-001",
+  "id_situacion": "CB-s01",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: química",
+  "situacion": "En grado 10.°, la docente Marcela Rueda propone medir el CO₂ que se libera al echar 5,00 g de carbonato de calcio (CaCO₃) en polvo sobre 40,0 mL de ácido clorhídrico 2,0 M, según CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂. El vaso abierto se pesa antes y después; la pérdida de masa, 1,50 g, se toma como el CO₂ obtenido. La sala estaba a 19 °C y el vaso vacío pesó 48,3 g. Julián entrega su informe con un rendimiento de 68,2 %, calculado a partir de los 5,00 g de CaCO₃. Laura, en su conclusión, propone que la próxima vez se agregue más carbonato para acercar el rendimiento al 100 %. Use las masas molares CaCO₃ = 100 g/mol y CO₂ = 44 g/mol.",
+  "pregunta": "Al revisar el informe de Julián, ¿cuál es el rendimiento porcentual que debió reportar el grupo y por qué?",
+  "opciones": {
+   "A": "68,2 %, porque el carbonato es el reactivo que se pesó y fija los 2,20 g teóricos de CO₂",
+   "B": "85,2 %, porque el HCl (0,080 mol) es el reactivo límite y solo puede dar 1,76 g de CO₂",
+   "C": "42,6 %, porque los 0,080 mol de HCl producen 0,080 mol de CO₂, es decir, 3,52 g"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Toma como base el reactivo en exceso: 2,20 g de CO₂ supondrían 0,100 mol de HCl, que no existen en el vaso; el rendimiento queda subestimado.",
+   "B": "Es correcta: 0,050 mol de CaCO₃ exigirían 0,100 mol de HCl y solo hay 0,080 mol; el HCl limita, el CO₂ teórico es 0,040 mol = 1,76 g y 1,50/1,76 = 85,2 %.",
+   "C": "Identifica bien el reactivo límite, pero omite la relación 2:1 entre HCl y CO₂ de la ecuación balanceada y duplica el producto teórico."
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** El rendimiento se calcula sobre la cantidad teórica que permite el reactivo límite, no sobre el reactivo que se pesó primero. **Interpretación.** Primero se convierten ambos reactivos a moles, se comparan con los coeficientes y solo después se calcula el producto. **En este caso.** n(CaCO₃) = 5,00/100 = 0,0500 mol; n(HCl) = 0,0400 L × 2,0 M = 0,080 mol. Para consumir todo el carbonato harían falta 0,100 mol de HCl, luego el HCl limita. CO₂ teórico = 0,080/2 = 0,040 mol × 44 = 1,76 g; rendimiento = 1,50/1,76 × 100 = 85,2 %. **Las trampas.** Usar el carbonato como base da 68,2 % (base equivocada) y olvidar el coeficiente 2 da 42,6 %; la temperatura de la sala y la masa del vaso vacío no intervienen.",
+  "recordatorio": "El rendimiento se mide contra lo que permite el reactivo límite, convertido a moles y pasado por los coeficientes.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-002",
+  "id_situacion": "CB-s01",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: química",
+  "situacion": "En grado 10.°, la docente Marcela Rueda propone medir el CO₂ que se libera al echar 5,00 g de carbonato de calcio (CaCO₃) en polvo sobre 40,0 mL de ácido clorhídrico 2,0 M, según CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂. El vaso abierto se pesa antes y después; la pérdida de masa, 1,50 g, se toma como el CO₂ obtenido. La sala estaba a 19 °C y el vaso vacío pesó 48,3 g. Julián entrega su informe con un rendimiento de 68,2 %, calculado a partir de los 5,00 g de CaCO₃. Laura, en su conclusión, propone que la próxima vez se agregue más carbonato para acercar el rendimiento al 100 %. Use las masas molares CaCO₃ = 100 g/mol y CO₂ = 44 g/mol.",
+  "pregunta": "Sobre la propuesta de Laura de agregar más carbonato para acercar el rendimiento al 100 %, la valoración más precisa es que…",
+  "opciones": {
+   "A": "acertaría, porque al haber más reactivo en el vaso se forma más gas y la pérdida de masa crece",
+   "B": "acertaría solo si se agrega exactamente 1,00 g, que es lo que falta para completar la proporción",
+   "C": "no cambiaría el CO₂ teórico, porque ya sobra 1,00 g de CaCO₃ y es el ácido el que se agota"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Supone que cualquier reactivo adicional aumenta el producto; con el HCl agotado, el carbonato añadido queda sin reaccionar y la pérdida de masa no sube.",
+   "B": "Invierte el papel de los reactivos: el gramo calculado es el carbonato que sobra, no el que falta; el reactivo en defecto es el ácido.",
+   "C": "Es correcta: reaccionan 0,040 mol de CaCO₃ (4,00 g) y quedan 1,00 g sin reaccionar; más carbonato solo aumenta el exceso, pues el CO₂ máximo lo fija el HCl."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El producto máximo depende solo del reactivo límite; aumentar el reactivo en exceso no eleva el rendimiento teórico ni el real. **Interpretación.** Para mejorar la cantidad de CO₂ habría que añadir ácido; para mejorar el rendimiento porcentual hay que reducir pérdidas de medición. **En este caso.** El HCl (0,080 mol) consume 0,040 mol de CaCO₃ = 4,00 g; de los 5,00 g quedan 1,00 g sin reaccionar. Añadir más carbonato solo agranda ese sobrante. El rendimiento inferior al 100 % se explica mejor por CO₂ que queda disuelto o por agua que se evapora del vaso abierto. **Las trampas.** Pensar que más reactivo siempre es más producto, o leer el gramo sobrante como faltante.",
+  "recordatorio": "Agregar reactivo en exceso no mueve el techo que fija el reactivo límite.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-003",
+  "id_situacion": "CB-s02",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: química",
+  "situacion": "En grado 11.°, el docente Hernán Castellanos pide a cada grupo preparar 250 mL de NaOH 0,10 M a partir de una solución madre 2,0 M para titular una muestra de HCl. El grupo de Valentina calcula bien que se requieren 12,5 mL de la solución madre, pero los agrega a un balón con 250 mL de agua destilada ya medidos, en lugar de completar hasta el aforo. Rotulan el frasco «NaOH 0,10 M». Luego titulan 10,0 mL del HCl con fenolftaleína y gastan 21,0 mL de su base. En la mesa hay también una balanza analítica y un pH-metro que no se usaron. Otro grupo, que sí aforó correctamente, gastó un volumen distinto con el mismo ácido.",
+  "pregunta": "¿Cuál es la concentración real del NaOH que preparó el grupo de Valentina al agregar la alícuota sobre agua ya medida?",
+  "opciones": {
+   "A": "0,0952 M, porque los 0,025 mol de NaOH quedaron en 262,5 mL y no en 250 mL",
+   "B": "0,10 M, porque el número de moles tomados de la solución madre fue el correcto",
+   "C": "0,105 M, porque el volumen adicional de 12,5 mL concentra la solución en esa proporción"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: n = 2,0 M × 0,0125 L = 0,025 mol; el volumen final es 250 + 12,5 = 262,5 mL; c = 0,025/0,2625 = 0,0952 M.",
+   "B": "Los moles son correctos, pero la concentración depende del volumen final; agregar sobre 250 mL medidos aumenta el volumen total y diluye más.",
+   "C": "Aplica la proporción al revés: un volumen mayor con los mismos moles disminuye la concentración, no la aumenta."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Paso omitido",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** En una dilución se conservan los moles de soluto: C₁V₁ = C₂V₂, donde V₂ es el volumen final de la solución, no el volumen de disolvente añadido. **Interpretación.** Por eso se completa hasta el aforo: el balón garantiza el volumen final. **En este caso.** n = 2,0 × 0,0125 = 0,025 mol. Volumen final = 250 mL + 12,5 mL = 262,5 mL (aproximando volúmenes aditivos). C = 0,025/0,2625 = 0,0952 M, un 4,8 % por debajo del rótulo. **Las trampas.** Creer que basta con tomar bien los moles, o invertir la razón de volúmenes; la balanza y el pH-metro son datos de relleno.",
+  "recordatorio": "En una dilución cuenta el volumen final; el agua medida aparte más la alícuota da otro volumen.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-004",
+  "id_situacion": "CB-s02",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: química",
+  "situacion": "En grado 11.°, el docente Hernán Castellanos pide a cada grupo preparar 250 mL de NaOH 0,10 M a partir de una solución madre 2,0 M para titular una muestra de HCl. El grupo de Valentina calcula bien que se requieren 12,5 mL de la solución madre, pero los agrega a un balón con 250 mL de agua destilada ya medidos, en lugar de completar hasta el aforo. Rotulan el frasco «NaOH 0,10 M». Luego titulan 10,0 mL del HCl con fenolftaleína y gastan 21,0 mL de su base. En la mesa hay también una balanza analítica y un pH-metro que no se usaron. Otro grupo, que sí aforó correctamente, gastó un volumen distinto con el mismo ácido.",
+  "pregunta": "El grupo calculó la concentración del HCl con el valor del rótulo. ¿Qué concentración debe reportar al corregir su informe?",
+  "opciones": {
+   "A": "0,210 M, porque el valor de la titulación no depende de cómo se preparó la base",
+   "B": "0,0454 M, al multiplicar la concentración de la base por 10,0 mL y dividir entre 21,0 mL",
+   "C": "0,200 M, al usar 0,0952 M en lugar de 0,10 M con la relación molar 1:1"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es el valor que obtuvo el grupo con el rótulo; la titulación depende directamente de la concentración real del titulante, que era menor.",
+   "B": "Invierte los volúmenes en la relación C·V del ácido y de la base; con más volumen de base gastado que de ácido, el ácido debe ser más concentrado.",
+   "C": "Es correcta: n(NaOH) = 0,0952 × 0,0210 = 0,00200 mol = n(HCl); C(HCl) = 0,00200/0,0100 = 0,200 M."
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En la neutralización HCl + NaOH → NaCl + H₂O, en el punto de equivalencia n(ácido) = n(base), con relación 1:1. **Interpretación.** Un error en la concentración del titulante se transmite proporcionalmente al resultado del analito. **En este caso.** n(NaOH) = 0,0952 M × 0,0210 L = 0,00200 mol; C(HCl) = 0,00200/0,0100 L = 0,200 M. Con el rótulo (0,10 M) el grupo obtuvo 0,210 M, un 5 % de más. **Las trampas.** Mantener el valor calculado con el rótulo o invertir los volúmenes; que otro grupo haya gastado otro volumen confirma que las bases eran distintas.",
+  "recordatorio": "Si el titulante está mal rotulado, el resultado del analito arrastra el mismo error relativo.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-005",
+  "id_situacion": "CB-s03",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: química",
+  "situacion": "La docente Ángela Pinzón, de grado 11.° en una institución técnica de Barbosa, plantea a sus estudiantes mezclar 50,0 mL de HCl 0,10 M con 40,0 mL de NaOH 0,10 M y predecir el pH final. Tomás responde «pH 7, porque se mezcló un ácido con una base». Samuel reconoce que sobra ácido, pero divide el exceso entre los 50,0 mL del ácido. En la segunda parte, Daniela afirma que, si una solución de HCl de pH 2 se diluye un millón de veces, el pH llegará a 8, «porque cada dilución por diez sube el pH una unidad». La mezcla se hace a 25 °C y la fenolftaleína se agrega al final solo como evidencia visual.",
+  "pregunta": "¿Cuál es el pH de la mezcla de 50,0 mL de HCl 0,10 M con 40,0 mL de NaOH 0,10 M?",
+  "opciones": {
+   "A": "1,95, porque sobran 0,0010 mol de H⁺ repartidos en 90,0 mL",
+   "B": "7,00, porque al mezclar un ácido fuerte con una base fuerte la solución se neutraliza",
+   "C": "1,70, porque el exceso de 0,0010 mol de H⁺ queda en los 50,0 mL de ácido"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: n(H⁺) = 0,0050 y n(OH⁻) = 0,0040; sobran 0,0010 mol en 0,0900 L; [H⁺] = 0,0111 M; pH = 1,95.",
+   "B": "Solo hay neutralidad cuando los moles de H⁺ y OH⁻ son iguales; aquí el ácido está en exceso y la mezcla sigue siendo ácida.",
+   "C": "Identifica el exceso, pero ignora que tras mezclar el volumen total es 90,0 mL; la concentración de H⁺ queda sobrestimada."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Concepción alternativa",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** Al mezclar ácido y base fuertes se restan moles de H⁺ y OH⁻; el reactivo en exceso, dividido entre el volumen total, fija el pH. **Interpretación.** La palabra «neutralización» describe la reacción, no garantiza pH 7. **En este caso.** n(H⁺) = 0,0500 × 0,10 = 0,0050 mol; n(OH⁻) = 0,0400 × 0,10 = 0,0040 mol; exceso 0,0010 mol de H⁺ en 0,0900 L → [H⁺] = 0,0111 M → pH = −log(0,0111) = 1,95. **Las trampas.** Tomás generaliza «ácido + base = neutro» y Samuel olvida el volumen de la base; la fenolftaleína permanecerá incolora, lo que también contradice a Tomás.",
+  "recordatorio": "Reste moles, divida el exceso entre el volumen total y solo entonces calcule el pH.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-006",
+  "id_situacion": "CB-s03",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: química",
+  "situacion": "La docente Ángela Pinzón, de grado 11.° en una institución técnica de Barbosa, plantea a sus estudiantes mezclar 50,0 mL de HCl 0,10 M con 40,0 mL de NaOH 0,10 M y predecir el pH final. Tomás responde «pH 7, porque se mezcló un ácido con una base». Samuel reconoce que sobra ácido, pero divide el exceso entre los 50,0 mL del ácido. En la segunda parte, Daniela afirma que, si una solución de HCl de pH 2 se diluye un millón de veces, el pH llegará a 8, «porque cada dilución por diez sube el pH una unidad». La mezcla se hace a 25 °C y la fenolftaleína se agrega al final solo como evidencia visual.",
+  "pregunta": "Frente a la afirmación de Daniela sobre diluir un millón de veces la solución de pH 2, la respuesta científicamente correcta es que el pH…",
+  "opciones": {
+   "A": "llega a 8,00, porque la regla de una unidad de pH por cada dilución decimal se sigue cumpliendo",
+   "B": "queda cerca de 6,98, ácido aunque próximo a 7, porque ya domina el aporte del agua",
+   "C": "se mantiene en 2,00, porque diluir no cambia la cantidad de ácido que hay en la solución"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Extiende la regla fuera de su dominio: una solución ácida diluida con agua nunca se vuelve básica; la regla falla cuando [H⁺] del ácido se acerca a 10⁻⁷ M.",
+   "B": "Es correcta: el ácido aportaría 10⁻⁸ M de H⁺, comparable con la autoionización del agua; resolviendo x² − 10⁻⁸x − 10⁻¹⁴ = 0 se obtiene pH ≈ 6,98.",
+   "C": "Confunde cantidad con concentración: los moles se conservan, pero la concentración de H⁺ baja con la dilución y el pH sube."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Correcta",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** Para ácidos fuertes diluidos, cada dilución por 10 sube el pH una unidad mientras [H⁺] del ácido sea mucho mayor que 10⁻⁷ M; cerca de ese valor hay que sumar el aporte del agua (Kw = 10⁻¹⁴ a 25 °C). **Interpretación.** El límite de diluir un ácido con agua es pH 7 por debajo, nunca pH básico. **En este caso.** C(ácido) = 10⁻² / 10⁶ = 10⁻⁸ M. Con [H⁺] = x, x(x − 10⁻⁸) = 10⁻¹⁴ → x = 1,05 × 10⁻⁷ M → pH = 6,98. **Las trampas.** Aplicar la regla general donde rige su excepción (pH 8) o confundir moles con concentración (pH 2).",
+  "recordatorio": "Diluir un ácido acerca el pH a 7, nunca lo pasa de 7.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-007",
+  "id_situacion": "CB-s04",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: química",
+  "situacion": "En el laboratorio de grado 11.° de un colegio de Socorro, el profesor Jairo Mantilla sella una jeringa con 60 mL de aire a 20 °C y la sumerge en agua a 80 °C; el émbolo se mueve libremente, por lo que la presión se mantiene. Antes de medir, Mariana predice 240 mL «porque la temperatura se cuadruplicó». En la segunda parte, los estudiantes analizan un globo de 2,46 L a 27 °C en un municipio donde el barómetro del colegio marca 0,80 atm. Felipe usa 27 en lugar de la temperatura absoluta y Catalina usa 1 atm «porque es la presión normal». El globo es de látex rojo y se infló con aire de los pulmones. Use R = 0,082 atm·L/(mol·K).",
+  "pregunta": "¿Qué volumen se espera en la jeringa a 80 °C, y qué falla en la predicción de Mariana?",
+  "opciones": {
+   "A": "240 mL; la temperatura se cuadruplicó y el volumen crece en la misma proporción",
+   "B": "unos 72,3 mL; Mariana usó grados Celsius, que no son proporcionales al volumen",
+   "C": "unos 49,8 mL; al calentarse el gas se contrae porque sus moléculas se ordenan"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es la predicción de Mariana: aplica la proporción con grados Celsius, cuyo cero no es el cero absoluto; 353 K/293 K apenas es 1,20.",
+   "B": "Es correcta: a presión constante V₂ = V₁·T₂/T₁ = 60 × 353/293 = 72,3 mL; la proporcionalidad de Charles exige temperatura absoluta.",
+   "C": "Invierte la relación T₁/T₂; a presión constante el gas caliente ocupa más volumen, porque sus partículas se mueven más rápido."
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** A presión y cantidad de gas constantes, V/T = constante (ley de Charles), con T en kelvin. **Interpretación.** Las escalas Celsius y Fahrenheit tienen ceros arbitrarios y no sirven para razones de temperatura. **En este caso.** T₁ = 293 K, T₂ = 353 K; V₂ = 60 mL × 353/293 = 72,3 mL, un aumento del 20 %. **Las trampas.** La razón 80/20 = 4 parece natural, pero es engañosa (240 mL); invertir la razón da 49,8 mL y contradice que el émbolo sale al calentar.",
+  "recordatorio": "Toda razón de temperaturas en gases va en kelvin.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-008",
+  "id_situacion": "CB-s04",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: química",
+  "situacion": "En el laboratorio de grado 11.° de un colegio de Socorro, el profesor Jairo Mantilla sella una jeringa con 60 mL de aire a 20 °C y la sumerge en agua a 80 °C; el émbolo se mueve libremente, por lo que la presión se mantiene. Antes de medir, Mariana predice 240 mL «porque la temperatura se cuadruplicó». En la segunda parte, los estudiantes analizan un globo de 2,46 L a 27 °C en un municipio donde el barómetro del colegio marca 0,80 atm. Felipe usa 27 en lugar de la temperatura absoluta y Catalina usa 1 atm «porque es la presión normal». El globo es de látex rojo y se infló con aire de los pulmones. Use R = 0,082 atm·L/(mol·K).",
+  "pregunta": "¿Cuántos moles de aire contiene el globo de 2,46 L a 27 °C y 0,80 atm, y qué hacen mal Felipe y Catalina?",
+  "opciones": {
+   "A": "0,889 mol; basta reemplazar los datos tal como aparecen en el enunciado",
+   "B": "0,100 mol; los gases se calculan siempre a 1 atm, que es la presión normal",
+   "C": "0,0800 mol; Felipe omite pasar a kelvin y Catalina usa una presión ajena al lugar"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es el cálculo de Felipe con T = 27; la ecuación de estado exige temperatura absoluta (300 K) y el resultado sale más de 11 veces mayor.",
+   "B": "Es el cálculo de Catalina: 1 atm es una condición de referencia, no la presión real del lugar, que el barómetro fijó en 0,80 atm.",
+   "C": "Es correcta: n = PV/RT = 0,80 × 2,46/(0,082 × 300) = 0,0800 mol; la presión es la del barómetro local, no la del nivel del mar."
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Regla general donde rige la excepción",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La ecuación de estado PV = nRT describe el gas en sus condiciones reales: P medida en el lugar y T absoluta. **Interpretación.** Las condiciones normales (1 atm, 273 K) son una referencia para comparar, no un valor que se impone a todo cálculo. **En este caso.** T = 27 + 273 = 300 K; n = (0,80 atm × 2,46 L)/(0,082 × 300) = 1,968/24,6 = 0,0800 mol. **Las trampas.** T en Celsius da 0,889 mol; P = 1 atm da 0,100 mol. El color del globo y el origen del aire no deciden nada.",
+  "recordatorio": "PV = nRT con la presión del lugar y la temperatura en kelvin.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-009",
+  "id_situacion": "CB-s05",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: química",
+  "situacion": "La docente Paola Ardila, de grado 10.°, organiza una práctica de conductividad con un circuito de pila y LED. Los resultados del grupo de Andrés: cloruro de sodio sólido, no enciende; cloruro de sodio disuelto en agua, enciende; sacarosa disuelta, no enciende; parafina sólida, no enciende. Andrés concluye que «la sal sólida no tiene enlace iónico porque no conduce». En la segunda parte, el grupo compara las primeras energías de ionización de la tabla del texto: Mg = 738 kJ/mol y Al = 578 kJ/mol. Lucía había predicho que el aluminio tendría la mayor, «porque la energía de ionización aumenta de izquierda a derecha en el período». La práctica duró 90 minutos y se usaron vasos de 100 mL.",
+  "pregunta": "¿Cuál es la explicación más ajustada para corregir la conclusión de Andrés sobre el cloruro de sodio?",
+  "opciones": {
+   "A": "el NaCl es iónico sólido o disuelto, pero solo conduce cuando sus iones quedan libres para moverse",
+   "B": "el NaCl sólido es covalente y se vuelve iónico solo cuando el agua rompe sus enlaces",
+   "C": "el NaCl no conduce en sólido porque sus electrones están compartidos, como ocurre con la parafina sólida"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: la conducción eléctrica exige portadores de carga móviles; en el sólido los iones están fijos en la red y al disolverse se separan y migran.",
+   "B": "Acepta la conclusión de Andrés: el tipo de enlace no cambia al disolver; el agua separa iones que ya existían en la red cristalina.",
+   "C": "Asimila el sólido iónico a un sólido molecular; la parafina no conduce por ser covalente, mientras el NaCl no conduce por iones inmóviles."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Concepción alternativa",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Una sustancia conduce la corriente si tiene partículas cargadas que puedan desplazarse: iones libres (fundidos o en disolución) o electrones deslocalizados (metales). **Interpretación.** No conducir no prueba ausencia de enlace iónico; hay que distinguir tipo de enlace y movilidad de los portadores. **En este caso.** El NaCl sólido es una red iónica rígida; al disolverse, los iones Na⁺ y Cl⁻ se separan e hidratan y el LED enciende. La sacarosa disuelta no conduce porque se disuelve como moléculas sin carga. **Las trampas.** Creer que el agua «crea» el enlace iónico o igualar el NaCl sólido con la parafina, que no conduce por una razón distinta.",
+  "recordatorio": "Conducir exige cargas móviles; el enlace iónico existe aunque los iones estén quietos.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-010",
+  "id_situacion": "CB-s05",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: química",
+  "situacion": "La docente Paola Ardila, de grado 10.°, organiza una práctica de conductividad con un circuito de pila y LED. Los resultados del grupo de Andrés: cloruro de sodio sólido, no enciende; cloruro de sodio disuelto en agua, enciende; sacarosa disuelta, no enciende; parafina sólida, no enciende. Andrés concluye que «la sal sólida no tiene enlace iónico porque no conduce». En la segunda parte, el grupo compara las primeras energías de ionización de la tabla del texto: Mg = 738 kJ/mol y Al = 578 kJ/mol. Lucía había predicho que el aluminio tendría la mayor, «porque la energía de ionización aumenta de izquierda a derecha en el período». La práctica duró 90 minutos y se usaron vasos de 100 mL.",
+  "pregunta": "Ante la predicción fallida de Lucía (Mg 738 kJ/mol frente a Al 578 kJ/mol), ¿qué explicación debe construir el grupo?",
+  "opciones": {
+   "A": "la tabla del texto tiene un error, pues la energía de ionización siempre aumenta a lo largo de todo el período",
+   "B": "el Al tiene más electrones que el Mg y por eso su núcleo los atrae con menos fuerza",
+   "C": "el electrón que pierde el Al está en un subnivel 3p, de mayor energía y más apantallado que el 3s del Mg"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Defiende la regla general contra el dato; el caso Mg-Al es una excepción real que se explica por la configuración electrónica.",
+   "B": "Confunde número de electrones con atracción efectiva; el Al también tiene más protones, y la clave está en el subnivel del electrón removido.",
+   "C": "Es correcta: la tendencia general tiene esta excepción conocida; el electrón 3p del Al se arranca con menos energía que el 3s, que está completo, del Mg."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La primera energía de ionización tiende a aumentar a lo largo de un período por el incremento de la carga nuclear efectiva, con excepciones ligadas a subniveles. **Interpretación.** Entre los grupos 2 y 13 la energía baja porque el electrón removido pasa de un subnivel s lleno a un subnivel p, de mayor energía y más apantallado. **En este caso.** Mg: [Ne]3s²; Al: [Ne]3s²3p¹. Quitar el electrón 3p del Al exige 578 kJ/mol, menos que los 738 kJ/mol del 3s del Mg. **Las trampas.** Negar el dato para salvar la regla o atribuirlo al número total de electrones; la duración de la práctica es relleno.",
+  "recordatorio": "Del grupo 2 al 13 la energía de ionización baja: el electrón sale de un p, no de un s lleno.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-011",
+  "id_situacion": "CB-s06",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: química",
+  "situacion": "En grado 8.°, el profesor Wilson Gualdrón realiza dos experiencias. Primera: queman 5,00 g de lana de acero sobre una bandeja abierta y al final la balanza marca 5,42 g; Santiago concluye que «la ley de conservación de la masa no se cumple en la combustión». Segunda: colocan una tableta efervescente y agua en una botella cerrada con tapa rosca; antes de reaccionar el conjunto pesa 152,40 g y al terminar, aún cerrada, 152,40 g; al destapar y dejar escapar el gas, 151,96 g. Isabela clasifica como químicos tanto la efervescencia de la tableta como las burbujas que salen al destapar una gaseosa, «porque en los dos hay burbujas». El salón tiene ventilador y la balanza es digital.",
+  "pregunta": "¿Cómo debe interpretar el docente el aumento de masa de la lana de acero frente a la conclusión de Santiago?",
+  "opciones": {
+   "A": "la ley se cumple: el hierro se combinó con oxígeno del aire, que no se pesó al inicio",
+   "B": "la ley no aplica en combustiones, porque el fuego crea materia nueva a partir de energía",
+   "C": "la ley se cumple, porque el aumento de 0,42 g es un error de la balanza digital"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: en un sistema abierto la masa de los productos incluye el oxígeno incorporado; 0,42 g es la masa de O₂ que entró en los óxidos de hierro.",
+   "B": "Acepta la conclusión de Santiago; la combustión es una reacción química común en la que la masa total de reactivos y productos se conserva.",
+   "C": "Llega a «la ley se cumple» con una razón equivocada; 0,42 g es una diferencia sistemática y explicable, no un error de medición."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Concepción alternativa",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** La masa total se conserva en una reacción química cuando se contabilizan todos los reactivos y productos, lo que exige un sistema cerrado o medir lo que entra y sale. **Interpretación.** Un sistema abierto puede ganar masa (si incorpora un gas) o perderla (si lo libera) sin violar la ley. **En este caso.** La lana de acero reacciona con O₂ del aire formando óxidos de hierro; la masa de oxígeno combinado es 5,42 − 5,00 = 0,42 g. **Las trampas.** Afirmar que el fuego crea materia o atribuir la diferencia a la balanza llegan a conclusiones erróneas o con razón equivocada; el ventilador no decide nada.",
+  "recordatorio": "Si la masa cambia en un recipiente abierto, busque el gas que entró o salió.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-012",
+  "id_situacion": "CB-s06",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: química",
+  "situacion": "En grado 8.°, el profesor Wilson Gualdrón realiza dos experiencias. Primera: queman 5,00 g de lana de acero sobre una bandeja abierta y al final la balanza marca 5,42 g; Santiago concluye que «la ley de conservación de la masa no se cumple en la combustión». Segunda: colocan una tableta efervescente y agua en una botella cerrada con tapa rosca; antes de reaccionar el conjunto pesa 152,40 g y al terminar, aún cerrada, 152,40 g; al destapar y dejar escapar el gas, 151,96 g. Isabela clasifica como químicos tanto la efervescencia de la tableta como las burbujas que salen al destapar una gaseosa, «porque en los dos hay burbujas». El salón tiene ventilador y la balanza es digital.",
+  "pregunta": "¿Qué retroalimentación debe recibir Isabela sobre su clasificación de las burbujas de la tableta y de la gaseosa?",
+  "opciones": {
+   "A": "ambas son cambios químicos, porque la aparición de burbujas indica siempre una reacción",
+   "B": "solo la tableta es cambio químico: forma CO₂ nuevo; la gaseosa libera el CO₂ que ya tenía disuelto",
+   "C": "ambas son cambios físicos, porque en la botella cerrada la masa total no cambió durante la reacción"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es la clasificación de Isabela: las burbujas son un indicio, no una prueba; un gas que sale de una solución, o el agua al hervir, también burbujea sin reacción.",
+   "B": "Es correcta: el criterio es la formación de sustancias nuevas; la gaseosa solo pierde gas disuelto al bajar la presión (cambio físico) y la tableta reacciona para producirlo.",
+   "C": "Usa la conservación de la masa como criterio, pero la masa se conserva en cualquier cambio en un sistema cerrado, químico o físico."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Un cambio es químico cuando se forman sustancias con composición distinta; las evidencias observables (burbujas, color, calor) son indicios que deben interpretarse. **Interpretación.** La conservación de la masa en sistema cerrado se cumple en ambos tipos de cambio y por eso no sirve para clasificarlos. **En este caso.** La tableta contiene un ácido y un bicarbonato que reaccionan y producen CO₂; al destapar escapan 152,40 − 151,96 = 0,44 g = 0,010 mol de CO₂ formado. En la gaseosa, el CO₂ ya estaba disuelto a presión y sale al destapar. **Las trampas.** Generalizar «burbujas = reacción» o clasificar con un criterio que no discrimina.",
+  "recordatorio": "Burbujas no es igual a reacción: pregunte si se formó una sustancia nueva.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-013",
+  "id_situacion": "CB-s07",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 10.°, el docente Óscar Bautista analiza con su grupo la gráfica velocidad-tiempo de un ciclista registrada con una aplicación del celular: de 0 a 4 s la velocidad sube uniformemente de 0 a 8 m/s; de 4 a 10 s se mantiene en 8 m/s; de 10 a 12 s baja uniformemente hasta 0. Sebastián calcula el desplazamiento como 8 m/s × 12 s = 96 m. Después, Natalia dibuja la gráfica posición-tiempo correspondiente copiando la forma de la gráfica v-t: rampa, tramo horizontal y bajada. El ciclista recorrió una vía recta frente al colegio y la bicicleta tiene cambios de siete velocidades.",
+  "pregunta": "¿Cuál es el desplazamiento del ciclista en los 12 s y qué corrige en el cálculo de Sebastián?",
+  "opciones": {
+   "A": "96 m; la velocidad máxima por el tiempo total da el área completa bajo la gráfica",
+   "B": "64 m; durante el frenado el ciclista ya no avanza porque la velocidad disminuye",
+   "C": "72 m; Sebastián usó la velocidad máxima como si se hubiera mantenido los 12 s"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es el cálculo de Sebastián: trata la figura como un rectángulo e ignora que en el arranque y el frenado la velocidad fue menor que 8 m/s.",
+   "B": "Omite el último triángulo: mientras la velocidad sea positiva el ciclista sigue avanzando, aunque cada vez más despacio.",
+   "C": "Es correcta: el desplazamiento es el área bajo la gráfica v-t: 16 m (triángulo) + 48 m (rectángulo) + 8 m (triángulo) = 72 m."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En una gráfica velocidad-tiempo, el área entre la curva y el eje del tiempo equivale al desplazamiento. **Interpretación.** Con tramos de aceleración constante, el área se descompone en triángulos y rectángulos. **En este caso.** 0–4 s: ½ × 4 × 8 = 16 m; 4–10 s: 6 × 8 = 48 m; 10–12 s: ½ × 2 × 8 = 8 m; total 72 m (rapidez media 6 m/s). **Las trampas.** El rectángulo completo da 96 m; omitir el frenado, 64 m, con la idea errónea de que al disminuir la velocidad ya no se avanza. Los cambios de la bicicleta son relleno.",
+  "recordatorio": "Desplazamiento = área bajo la gráfica v-t, tramo por tramo.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-014",
+  "id_situacion": "CB-s07",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 10.°, el docente Óscar Bautista analiza con su grupo la gráfica velocidad-tiempo de un ciclista registrada con una aplicación del celular: de 0 a 4 s la velocidad sube uniformemente de 0 a 8 m/s; de 4 a 10 s se mantiene en 8 m/s; de 10 a 12 s baja uniformemente hasta 0. Sebastián calcula el desplazamiento como 8 m/s × 12 s = 96 m. Después, Natalia dibuja la gráfica posición-tiempo correspondiente copiando la forma de la gráfica v-t: rampa, tramo horizontal y bajada. El ciclista recorrió una vía recta frente al colegio y la bicicleta tiene cambios de siete velocidades.",
+  "pregunta": "¿Cuál descripción de la gráfica posición-tiempo debería reemplazar el dibujo de Natalia?",
+  "opciones": {
+   "A": "rampa recta hasta 4 s, tramo horizontal hasta 10 s y descenso de nuevo hasta la posición inicial en 12 s",
+   "B": "curva cóncava hacia arriba hasta 4 s, recta de pendiente 8 m/s hasta 10 s y curva que se aplana en 72 m",
+   "C": "recta de pendiente constante en los 12 s, porque el desplazamiento total es de 72 m"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Copia la forma de la gráfica v-t; un tramo horizontal en x-t significaría reposo y un descenso, regreso, cuando el ciclista siempre avanzó.",
+   "B": "Es correcta: con aceleración constante x(t) es una parábola, con velocidad constante una recta, y al frenar la pendiente se reduce hasta cero en 72 m.",
+   "C": "Describe un movimiento uniforme con la rapidez media de 6 m/s; coincide en el punto final, pero no en la forma de la curva en cada tramo."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** La pendiente de la gráfica posición-tiempo es la velocidad; por tanto, la forma de x-t se deduce de los valores de v en cada instante, no de la forma de v-t. **Interpretación.** Velocidad creciente → curva cada vez más empinada; velocidad constante → recta; velocidad decreciente hasta cero → curva que se aplana. **En este caso.** x(4 s) = 16 m, x(10 s) = 64 m y x(12 s) = 72 m, donde la pendiente llega a cero. **Las trampas.** Leer la gráfica como un dibujo de la trayectoria (concepción frecuente) o usar la rapidez media como si fuera constante.",
+  "recordatorio": "La pendiente de x-t es la velocidad: dibuje x-t a partir de los valores de v, no de su forma.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-015",
+  "id_situacion": "CB-s08",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 10.°, la profesora Diana Cárdenas propone el caso de una caja de 20 kg que un estudiante empuja horizontalmente con 100 N sobre el piso del aula, con coeficiente de fricción cinética 0,30. Emanuel calcula la aceleración como 100/20 = 5 m/s²; Sofía resta la fricción, pero la calcula como 0,30 × 20. Después, la caja sigue deslizándose cuando se deja de empujar, y en el diagrama de cuerpo libre de Emanuel aparecen peso, normal, fricción y una «fuerza del impulso» hacia adelante «que se va agotando». La caja es de cartón reforzado y mide 50 cm de lado. Use g = 9,8 m/s².",
+  "pregunta": "Mientras la caja se empuja con 100 N, ¿cuál es su aceleración según el diagrama de cuerpo libre completo?",
+  "opciones": {
+   "A": "2,06 m/s², porque la fuerza neta es 100 N − 58,8 N = 41,2 N",
+   "B": "5,0 m/s², porque la segunda ley relaciona la fuerza aplicada con la masa",
+   "C": "4,7 m/s², porque la fricción vale 0,30 × 20 = 6 N y se resta de 100 N"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: f = μmg = 0,30 × 20 × 9,8 = 58,8 N; Fneta = 41,2 N; a = 41,2/20 = 2,06 m/s².",
+   "B": "Usa la fuerza aplicada en lugar de la fuerza neta; la segunda ley de Newton exige sumar todas las fuerzas horizontales, incluida la fricción.",
+   "C": "Multiplica el coeficiente por la masa y no por la normal (mg = 196 N); la fricción queda casi diez veces menor de lo que es."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Paso omitido",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** La segunda ley de Newton relaciona la fuerza neta con la aceleración: ΣF = ma. La fricción cinética es f = μN, y sobre piso horizontal N = mg. **Interpretación.** El diagrama de cuerpo libre obliga a identificar cada fuerza antes de sumar. **En este caso.** N = 20 × 9,8 = 196 N; f = 0,30 × 196 = 58,8 N; ΣF = 100 − 58,8 = 41,2 N; a = 41,2/20 = 2,06 m/s². **Las trampas.** Emanuel ignora la fricción (5 m/s²) y Sofía usa la masa como si fuera la normal (4,7 m/s²). Las dimensiones de la caja no afectan el resultado.",
+  "recordatorio": "Aceleración con fuerza neta, y fricción con la normal, no con la masa.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-016",
+  "id_situacion": "CB-s08",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 10.°, la profesora Diana Cárdenas propone el caso de una caja de 20 kg que un estudiante empuja horizontalmente con 100 N sobre el piso del aula, con coeficiente de fricción cinética 0,30. Emanuel calcula la aceleración como 100/20 = 5 m/s²; Sofía resta la fricción, pero la calcula como 0,30 × 20. Después, la caja sigue deslizándose cuando se deja de empujar, y en el diagrama de cuerpo libre de Emanuel aparecen peso, normal, fricción y una «fuerza del impulso» hacia adelante «que se va agotando». La caja es de cartón reforzado y mide 50 cm de lado. Use g = 9,8 m/s².",
+  "pregunta": "Cuando se deja de empujar y la caja aún se desliza, ¿cuál es el diagrama de cuerpo libre correcto y su aceleración?",
+  "opciones": {
+   "A": "peso, normal, fricción y una fuerza de impulso; la caja frena a 2,94 m/s²",
+   "B": "peso, normal y fricción hacia atrás; la caja frena a 2,06 m/s²",
+   "C": "peso, normal y fricción hacia atrás; la caja frena a 2,94 m/s²"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El valor numérico coincide, pero el diagrama incluye una fuerza inexistente: el movimiento continúa por inercia, sin una fuerza que lo sostenga.",
+   "B": "El diagrama es correcto, pero reutiliza la aceleración del tramo con empuje; ahora la fuerza neta es solo la fricción, de 58,8 N.",
+   "C": "Es correcta: sin el empuje, la única fuerza horizontal es la fricción, μmg = 58,8 N; a = 58,8/20 = 2,94 m/s² en sentido contrario al movimiento."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Dato de relleno",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Primera ley de Newton: un cuerpo en movimiento no necesita una fuerza para seguir moviéndose; solo se requiere fuerza neta para cambiar su velocidad. **Interpretación.** La idea de un «ímpetu» que se agota es una concepción alternativa documentada; el diagrama de cuerpo libre solo admite fuerzas con un agente que las ejerce. **En este caso.** Sin empuje, ΣFx = −f = −58,8 N; a = −2,94 m/s². **Las trampas.** Un diagrama con «fuerza del impulso» puede dar el número correcto con una física incorrecta; usar 2,06 m/s² arrastra un dato del tramo anterior.",
+  "recordatorio": "Toda fuerza del diagrama tiene un agente; la inercia no es una fuerza.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-017",
+  "id_situacion": "CB-s09",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 10.°, el docente Camilo Pedraza suelta un carrito de 0,50 kg desde una altura de 0,80 m sobre una rampa de madera; un sensor fotoeléctrico mide 3,2 m/s al final de la rampa. Juliana calcula la energía disipada por fricción, pero escribe la energía cinética como ½mv, sin elevar al cuadrado. Después, Esteban propone subir el carrito a 1,60 m sobre la misma rampa, con igual inclinación, y predice que llegará «al doble de rapidez, 6,4 m/s». La rampa fue pintada de azul y el carrito tiene ruedas de plástico. Suponga fricción de magnitud constante a lo largo de la rampa y g = 9,8 m/s².",
+  "pregunta": "Con los datos del sensor, ¿cuánta energía mecánica se disipó por fricción en el primer lanzamiento del carrito?",
+  "opciones": {
+   "A": "3,12 J, la diferencia entre 3,92 J de energía potencial y 0,80 J de energía cinética",
+   "B": "2,56 J, que es la energía que el carrito tiene al llegar a la base de la rampa",
+   "C": "1,36 J, la diferencia entre 3,92 J de energía potencial y 2,56 J de energía cinética"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es el cálculo de Juliana: ½mv sin el cuadrado no es la energía cinética; con v² se obtienen 2,56 J y la energía disipada se reduce a 1,36 J.",
+   "B": "Confunde la energía cinética final con la energía disipada; la disipada es lo que falta para completar la energía potencial inicial.",
+   "C": "Es correcta: Ep = 0,50 × 9,8 × 0,80 = 3,92 J; Ec = ½ × 0,50 × 3,2² = 2,56 J; disipada = 1,36 J (34,7 % de la inicial)."
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Con fricción, la energía mecánica no se conserva, pero la energía total sí: Ep inicial = Ec final + energía disipada (calor, sonido). **Interpretación.** La energía disipada se obtiene por diferencia, con expresiones completas de cada forma de energía. **En este caso.** Ep = mgh = 0,50 × 9,8 × 0,80 = 3,92 J; Ec = ½mv² = ½ × 0,50 × 10,24 = 2,56 J; disipada = 1,36 J. **Las trampas.** Omitir el cuadrado (3,12 J) o confundir la cinética con la disipada (2,56 J); el color de la rampa y el material de las ruedas son relleno.",
+  "recordatorio": "Energía disipada = energía inicial − energía final, con ½mv² completo.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-018",
+  "id_situacion": "CB-s09",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 10.°, el docente Camilo Pedraza suelta un carrito de 0,50 kg desde una altura de 0,80 m sobre una rampa de madera; un sensor fotoeléctrico mide 3,2 m/s al final de la rampa. Juliana calcula la energía disipada por fricción, pero escribe la energía cinética como ½mv, sin elevar al cuadrado. Después, Esteban propone subir el carrito a 1,60 m sobre la misma rampa, con igual inclinación, y predice que llegará «al doble de rapidez, 6,4 m/s». La rampa fue pintada de azul y el carrito tiene ruedas de plástico. Suponga fricción de magnitud constante a lo largo de la rampa y g = 9,8 m/s².",
+  "pregunta": "Si el carrito se suelta desde 1,60 m en la misma rampa, con fricción constante, ¿con qué rapidez llegará a la base?",
+  "opciones": {
+   "A": "unos 4,53 m/s, porque Ep y trabajo de fricción se duplican y la energía cinética llega a 5,12 J",
+   "B": "6,4 m/s, porque al duplicar la altura se duplica también la rapidez final",
+   "C": "unos 5,60 m/s, porque desde 1,60 m la energía potencial se convierte por completo en energía cinética"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: con igual inclinación, el recorrido sobre la rampa se duplica; Ec = 2 × 2,56 = 5,12 J y v = √(2 × 5,12/0,50) = 4,53 m/s.",
+   "B": "Es la predicción de Esteban: la energía crece con v², de modo que doblar la energía multiplica la rapidez por √2, no por 2.",
+   "C": "Calcula el caso ideal sin fricción; los datos del primer lanzamiento muestran que se disipa más de un tercio de la energía."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Regla general donde rige la excepción"
+  },
+  "justificacion": "**La regla.** Con fricción de magnitud constante, el trabajo de fricción es proporcional a la distancia recorrida; en una rampa de igual inclinación, esa distancia es proporcional a la altura. **Interpretación.** Si Ep y el trabajo de fricción se duplican, la energía cinética final también se duplica, y la rapidez crece en un factor √2. **En este caso.** Ec(1,60 m) = 2 × 2,56 = 5,12 J; v = √(2 × 5,12/0,50) = √20,48 = 4,53 m/s (= 3,2 × √2). **Las trampas.** Duplicar la rapidez (6,4 m/s) o ignorar la fricción (5,60 m/s), que es justo el dato que el experimento ya midió.",
+  "recordatorio": "Doble energía no es doble rapidez: la rapidez crece con la raíz.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-019",
+  "id_situacion": "CB-s10",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En un proyecto de grado 9.° sobre la factura de energía, el docente Fabio Quintero entrega estos datos de una vivienda de San Gil: ducha eléctrica de 3 500 W usada 15 min al día; nevera de 150 W cuyo compresor funciona en total 10 h al día; un bombillo incandescente de 60 W que se reemplazará por un LED de 9 W, ambos encendidos 5 h diarias. La tarifa del ejercicio es $900 por kWh y el mes es de 30 días. Kevin afirma que la ducha es «lo que más gasta, porque es lo de mayor potencia». Para el bombillo, María José multiplica 51 W × 5 h × 30 días y el resultado lo multiplica directamente por $900. La casa es de dos pisos y tiene cuatro habitantes.",
+  "pregunta": "¿Qué evaluación merece la afirmación de Kevin sobre el consumo de la ducha frente a la nevera?",
+  "opciones": {
+   "A": "es correcta: a mayor potencia un aparato siempre consume más energía en el mes",
+   "B": "es errónea: la nevera consume 1,5 kWh al día y la ducha 0,875 kWh, pese a su mayor potencia",
+   "C": "es correcta: la ducha gasta 875 kWh al día, mientras la nevera gasta solo 1,5 kWh al día"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Confunde potencia (rapidez con que se transforma la energía) con energía consumida, que también depende del tiempo de uso.",
+   "B": "Es correcta: E = P·t; ducha 3,5 kW × 0,25 h = 0,875 kWh; nevera 0,15 kW × 10 h = 1,5 kWh; al mes, 26,25 kWh frente a 45 kWh.",
+   "C": "Convierte a kWh solo el consumo de la nevera; los 875 de la ducha son Wh (0,875 kWh), y la comparación queda invertida."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Correcta",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** La energía consumida es potencia por tiempo, E = P·t; en la factura se expresa en kWh (1 kWh = 1 000 W durante 1 h). **Interpretación.** Un aparato de alta potencia y uso breve puede consumir menos que uno de baja potencia que funciona muchas horas. **En este caso.** Ducha: 3,5 kW × 0,25 h = 0,875 kWh/día (26,25 kWh/mes). Nevera: 0,15 kW × 10 h = 1,5 kWh/día (45 kWh/mes). **Las trampas.** Igualar potencia con consumo, o mezclar W·h con kWh y días con meses. El número de pisos y de habitantes no cambia el cálculo con los tiempos dados.",
+  "recordatorio": "Consumo = potencia × tiempo; la potencia sola no dice cuánto se paga.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-020",
+  "id_situacion": "CB-s10",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En un proyecto de grado 9.° sobre la factura de energía, el docente Fabio Quintero entrega estos datos de una vivienda de San Gil: ducha eléctrica de 3 500 W usada 15 min al día; nevera de 150 W cuyo compresor funciona en total 10 h al día; un bombillo incandescente de 60 W que se reemplazará por un LED de 9 W, ambos encendidos 5 h diarias. La tarifa del ejercicio es $900 por kWh y el mes es de 30 días. Kevin afirma que la ducha es «lo que más gasta, porque es lo de mayor potencia». Para el bombillo, María José multiplica 51 W × 5 h × 30 días y el resultado lo multiplica directamente por $900. La casa es de dos pisos y tiene cuatro habitantes.",
+  "pregunta": "¿Cuánto se ahorra al mes con el cambio de bombillo y cuál es el error de María José?",
+  "opciones": {
+   "A": "$6 885; ella omitió pasar los 7 650 Wh a 7,65 kWh antes de aplicar la tarifa",
+   "B": "$6 885 000; la diferencia de potencia por las horas del mes da directamente los kWh",
+   "C": "$229,5; la diferencia de potencia por las horas diarias, en kWh, da el ahorro"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: (60 − 9) W × 5 h × 30 = 7 650 Wh = 7,65 kWh; 7,65 × $900 = $6 885 al mes.",
+   "B": "Es el resultado de María José: 7 650 son vatios-hora; aplicarles una tarifa por kWh multiplica el ahorro por mil.",
+   "C": "Convierte bien a kWh, pero calcula un solo día y olvida multiplicar por los 30 días del mes."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Base equivocada",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** El ahorro energético es la diferencia de potencias por el tiempo de uso, expresado en kWh para aplicar la tarifa. **Interpretación.** Las unidades deben ser coherentes con la tarifa: $/kWh exige kWh. **En este caso.** ΔP = 60 − 9 = 51 W; tiempo = 5 h × 30 = 150 h; ΔE = 51 × 150 = 7 650 Wh = 7,65 kWh; ahorro = 7,65 × 900 = $6 885. **Las trampas.** No dividir entre 1 000 ($6 885 000) o calcular un solo día ($229,5).",
+  "recordatorio": "Antes de aplicar la tarifa, convierta Wh a kWh y cuente todos los días.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-021",
+  "id_situacion": "CB-s11",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 11.°, el docente Iván Rojas monta dos resistencias que representan bombillos, de 4 Ω y de 12 Ω, con una fuente de 12 V de resistencia interna despreciable. Primero las conecta en serie y luego en paralelo. Antes de medir, Laura Camila afirma que «la de mayor resistencia siempre brilla menos, porque deja pasar menos corriente». Jhon, en cambio, sostiene que «la de mayor resistencia siempre brilla más, porque gasta más». El docente pide justificar con la potencia disipada en cada elemento. Los cables son de cobre calibre 18 y la fuente tiene un indicador digital.",
+  "pregunta": "En la conexión en serie, ¿cuál de las dos resistencias disipa más potencia y cuánto disipa cada una?",
+  "opciones": {
+   "A": "la de 4 Ω, con 36 W, porque deja pasar más corriente que la otra",
+   "B": "ambas igual, 4,5 W cada una, porque en serie se reparten la potencia",
+   "C": "la de 12 Ω, con 6,75 W, frente a 2,25 W de la de 4 Ω"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "En serie la corriente es la misma en ambos elementos; 36 W corresponde a la de 4 Ω conectada sola a 12 V, en paralelo.",
+   "B": "Reparte la potencia total (9 W) por igual; en serie lo común es la corriente, y la potencia de cada una es proporcional a su resistencia.",
+   "C": "Es correcta: Req = 16 Ω; I = 12/16 = 0,75 A en ambas; P = I²R: 0,5625 × 12 = 6,75 W y 0,5625 × 4 = 2,25 W."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Generalización indebida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En serie, la corriente es la misma en todos los elementos; la potencia disipada es P = I²R, de modo que la mayor resistencia disipa más. **Interpretación.** Ninguna de las dos afirmaciones de los estudiantes es universal: la conclusión depende de la conexión. **En este caso.** Req = 4 + 12 = 16 Ω; I = 0,75 A; P(12 Ω) = 6,75 W; P(4 Ω) = 2,25 W; total 9 W. **Las trampas.** Suponer que la de menor resistencia lleva más corriente (eso es en paralelo) o repartir la potencia en partes iguales; el calibre de los cables es relleno.",
+  "recordatorio": "En serie manda la corriente común: mayor R, mayor potencia (P = I²R).",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-022",
+  "id_situacion": "CB-s11",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 11.°, el docente Iván Rojas monta dos resistencias que representan bombillos, de 4 Ω y de 12 Ω, con una fuente de 12 V de resistencia interna despreciable. Primero las conecta en serie y luego en paralelo. Antes de medir, Laura Camila afirma que «la de mayor resistencia siempre brilla menos, porque deja pasar menos corriente». Jhon, en cambio, sostiene que «la de mayor resistencia siempre brilla más, porque gasta más». El docente pide justificar con la potencia disipada en cada elemento. Los cables son de cobre calibre 18 y la fuente tiene un indicador digital.",
+  "pregunta": "Al pasar a la conexión en paralelo, ¿qué ocurre con la corriente que entrega la fuente y con la resistencia que disipa más?",
+  "opciones": {
+   "A": "la fuente entrega 0,75 A y sigue disipando más la de 12 Ω, como en serie",
+   "B": "la fuente entrega 4,0 A y ahora disipa más la de 4 Ω (36 W frente a 12 W)",
+   "C": "la fuente entrega 4,0 A y disipa más la de 12 Ω, pues la mayor resistencia gasta más"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Conserva los resultados de la conexión en serie; en paralelo la resistencia equivalente baja a 3 Ω y la corriente total crece.",
+   "B": "Es correcta: cada rama recibe 12 V; I = 3 A + 1 A = 4,0 A; P = V²/R: 144/4 = 36 W y 144/12 = 12 W.",
+   "C": "Acierta la corriente total, pero aplica la idea de Jhon; con voltaje común, P = V²/R favorece a la menor resistencia."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Correcta",
+   "C": "Regla general donde rige la excepción"
+  },
+  "justificacion": "**La regla.** En paralelo, el voltaje es común a todas las ramas; la potencia de cada rama es P = V²/R, de modo que la menor resistencia disipa más. La corriente total es la suma de las corrientes de rama. **Interpretación.** El mismo par de resistencias invierte el orden de potencias al cambiar de serie a paralelo. **En este caso.** I(4 Ω) = 3 A; I(12 Ω) = 1 A; total 4,0 A (Req = 3 Ω). P = 36 W y 12 W. **Las trampas.** Mantener las conclusiones de la serie o acertar la corriente con una regla de potencia equivocada.",
+  "recordatorio": "En paralelo manda el voltaje común: menor R, mayor potencia (P = V²/R).",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-023",
+  "id_situacion": "CB-s12",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 11.°, la profesora Liliana Solano lleva al grupo frente al muro de la cancha cubierta, a 85 m de distancia medidos con decámetro. Un estudiante aplaude y el cronómetro registra 0,50 s hasta oír el eco. Brayan calcula la rapidez del sonido dividiendo 85 m entre 0,50 s. Luego usan un diapasón de 440 Hz y la docente plantea qué ocurriría con esa onda al pasar al agua, donde el texto indica una rapidez de 1 480 m/s. Ana María sostiene que «en el agua el sonido se hace más agudo, porque va más rápido». Ese día había viento suave y la cancha tiene techo metálico.",
+  "pregunta": "¿Qué rapidez del sonido arroja la medición del eco y qué corrige en el cálculo de Brayan?",
+  "opciones": {
+   "A": "340 m/s; el sonido recorre 85 m de ida y 85 m de regreso en los 0,50 s",
+   "B": "170 m/s; la distancia al muro dividida entre el tiempo del eco da la rapidez",
+   "C": "680 m/s; el tiempo de un solo trayecto es la mitad y se divide entre 0,25 s"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: el eco implica el viaje de ida y vuelta, 170 m en 0,50 s, es decir, 340 m/s.",
+   "B": "Es el cálculo de Brayan: toma solo la distancia de ida, aunque el tiempo medido incluye el regreso del sonido reflejado.",
+   "C": "Divide el tiempo a la mitad pero usa también la distancia doble; aplica dos veces la corrección de ida y vuelta."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Paso omitido",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** En un eco, el tiempo medido corresponde al recorrido de ida hasta el obstáculo y de regreso: v = 2d/t. **Interpretación.** La corrección de ida y vuelta se aplica una sola vez, a la distancia o al tiempo, nunca a ambos. **En este caso.** v = 2 × 85 m / 0,50 s = 340 m/s, valor coherente con la rapidez del sonido en el aire a temperatura ambiente. **Las trampas.** Omitir el regreso da 170 m/s; corregir doble da 680 m/s. El viento suave y el techo metálico no cambian el procedimiento.",
+  "recordatorio": "Eco: la distancia se cuenta dos veces, ida y vuelta.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-024",
+  "id_situacion": "CB-s12",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 11.°, la profesora Liliana Solano lleva al grupo frente al muro de la cancha cubierta, a 85 m de distancia medidos con decámetro. Un estudiante aplaude y el cronómetro registra 0,50 s hasta oír el eco. Brayan calcula la rapidez del sonido dividiendo 85 m entre 0,50 s. Luego usan un diapasón de 440 Hz y la docente plantea qué ocurriría con esa onda al pasar al agua, donde el texto indica una rapidez de 1 480 m/s. Ana María sostiene que «en el agua el sonido se hace más agudo, porque va más rápido». Ese día había viento suave y la cancha tiene techo metálico.",
+  "pregunta": "Al pasar la onda del diapasón del aire (340 m/s) al agua (1 480 m/s), ¿qué ocurre con su frecuencia y su longitud de onda?",
+  "opciones": {
+   "A": "la frecuencia sube a unos 1 915 Hz y la longitud de onda se mantiene igual, en 0,773 m",
+   "B": "la frecuencia sigue en 440 Hz y la longitud de onda baja a unos 0,178 m",
+   "C": "la frecuencia sigue en 440 Hz y la longitud de onda crece de 0,773 m a unos 3,36 m"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es la idea de Ana María: atribuye el cambio de rapidez a la frecuencia, que depende de la fuente; un tono no se vuelve más agudo al cambiar de medio.",
+   "B": "Mantiene bien la frecuencia, pero invierte la proporción: si v aumenta con f constante, λ = v/f debe aumentar.",
+   "C": "Es correcta: la frecuencia la fija la fuente y no cambia al cambiar de medio; λ = v/f: 340/440 = 0,773 m y 1 480/440 = 3,36 m."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Cuando una onda cambia de medio, su frecuencia permanece igual (la impone la fuente) y cambian la rapidez y la longitud de onda, según v = λf. **Interpretación.** El tono percibido depende de la frecuencia, no de la rapidez de propagación. **En este caso.** λ(aire) = 340/440 = 0,773 m; λ(agua) = 1 480/440 = 3,36 m; la frecuencia se mantiene en 440 Hz. **Las trampas.** Hacer variar la frecuencia en lugar de λ (1 915 Hz) o invertir la proporción (0,178 m).",
+  "recordatorio": "Al cambiar de medio, la frecuencia se queda; cambian rapidez y longitud de onda.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-025",
+  "id_situacion": "CB-s13",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 10.°, el docente Ricardo Ortiz pone 100 g de hielo a 0 °C en un vaso sobre una plancha que entrega al sistema 200 W útiles; un sensor muestra que la temperatura se queda en 0 °C durante un tiempo. Mateo escribe que «el calor se está guardando dentro del hielo hasta que se llena». En la segunda parte, introducen un bloque de aluminio de 100 g a 90 °C en 200 g de agua a 20 °C dentro de un vaso aislado. Yuliana predice 55 °C, «el promedio». Use calor de fusión del hielo 334 J/g, c(agua) = 4,18 J/(g·°C) y c(Al) = 0,90 J/(g·°C). El vaso es de icopor y el sensor tiene pantalla a color.",
+  "pregunta": "¿Cuánto dura la meseta a 0 °C y cuál es la interpretación correcta frente a lo que escribió Mateo?",
+  "opciones": {
+   "A": "unos 167 s; el calor queda almacenado dentro del hielo como una sustancia que luego se libera",
+   "B": "unos 167 s; la energía se invierte en el cambio de fase y no en elevar la temperatura",
+   "C": "no debería haber meseta: si la plancha sigue entregando energía, la temperatura sube sin pausa"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El tiempo es correcto, pero la explicación trata el calor como un fluido que se acumula; el calor es energía en tránsito y se invierte en el cambio de fase.",
+   "B": "Es correcta: Q = 100 g × 334 J/g = 33 400 J; t = 33 400/200 = 167 s; esa energía rompe la estructura del hielo a temperatura constante.",
+   "C": "Contradice el dato del sensor; durante un cambio de fase la energía recibida no eleva la temperatura hasta completar la fusión."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Correcta",
+   "C": "Regla general donde rige la excepción"
+  },
+  "justificacion": "**La regla.** Durante un cambio de fase a presión constante, la temperatura de una sustancia pura no varía; la energía recibida (calor latente) cambia la organización de las partículas. **Interpretación.** Calor y temperatura son distintos: el calor es energía transferida; la temperatura se relaciona con la energía cinética media de las partículas. **En este caso.** Q = m·Lf = 100 × 334 = 33 400 J; con 200 W, t = 33 400/200 = 167 s (unos 2,8 min). **Las trampas.** El número correcto con la idea del calórico, o negar la meseta; el material del vaso y la pantalla del sensor son relleno.",
+  "recordatorio": "En un cambio de fase entra energía y la temperatura no cambia.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-026",
+  "id_situacion": "CB-s13",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 10.°, el docente Ricardo Ortiz pone 100 g de hielo a 0 °C en un vaso sobre una plancha que entrega al sistema 200 W útiles; un sensor muestra que la temperatura se queda en 0 °C durante un tiempo. Mateo escribe que «el calor se está guardando dentro del hielo hasta que se llena». En la segunda parte, introducen un bloque de aluminio de 100 g a 90 °C en 200 g de agua a 20 °C dentro de un vaso aislado. Yuliana predice 55 °C, «el promedio». Use calor de fusión del hielo 334 J/g, c(agua) = 4,18 J/(g·°C) y c(Al) = 0,90 J/(g·°C). El vaso es de icopor y el sensor tiene pantalla a color.",
+  "pregunta": "¿Cuál es la temperatura de equilibrio del aluminio con el agua y qué omite la predicción de Yuliana?",
+  "opciones": {
+   "A": "unos 26,8 °C; Yuliana ignora las masas y los calores específicos de cada sustancia",
+   "B": "unos 43,3 °C; se promedian las temperaturas ponderando por la masa de cada cuerpo",
+   "C": "55,0 °C; al mezclarse, los dos cuerpos terminan en el punto medio de sus temperaturas"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: calor cedido = calor ganado: 100 × 0,90 × (90 − T) = 200 × 4,18 × (T − 20) → T = 24 820/926 = 26,8 °C.",
+   "B": "Considera las masas, pero supone el mismo calor específico; el agua necesita casi cinco veces más energía por gramo para cambiar 1 °C.",
+   "C": "Es la predicción de Yuliana: el promedio simple solo vale para masas iguales de la misma sustancia."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Paso omitido",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** En un recipiente aislado, el calor que cede el cuerpo caliente es igual al que gana el frío: m₁c₁(T₁ − T) = m₂c₂(T − T₂). **Interpretación.** La temperatura final se acerca a la del cuerpo con mayor capacidad calorífica (m·c), no al punto medio. **En este caso.** m·c del Al = 100 × 0,90 = 90 J/°C; del agua = 200 × 4,18 = 836 J/°C. T = (90 × 90 + 836 × 20)/(90 + 836) = 24 820/926 = 26,8 °C. **Las trampas.** Ponderar solo por masa (43,3 °C) o promediar (55 °C).",
+  "recordatorio": "La temperatura final se inclina hacia el cuerpo de mayor m·c.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-027",
+  "id_situacion": "CB-s14",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 9.°, la profesora Nubia Calderón trabaja con un bloque de madera de 400 cm³ y densidad 0,60 g/cm³. Primero lo pone en agua dulce (1,00 g/cm³) y luego en agua salada preparada con densidad 1,20 g/cm³. Alejandro afirma que «en el agua salada el empuje es mayor, por eso el bloque sube». En la segunda parte, analizan el tanque de agua del colegio, ancho y lleno hasta 2,5 m, y un tubo delgado vertical, conectado por abajo al tanque, con el agua al mismo nivel. Karen dice que en el fondo del tanque hay más presión «porque tiene mucha más agua encima». El tanque es de polietileno negro y se lava cada seis meses. Use g = 9,8 m/s².",
+  "pregunta": "Al pasar el bloque del agua dulce al agua salada, ¿qué ocurre con el empuje y con el volumen sumergido?",
+  "opciones": {
+   "A": "el empuje sube a 2,82 N y el volumen sumergido se mantiene en 240 cm³",
+   "B": "el empuje sigue en 2,35 N y el volumen sumergido baja de 240 cm³ a 200 cm³",
+   "C": "el empuje baja a 1,96 N y el volumen sumergido baja a 200 cm³"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es la idea de Alejandro: calcula el empuje con el volumen sumergido en agua dulce; un empuje mayor que el peso haría subir el bloque hasta equilibrarse.",
+   "B": "Es correcta: en flotación el empuje iguala al peso, 0,240 kg × 9,8 = 2,35 N; ese peso se equilibra desalojando 200 cm³ de un líquido de 1,20 g/cm³.",
+   "C": "Acierta el volumen, pero calcula el empuje con la densidad del agua dulce; el líquido desalojado es salado y su peso iguala el del bloque."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Correcta",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** Un cuerpo que flota en equilibrio recibe un empuje igual a su peso (principio de Arquímedes): ρ(líquido)·V(sumergido)·g = m·g. **Interpretación.** Si el líquido es más denso, el mismo empuje se logra con menos volumen sumergido: el bloque «sube», pero el empuje no cambia. **En este caso.** m = 0,60 × 400 = 240 g; E = 0,240 × 9,8 = 2,35 N; V = 240/1,00 = 240 cm³ en agua dulce y 240/1,20 = 200 cm³ en agua salada. **Las trampas.** Asociar «flota más» con «más empuje» o mezclar la densidad de un líquido con el volumen del otro.",
+  "recordatorio": "Lo que flota en equilibrio tiene empuje igual a su peso, en cualquier líquido.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-028",
+  "id_situacion": "CB-s14",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Entorno físico: física",
+  "situacion": "En grado 9.°, la profesora Nubia Calderón trabaja con un bloque de madera de 400 cm³ y densidad 0,60 g/cm³. Primero lo pone en agua dulce (1,00 g/cm³) y luego en agua salada preparada con densidad 1,20 g/cm³. Alejandro afirma que «en el agua salada el empuje es mayor, por eso el bloque sube». En la segunda parte, analizan el tanque de agua del colegio, ancho y lleno hasta 2,5 m, y un tubo delgado vertical, conectado por abajo al tanque, con el agua al mismo nivel. Karen dice que en el fondo del tanque hay más presión «porque tiene mucha más agua encima». El tanque es de polietileno negro y se lava cada seis meses. Use g = 9,8 m/s².",
+  "pregunta": "Frente a la afirmación de Karen, ¿cuál es la presión manométrica en el fondo del tanque y en el fondo del tubo delgado?",
+  "opciones": {
+   "A": "mayor en el tanque que en el tubo, porque el peso del agua que tiene encima es mucho mayor allí",
+   "B": "24 500 Pa en el tanque y menos en el tubo, porque su menor área soporta menos agua",
+   "C": "24 500 Pa en ambos, porque la presión depende de la profundidad y no de la cantidad de agua"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es la idea de Karen: el peso mayor se reparte sobre un área mayor; la presión, fuerza por unidad de área, solo depende de ρ, g y h.",
+   "B": "Acierta el valor del tanque, pero supone que la forma del recipiente cambia la presión; es la paradoja hidrostática.",
+   "C": "Es correcta: P = ρgh = 1 000 × 9,8 × 2,5 = 24 500 Pa; con igual profundidad, la presión es la misma sin importar el ancho del recipiente."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La presión hidrostática en un líquido en reposo es P = ρgh: depende de la densidad, la gravedad y la profundidad, no de la forma ni del volumen del recipiente (paradoja hidrostática). **Interpretación.** Por eso los vasos comunicantes alcanzan el mismo nivel. **En este caso.** P = 1 000 kg/m³ × 9,8 m/s² × 2,5 m = 24 500 Pa (manométrica) en el fondo del tanque y del tubo, que están a la misma profundidad. **Las trampas.** Confundir peso total con presión; el color del tanque y su frecuencia de lavado son relleno.",
+  "recordatorio": "Presión hidrostática: solo importa la profundidad, no la forma del recipiente.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-029",
+  "id_situacion": "CB-s15",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ciencia, tecnología y sociedad",
+  "situacion": "En un colegio de Málaga (Santander), el docente Gustavo Prada revisa el protocolo que escribieron sus estudiantes de grado 10.° para preparar ácido sulfúrico diluido: «medir 100 mL de agua, ponerla en un vaso con 10 mL de H₂SO₄ concentrado y agitar». Al final de la práctica quedan tres residuos: restos de HCl y de NaOH diluidos de una titulación, y 200 mL de solución de sulfato de cobre (II) cuyo frasco trae los pictogramas de peligro del Sistema Globalmente Armonizado de «signo de exclamación» y «medio ambiente» (peligro acuático). El laboratorio tiene campana de extracción y la práctica se hizo un martes.",
+  "pregunta": "¿Qué corrección debe hacer el docente al protocolo de dilución escrito por los estudiantes?",
+  "opciones": {
+   "A": "mantener el orden, pero usar agua fría para que la mezcla no se caliente",
+   "B": "mantener el orden, porque la cantidad de agua es diez veces mayor que la de ácido",
+   "C": "invertir el orden: verter el ácido lentamente sobre el agua, agitando y con protección"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Conserva el error principal: si el agua cae sobre el ácido concentrado, la poca agua puede hervir localmente y proyectar ácido; enfriar no lo evita.",
+   "B": "La proporción final no es lo decisivo, sino el orden de adición: las primeras gotas de agua sobre el ácido liberan calor de golpe.",
+   "C": "Es correcta: la dilución del ácido sulfúrico es muy exotérmica; añadir el ácido al agua permite que la gran masa de agua absorba el calor y evita salpicaduras."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Dato de relleno",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Al diluir ácidos concentrados, en especial el sulfúrico, se agrega el ácido sobre el agua, lentamente, con agitación, gafas, guantes y bata. **Interpretación.** La disolución del H₂SO₄ libera mucho calor; si la poca agua cae sobre el ácido, se calienta de golpe, puede hervir y proyectar ácido. **En este caso.** El protocolo pone el agua en el vaso que ya contiene el ácido concentrado, es decir, el agua cae sobre el ácido. Debe invertirse el orden. **Las trampas.** Creer que basta enfriar el agua o que la proporción 10:1 hace seguro el procedimiento; el día de la práctica es relleno.",
+  "recordatorio": "Ácido sobre agua, nunca agua sobre ácido.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-030",
+  "id_situacion": "CB-s15",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ciencia, tecnología y sociedad",
+  "situacion": "En un colegio de Málaga (Santander), el docente Gustavo Prada revisa el protocolo que escribieron sus estudiantes de grado 10.° para preparar ácido sulfúrico diluido: «medir 100 mL de agua, ponerla en un vaso con 10 mL de H₂SO₄ concentrado y agitar». Al final de la práctica quedan tres residuos: restos de HCl y de NaOH diluidos de una titulación, y 200 mL de solución de sulfato de cobre (II) cuyo frasco trae los pictogramas de peligro del Sistema Globalmente Armonizado de «signo de exclamación» y «medio ambiente» (peligro acuático). El laboratorio tiene campana de extracción y la práctica se hizo un martes.",
+  "pregunta": "¿Cuál es el plan de manejo de residuos más ajustado para los tres residuos de la práctica?",
+  "opciones": {
+   "A": "neutralizar HCl y NaOH, verificar pH cercano a 7 y desechar; recoger aparte el sulfato de cobre rotulado",
+   "B": "neutralizar los tres residuos juntos y verterlos al desagüe, porque así al final todos quedan con pH neutro",
+   "C": "diluir los tres residuos en abundante agua y verterlos al desagüe, porque su concentración ya es baja"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: la mezcla ácido-base forma NaCl en agua y puede verterse si el pH es casi neutro; el sulfato de cobre es tóxico para la vida acuática aunque se neutralice.",
+   "B": "Aplica la neutralización a todo; el peligro del sulfato de cobre es el ion metálico para el ambiente acuático, que no desaparece al ajustar el pH.",
+   "C": "Diluir no elimina la sustancia peligrosa; solo la dispersa, y el pictograma de medio ambiente indica que no debe ir al alcantarillado."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Regla general donde rige la excepción",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Los residuos de laboratorio se separan por su peligrosidad: ácidos y bases sin otros contaminantes pueden neutralizarse y desecharse tras verificar el pH; los compuestos de metales pesados se recogen aparte, rotulados, para entregarlos a un gestor autorizado. **Interpretación.** El pictograma de «medio ambiente» del SGA indica toxicidad acuática, que la neutralización no resuelve. **En este caso.** HCl + NaOH → NaCl + H₂O: se verifica pH cercano a 7 y se desecha con agua. El CuSO₄ va a un frasco rotulado. **Las trampas.** Tratar todo como ácido-base o confiar en la dilución.",
+  "recordatorio": "Neutralizar sirve para ácidos y bases, no para metales pesados.",
+  "dificultad": 3,
+  "fuente": "Sistema Globalmente Armonizado de clasificación y etiquetado de productos químicos (ONU); Decreto 1076 de 2015, residuos peligrosos (sin artículo)",
+  "v": true
+ },
+ {
+  "id": "CB-031",
+  "id_situacion": "CB-s16",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ciencia, tecnología y sociedad",
+  "situacion": "En un proyecto de grado 11.° sobre uso eficiente de la energía, la docente Claudia Becerra y sus estudiantes miden que un hervidor de 2 000 W calienta 1,5 L de agua de 18 °C a 98 °C en 5 minutos. Después estudian reemplazar los 20 tubos fluorescentes de 40 W de la biblioteca por tubos LED de 18 W, encendidos 8 h diarias durante 20 días hábiles al mes; cada tubo LED cuesta $25 000 y la tarifa del ejercicio es $850 por kWh. Un estudiante, Nicolás, calcula la recuperación de la inversión dividiendo el costo de todos los tubos entre el costo mensual de energía de los fluorescentes. Use c(agua) = 4,18 J/(g·°C) y 1 L de agua = 1 000 g. La biblioteca tiene cuatro ventanales.",
+  "pregunta": "Con los datos medidos por los estudiantes, ¿cuál es la eficiencia del hervidor en ese calentamiento?",
+  "opciones": {
+   "A": "119,6 %, porque la energía consumida se divide entre la energía que absorbe el agua",
+   "B": "83,6 %, porque el agua recibe 501 600 J de los 600 000 J que consume el hervidor",
+   "C": "85,7 %, porque el calentamiento útil se calcula hasta el punto de ebullición, 100 °C"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Invierte el cociente; ninguna máquina real tiene eficiencia mayor que 100 %, porque la energía útil nunca supera la consumida.",
+   "B": "Es correcta: Q = 1 500 × 4,18 × 80 = 501 600 J; E = 2 000 W × 300 s = 600 000 J; eficiencia = 501 600/600 000 = 83,6 %.",
+   "C": "Usa una temperatura final que no se midió; el agua llegó a 98 °C y el cálculo debe hacerse con el cambio real de 80 °C."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** Eficiencia = energía útil / energía consumida × 100 %; la energía útil para calentar agua es Q = mcΔT y la consumida es E = P·t. **Interpretación.** El resultado debe quedar entre 0 y 100 %; lo que falta corresponde a pérdidas al ambiente y al propio aparato. **En este caso.** Q = 1 500 g × 4,18 × (98 − 18) = 501 600 J; E = 2 000 × 5 × 60 = 600 000 J; eficiencia = 83,6 %. **Las trampas.** Invertir el cociente (119,6 %) o usar 100 °C en lugar de la temperatura medida (85,7 %); los ventanales de la biblioteca son relleno.",
+  "recordatorio": "Eficiencia = útil/consumida, siempre por debajo del 100 %.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-032",
+  "id_situacion": "CB-s16",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Ciencia, tecnología y sociedad",
+  "situacion": "En un proyecto de grado 11.° sobre uso eficiente de la energía, la docente Claudia Becerra y sus estudiantes miden que un hervidor de 2 000 W calienta 1,5 L de agua de 18 °C a 98 °C en 5 minutos. Después estudian reemplazar los 20 tubos fluorescentes de 40 W de la biblioteca por tubos LED de 18 W, encendidos 8 h diarias durante 20 días hábiles al mes; cada tubo LED cuesta $25 000 y la tarifa del ejercicio es $850 por kWh. Un estudiante, Nicolás, calcula la recuperación de la inversión dividiendo el costo de todos los tubos entre el costo mensual de energía de los fluorescentes. Use c(agua) = 4,18 J/(g·°C) y 1 L de agua = 1 000 g. La biblioteca tiene cuatro ventanales.",
+  "pregunta": "¿En cuánto tiempo se recupera la inversión en los tubos LED y qué falla en el cálculo de Nicolás?",
+  "opciones": {
+   "A": "unos 8,4 meses; Nicolás dividió entre todo el gasto de los fluorescentes y no entre el ahorro",
+   "B": "unos 4,6 meses; la inversión se compara con lo que se paga hoy por los fluorescentes",
+   "C": "unos 0,4 meses; el costo de un tubo LED se divide entre el ahorro mensual de la biblioteca"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: ahorro = 20 × 22 W × 8 h × 20 días = 70,4 kWh × $850 = $59 840/mes; inversión $500 000; 500 000/59 840 = 8,36 meses.",
+   "B": "Es el cálculo de Nicolás: los LED también consumen energía; lo que paga la inversión es la diferencia de consumo, no el gasto total anterior.",
+   "C": "Compara el costo de un solo tubo con el ahorro de los veinte; la inversión debe incluir todos los tubos que generan ese ahorro."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Base equivocada",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** El período simple de recuperación de una inversión en eficiencia es inversión total / ahorro periódico. **Interpretación.** El ahorro es la diferencia entre el consumo anterior y el nuevo, ambos en kWh y valorados con la misma tarifa. **En este caso.** ΔP = 40 − 18 = 22 W por tubo; ahorro = 20 × 22 × 8 × 20 / 1 000 = 70,4 kWh/mes × $850 = $59 840/mes. Inversión = 20 × $25 000 = $500 000. Recuperación = 500 000/59 840 = 8,36 meses. **Las trampas.** Dividir entre el gasto total anterior (4,6 meses) o comparar un tubo con el ahorro de veinte (0,4 meses).",
+  "recordatorio": "Recuperación = inversión total / ahorro, no / gasto anterior.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "CB-033",
+  "id_situacion": "CB-s17",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "La docente Marta Lucía Hoyos, de grado 7.°, recoge en una prueba diagnóstica que la mayoría de sus estudiantes cree que «los cuerpos más pesados caen más rápido». Un grupo deja caer desde 2,0 m una esfera de acero de 200 g y una de plástico de 20 g del mismo tamaño, y mide con cronómetro de celular tres veces cada una: acero 0,62 s, 0,70 s y 0,61 s; plástico 0,66 s, 0,60 s y 0,69 s. Kevin Andrés concluye que el acero cae más rápido «porque su promedio es menor». La docente dispone de hojas de papel, un libro, esferas y una botella plástica. El grupo trabajó en el patio a las 10 de la mañana.",
+  "pregunta": "Para confrontar la concepción de que lo más pesado cae más rápido, ¿cuál experiencia es la más potente?",
+  "opciones": {
+   "A": "soltar la hoja de papel y el libro por separado, para mostrar a todo el grupo la diferencia de los tiempos de caída",
+   "B": "explicar que en el vacío todos los cuerpos caen con la misma aceleración, de 9,8 m/s²",
+   "C": "soltar una hoja extendida y otra igual arrugada, y luego la hoja sobre el libro, pidiendo predecir antes"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Refuerza la concepción: el libro llega antes y los estudiantes lo atribuyen al peso, cuando la causa es la resistencia del aire sobre la hoja.",
+   "B": "Ofrece la conclusión correcta sin experiencia que la confronte; una exposición rara vez modifica una concepción arraigada en la experiencia cotidiana.",
+   "C": "Es correcta: con masas iguales, la diferencia de tiempos solo puede atribuirse al aire; la hoja sobre el libro cae igual que él, lo que aísla la variable y genera conflicto cognitivo."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Inacción o dilación",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Para cambiar una concepción alternativa, la experiencia debe partir de una predicción explícita del estudiante y presentar un resultado que la contradiga, controlando la variable que se confunde (masa frente a resistencia del aire). **Interpretación.** Las experiencias que dejan dos variables mezcladas pueden reforzar la idea previa. **En este caso.** Dos hojas de igual masa caen en tiempos muy distintos según su forma; la hoja sobre el libro, protegida del aire, cae con él. Así se separan peso y rozamiento. **Las trampas.** La hoja contra el libro mezcla masa y forma; la exposición teórica no confronta. La hora y el lugar son relleno.",
+  "recordatorio": "Confronte con predicción previa y una sola variable cambiando: misma masa, distinta forma.",
+  "dificultad": 3,
+  "fuente": "Didáctica de las ciencias: cambio conceptual; MEN, Estándares Básicos de Competencias en Ciencias Naturales y Ciencias Sociales (2004)",
+  "v": true
+ },
+ {
+  "id": "CB-034",
+  "id_situacion": "CB-s17",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "La docente Marta Lucía Hoyos, de grado 7.°, recoge en una prueba diagnóstica que la mayoría de sus estudiantes cree que «los cuerpos más pesados caen más rápido». Un grupo deja caer desde 2,0 m una esfera de acero de 200 g y una de plástico de 20 g del mismo tamaño, y mide con cronómetro de celular tres veces cada una: acero 0,62 s, 0,70 s y 0,61 s; plástico 0,66 s, 0,60 s y 0,69 s. Kevin Andrés concluye que el acero cae más rápido «porque su promedio es menor». La docente dispone de hojas de papel, un libro, esferas y una botella plástica. El grupo trabajó en el patio a las 10 de la mañana.",
+  "pregunta": "¿Qué retroalimentación debe dar la docente a la conclusión de Kevin Andrés sobre los tiempos medidos?",
+  "opciones": {
+   "A": "la conclusión es válida, porque el promedio del acero es menor y además la medición se repitió tres veces",
+   "B": "la diferencia de promedios (0,643 s y 0,650 s) es mucho menor que la dispersión de 0,09 s de cada serie",
+   "C": "la conclusión es inválida, porque los datos muestran que la esfera liviana cae más rápido"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Repetir tres veces no basta si la diferencia entre promedios es menor que la variabilidad de las propias mediciones.",
+   "B": "Es correcta: con los datos del grupo, las medias difieren 0,007 s y cada serie varía 0,09 s; la diferencia no es concluyente y es compatible con caer a la vez (0,639 s ideal).",
+   "C": "Rechaza la conclusión con otra igual de infundada; los datos no permiten afirmar que alguna de las dos esferas caiga más rápido."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Una diferencia entre resultados experimentales solo es significativa si supera la incertidumbre de la medición, estimada, entre otras formas, por la dispersión de los datos repetidos. **Interpretación.** Enseñar a comparar diferencia y dispersión es parte de aproximarse al conocimiento como científico natural. **En este caso.** Acero: media 0,643 s, rango 0,09 s; plástico: media 0,650 s, rango 0,09 s; diferencia 0,007 s. El tiempo ideal de caída libre desde 2,0 m es √(2·2,0/9,8) = 0,639 s, compatible con ambas. **Las trampas.** Dar por válida la conclusión por haber repetido o invertirla sin sustento.",
+  "recordatorio": "Antes de concluir, compare la diferencia entre promedios con la dispersión de los datos.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py); MEN, Estándares Básicos de Competencias en Ciencias Naturales y Ciencias Sociales (2004)",
+  "v": true
+ },
+ {
+  "id": "CB-035",
+  "id_situacion": "CB-s18",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "En grado 8.°, el profesor Édgar Monsalve pregunta por qué una baranda metálica «se siente más fría» que una puerta de madera del mismo pasillo. Un grupo mide ambas con un termómetro de contacto y obtiene 22 °C en las dos, pero insiste en que el metal «tiene más frío adentro». En la misma clase, Camila afirma que «las cobijas de lana producen calor» y propone como prueba acostarse con una cobija y sentir que se calienta. El docente tiene dos vasos con cubos de hielo iguales, un trozo de tela de lana, dos termómetros y una lámpara. El colegio está en clima frío y el grupo tiene 34 estudiantes.",
+  "pregunta": "¿Cuál explicación debe construir el docente con el grupo a partir de la medición de 22 °C en el metal y la madera?",
+  "opciones": {
+   "A": "el metal tiene más frío acumulado que la madera, aunque el termómetro marque lo mismo",
+   "B": "el termómetro se equivocó, porque el metal siempre está a menor temperatura que la madera",
+   "C": "ambos están a la misma temperatura, pero el metal conduce mejor y retira calor de la mano más rápido"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Trata el frío como sustancia que se almacena; no existe «frío» que fluya, sino calor que pasa de la mano al material.",
+   "B": "Desconfía de la medición para salvar la sensación; en equilibrio con el aire del pasillo, ambos objetos alcanzan la misma temperatura.",
+   "C": "Es correcta: la sensación de frío depende de la rapidez con que el material extrae energía de la piel, no de su temperatura, que el termómetro mostró igual."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los objetos que permanecen en un mismo ambiente alcanzan el equilibrio térmico, es decir, la misma temperatura. La sensación térmica depende de la rapidez de transferencia de calor, que es mayor en buenos conductores. **Interpretación.** Separar temperatura (lo que mide el termómetro) y transferencia de calor (lo que siente la piel) es el núcleo del cambio conceptual. **En este caso.** Baranda y puerta están a 22 °C; la piel, más caliente que 22 °C, cede calor más rápido al metal y lo siente «más frío». **Las trampas.** Hablar de «frío acumulado» o descartar el dato del termómetro.",
+  "recordatorio": "Igual temperatura, distinta rapidez de transferencia: eso es lo que siente la mano.",
+  "dificultad": 3,
+  "fuente": "Didáctica de las ciencias: concepciones alternativas sobre calor y temperatura; MEN, Estándares Básicos de Competencias en Ciencias Naturales y Ciencias Sociales (2004)",
+  "v": true
+ },
+ {
+  "id": "CB-036",
+  "id_situacion": "CB-s18",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "En grado 8.°, el profesor Édgar Monsalve pregunta por qué una baranda metálica «se siente más fría» que una puerta de madera del mismo pasillo. Un grupo mide ambas con un termómetro de contacto y obtiene 22 °C en las dos, pero insiste en que el metal «tiene más frío adentro». En la misma clase, Camila afirma que «las cobijas de lana producen calor» y propone como prueba acostarse con una cobija y sentir que se calienta. El docente tiene dos vasos con cubos de hielo iguales, un trozo de tela de lana, dos termómetros y una lámpara. El colegio está en clima frío y el grupo tiene 34 estudiantes.",
+  "pregunta": "Para confrontar la idea de Camila de que la lana produce calor, ¿cuál es la mejor experiencia con los recursos del docente?",
+  "opciones": {
+   "A": "envolver un vaso con hielo en la lana y dejar el otro descubierto, y pedir predecir cuál se derrite antes",
+   "B": "acostarse con la cobija como propone Camila y medir cuánto aumenta la temperatura bajo ella",
+   "C": "calentar la lana con la lámpara y mostrar que su temperatura sube más que la de otros materiales"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: si la lana produjera calor, derretiría antes su hielo; ocurre lo contrario, pues la lana retarda la transferencia de calor del ambiente al hielo.",
+   "B": "El cuerpo es la fuente de calor; la prueba confirmaría la idea porque no separa la fuente del aislante.",
+   "C": "Introduce una fuente externa de energía y mide otra propiedad; no confronta la idea de que la lana genera calor por sí misma."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Concepción alternativa",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** Una buena experiencia de conflicto cognitivo hace que la concepción del estudiante prediga un resultado que la observación desmiente. **Interpretación.** Si la lana fuera fuente de calor, el hielo envuelto se derretiría antes; si es aislante, se derretirá después. **En este caso.** El hielo envuelto dura más: la lana no produce calor, solo reduce su flujo, en cualquier dirección. En la cobija la fuente es el cuerpo. **Las trampas.** La prueba de Camila confunde fuente y aislante; calentar la lana con la lámpara cambia la pregunta. El clima frío y el tamaño del grupo son relleno.",
+  "recordatorio": "Si la lana calentara, el hielo envuelto se derretiría antes; la lana solo aísla.",
+  "dificultad": 3,
+  "fuente": "Didáctica de las ciencias: conflicto cognitivo; MEN, Estándares Básicos de Competencias en Ciencias Naturales y Ciencias Sociales (2004)",
+  "v": true
+ },
+ {
+  "id": "CB-037",
+  "id_situacion": "CB-s19",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "En grado 9.°, la profesora Rocío Galvis pide dibujar cómo circula la corriente en un circuito con una pila y un bombillo. Aparecen tres modelos: el de Sergio, en el que salen corrientes de ambos polos y «chocan» en el bombillo; el de Daniela, en el que sale más corriente de la que regresa porque «el bombillo se gasta una parte»; y el de Juan Pablo, con la misma corriente en todo el circuito. La docente tiene dos amperímetros, un voltímetro, pilas nuevas y usadas, cables y bombillos de linterna. El laboratorio se comparte con química y el grupo tiene dos horas de clase.",
+  "pregunta": "¿Qué montaje permite discriminar mejor entre el modelo de Daniela y el de Juan Pablo?",
+  "opciones": {
+   "A": "agregar más pilas en serie y mostrar que el bombillo brilla más con más corriente",
+   "B": "poner un amperímetro antes y otro después del bombillo en serie y comparar las lecturas",
+   "C": "medir con el voltímetro una pila nueva y una usada para mostrar que la energía sí se gasta"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Ambos modelos predicen que más pilas dan más brillo; un resultado que todos los modelos predicen no discrimina entre ellos.",
+   "B": "Es correcta: el modelo de Daniela predice una lectura menor después del bombillo y el de Juan Pablo predice lecturas iguales; la medición resuelve el desacuerdo.",
+   "C": "Muestra que la pila pierde energía, lo que Daniela leerá como prueba de que la corriente se consume; confunde energía con corriente."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** Una experiencia discriminante es aquella en la que los modelos en competencia predicen resultados distintos sobre la misma variable. **Interpretación.** La concepción de corriente consumida se confronta midiendo la corriente a ambos lados del elemento. **En este caso.** Con dos amperímetros en serie, antes y después del bombillo, las lecturas coinciden: la carga que entra es la que sale (conservación de la carga). Así se descarta el modelo de Daniela. **Las trampas.** Variar el número de pilas no separa los modelos y medir el voltaje de las pilas refuerza la confusión entre energía y corriente; compartir el laboratorio es relleno.",
+  "recordatorio": "Para decidir entre modelos, mida la variable en la que predicen cosas distintas.",
+  "dificultad": 3,
+  "fuente": "Didáctica de las ciencias: concepciones alternativas sobre circuitos; MEN, Estándares Básicos de Competencias en Ciencias Naturales y Ciencias Sociales (2004)",
+  "v": true
+ },
+ {
+  "id": "CB-038",
+  "id_situacion": "CB-s19",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "En grado 9.°, la profesora Rocío Galvis pide dibujar cómo circula la corriente en un circuito con una pila y un bombillo. Aparecen tres modelos: el de Sergio, en el que salen corrientes de ambos polos y «chocan» en el bombillo; el de Daniela, en el que sale más corriente de la que regresa porque «el bombillo se gasta una parte»; y el de Juan Pablo, con la misma corriente en todo el circuito. La docente tiene dos amperímetros, un voltímetro, pilas nuevas y usadas, cables y bombillos de linterna. El laboratorio se comparte con química y el grupo tiene dos horas de clase.",
+  "pregunta": "Tras ver las lecturas iguales, Daniela pregunta: «si la corriente no se gasta, ¿por qué se agotan las pilas?». ¿Cuál es la mejor respuesta?",
+  "opciones": {
+   "A": "lo que se transfiere al bombillo es energía; la carga circula completa y la pila agota su energía química",
+   "B": "la corriente sí se gasta un poco, pero tan poco que el amperímetro escolar no lo detecta",
+   "C": "los electrones salen del circuito en el bombillo convertidos en luz, y por eso la pila se descarga"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: distingue corriente (flujo de carga, que se conserva) de energía (que la pila entrega y el bombillo transforma en luz y calor).",
+   "B": "Concede la concepción errónea contra la evidencia; la conservación de la carga no depende de la precisión del instrumento.",
+   "C": "Sostiene una explicación falsa: los electrones no se transforman en luz ni abandonan el circuito; lo que se emite es energía."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Concepción alternativa",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** En un circuito, la carga eléctrica se conserva y la corriente es igual en todos los puntos de una conexión en serie; lo que la pila entrega y el bombillo transforma es energía. **Interpretación.** La pregunta de Daniela es una oportunidad para diferenciar dos magnitudes que los estudiantes confunden: corriente y energía. Una analogía útil es la cadena de bicicleta, que no se gasta pero transmite energía. **En este caso.** La pila se agota porque sus reactivos químicos se consumen, no porque la carga desaparezca. **Las trampas.** Conceder un «poco» de consumo o inventar que los electrones se convierten en luz.",
+  "recordatorio": "La carga se conserva; lo que se gasta en el circuito es la energía de la pila.",
+  "dificultad": 3,
+  "fuente": "Didáctica de las ciencias: concepciones alternativas sobre circuitos; MEN, Estándares Básicos de Competencias en Ciencias Naturales y Ciencias Sociales (2004)",
+  "v": true
+ },
+ {
+  "id": "CB-039",
+  "id_situacion": "CB-s20",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "En grado 9.°, el docente Álvaro Meneses revisa el informe de laboratorio de un grupo sobre el péndulo simple. Los estudiantes registraron: ensayo 1, longitud 0,50 m, masa 50 g, período 1,42 s; ensayo 2, longitud 1,00 m, masa 100 g, período 2,01 s. Midieron 10 oscilaciones con cronómetro y dividieron entre 10. Concluyen: «a mayor masa, mayor período». El informe tiene buena presentación, tablas con unidades y gráficas hechas en hoja de cálculo. El docente debe calificar con la rúbrica del área y planear la actividad de mejoramiento, coherente con los Estándares Básicos de Competencias en Ciencias Naturales.",
+  "pregunta": "¿Cuál es la observación más importante que debe hacer el docente sobre la conclusión del informe?",
+  "opciones": {
+   "A": "es válida, porque al duplicar la masa el período aumentó en más de un 40 % en los datos registrados",
+   "B": "falla solo porque hay dos ensayos; con diez ensayos iguales a estos la conclusión quedaría probada",
+   "C": "no se sostiene: masa y longitud cambiaron juntas, y la razón 1,415 ≈ √2 la explica la longitud"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Atribuye el efecto a una de dos variables que cambiaron a la vez; los datos no permiten separar su efecto, y la longitud lo explica por completo.",
+   "B": "Más repeticiones del mismo diseño no corrigen la confusión de variables: seguirían cambiando masa y longitud juntas.",
+   "C": "Es correcta: al duplicar L, T = 2π√(L/g) aumenta en √2 = 1,414; la razón medida 2,01/1,42 = 1,415 coincide, sin necesidad de atribuir efecto a la masa."
+  },
+  "tipo_por_opcion": {
+   "A": "Correlación no es causalidad",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Para atribuir un efecto a una variable, el diseño debe cambiar solo esa variable y mantener constantes las demás (control de variables). **Interpretación.** La buena presentación no compensa una conclusión que el diseño no permite sostener. **En este caso.** T = 2π√(0,50/9,8) = 1,42 s y T = 2π√(1,00/9,8) = 2,01 s: el modelo del péndulo, que no depende de la masa, reproduce ambos datos. La razón 2,01/1,42 = 1,415 ≈ √2. **Las trampas.** Confundir covariación con causa o creer que más repeticiones arreglan un diseño confundido.",
+  "recordatorio": "Si cambian dos variables a la vez, no se puede atribuir el efecto a ninguna.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (CB_verifica.py); MEN, Estándares Básicos de Competencias en Ciencias Naturales y Ciencias Sociales (2004)",
+  "v": true
+ },
+ {
+  "id": "CB-040",
+  "id_situacion": "CB-s20",
+  "componente": "Ciencias Naturales y Educación Ambiental",
+  "tema": "Didáctica de las ciencias",
+  "situacion": "En grado 9.°, el docente Álvaro Meneses revisa el informe de laboratorio de un grupo sobre el péndulo simple. Los estudiantes registraron: ensayo 1, longitud 0,50 m, masa 50 g, período 1,42 s; ensayo 2, longitud 1,00 m, masa 100 g, período 2,01 s. Midieron 10 oscilaciones con cronómetro y dividieron entre 10. Concluyen: «a mayor masa, mayor período». El informe tiene buena presentación, tablas con unidades y gráficas hechas en hoja de cálculo. El docente debe calificar con la rúbrica del área y planear la actividad de mejoramiento, coherente con los Estándares Básicos de Competencias en Ciencias Naturales.",
+  "pregunta": "¿Qué actividad de mejoramiento es más coherente con los Estándares Básicos de Competencias en Ciencias Naturales para este grupo?",
+  "opciones": {
+   "A": "dictar la fórmula del período del péndulo y pedir al grupo que la aplique a diez longitudes distintas",
+   "B": "rediseñar la prueba: variar solo la longitud con masa fija y luego solo la masa con longitud fija",
+   "C": "repetir los mismos dos ensayos con más cuidado en la medición del tiempo, para reducir el error"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Transmite el resultado sin que el grupo reconozca el error de diseño; desplaza la competencia investigativa por la aplicación de una fórmula.",
+   "B": "Es correcta: trabaja el componente «me aproximo al conocimiento como científico natural» y lleva al grupo a identificar y controlar variables con nueva evidencia.",
+   "C": "Mejora la precisión, pero mantiene la confusión de variables; el problema del informe es de diseño, no de exactitud de la medición."
+  },
+  "tipo_por_opcion": {
+   "A": "Silla equivocada",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Los Estándares de Ciencias Naturales del MEN organizan las competencias en tres columnas: «me aproximo al conocimiento como científico(a) natural», «manejo conocimientos propios de las ciencias naturales» y «desarrollo compromisos personales y sociales». **Interpretación.** El error del informe pertenece a la primera columna (diseñar experiencias y controlar variables), y el mejoramiento debe atacar esa competencia. **En este caso.** Variar una sola variable por serie mostrará que el período cambia con la longitud y no con la masa. **Las trampas.** Dictar la fórmula sustituye la indagación; repetir con cuidado no corrige el diseño.",
+  "recordatorio": "El mejoramiento debe atacar la competencia que falló: aquí, el control de variables.",
+  "dificultad": 3,
+  "fuente": "MEN, Estándares Básicos de Competencias en Ciencias Naturales y Ciencias Sociales (2004)",
+  "v": true
+ }
+]

@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "RQ-001",
+  "id_situacion": "RQ-s01",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Interpretación de tablas y gráficas",
+  "situacion": "En la Institución Educativa Técnica San José, de Barbosa (Santander), la coordinadora académica Liliana Rueda consolidó para el consejo directivo los retiros de básica secundaria de 2026. Grado 6: 120 matriculados, 9 retirados; grado 7: 150 matriculados, 12 retirados; grado 8: 80 matriculados, 8 retirados; grado 9: 50 matriculados, 6 retirados. El informe agrega que la sede cuenta con 14 docentes de secundaria y que la jornada termina a la 1:30 p. m. El docente Fabián Ortiz propuso reportar como tasa institucional el promedio simple de las cuatro tasas por grado, y la rectora pidió revisar ese cálculo antes de enviarlo a la secretaría de educación.",
+  "pregunta": "¿Cuál es la tasa de deserción de toda la básica secundaria que debe reportarse, y qué pasa con la propuesta de Fabián?",
+  "opciones": {
+   "A": "9,375 %, porque cada grado debe pesar lo mismo en el indicador",
+   "B": "8,75 %, al dividir el total de retirados entre el total de matriculados",
+   "C": "9,59 %, al comparar los retirados con los estudiantes que permanecen"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es el promedio simple de 7,5 %, 8 %, 10 % y 12 %. Da a grado 9 (50 estudiantes) el mismo peso que a grado 7 (150), y por eso infla la tasa hacia los grados pequeños.",
+   "B": "Es correcta: 9 + 12 + 8 + 6 = 35 retirados sobre 120 + 150 + 80 + 50 = 400 matriculados da 0,0875. Cada estudiante pesa lo mismo, que es lo que exige un indicador institucional.",
+   "C": "Divide 35 entre 365, es decir, entre quienes se quedaron. La tasa de deserción se calcula sobre la matrícula que inició, no sobre la que terminó."
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** Una tasa global se obtiene sumando los casos y dividiendo entre la población total; promediar tasas solo coincide con ella cuando los grupos tienen el mismo tamaño. **Interpretación.** Las tasas por grado son 9/120 = 7,5 %, 12/150 = 8 %, 8/80 = 10 % y 6/50 = 12 %; los grados con menos estudiantes tienen las tasas más altas. **En este caso.** Total de retirados: 35; total de matriculados: 400; tasa = 35 ÷ 400 = 8,75 %. El promedio simple propuesto por Fabián, 9,375 %, sobrestima la deserción porque cuenta igual a grado 9 que a grado 7. **Las trampas.** Promediar porcentajes de grupos de distinto tamaño y cambiar el denominador por los que permanecen; el número de docentes y la hora de salida no intervienen.",
+  "recordatorio": "Tasa global = casos totales ÷ población total; promediar tasas exige grupos iguales.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-002",
+  "id_situacion": "RQ-s01",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Porcentajes y variación porcentual",
+  "situacion": "En la Institución Educativa Técnica San José, de Barbosa (Santander), la coordinadora académica Liliana Rueda consolidó para el consejo directivo los retiros de básica secundaria de 2026. Grado 6: 120 matriculados, 9 retirados; grado 7: 150 matriculados, 12 retirados; grado 8: 80 matriculados, 8 retirados; grado 9: 50 matriculados, 6 retirados. El informe agrega que la sede cuenta con 14 docentes de secundaria y que la jornada termina a la 1:30 p. m. El docente Fabián Ortiz propuso reportar como tasa institucional el promedio simple de las cuatro tasas por grado, y la rectora pidió revisar ese cálculo antes de enviarlo a la secretaría de educación.",
+  "pregunta": "Si en grado 8 se hubieran retirado 4 estudiantes menos, sin ningún otro cambio, ¿cuánto habría bajado la tasa de deserción de toda la básica secundaria?",
+  "opciones": {
+   "A": "11,4 puntos porcentuales, su variación relativa",
+   "B": "1 punto porcentual, de 8,75 % a 7,75 %",
+   "C": "5 puntos porcentuales, lo mismo que baja grado 8"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La caída relativa es 1/8,75 ≈ 11,4 %, pero eso es un porcentaje de la tasa anterior, no una diferencia en puntos porcentuales.",
+   "B": "Es correcta: con 31 retirados sobre 400 la tasa queda en 7,75 %, es decir, 1 punto porcentual por debajo de 8,75 %.",
+   "C": "Son 4/80 = 5 puntos de la tasa de grado 8. En la tasa institucional esos 4 estudiantes se reparten sobre 400 matriculados, no sobre 80."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** La diferencia entre dos porcentajes se expresa en puntos porcentuales; la variación relativa compara esa diferencia con el valor inicial. **Interpretación.** Cuatro retiros menos afectan a la vez la tasa de grado 8 (denominador 80) y la tasa institucional (denominador 400); la pregunta pide la segunda. **En este caso.** Retirados: 35 − 4 = 31; tasa nueva = 31 ÷ 400 = 7,75 %; diferencia = 8,75 % − 7,75 % = 1 punto porcentual. En términos relativos, la tasa baja 1 ÷ 8,75 ≈ 11,4 %, y en grado 8 la tasa pasa de 10 % a 5 %. **Las trampas.** Usar la base de grado 8 en lugar de la institucional y leer la variación relativa como si fuera una diferencia en puntos.",
+  "recordatorio": "Puntos porcentuales: resta de tasas; variación relativa: resta ÷ tasa inicial.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-003",
+  "id_situacion": "RQ-s02",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Porcentajes y variación porcentual",
+  "situacion": "El consejo directivo de la Institución Educativa Rural El Pórtico, de Puerto Wilches, revisa la ejecución del Fondo de Servicios Educativos. En 2025 el presupuesto total fue de $84 000 000 y el rubro de mantenimiento de infraestructura representó el 25 % de ese total. Para 2026 el presupuesto total bajó 10 % y el mantenimiento pasó a representar el 30 %. El rubro de material didáctico conservó una participación del 15 % en ambos años. La tesorera, Marta Gélvez, presentó el informe impreso y anotó que la sesión duró dos horas. El representante de los docentes afirmó ante el consejo: «el mantenimiento creció 5 % y el material didáctico quedó igual».",
+  "pregunta": "Respecto de lo que dijo el representante sobre el mantenimiento de infraestructura, lo correcto es que este rubro…",
+  "opciones": {
+   "A": "creció 5 % en pesos, exactamente lo que subió su participación",
+   "B": "creció 20 % en pesos, porque pasó de 25 a 30 de cada 100",
+   "C": "subió 5 puntos porcentuales en participación y 8 % en pesos"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Confunde puntos porcentuales con variación relativa: la participación sube 5 puntos, pero los pesos suben 8 % porque el total también cambió.",
+   "B": "El 20 % sale de 30/25, que solo valdría si el presupuesto total no hubiera cambiado; con un total 10 % menor, el aumento en pesos es 8 %.",
+   "C": "Es correcta: pasó de 25 % a 30 % del total (5 puntos) y de $21 000 000 a $22 680 000, que es un aumento relativo del 8 %."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Base equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Cuando cambian a la vez la participación y la base, el valor absoluto se calcula como participación × total en cada año antes de comparar. **Interpretación.** El representante mezcla dos medidas: la diferencia de participación (puntos porcentuales) y el crecimiento del dinero (variación relativa). **En este caso.** 2025: 0,25 × $84 000 000 = $21 000 000. Total 2026: $84 000 000 × 0,9 = $75 600 000; mantenimiento 2026: 0,30 × $75 600 000 = $22 680 000. Variación: 22 680 000 ÷ 21 000 000 − 1 = 8 %. La participación pasó de 25 % a 30 %: 5 puntos porcentuales. **Las trampas.** Llamar «5 %» a 5 puntos porcentuales y calcular 30/25 sin tener en cuenta que la base se redujo 10 %.",
+  "recordatorio": "Si cambia la base, pase cada participación a pesos antes de comparar.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-004",
+  "id_situacion": "RQ-s02",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Interpretación de tablas y gráficas",
+  "situacion": "El consejo directivo de la Institución Educativa Rural El Pórtico, de Puerto Wilches, revisa la ejecución del Fondo de Servicios Educativos. En 2025 el presupuesto total fue de $84 000 000 y el rubro de mantenimiento de infraestructura representó el 25 % de ese total. Para 2026 el presupuesto total bajó 10 % y el mantenimiento pasó a representar el 30 %. El rubro de material didáctico conservó una participación del 15 % en ambos años. La tesorera, Marta Gélvez, presentó el informe impreso y anotó que la sesión duró dos horas. El representante de los docentes afirmó ante el consejo: «el mantenimiento creció 5 % y el material didáctico quedó igual».",
+  "pregunta": "Sobre la frase «el material didáctico quedó igual», ¿qué conclusión se sostiene con los datos del informe?",
+  "opciones": {
+   "A": "es cierta, porque su participación siguió siendo del 15 % del total",
+   "B": "no se puede evaluar sin la matrícula de cada año escolar",
+   "C": "es falsa: con igual participación recibió $1 260 000 menos"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Una participación igual solo conserva el monto si el total no cambia; aquí el total bajó 10 % y el rubro bajó en la misma proporción.",
+   "B": "La matrícula no hace falta: el monto del rubro se obtiene con el total del presupuesto y su participación, que el informe sí trae.",
+   "C": "Es correcta: 15 % de $84 000 000 son $12 600 000 y 15 % de $75 600 000 son $11 340 000; el rubro perdió $1 260 000, un 10 %."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Dato de relleno",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Mantener una participación porcentual no equivale a mantener el monto: el monto es participación × total, y si el total cambia, el monto cambia en la misma proporción. **Interpretación.** El informe permite calcular el material didáctico de ambos años sin ningún dato adicional. **En este caso.** 2025: 0,15 × $84 000 000 = $12 600 000. 2026: 0,15 × $75 600 000 = $11 340 000. Diferencia: $1 260 000 menos, es decir, una caída del 10 %, igual a la del presupuesto total. **Las trampas.** Leer «misma participación» como «mismo dinero» y pedir datos que no se necesitan, como la matrícula; la duración de la sesión y el formato del informe tampoco cambian nada.",
+  "recordatorio": "Igual porcentaje de un total menor es menos dinero.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-005",
+  "id_situacion": "RQ-s03",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Porcentajes y variación porcentual",
+  "situacion": "La Institución Educativa Departamental Policarpa Salavarrieta, de Guaduas, comprará tabletas para el aula de bilingüismo con recursos de gratuidad. El proveedor anuncia un precio de lista de $900 000 por tableta antes de IVA, un descuento del 20 % por compra institucional y un 10 % adicional sobre el precio ya rebajado por pago de contado; al final se liquida el IVA del 19 % sobre el valor con descuentos. El rector tiene $12 000 000 disponibles para este rubro y el envío es gratuito. El auxiliar administrativo hizo la cuenta rápida: «20 % más 10 % es 30 % de descuento, así que cada tableta queda en $630 000 más IVA».",
+  "pregunta": "¿Cuál es el precio final de cada tableta, una vez aplicados los dos descuentos y el IVA en el orden que fija el proveedor?",
+  "opciones": {
+   "A": "$749 700, con un descuento único del 30 % y el IVA",
+   "B": "$801 000, con un cambio neto de −11 % sobre la lista",
+   "C": "$771 120, con descuentos en cadena y después el IVA"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Suma dos porcentajes de bases distintas: el 10 % se aplica sobre $720 000, no sobre $900 000, así que el descuento real es del 28 %, no del 30 %.",
+   "B": "Combina −30 % y +19 % como si actuaran sobre la misma base; el IVA se calcula sobre el precio ya rebajado y los descuentos se encadenan.",
+   "C": "Es correcta: 900 000 × 0,8 = 720 000; × 0,9 = 648 000; × 1,19 = 771 120."
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Base equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los porcentajes sucesivos se multiplican, cada uno sobre el valor que dejó el anterior: un 20 % seguido de un 10 % equivale a multiplicar por 0,8 × 0,9 = 0,72, es decir, un descuento del 28 %. **Interpretación.** El auxiliar sumó dos porcentajes que no tienen la misma base. **En este caso.** $900 000 × 0,8 = $720 000; $720 000 × 0,9 = $648 000; IVA: $648 000 × 1,19 = $771 120 por tableta. Con la cuenta del auxiliar se obtendría $630 000 × 1,19 = $749 700. **Las trampas.** Sumar descuentos sucesivos y restar el IVA de los descuentos como si todos actuaran sobre el precio de lista; el envío gratuito no altera el precio unitario.",
+  "recordatorio": "Descuentos sucesivos se multiplican: 0,8 × 0,9 = 0,72, no 0,70.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-006",
+  "id_situacion": "RQ-s03",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Proporcionalidad y razones",
+  "situacion": "La Institución Educativa Departamental Policarpa Salavarrieta, de Guaduas, comprará tabletas para el aula de bilingüismo con recursos de gratuidad. El proveedor anuncia un precio de lista de $900 000 por tableta antes de IVA, un descuento del 20 % por compra institucional y un 10 % adicional sobre el precio ya rebajado por pago de contado; al final se liquida el IVA del 19 % sobre el valor con descuentos. El rector tiene $12 000 000 disponibles para este rubro y el envío es gratuito. El auxiliar administrativo hizo la cuenta rápida: «20 % más 10 % es 30 % de descuento, así que cada tableta queda en $630 000 más IVA».",
+  "pregunta": "Con el precio final correcto, ¿cuántas tabletas puede comprar el rector como máximo con el dinero disponible y cuánto le sobra?",
+  "opciones": {
+   "A": "16 tabletas, y sobran $4 800",
+   "B": "18 tabletas, y sobran $336 000",
+   "C": "15 tabletas, y sobran $433 200"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Usa el precio de $749 700, que resulta de sumar los descuentos; con el precio correcto, 16 tabletas exceden el presupuesto.",
+   "B": "Divide entre $648 000, el precio sin IVA; el impuesto se paga con el mismo rubro y no puede dejarse fuera.",
+   "C": "Es correcta: 15 × $771 120 = $11 566 800 y 16 tabletas costarían $12 337 920, más de lo disponible; sobran $433 200."
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El número máximo de unidades es la parte entera del cociente presupuesto ÷ precio unitario final, que incluye todos los descuentos y el IVA. **Interpretación.** Un error en el precio unitario se multiplica por el número de unidades y puede cambiar cuántas caben. **En este caso.** $12 000 000 ÷ $771 120 ≈ 15,56; caben 15 tabletas, que cuestan $11 566 800, y sobran $433 200. Con el precio del auxiliar ($749 700) parecerían caber 16, y sin IVA ($648 000) parecerían caber 18. **Las trampas.** Arrastrar el error de sumar descuentos, olvidar el IVA y redondear hacia arriba un cociente de unidades que deben pagarse completas.",
+  "recordatorio": "Máximo de unidades: parte entera de presupuesto ÷ precio final con IVA.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-007",
+  "id_situacion": "RQ-s04",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Proporcionalidad y razones",
+  "situacion": "En la sede rural La Fortuna de la Institución Educativa Agropecuaria de San Vicente de Chucurí, el Programa de Alimentación Escolar atiende a 180 estudiantes. La minuta indica 60 g de arroz crudo por ración. La experiencia del año anterior mostró que 3 manipuladoras preparan 180 almuerzos en 4 horas. En noviembre se sumarán 60 estudiantes de una sede vecina y la rectora quiere que el almuerzo esté listo en 3 horas, con el mismo ritmo de trabajo por manipuladora. El arroz llega en bultos de 25 kg y la cocina tiene dos fogones industriales. La operadora sostiene que «basta con una manipuladora más, porque los estudiantes solo aumentan en un tercio».",
+  "pregunta": "¿Cuántas manipuladoras se necesitan como mínimo para preparar los almuerzos de noviembre en el tiempo que pide la rectora?",
+  "opciones": {
+   "A": "6, porque se requieren 5,33 y no se contratan fracciones",
+   "B": "3, porque las horas de menos compensan a los nuevos estudiantes",
+   "C": "4, porque los estudiantes aumentan solo en un tercio"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: 3 × (240/180) × (4/3) = 16/3 ≈ 5,33 manipuladoras; como no hay fracciones de persona, se necesitan 6.",
+   "B": "Trata el tiempo como si fuera directamente proporcional al número de personas; con menos tiempo disponible se necesitan más manipuladoras, no menos.",
+   "C": "Ajusta por el número de raciones pero olvida que el tiempo baja de 4 a 3 horas, lo que exige todavía más personas."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Concepción alternativa",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** En la proporcionalidad compuesta, el número de trabajadores es directamente proporcional a la cantidad de trabajo e inversamente proporcional al tiempo disponible. **Interpretación.** Hay dos cambios simultáneos: más raciones (de 180 a 240) y menos horas (de 4 a 3); ambos empujan a contratar más personas. **En este caso.** Por raciones: × 240/180 = × 4/3. Por tiempo: × 4/3. Manipuladoras = 3 × 4/3 × 4/3 = 16/3 ≈ 5,33, así que se necesitan 6. **Las trampas.** Ajustar solo por un factor, como hace la operadora, o invertir mal la relación con el tiempo; los fogones y el tamaño del bulto no intervienen en este cálculo.",
+  "recordatorio": "Más trabajo y menos tiempo: ambos factores multiplican el personal.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-008",
+  "id_situacion": "RQ-s04",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Proporcionalidad y razones",
+  "situacion": "En la sede rural La Fortuna de la Institución Educativa Agropecuaria de San Vicente de Chucurí, el Programa de Alimentación Escolar atiende a 180 estudiantes. La minuta indica 60 g de arroz crudo por ración. La experiencia del año anterior mostró que 3 manipuladoras preparan 180 almuerzos en 4 horas. En noviembre se sumarán 60 estudiantes de una sede vecina y la rectora quiere que el almuerzo esté listo en 3 horas, con el mismo ritmo de trabajo por manipuladora. El arroz llega en bultos de 25 kg y la cocina tiene dos fogones industriales. La operadora sostiene que «basta con una manipuladora más, porque los estudiantes solo aumentan en un tercio».",
+  "pregunta": "Si en noviembre hay 20 días de atención con los 240 estudiantes, ¿cuántos bultos de arroz deben pedirse como mínimo?",
+  "opciones": {
+   "A": "11 bultos, redondeando 11,52 hacia abajo",
+   "B": "12 bultos, porque se necesitan 288 kg",
+   "C": "9 bultos, con la matrícula inicial de 180"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Con 11 bultos solo hay 275 kg y faltarían 13 kg; cuando hay que cubrir una necesidad, el cociente se redondea hacia arriba.",
+   "B": "Es correcta: 240 × 60 g × 20 días = 288 000 g = 288 kg; 288 ÷ 25 = 11,52, así que deben pedirse 12 bultos.",
+   "C": "Usa los 180 estudiantes de antes de noviembre (216 kg); la pregunta fija que los 20 días se atienden con 240 estudiantes."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** La cantidad de insumo es proporcional al número de raciones y de días; al pasar a unidades de compra, el cociente se redondea hacia arriba para no quedar cortos. **Interpretación.** Hay que encadenar gramos por ración, estudiantes, días y kilogramos por bulto, cuidando la conversión de gramos a kilogramos. **En este caso.** 240 × 60 = 14 400 g diarios; × 20 días = 288 000 g = 288 kg; 288 ÷ 25 = 11,52 bultos, por lo que se piden 12. **Las trampas.** Redondear hacia abajo y usar la matrícula anterior a la llegada de la sede vecina; el número de manipuladoras no cambia la cantidad de arroz.",
+  "recordatorio": "Para cubrir una necesidad, el número de paquetes se redondea hacia arriba.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-009",
+  "id_situacion": "RQ-s05",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Promedios ponderados y medidas de tendencia",
+  "situacion": "La alcaldía de Charalá contrata tres rutas de transporte escolar para la Institución Educativa Integrado. Ruta Riachuelo: 40 estudiantes, costo diario de $320 000; ruta Virolín: 15 estudiantes, costo diario de $225 000; ruta Cantabara: 25 estudiantes, costo diario de $250 000. Los vehículos tienen capacidad para 42, 20 y 30 pasajeros, respectivamente, y todos salen a las 5:40 a. m. En el comité de transporte escolar, el secretario de gobierno afirmó que «el costo promedio es de $11 000 por estudiante al día», cifra que obtuvo al promediar los costos por estudiante de las tres rutas.",
+  "pregunta": "¿Cuál es el costo diario por estudiante transportado del servicio completo y en qué se equivoca el secretario de gobierno?",
+  "opciones": {
+   "A": "$11 000: promedio de los costos por estudiante de cada ruta",
+   "B": "$9 937,50: costo total entre los 80 estudiantes",
+   "C": "$8 641,30: costo total entre los 92 cupos"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Promedia $8 000, $15 000 y $10 000 como si cada ruta llevara el mismo número de estudiantes; la ruta más cara por estudiante es la que menos lleva.",
+   "B": "Es correcta: el costo total es $795 000 y se transportan 80 estudiantes; 795 000 ÷ 80 = $9 937,50.",
+   "C": "Divide entre la capacidad de los vehículos y no entre los estudiantes que de verdad usan el servicio; los cupos vacíos no son estudiantes transportados."
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** El costo medio por persona de un servicio con grupos de distinto tamaño es un promedio ponderado: costo total ÷ personas atendidas. **Interpretación.** Los costos por estudiante de cada ruta son $8 000, $15 000 y $10 000; promediarlos da igual peso a la ruta de 15 estudiantes que a la de 40. **En este caso.** Costo total: 320 000 + 225 000 + 250 000 = $795 000; estudiantes: 40 + 15 + 25 = 80; costo por estudiante = $9 937,50. **Las trampas.** Promediar promedios y usar la capacidad (92 cupos) como denominador; la hora de salida no interviene.",
+  "recordatorio": "Costo por persona = costo total ÷ personas atendidas, no promedio de promedios.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-010",
+  "id_situacion": "RQ-s05",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Validez de una afirmación con datos",
+  "situacion": "La alcaldía de Charalá contrata tres rutas de transporte escolar para la Institución Educativa Integrado. Ruta Riachuelo: 40 estudiantes, costo diario de $320 000; ruta Virolín: 15 estudiantes, costo diario de $225 000; ruta Cantabara: 25 estudiantes, costo diario de $250 000. Los vehículos tienen capacidad para 42, 20 y 30 pasajeros, respectivamente, y todos salen a las 5:40 a. m. En el comité de transporte escolar, el secretario de gobierno afirmó que «el costo promedio es de $11 000 por estudiante al día», cifra que obtuvo al promediar los costos por estudiante de las tres rutas.",
+  "pregunta": "Se propone suprimir la ruta Virolín y pasar sus 15 estudiantes a la ruta Cantabara sin cambiar su costo diario. ¿Qué conclusión se sostiene con los datos?",
+  "opciones": {
+   "A": "no es viable así: Cantabara llevaría 40 estudiantes con 30 cupos",
+   "B": "sube el costo por estudiante, pues Cantabara es más cara que Riachuelo",
+   "C": "ahorra $225 000 diarios y deja el costo en $7 125 por estudiante"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: 25 + 15 = 40 estudiantes superan los 30 cupos del vehículo; el ahorro calculado sobre esa fusión no es alcanzable sin otro vehículo.",
+   "B": "Si la fusión fuera posible, el costo total bajaría y el costo por estudiante también; la comparación con Riachuelo no decide nada.",
+   "C": "Las cuentas son correctas ($570 000 ÷ 80), pero omite la restricción decisiva: el vehículo de Cantabara no tiene cupo para 40 estudiantes."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** Una propuesta solo se sostiene si cumple todas las restricciones del problema; un cálculo correcto sobre un supuesto imposible no respalda la decisión. **Interpretación.** Los datos de capacidad (42, 20 y 30 pasajeros) son los que deciden esta pregunta, aunque en la anterior fueran secundarios. **En este caso.** Cantabara tiene 25 estudiantes y 30 cupos; al sumar 15 quedaría con 40, es decir, 10 por encima de su capacidad. El ahorro de $225 000 y el costo de $7 125 por estudiante solo serían reales con un vehículo más grande, que cambiaría el costo. **Las trampas.** Dar por buena la cifra de ahorro sin revisar la capacidad y razonar con comparaciones entre rutas que no intervienen.",
+  "recordatorio": "Antes de celebrar un ahorro, verifique que el plan cumpla las restricciones.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-011",
+  "id_situacion": "RQ-s06",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Promedios ponderados y medidas de tendencia",
+  "situacion": "En la Institución Educativa Normal Superior de Málaga se comparan los resultados de una prueba interna de matemáticas de grado 9 entre las dos jornadas. Jornada mañana: grupo 9A, con 30 estudiantes y promedio de 72; grupo 9B, con 10 estudiantes y promedio de 52. Jornada tarde: grupo 9C, con 10 estudiantes y promedio de 74; grupo 9D, con 30 estudiantes y promedio de 54. Los grupos 9A y 9C pertenecen al énfasis académico; 9B y 9D, al énfasis técnico. La prueba tuvo 25 ítems y se aplicó un martes. El coordinador concluye que «la jornada mañana enseña mejor las matemáticas, porque su promedio general es más alto».",
+  "pregunta": "¿Qué muestran los promedios de cada jornada cuando se ponderan por el número de estudiantes, frente a la comparación por énfasis?",
+  "opciones": {
+   "A": "mañana 62 y tarde 64, así que la tarde gana en general",
+   "B": "mañana 67 y tarde 59, aunque la tarde gana en cada énfasis",
+   "C": "mañana 67 y tarde 59, así que la mañana gana en cada énfasis"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Promedia los dos grupos de cada jornada sin ponderar por tamaño; los grupos tienen 30 y 10 estudiantes y no pueden pesar igual.",
+   "B": "Es correcta: (30·72 + 10·52)/40 = 67 y (10·74 + 30·54)/40 = 59; sin embargo, 74 > 72 en el académico y 54 > 52 en el técnico.",
+   "C": "Los promedios generales son correctos, pero dentro de cada énfasis la tarde supera a la mañana; el resultado agregado no se traslada a los subgrupos."
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** El promedio de un conjunto formado por grupos de distinto tamaño es un promedio ponderado, y la comparación agregada puede invertir la que se observa dentro de cada subgrupo (paradoja de Simpson). **Interpretación.** La mañana concentra estudiantes del énfasis académico, que puntúa más alto, y la tarde concentra estudiantes del técnico. **En este caso.** Mañana: (2 160 + 520)/40 = 67. Tarde: (740 + 1 620)/40 = 59. Por énfasis, la tarde obtiene 74 frente a 72 en el académico y 54 frente a 52 en el técnico. **Las trampas.** Promediar sin ponderar y suponer que quien gana en el total gana en cada parte; el número de ítems y el día de aplicación no intervienen.",
+  "recordatorio": "Un total puede invertir lo que pasa en cada subgrupo: revise la mezcla.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-012",
+  "id_situacion": "RQ-s06",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Validez de una afirmación con datos",
+  "situacion": "En la Institución Educativa Normal Superior de Málaga se comparan los resultados de una prueba interna de matemáticas de grado 9 entre las dos jornadas. Jornada mañana: grupo 9A, con 30 estudiantes y promedio de 72; grupo 9B, con 10 estudiantes y promedio de 52. Jornada tarde: grupo 9C, con 10 estudiantes y promedio de 74; grupo 9D, con 30 estudiantes y promedio de 54. Los grupos 9A y 9C pertenecen al énfasis académico; 9B y 9D, al énfasis técnico. La prueba tuvo 25 ítems y se aplicó un martes. El coordinador concluye que «la jornada mañana enseña mejor las matemáticas, porque su promedio general es más alto».",
+  "pregunta": "Con los datos de las cuatro aulas, ¿qué conclusión sobre las dos jornadas se sostiene mejor?",
+  "opciones": {
+   "A": "la mañana enseña mejor, porque su promedio general es 8 puntos más alto",
+   "B": "la brecha general se explica por la mezcla de énfasis en cada jornada",
+   "C": "la tarde enseña mejor, y allí deben trasladarse los grupos técnicos"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La diferencia general no compara grupos equivalentes; cuando se compara dentro de cada énfasis, la mañana queda por debajo.",
+   "B": "Es correcta: la mañana tiene 30 estudiantes del énfasis académico y la tarde solo 10; esa composición produce los 8 puntos de diferencia general.",
+   "C": "Dos puntos de ventaja en una sola prueba no prueban que una jornada enseñe mejor ni justifican una reorganización de grupos."
+  },
+  "tipo_por_opcion": {
+   "A": "Correlación no es causalidad",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** Una diferencia entre promedios agregados solo se atribuye a un factor (la jornada) cuando los grupos comparados son equivalentes en las demás variables que influyen en el resultado. **Interpretación.** Aquí la composición por énfasis es muy distinta entre jornadas: 30 académicos y 10 técnicos en la mañana, 10 académicos y 30 técnicos en la tarde. **En este caso.** La mañana obtiene 67 y la tarde 59 en el agregado, pero la tarde supera a la mañana por 2 puntos en ambos énfasis. La conclusión defendible es descriptiva: la brecha general depende de la mezcla de énfasis. **Las trampas.** Atribuir causalidad al promedio general y saltar a decisiones con una sola prueba y diferencias pequeñas.",
+  "recordatorio": "Antes de atribuir una diferencia a un factor, compare grupos equivalentes.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-013",
+  "id_situacion": "RQ-s07",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Promedios ponderados y medidas de tendencia",
+  "situacion": "El docente Andrés Pinzón, de la Institución Educativa Colegio Santander, de Bucaramanga, registró los tiempos, en minutos, que tardan en llegar desde su casa 9 estudiantes de grado 10 que respondieron un formulario en línea: 12, 15, 15, 18, 20, 20, 20, 25 y 135. El último dato corresponde a una estudiante que vive en una vereda de otro municipio y viaja en dos buses; la información fue confirmada con su familia. El grupo tiene 34 estudiantes en total. Andrés quiere informar a la orientadora un solo valor que represente el tiempo típico de desplazamiento de los estudiantes encuestados.",
+  "pregunta": "¿Qué medida representa mejor el tiempo típico de desplazamiento de los encuestados y cuál es su valor?",
+  "opciones": {
+   "A": "la media, 31,1 minutos, porque usa todos los datos",
+   "B": "la mediana, 20 minutos, porque el dato de 135 no la arrastra",
+   "C": "la media sin el 135, 18,1 minutos, por ser un error"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La media es la medida usual, pero 280 ÷ 9 ≈ 31,1 queda por encima de 8 de los 9 datos por culpa de un solo valor extremo.",
+   "B": "Es correcta: ordenados los 9 datos, el quinto es 20; la mediana no se ve afectada por la magnitud del dato extremo.",
+   "C": "El dato fue confirmado con la familia: es real. Eliminar un dato verdadero para ajustar la media sesga la descripción."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Con datos asimétricos o con un valor extremo real, la mediana describe mejor el valor típico que la media, que se desplaza hacia el extremo. **Interpretación.** El 135 no es un error de digitación: es una situación real que debe conservarse en los datos, pero no debe dominar la medida de tendencia central. **En este caso.** Suma: 280; media = 280 ÷ 9 ≈ 31,1 minutos, mayor que 8 de los 9 tiempos. Ordenados, el quinto dato es 20: mediana = 20 minutos (también es la moda). Sin el 135 la media sería 145 ÷ 8 ≈ 18,1. **Las trampas.** Elegir la media por costumbre y borrar un dato real; que el grupo tenga 34 estudiantes no cambia la medida, aunque sí advierte que la encuesta no cubre a todos.",
+  "recordatorio": "Con un dato extremo real, prefiera la mediana; no borre el dato.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-014",
+  "id_situacion": "RQ-s07",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Promedios ponderados y medidas de tendencia",
+  "situacion": "El docente Andrés Pinzón, de la Institución Educativa Colegio Santander, de Bucaramanga, registró los tiempos, en minutos, que tardan en llegar desde su casa 9 estudiantes de grado 10 que respondieron un formulario en línea: 12, 15, 15, 18, 20, 20, 20, 25 y 135. El último dato corresponde a una estudiante que vive en una vereda de otro municipio y viaja en dos buses; la información fue confirmada con su familia. El grupo tiene 34 estudiantes en total. Andrés quiere informar a la orientadora un solo valor que represente el tiempo típico de desplazamiento de los estudiantes encuestados.",
+  "pregunta": "Si la estudiante de 135 minutos se traslada a un colegio de su municipio y su dato se retira, ¿qué ocurre con la media y la mediana de los encuestados restantes?",
+  "opciones": {
+   "A": "la media baja casi 13 minutos y la mediana pasa de 20 a 19",
+   "B": "ambas bajan lo mismo, porque sale un solo dato del conjunto",
+   "C": "la media baja casi 13 minutos y la mediana sigue en 20"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: la media pasa de 31,1 a 145/8 ≈ 18,1 (unos 13 minutos menos) y la mediana de 8 datos es (18 + 20)/2 = 19.",
+   "B": "La media depende del valor de cada dato y la mediana solo de su posición; retirar un extremo afecta muy distinto a cada una.",
+   "C": "Con 8 datos la mediana es el promedio de los dos centrales, 18 y 20, así que baja a 19; no basta con mirar el valor que antes estaba en el centro."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Generalización indebida",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** La media es sensible a los valores extremos; la mediana solo depende del orden, y con un número par de datos es el promedio de los dos centrales. **Interpretación.** Al retirar el 135 cambia la suma y también cambia la cantidad de datos de 9 a 8. **En este caso.** Media nueva: (280 − 135) ÷ 8 = 145 ÷ 8 ≈ 18,1; la caída es de 31,1 a 18,1, unos 13 minutos. Datos ordenados: 12, 15, 15, 18, 20, 20, 20, 25; los centrales son 18 y 20, y la mediana pasa a 19. **Las trampas.** Suponer que ambas medidas reaccionan igual y olvidar la regla de la mediana con número par de datos.",
+  "recordatorio": "Con número par de datos, la mediana es el promedio de los dos centrales.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-015",
+  "id_situacion": "RQ-s08",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Promedios ponderados y medidas de tendencia",
+  "situacion": "En el SIEE de la Institución Educativa Francisco de Paula Santander, de Pamplona, la nota final de cada área se calcula con cuatro periodos que pesan 20 %, 20 %, 30 % y 30 %, en escala de 1,0 a 5,0; cada nota de periodo se registra con un decimal, la nota final se calcula con dos decimales sin redondear y se aprueba con 3,00. Valentina, de grado 11, lleva en Química 2,5, 2,8 y 3,0 en los tres primeros periodos; su compañero Julián lleva 3,4, 3,4 y 2,6. Valentina pertenece al semillero de robótica y su familia asistió a la reunión de mitad de año. Ella calculó que necesita 3,7 en el cuarto periodo «porque el promedio de los cuatro debe dar 3,0».",
+  "pregunta": "¿Cuál es la nota mínima que Valentina debe obtener en el cuarto periodo para aprobar Química según el SIEE?",
+  "opciones": {
+   "A": "3,7, porque el promedio simple de los cuatro debe dar 3,0",
+   "B": "3,5, porque le faltan 1,04 puntos y el cuarto periodo pesa 30 %",
+   "C": "ya no puede aprobar, porque le haría falta un 5,2"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Calcula 12 − (2,5 + 2,8 + 3,0) como si los periodos pesaran igual; el SIEE pondera 20, 20, 30 y 30.",
+   "B": "Es correcta: lleva 0,5 + 0,56 + 0,9 = 1,96; necesita 1,04 más; 1,04 ÷ 0,3 ≈ 3,47, y con un decimal la mínima es 3,5 (con 3,4 llegaría a 2,98).",
+   "C": "Divide 1,04 entre 0,2, como si el cuarto periodo pesara 20 %; pesa 30 % y la nota necesaria está dentro de la escala."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** En un promedio ponderado, la nota que falta se obtiene restando a la meta lo ya acumulado (nota × peso) y dividiendo entre el peso del periodo pendiente. **Interpretación.** La meta es 3,00 en la nota final ponderada, no en el promedio simple; además, la nota de periodo va con un decimal. **En este caso.** Acumulado: 0,2·2,5 + 0,2·2,8 + 0,3·3,0 = 1,96. Falta: 3,00 − 1,96 = 1,04. Nota necesaria: 1,04 ÷ 0,3 ≈ 3,467. Con 3,4 la final sería 2,98 (no aprueba); con 3,5 sería 3,01. **Las trampas.** Usar el promedio simple, dividir entre el peso equivocado y redondear sin mirar la regla de la nota final; el semillero y la reunión no intervienen.",
+  "recordatorio": "Nota que falta = (meta − acumulado ponderado) ÷ peso del periodo pendiente.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-016",
+  "id_situacion": "RQ-s08",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Validez de una afirmación con datos",
+  "situacion": "En el SIEE de la Institución Educativa Francisco de Paula Santander, de Pamplona, la nota final de cada área se calcula con cuatro periodos que pesan 20 %, 20 %, 30 % y 30 %, en escala de 1,0 a 5,0; cada nota de periodo se registra con un decimal, la nota final se calcula con dos decimales sin redondear y se aprueba con 3,00. Valentina, de grado 11, lleva en Química 2,5, 2,8 y 3,0 en los tres primeros periodos; su compañero Julián lleva 3,4, 3,4 y 2,6. Valentina pertenece al semillero de robótica y su familia asistió a la reunión de mitad de año. Ella calculó que necesita 3,7 en el cuarto periodo «porque el promedio de los cuatro debe dar 3,0».",
+  "pregunta": "La docente afirma que si Valentina saca 4,0 y Julián 3,0 en el cuarto periodo, ella terminará con mejor nota final que él. ¿Es correcta la afirmación?",
+  "opciones": {
+   "A": "sí: Valentina terminaría con 3,16 y Julián con 3,04",
+   "B": "no: Valentina terminaría con cerca de 3,08 y Julián con 3,10",
+   "C": "no puede saberse sin las notas del resto del curso"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: Valentina, 1,96 + 0,3·4,0 = 3,16; Julián, 0,68 + 0,68 + 0,78 + 0,9 = 3,04. Los periodos con más peso favorecen a Valentina.",
+   "B": "Son los promedios simples (12,3/4 y 12,4/4). Con la ponderación del SIEE el orden se invierte, porque los dos últimos periodos pesan más.",
+   "C": "La nota final de cada estudiante depende solo de sus propias notas y de los pesos; las del resto del curso no intervienen."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Base equivocada",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** Cuando los pesos difieren, el orden entre dos estudiantes puede cambiar respecto del promedio simple: pesan más las notas de los periodos con mayor ponderación. **Interpretación.** Valentina mejora en los periodos de 30 % y Julián baja justamente en ellos. **En este caso.** Valentina: 0,2·2,5 + 0,2·2,8 + 0,3·3,0 + 0,3·4,0 = 3,16. Julián: 0,2·3,4 + 0,2·3,4 + 0,3·2,6 + 0,3·3,0 = 3,04. Con promedio simple quedaría 3,075 frente a 3,10, a favor de Julián. **Las trampas.** Comparar promedios simples cuando el sistema es ponderado y pedir datos que no influyen en la nota individual.",
+  "recordatorio": "Con pesos distintos, compare notas ponderadas: el orden puede invertirse.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-017",
+  "id_situacion": "RQ-s09",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Interpretación de tablas y gráficas",
+  "situacion": "La Institución Educativa Luis Carlos Galán, de Floridablanca, revisa sus facturas de acueducto para el proyecto ambiental escolar (PRAE). En el primer semestre de 2025 consumió 1 260 m³ con 900 estudiantes matriculados; en el primer semestre de 2026 consumió 1 320 m³ con 1 100 estudiantes, porque se abrió la jornada única en la sede B. La tarifa del metro cúbico subió de $3 200 a $3 500 y la factura llega cada dos meses. Entre los dos semestres el grupo del PRAE hizo una campaña de ahorro con carteles y revisión de llaves. En la izada de bandera, el grupo afirmó que la campaña fracasó porque el consumo aumentó.",
+  "pregunta": "¿Cómo cambió el consumo de agua por estudiante entre el primer semestre de 2025 y el de 2026?",
+  "opciones": {
+   "A": "bajó de 1,4 a 1,2 m³, una reducción cercana al 14,3 %",
+   "B": "bajó 0,2 m³ por estudiante, una reducción cercana al 16,7 %",
+   "C": "subió 4,8 %, igual que el consumo total del colegio"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: 1 260/900 = 1,4 m³ y 1 320/1 100 = 1,2 m³; la caída relativa es 0,2/1,4 ≈ 14,3 %.",
+   "B": "La diferencia de 0,2 m³ es correcta, pero se dividió entre el valor final (1,2) en lugar del inicial (1,4).",
+   "C": "El 4,8 % corresponde al consumo total (1 320/1 260); por estudiante el consumo bajó, porque la matrícula creció más."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Base equivocada",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** Para comparar consumos de poblaciones de distinto tamaño se usa una razón por persona, y la variación relativa se calcula sobre el valor inicial. **Interpretación.** El consumo total y la matrícula cambiaron a la vez, de modo que el total por sí solo no dice si cada estudiante gasta más o menos. **En este caso.** 2025: 1 260 ÷ 900 = 1,4 m³ por estudiante. 2026: 1 320 ÷ 1 100 = 1,2 m³. Variación: (1,2 − 1,4) ÷ 1,4 ≈ −14,3 %. El total sí subió (1 320/1 260 − 1 ≈ 4,8 %). **Las trampas.** Confundir el cambio del total con el cambio por estudiante y tomar como base el valor final; la tarifa y la periodicidad de la factura no cambian los metros cúbicos.",
+  "recordatorio": "Variación relativa = diferencia ÷ valor inicial, y por persona si la población cambió.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-018",
+  "id_situacion": "RQ-s09",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Validez de una afirmación con datos",
+  "situacion": "La Institución Educativa Luis Carlos Galán, de Floridablanca, revisa sus facturas de acueducto para el proyecto ambiental escolar (PRAE). En el primer semestre de 2025 consumió 1 260 m³ con 900 estudiantes matriculados; en el primer semestre de 2026 consumió 1 320 m³ con 1 100 estudiantes, porque se abrió la jornada única en la sede B. La tarifa del metro cúbico subió de $3 200 a $3 500 y la factura llega cada dos meses. Entre los dos semestres el grupo del PRAE hizo una campaña de ahorro con carteles y revisión de llaves. En la izada de bandera, el grupo afirmó que la campaña fracasó porque el consumo aumentó.",
+  "pregunta": "¿Qué conclusión sobre la campaña de ahorro del PRAE se sostiene mejor con estos datos?",
+  "opciones": {
+   "A": "bajó el uso por estudiante, pero falta aislar el efecto de la campaña",
+   "B": "funcionó, pues la factura creció menos que la matrícula",
+   "C": "fracasó, porque el consumo total y la factura aumentaron"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: el consumo por estudiante cayó de 1,4 a 1,2 m³, pero en el mismo periodo cambió la matrícula y la jornada; los datos no permiten atribuir la caída solo a la campaña.",
+   "B": "La factura mezcla consumo y tarifa; que crezca 14,6 % frente a un 22,2 % de matrícula no aísla el efecto de la campaña.",
+   "C": "El total sube porque hay 200 estudiantes más y la factura también refleja la subida de tarifa; ninguno de esos datos mide el ahorro."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** Para afirmar que una intervención funcionó o fracasó hay que usar un indicador que la mida (consumo por usuario) y descartar otros cambios simultáneos que puedan explicar la variación. **Interpretación.** Entre los dos semestres cambiaron cuatro cosas: la campaña, la matrícula, la jornada única y la tarifa. **En este caso.** Consumo por estudiante: de 1,4 a 1,2 m³ (−14,3 %); factura: de $4 032 000 a $4 620 000 (+14,6 %); matrícula: +22,2 %. La conclusión defendible es que el uso por estudiante bajó, sin probar que la causa sea la campaña. **Las trampas.** Juzgar con el total o con la factura, que dependen de la matrícula y de la tarifa, y atribuir causalidad sin aislar los otros cambios.",
+  "recordatorio": "Mida con el indicador adecuado y no atribuya causas sin aislar otros cambios.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-019",
+  "id_situacion": "RQ-s10",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Porcentajes y variación porcentual",
+  "situacion": "En la Institución Educativa Técnico Industrial de Tunja, el comité ambiental propone cambiar 120 tubos fluorescentes de 40 W por tubos LED de 18 W que dan la misma iluminación. Las luces permanecen encendidas 10 horas diarias durante los 200 días del calendario escolar. El kilovatio hora cuesta $800 y cada tubo LED vale $25 000 instalado. El colegio tiene además 60 computadores y una sala de audiovisuales que no entran en la propuesta. Un estudiante del grupo ambiental presentó la cuenta en cartelera: «el ahorro de energía es del 22 %, porque se pasa de 40 W a 18 W».",
+  "pregunta": "¿En qué porcentaje se reduce el consumo de la iluminación cambiada y en qué se equivoca el estudiante?",
+  "opciones": {
+   "A": "45 %; es lo que consume el LED frente al fluorescente",
+   "B": "22 %; el cálculo es correcto, pues cada tubo ahorra 22 W",
+   "C": "55 %; tomó la diferencia en vatios como si fuera un porcentaje"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "18/40 = 45 % es la fracción que sigue consumiéndose, no la que se ahorra; el ahorro es el complemento, 55 %.",
+   "B": "22 W es una diferencia absoluta; para expresarla en porcentaje hay que dividirla entre el consumo inicial de 40 W.",
+   "C": "Es correcta: cada tubo ahorra 22 W de 40 W, y 22/40 = 55 %; el estudiante escribió los 22 W como «22 %»."
+  },
+  "tipo_por_opcion": {
+   "A": "Silla equivocada",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Un porcentaje de reducción es (valor inicial − valor final) ÷ valor inicial; una diferencia en unidades (vatios) no es un porcentaje. **Interpretación.** El número de tubos, las horas y los días son iguales antes y después, así que el porcentaje de ahorro del total coincide con el de cada tubo. **En este caso.** (40 − 18) ÷ 40 = 22 ÷ 40 = 0,55, es decir, 55 %. El LED consume el 45 % de lo que consumía el fluorescente. **Las trampas.** Leer una diferencia en vatios como porcentaje y confundir la fracción que se conserva con la que se ahorra; los computadores y la sala de audiovisuales no entran en el cálculo.",
+  "recordatorio": "Reducción porcentual = diferencia ÷ valor inicial; la diferencia sola no es un porcentaje.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-020",
+  "id_situacion": "RQ-s10",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Proporcionalidad y razones",
+  "situacion": "En la Institución Educativa Técnico Industrial de Tunja, el comité ambiental propone cambiar 120 tubos fluorescentes de 40 W por tubos LED de 18 W que dan la misma iluminación. Las luces permanecen encendidas 10 horas diarias durante los 200 días del calendario escolar. El kilovatio hora cuesta $800 y cada tubo LED vale $25 000 instalado. El colegio tiene además 60 computadores y una sala de audiovisuales que no entran en la propuesta. Un estudiante del grupo ambiental presentó la cuenta en cartelera: «el ahorro de energía es del 22 %, porque se pasa de 40 W a 18 W».",
+  "pregunta": "Descontada la compra e instalación de los tubos LED, ¿cuál es el saldo económico del primer año para el colegio?",
+  "opciones": {
+   "A": "saldo de $1 224 000, tras restar los $3 000 000 de tubos",
+   "B": "saldo de −$1 310 400, con un ahorro de 22 % del consumo",
+   "C": "saldo de $4 224 000, que es todo el ahorro anual de energía"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: el ahorro es 120 × 22 W × 10 h × 200 días = 5 280 kWh, que a $800 son $4 224 000; menos $3 000 000 de los tubos quedan $1 224 000.",
+   "B": "Arrastra el error del 22 %: aplica ese porcentaje a los $7 680 000 que costaban los fluorescentes y resta la inversión.",
+   "C": "Es el ahorro de energía del año, pero la pregunta pide descontar la inversión de 120 × $25 000 = $3 000 000."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** El ahorro de energía es potencia ahorrada × tiempo de uso, expresado en kilovatios hora y multiplicado por la tarifa; el saldo resta la inversión. **Interpretación.** Hay que encadenar varias razones y cuidar la conversión de vatios a kilovatios. **En este caso.** Potencia ahorrada: 120 × 22 W = 2 640 W = 2,64 kW. Energía: 2,64 × 10 × 200 = 5 280 kWh. Dinero: 5 280 × $800 = $4 224 000. Inversión: 120 × $25 000 = $3 000 000. Saldo del primer año: $1 224 000. **Las trampas.** Omitir la inversión y usar el porcentaje equivocado del estudiante; los computadores no forman parte de la propuesta.",
+  "recordatorio": "Energía (kWh) = kW × horas; el saldo resta la inversión inicial.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-021",
+  "id_situacion": "RQ-s11",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Conteo y probabilidad en contexto",
+  "situacion": "La coordinadora Diana Mantilla organiza el horario de grado 7 de la Institución Educativa Integrado Simón Bolívar, de Oiba. La semana tiene 5 días y cada día 6 franjas de 55 minutos. Matemáticas tiene 5 horas semanales y va en una franja por día. Ciencias Naturales tiene 4 franjas semanales organizadas en 2 bloques dobles (dos franjas seguidas) en días distintos, y los bloques dobles solo pueden ubicarse en las franjas 1-2, 3-4 o 5-6. El descanso es de 30 minutos y el grupo tiene 38 estudiantes. Para el año siguiente se estudia pasar a franjas de 60 minutos; un docente propone conservar las 4 franjas de Ciencias «para no cambiar su tiempo total».",
+  "pregunta": "Si los dos bloques dobles de Ciencias son intercambiables, ¿de cuántas maneras pueden ubicarse en la semana cumpliendo las condiciones?",
+  "opciones": {
+   "A": "105: cualquier par de los 15 bloques posibles",
+   "B": "90: 10 pares de días por 9 combinaciones de franjas",
+   "C": "180: 20 pares ordenados de días por 9 combinaciones de franjas"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "C(15,2) = 105 incluye los 15 pares de bloques en un mismo día, que la condición de días distintos excluye.",
+   "B": "Es correcta: se eligen 2 de 5 días sin orden, C(5,2) = 10, y en cada día una de 3 posiciones: 3 × 3 = 9; 10 × 9 = 90.",
+   "C": "Cuenta 5 × 4 = 20 pares de días con orden, como si los bloques fueran distintos; al ser intercambiables, cada horario se cuenta dos veces."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Correcta",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Si los objetos son intercambiables se cuentan combinaciones (sin orden); el principio multiplicativo combina elecciones independientes, y las restricciones se aplican antes de multiplicar. **Interpretación.** Hay dos decisiones: qué dos días (sin orden) y qué posición en cada día. Matemáticas, con una franja diaria, siempre cabe y no restringe. **En este caso.** Días: C(5,2) = 10. Posiciones: 3 en el primer día y 3 en el segundo, 9. Total: 90. Contando con orden saldría 180, y sin exigir días distintos, 105. **Las trampas.** Contar órdenes que no existen y olvidar la restricción de días distintos; el descanso y el tamaño del grupo no cambian el conteo.",
+  "recordatorio": "Objetos intercambiables: combinaciones; aplique las restricciones antes de multiplicar.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-022",
+  "id_situacion": "RQ-s11",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Proporcionalidad y razones",
+  "situacion": "La coordinadora Diana Mantilla organiza el horario de grado 7 de la Institución Educativa Integrado Simón Bolívar, de Oiba. La semana tiene 5 días y cada día 6 franjas de 55 minutos. Matemáticas tiene 5 horas semanales y va en una franja por día. Ciencias Naturales tiene 4 franjas semanales organizadas en 2 bloques dobles (dos franjas seguidas) en días distintos, y los bloques dobles solo pueden ubicarse en las franjas 1-2, 3-4 o 5-6. El descanso es de 30 minutos y el grupo tiene 38 estudiantes. Para el año siguiente se estudia pasar a franjas de 60 minutos; un docente propone conservar las 4 franjas de Ciencias «para no cambiar su tiempo total».",
+  "pregunta": "Sobre la propuesta de conservar las 4 franjas de Ciencias al pasar a franjas de 60 minutos, ¿qué afirmación es correcta?",
+  "opciones": {
+   "A": "conserva el tiempo, porque el número de franjas no cambia",
+   "B": "aumenta 20 minutos semanales, un 9,1 % más de tiempo",
+   "C": "debe bajar a 3 franjas para mantener exactamente el tiempo"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El tiempo es número de franjas × duración; si la duración sube de 55 a 60 minutos, el tiempo total sube aunque las franjas sean las mismas.",
+   "B": "Es correcta: hoy son 4 × 55 = 220 minutos; con 4 franjas de 60 serían 240, es decir, 20 minutos más, 20/220 ≈ 9,1 %.",
+   "C": "220 ÷ 60 ≈ 3,67 no es entero; 3 franjas darían 180 minutos, 40 menos, así que tampoco conservan el tiempo."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Correcta",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** El tiempo total es número de franjas × duración de cada franja; si cambia la duración, el número de franjas debe ajustarse de forma inversamente proporcional para mantener el total. **Interpretación.** El docente fija el número de franjas creyendo que eso fija el tiempo. **En este caso.** Hoy: 4 × 55 = 220 minutos. Con 60 minutos: 4 × 60 = 240 (+20 minutos, ≈ +9,1 %). Para mantener 220 harían falta 220 ÷ 60 ≈ 3,67 franjas, cifra no entera; con 3 franjas serían 180 minutos (−40). **Las trampas.** Confundir número de franjas con tiempo y creer que existe un número entero de franjas que conserva el tiempo exacto.",
+  "recordatorio": "Tiempo = franjas × duración: si una sube, la otra debe bajar en proporción inversa.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-023",
+  "id_situacion": "RQ-s12",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Validez de una afirmación con datos",
+  "situacion": "La Institución Educativa Camilo Torres, de Puerto Boyacá, envió por WhatsApp a sus 1 200 familias una encuesta sobre adelantar la hora de salida. Respondieron 300 familias y, de ellas, el 80 % apoyó el cambio. Entre quienes respondieron, el 70 % tiene hijos en la sede central, aunque esa sede reúne solo el 40 % de la matrícula, porque en las sedes rurales la señal de celular es intermitente. La encuesta tenía 6 preguntas y el 90 % de las respuestas llegó en la primera hora. Al día siguiente, la rectora anunció en la emisora local que «el 80 % de las familias del colegio apoya el cambio de horario».",
+  "pregunta": "Con la información de la encuesta, ¿qué afirmación se sostiene sobre el apoyo de las familias al cambio de horario?",
+  "opciones": {
+   "A": "el 80 % del total apoya el cambio, pues 300 respuestas son suficientes",
+   "B": "solo el 20 % del total apoya el cambio y el 80 % restante lo rechaza",
+   "C": "consta el apoyo de 240 familias, el 20 % del total, y la muestra está sesgada"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El tamaño no corrige el sesgo: las respuestas se concentran en la sede central, así que el 80 % no puede extenderse a las 1 200 familias.",
+   "B": "Las 900 familias que no respondieron no expresaron rechazo; su opinión es desconocida, no negativa.",
+   "C": "Es correcta: 0,8 × 300 = 240 familias apoyan, que son el 20 % de 1 200; quienes respondieron sobrerrepresentan la sede central (70 % frente a 40 %)."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización indebida",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Un porcentaje de una muestra solo se generaliza a la población cuando la muestra es representativa; quienes no responden no cuentan como apoyo ni como rechazo. **Interpretación.** La encuesta por WhatsApp dejó por fuera sobre todo a las sedes rurales, y la composición de quienes respondieron no coincide con la de la matrícula. **En este caso.** Apoyos: 0,8 × 300 = 240 familias, el 20 % de 1 200. La sede central pesa 70 % en las respuestas y 40 % en la matrícula. Lo que se sabe con certeza es que 240 familias apoyan y que la muestra está sesgada. **Las trampas.** Confundir tamaño con representatividad y leer el silencio como rechazo; el número de preguntas y la rapidez de las respuestas no deciden.",
+  "recordatorio": "Una muestra grande pero sesgada no se generaliza; no responder no es rechazar.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-024",
+  "id_situacion": "RQ-s12",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Porcentajes y variación porcentual",
+  "situacion": "La Institución Educativa Camilo Torres, de Puerto Boyacá, envió por WhatsApp a sus 1 200 familias una encuesta sobre adelantar la hora de salida. Respondieron 300 familias y, de ellas, el 80 % apoyó el cambio. Entre quienes respondieron, el 70 % tiene hijos en la sede central, aunque esa sede reúne solo el 40 % de la matrícula, porque en las sedes rurales la señal de celular es intermitente. La encuesta tenía 6 preguntas y el 90 % de las respuestas llegó en la primera hora. Al día siguiente, la rectora anunció en la emisora local que «el 80 % de las familias del colegio apoya el cambio de horario».",
+  "pregunta": "Si en la sede central apoyó el cambio el 90 % de las familias que respondieron, ¿qué porcentaje de apoyo hubo entre las que respondieron de las otras sedes?",
+  "opciones": {
+   "A": "17 %: las 51 familias frente a las 300 que respondieron",
+   "B": "70 %: lo que falta para que ambos grupos promedien 80 %",
+   "C": "cerca de 56,7 %: 51 de las 90 familias de otras sedes"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El número de apoyos (51) es correcto, pero se divide entre todas las respuestas en lugar de las 90 de otras sedes.",
+   "B": "Supone que los dos grupos pesan igual; con 210 y 90 respuestas, el 80 % global es un promedio ponderado, no simple.",
+   "C": "Es correcta: responden 210 familias de la sede central (189 apoyos) y 90 de otras sedes; 240 − 189 = 51 apoyos, y 51/90 ≈ 56,7 %."
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Base equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Un porcentaje global es el promedio ponderado de los porcentajes de los subgrupos; para hallar el de un subgrupo se trabaja con cantidades, no con porcentajes sueltos. **Interpretación.** Las 300 respuestas se dividen en 210 de la sede central (70 %) y 90 de otras sedes. **En este caso.** Apoyos totales: 240. Apoyos en la sede central: 0,9 × 210 = 189. Apoyos en otras sedes: 240 − 189 = 51. Porcentaje: 51 ÷ 90 ≈ 56,7 %. **Las trampas.** Promediar porcentajes de grupos de distinto tamaño y usar el total de respuestas como base del subgrupo.",
+  "recordatorio": "Para despejar un subgrupo, pase los porcentajes a cantidades y luego divida.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-025",
+  "id_situacion": "RQ-s13",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Conteo y probabilidad en contexto",
+  "situacion": "En la Institución Educativa Nuestra Señora de la Paz, de Sabana de Torres, se conformará el comité estudiantil del PRAE con tres cargos distintos: coordinador, secretario y vocal. Se postularon 8 estudiantes de grado 10: 5 mujeres y 3 hombres. El reglamento del comité exige que haya al menos una mujer y al menos un hombre entre los tres elegidos. El comité se reunirá los jueves con dos docentes acompañantes, y la profesora de Biología, Sandra Quintero, debe informar al consejo directivo cuántas conformaciones posibles hay antes de abrir la votación.",
+  "pregunta": "¿Cuántos comités distintos, con los tres cargos ya asignados, cumplen lo que exige el reglamento del comité?",
+  "opciones": {
+   "A": "336, porque cualquier terna ordenada de postulados es válida",
+   "B": "45, porque se cuentan grupos de tres sin cargos",
+   "C": "270, al restar las ternas ordenadas de un solo sexo"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Cuenta bien los cargos, pero no descarta los comités formados solo por mujeres o solo por hombres, que el reglamento prohíbe.",
+   "B": "C(8,3) − C(5,3) − C(3,3) = 45 cuenta grupos sin orden; como los cargos son distintos, cada grupo admite 6 asignaciones.",
+   "C": "Es correcta: hay 8 × 7 × 6 = 336 ternas ordenadas; las de solo mujeres son 5 × 4 × 3 = 60 y las de solo hombres 3 × 2 × 1 = 6; 336 − 66 = 270."
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Razón equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Cuando los cargos son distintos importa el orden (variaciones); una condición del tipo «al menos uno de cada clase» se resuelve por complemento: total menos los casos que la violan. **Interpretación.** Los casos prohibidos son las ternas de un solo sexo. **En este caso.** Total: 8 × 7 × 6 = 336. Solo mujeres: 5 × 4 × 3 = 60. Solo hombres: 3 × 2 × 1 = 6. Válidos: 336 − 60 − 6 = 270, que equivale a 45 grupos × 6 asignaciones. **Las trampas.** Olvidar la restricción o ignorar que los cargos distinguen a los integrantes; el día de reunión y los docentes acompañantes no intervienen.",
+  "recordatorio": "Cargos distintos: importa el orden; «al menos uno» se resuelve por complemento.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-026",
+  "id_situacion": "RQ-s13",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Conteo y probabilidad en contexto",
+  "situacion": "En la Institución Educativa Nuestra Señora de la Paz, de Sabana de Torres, se conformará el comité estudiantil del PRAE con tres cargos distintos: coordinador, secretario y vocal. Se postularon 8 estudiantes de grado 10: 5 mujeres y 3 hombres. El reglamento del comité exige que haya al menos una mujer y al menos un hombre entre los tres elegidos. El comité se reunirá los jueves con dos docentes acompañantes, y la profesora de Biología, Sandra Quintero, debe informar al consejo directivo cuántas conformaciones posibles hay antes de abrir la votación.",
+  "pregunta": "Si los tres cargos se sortearan al azar entre los 8 postulados, sin aplicar el reglamento, ¿cuál es la probabilidad de que el comité quede formado solo por mujeres?",
+  "opciones": {
+   "A": "cerca de 17,9 %, con 5/8, 4/7 y 3/6",
+   "B": "62,5 %, la proporción de mujeres del grupo",
+   "C": "cerca de 24,4 %, multiplicando 5/8 tres veces"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: (5/8)(4/7)(3/6) = 60/336 = 5/28 ≈ 17,9 %, porque cada sorteo se hace sin reponer al elegido.",
+   "B": "5/8 es la probabilidad de que el primer cargo sea para una mujer; para los tres cargos hay que multiplicar las probabilidades sucesivas.",
+   "C": "(5/8)³ supone que una misma estudiante puede salir elegida dos veces; en el sorteo de cargos no hay reposición."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Paso omitido",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** En extracciones sin reposición la probabilidad de cada paso cambia, y la probabilidad conjunta es el producto de las probabilidades condicionales. **Interpretación.** Equivale a contar casos favorables entre casos posibles con los mismos órdenes. **En este caso.** P = (5/8)(4/7)(3/6) = 60/336 = 5/28 ≈ 0,179, es decir, cerca de 17,9 %; coincide con 60 ternas de solo mujeres entre 336 ternas posibles. **Las trampas.** Suponer reposición, que da 24,4 %, y quedarse en la primera extracción, que da 62,5 %.",
+  "recordatorio": "Sin reposición, multiplique probabilidades que se actualizan en cada paso.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-027",
+  "id_situacion": "RQ-s14",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Conteo y probabilidad en contexto",
+  "situacion": "La orientadora de la Institución Educativa Rural Llano de Palmas, de Rionegro (Santander), cruzó dos datos de los 200 estudiantes de secundaria para planear el refuerzo escolar del segundo semestre. Usan transporte escolar 90 estudiantes, de los cuales 18 asistieron al refuerzo del primer semestre; no usan transporte 110 estudiantes, de los cuales 66 asistieron. La ruta de regreso sale a las 2:00 p. m. y el refuerzo se dicta de 2:30 a 4:00 p. m. en la biblioteca, que tiene 40 sillas. El docente de apoyo afirma que «el refuerzo llega bien a todos, porque asistió casi la mitad del colegio».",
+  "pregunta": "Si se elige al azar a un estudiante que asistió al refuerzo, ¿cuál es la probabilidad de que use transporte escolar?",
+  "opciones": {
+   "A": "cerca de 21,4 %: 18 de los 84 asistentes",
+   "B": "9 %: 18 de los 200 estudiantes",
+   "C": "20 %: 18 de los 90 que usan transporte"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: asistieron 18 + 66 = 84 estudiantes y 18 de ellos usan transporte; 18/84 ≈ 21,4 %.",
+   "B": "Es la probabilidad de cumplir ambas condiciones a la vez en todo el colegio, no la condicionada a haber asistido.",
+   "C": "Calcula la probabilidad inversa: la de asistir dado que se usa transporte; la condición de la pregunta es haber asistido."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Base equivocada",
+   "C": "Concepción alternativa"
+  },
+  "justificacion": "**La regla.** En una probabilidad condicional, el denominador es el grupo que cumple la condición dada; P(A dado B) y P(B dado A) en general son distintas. **Interpretación.** La condición es «asistió al refuerzo», así que el universo se reduce a los asistentes. **En este caso.** Asistentes: 18 + 66 = 84. Asistentes con transporte: 18. P = 18 ÷ 84 ≈ 0,214. En cambio, P(asistió dado que usa transporte) = 18/90 = 20 % y P(ambas) = 18/200 = 9 %. **Las trampas.** Invertir la condición y usar el total del colegio como denominador; la capacidad de la biblioteca no interviene.",
+  "recordatorio": "En P(A dado B), el denominador es el grupo B.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-028",
+  "id_situacion": "RQ-s14",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Interpretación de tablas y gráficas",
+  "situacion": "La orientadora de la Institución Educativa Rural Llano de Palmas, de Rionegro (Santander), cruzó dos datos de los 200 estudiantes de secundaria para planear el refuerzo escolar del segundo semestre. Usan transporte escolar 90 estudiantes, de los cuales 18 asistieron al refuerzo del primer semestre; no usan transporte 110 estudiantes, de los cuales 66 asistieron. La ruta de regreso sale a las 2:00 p. m. y el refuerzo se dicta de 2:30 a 4:00 p. m. en la biblioteca, que tiene 40 sillas. El docente de apoyo afirma que «el refuerzo llega bien a todos, porque asistió casi la mitad del colegio».",
+  "pregunta": "Con la tabla de la orientadora, ¿qué decisión sobre el refuerzo del segundo semestre se apoya mejor en los datos?",
+  "opciones": {
+   "A": "ajustar horario o ruta: asiste 20 % de usuarios de ruta y 60 % del resto",
+   "B": "mantener el horario, porque asistió el 42 % de todo el colegio",
+   "C": "dar prioridad a quienes no usan ruta, porque son mayoría"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: 18/90 = 20 % frente a 66/110 = 60 %; con la ruta saliendo a las 2:00 p. m., la brecha apunta a un problema de acceso que puede corregirse.",
+   "B": "84/200 = 42 % es un promedio que oculta la diferencia entre grupos; el dato agregado no muestra que el refuerzo llegue bien a todos.",
+   "C": "Que sean mayoría entre los asistentes es consecuencia de la barrera de horario; reforzar esa mayoría deja sin atender al grupo excluido."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inacción o dilación",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** Al leer una tabla de doble entrada se comparan las tasas dentro de cada grupo (porcentajes por fila), no solo los totales. **Interpretación.** El promedio de asistencia mezcla dos grupos con comportamientos muy distintos, y la información de horarios explica la diferencia. **En este caso.** Usan transporte: 18/90 = 20 %. No usan transporte: 66/110 = 60 %. Total: 84/200 = 42 %. La ruta sale a las 2:00 p. m. y el refuerzo empieza a las 2:30 p. m., de modo que quienes dependen de la ruta casi no pueden quedarse. La decisión mejor apoyada es ajustar el horario o la ruta. **Las trampas.** Conformarse con el promedio global y confundir quién asiste más con quién necesita más el apoyo.",
+  "recordatorio": "Compare tasas por fila: el promedio global puede ocultar una exclusión.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-029",
+  "id_situacion": "RQ-s15",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Interpretación de tablas y gráficas",
+  "situacion": "En la jornada pedagógica de la Institución Educativa Industrial de Sogamoso se proyecta una gráfica de barras con el puntaje promedio institucional en una prueba interna de lectura de grado 11, en escala de 0 a 100: 2022, 58; 2023, 60; 2024, 66; 2025, 69. Debajo aparece el número de evaluados: 120, 118, 92 y 85. En 2024 empezó un programa de lectura en voz alta y, ese mismo año, la institución dejó de presentar a la prueba a los estudiantes de la jornada nocturna. El eje vertical de la gráfica empieza en 55 y las barras son de color verde. El rector propone mostrar la gráfica a las familias como prueba del éxito del programa.",
+  "pregunta": "¿Cuál fue la variación porcentual del puntaje promedio entre 2022 y 2025, y qué efecto produce el eje que empieza en 55?",
+  "opciones": {
+   "A": "11 %, porque el puntaje subió 11 puntos en una escala de 100",
+   "B": "cerca de 19 %, aunque la barra de 2025 se ve 4,7 veces más alta",
+   "C": "cerca de 367 %, que es lo que muestran las alturas de las barras"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "11 son puntos de la escala; la variación porcentual se calcula sobre el valor inicial, 58, y da cerca de 19 %.",
+   "B": "Es correcta: (69 − 58)/58 ≈ 19 %; como el eje arranca en 55, las barras miden 3 y 14 unidades, y la de 2025 parece 4,7 veces la de 2022.",
+   "C": "Mide el cambio en la altura visible de las barras (de 3 a 14), que depende del corte del eje y no del puntaje real."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** La variación porcentual es (valor final − valor inicial) ÷ valor inicial; en una gráfica de barras con eje truncado, las alturas visibles no son proporcionales a los valores. **Interpretación.** El eje que empieza en 55 exagera visualmente cualquier cambio. **En este caso.** (69 − 58) ÷ 58 = 11 ÷ 58 ≈ 0,19, cerca de 19 %. Alturas visibles: 58 − 55 = 3 y 69 − 55 = 14; 14 ÷ 3 ≈ 4,7. **Las trampas.** Confundir puntos de la escala con porcentaje y leer el crecimiento en las alturas de un eje truncado; el color de las barras es irrelevante.",
+  "recordatorio": "Con eje truncado, calcule con los valores, no con las alturas de las barras.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-030",
+  "id_situacion": "RQ-s15",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Validez de una afirmación con datos",
+  "situacion": "En la jornada pedagógica de la Institución Educativa Industrial de Sogamoso se proyecta una gráfica de barras con el puntaje promedio institucional en una prueba interna de lectura de grado 11, en escala de 0 a 100: 2022, 58; 2023, 60; 2024, 66; 2025, 69. Debajo aparece el número de evaluados: 120, 118, 92 y 85. En 2024 empezó un programa de lectura en voz alta y, ese mismo año, la institución dejó de presentar a la prueba a los estudiantes de la jornada nocturna. El eje vertical de la gráfica empieza en 55 y las barras son de color verde. El rector propone mostrar la gráfica a las familias como prueba del éxito del programa.",
+  "pregunta": "¿Qué conclusión sobre el programa de lectura en voz alta se sostiene con los datos de la gráfica?",
+  "opciones": {
+   "A": "no puede atribuirse con certeza al programa: en 2024 cambió quién presentaba",
+   "B": "el programa causó la subida, porque el salto mayor ocurre en 2024",
+   "C": "el programa no sirvió, porque el número de evaluados bajó desde 2024"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: el salto de 2024 coincide con la salida de la jornada nocturna de la prueba (de 118 a 92 evaluados); con esa composición distinta no se aísla el efecto del programa.",
+   "B": "La coincidencia en el tiempo no basta: ese mismo año cambió la población evaluada, lo que puede explicar parte o todo el aumento.",
+   "C": "La caída de evaluados no mide el efecto del programa; obliga a dudar de la comparación, no a concluir lo contrario."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Correlación no es causalidad",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Para atribuir una mejora a una intervención, los grupos comparados deben ser comparables; si cambia la población evaluada, el cambio del promedio puede deberse a la composición. **Interpretación.** En 2024 ocurrieron dos cosas a la vez: empezó el programa y dejó de evaluarse la jornada nocturna. **En este caso.** Los evaluados pasan de 118 a 92 justo cuando el promedio salta de 60 a 66. Con estos datos no se puede separar el efecto del programa del efecto de evaluar a otra población; haría falta comparar solo las jornadas que presentaron todos los años. **Las trampas.** Tomar la coincidencia temporal como causa y tomar la caída de evaluados como prueba de fracaso.",
+  "recordatorio": "Si cambia quién presenta, el promedio no mide solo la intervención.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-031",
+  "id_situacion": "RQ-s16",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Proporcionalidad y razones",
+  "situacion": "Los estudiantes de grado 8 de la Institución Educativa Agrícola de Mogotes diseñan la huerta escolar sobre un plano a escala 1:200. En el plano, la huerta es un rectángulo de 9 cm por 6 cm y un camino central de 1 cm de ancho la atraviesa a lo largo del lado mayor. Cada metro cuadrado cultivable necesita 2 kg de abono orgánico, que se vende en bultos de 40 kg. La huerta queda al lado de la cancha y la profesora Nidia Prada pidió el trabajo para el viernes. Un estudiante calculó el área real multiplicando el área del plano por 200 y obtuvo un valor que le pareció «muy pequeño para una huerta».",
+  "pregunta": "¿Cuál es el área real total de la huerta y por qué falla el método del estudiante?",
+  "opciones": {
+   "A": "1,08 m², porque el área del plano se multiplica por la escala",
+   "B": "21 600 m², al pasar de cm² a m² dividiendo entre 100",
+   "C": "216 m², porque las áreas se amplían por 200² y no por 200"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "La escala lineal se aplica a longitudes; multiplicar el área por 200 solo amplía una dimensión y da 10 800 cm².",
+   "B": "Amplía bien el área (2 160 000 cm²), pero 1 m² son 10 000 cm², no 100; la conversión de unidades cuadradas también se eleva al cuadrado.",
+   "C": "Es correcta: cada lado se multiplica por 200 (18 m y 12 m), así que el área se multiplica por 200² = 40 000; 54 cm² × 40 000 = 216 m²."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En una escala 1:k las longitudes se multiplican por k y las áreas por k²; las conversiones de unidades de área también usan el cuadrado del factor lineal. **Interpretación.** El estudiante aplicó un factor lineal a una magnitud de dos dimensiones. **En este caso.** Lados reales: 9 cm × 200 = 1 800 cm = 18 m y 6 cm × 200 = 1 200 cm = 12 m. Área: 18 × 12 = 216 m². Equivale a 54 cm² × 40 000 = 2 160 000 cm² ÷ 10 000 = 216 m². **Las trampas.** Multiplicar el área por la escala y convertir cm² a m² como si fueran unidades lineales; la ubicación junto a la cancha no interviene.",
+  "recordatorio": "Escala 1:k: longitudes × k, áreas × k².",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-032",
+  "id_situacion": "RQ-s16",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Proporcionalidad y razones",
+  "situacion": "Los estudiantes de grado 8 de la Institución Educativa Agrícola de Mogotes diseñan la huerta escolar sobre un plano a escala 1:200. En el plano, la huerta es un rectángulo de 9 cm por 6 cm y un camino central de 1 cm de ancho la atraviesa a lo largo del lado mayor. Cada metro cuadrado cultivable necesita 2 kg de abono orgánico, que se vende en bultos de 40 kg. La huerta queda al lado de la cancha y la profesora Nidia Prada pidió el trabajo para el viernes. Un estudiante calculó el área real multiplicando el área del plano por 200 y obtuvo un valor que le pareció «muy pequeño para una huerta».",
+  "pregunta": "¿Cuántos bultos de abono deben comprarse como mínimo para la parte cultivable de la huerta?",
+  "opciones": {
+   "A": "11 bultos, abonando los 216 m² de la huerta",
+   "B": "10 bultos, con un camino de 1 m de ancho",
+   "C": "9 bultos, al descontar los 36 m² del camino"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Incluye el camino, que no se cultiva: 432 kg ÷ 40 = 10,8, que redondeado da 11 bultos.",
+   "B": "Toma el centímetro del plano como si fuera un metro real; a escala 1:200 el camino mide 2 m de ancho y ocupa 36 m², no 18.",
+   "C": "Es correcta: el camino mide 2 m × 18 m = 36 m²; quedan 180 m², que piden 360 kg, exactamente 9 bultos de 40 kg."
+  },
+  "tipo_por_opcion": {
+   "A": "Dato de relleno",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Antes de calcular insumos por área hay que pasar todas las medidas del plano a medidas reales y descontar las zonas que no reciben el insumo. **Interpretación.** El camino central también está a escala y no se cultiva. **En este caso.** Ancho real del camino: 1 cm × 200 = 2 m; largo: 18 m; área: 36 m². Área cultivable: 216 − 36 = 180 m². Abono: 180 × 2 = 360 kg; 360 ÷ 40 = 9 bultos. **Las trampas.** Abonar también el camino y olvidar aplicar la escala al ancho del camino.",
+  "recordatorio": "Pase todo a medidas reales y descuente lo que no recibe el insumo.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-033",
+  "id_situacion": "RQ-s17",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Proporcionalidad y razones",
+  "situacion": "Para pintar los salones de la sede Primavera de la Institución Educativa San Antonio, de Simacota, la asociación de padres sigue la recomendación del fabricante: diluir 4 partes de pintura por 1 parte de agua, en volumen. Don Ernesto, padre de familia voluntario, ya preparó una caneca con 15 litros de mezcla, pero por error usó la proporción de 3 partes de pintura por 2 de agua. No es posible retirar agua de la mezcla y queda pintura suficiente en la bodega. La jornada de pintura se hará el sábado con 12 voluntarios y la caneca tiene capacidad para 40 litros. El rector pide corregir la mezcla sin desperdiciar nada.",
+  "pregunta": "¿Cuántos litros de pintura pura deben agregarse a la caneca para que la mezcla quede en la proporción 4 a 1?",
+  "opciones": {
+   "A": "3 litros, que es una parte más de pintura en esa mezcla",
+   "B": "9 litros, para que el agua sea la cuarta parte del total",
+   "C": "15 litros, para llegar a 24 de pintura con los 6 de agua"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Pasa de 3 a 4 partes de pintura, pero el agua sigue siendo 2 partes; la mezcla quedaría en 12 a 6, es decir, 2 a 1.",
+   "B": "Confunde «1 de agua por 4 de pintura» con «1 de agua por cada 4 de mezcla»; el agua debe ser la quinta parte del total, no la cuarta.",
+   "C": "Es correcta: la mezcla tiene 9 L de pintura y 6 L de agua; con 6 L de agua se necesitan 4 × 6 = 24 L de pintura, así que faltan 15 L."
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Concepción alternativa",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En una mezcla a:b, cada parte representa el mismo volumen; si una de las componentes no puede cambiar, la otra se ajusta a partir de ella. **Interpretación.** El agua (6 L) queda fija porque no puede retirarse; la pintura debe ser 4 veces el agua. **En este caso.** Mezcla 3:2 de 15 L: cada parte es 3 L; pintura 9 L y agua 6 L. Pintura necesaria: 4 × 6 = 24 L. Agregar: 24 − 9 = 15 L. Total final: 30 L, que caben en la caneca de 40 L. **Las trampas.** Sumar una parte sin mirar la otra componente y confundir la razón entre componentes con la razón componente-total; el número de voluntarios no interviene.",
+  "recordatorio": "Si una componente no puede cambiar, ajuste la otra a partir de ella.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-034",
+  "id_situacion": "RQ-s17",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Porcentajes y variación porcentual",
+  "situacion": "Para pintar los salones de la sede Primavera de la Institución Educativa San Antonio, de Simacota, la asociación de padres sigue la recomendación del fabricante: diluir 4 partes de pintura por 1 parte de agua, en volumen. Don Ernesto, padre de familia voluntario, ya preparó una caneca con 15 litros de mezcla, pero por error usó la proporción de 3 partes de pintura por 2 de agua. No es posible retirar agua de la mezcla y queda pintura suficiente en la bodega. La jornada de pintura se hará el sábado con 12 voluntarios y la caneca tiene capacidad para 40 litros. El rector pide corregir la mezcla sin desperdiciar nada.",
+  "pregunta": "Al corregir la mezcla, ¿cómo cambió la proporción de agua respecto del volumen total de la caneca?",
+  "opciones": {
+   "A": "bajó 20 %, porque pasó de ser el 40 % a ser el 20 % del total",
+   "B": "bajó 50 puntos porcentuales, porque quedó en la mitad",
+   "C": "bajó 20 puntos porcentuales, es decir, se redujo a la mitad"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "La resta de 40 % menos 20 % son 20 puntos porcentuales; en términos relativos la proporción de agua bajó 50 %, no 20 %.",
+   "B": "Quedar en la mitad es una reducción relativa del 50 %; en puntos porcentuales la diferencia es 40 − 20 = 20.",
+   "C": "Es correcta: el agua pasó de 6/15 = 40 % a 6/30 = 20 % del total; son 20 puntos porcentuales menos y una reducción relativa del 50 %."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Base equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La diferencia entre dos porcentajes se mide en puntos porcentuales; el cambio relativo divide esa diferencia entre el porcentaje inicial. **Interpretación.** El volumen de agua no cambió (6 L), pero sí el total, que pasó de 15 a 30 L. **En este caso.** Antes: 6 ÷ 15 = 40 %. Después: 6 ÷ 30 = 20 %. Diferencia: 20 puntos porcentuales. Cambio relativo: 20 ÷ 40 = 50 %, es decir, la proporción de agua se redujo a la mitad. **Las trampas.** Llamar «20 %» a 20 puntos porcentuales y llamar «50 puntos» a una reducción relativa del 50 %.",
+  "recordatorio": "Puntos porcentuales: resta de porcentajes; cambio relativo: resta ÷ inicial.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-035",
+  "id_situacion": "RQ-s18",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Porcentajes y variación porcentual",
+  "situacion": "La Institución Educativa Rafael Uribe Uribe, de Vélez, tenía 1 000 estudiantes en 2023. En 2024 la matrícula subió 20 % por la llegada de familias de otro departamento; en 2025 bajó 20 % respecto de 2024, cuando varias de esas familias se trasladaron, y en 2026 subió 5 % respecto de 2025. La sede principal tiene 26 aulas con capacidad para 40 estudiantes cada una, y la jornada es única. En el informe de gestión, el rector escribió: «en 2025 la matrícula volvió a ser la de 2023 y en 2026 crecimos 5 % frente a 2023; en ningún año superamos la capacidad de las aulas».",
+  "pregunta": "Según los datos, ¿cuál fue la matrícula de 2026 y cuál su variación frente a la de 2023?",
+  "opciones": {
+   "A": "1 050 estudiantes, un 5 % más que en 2023",
+   "B": "1 008 estudiantes, 0,8 % más que en 2023",
+   "C": "960 estudiantes, 4 % menos que en 2023"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Supone que en 2025 se volvió a 1 000; la caída del 20 % se aplica sobre 1 200, no sobre 1 000, y deja 960.",
+   "B": "Es correcta: 1 000 × 1,2 = 1 200; × 0,8 = 960; × 1,05 = 1 008, que es 0,8 % más que 1 000.",
+   "C": "Es la matrícula de 2025; falta aplicar el aumento del 5 % de 2026."
+  },
+  "tipo_por_opcion": {
+   "A": "Base equivocada",
+   "B": "Correcta",
+   "C": "Paso omitido"
+  },
+  "justificacion": "**La regla.** Las variaciones porcentuales sucesivas se multiplican sobre la base que deja cada paso: subir 20 % y luego bajar 20 % da 1,2 × 0,8 = 0,96, no 1. **Interpretación.** La afirmación del rector supone que el +20 % y el −20 % se cancelan. **En este caso.** 2024: 1 000 × 1,2 = 1 200. 2025: 1 200 × 0,8 = 960. 2026: 960 × 1,05 = 1 008. Frente a 2023: 1 008 ÷ 1 000 − 1 = 0,8 %. **Las trampas.** Tratar porcentajes de bases distintas como si se cancelaran y detenerse antes del último paso.",
+  "recordatorio": "Subir y bajar el mismo porcentaje no regresa al valor inicial.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-036",
+  "id_situacion": "RQ-s18",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Validez de una afirmación con datos",
+  "situacion": "La Institución Educativa Rafael Uribe Uribe, de Vélez, tenía 1 000 estudiantes en 2023. En 2024 la matrícula subió 20 % por la llegada de familias de otro departamento; en 2025 bajó 20 % respecto de 2024, cuando varias de esas familias se trasladaron, y en 2026 subió 5 % respecto de 2025. La sede principal tiene 26 aulas con capacidad para 40 estudiantes cada una, y la jornada es única. En el informe de gestión, el rector escribió: «en 2025 la matrícula volvió a ser la de 2023 y en 2026 crecimos 5 % frente a 2023; en ningún año superamos la capacidad de las aulas».",
+  "pregunta": "De las afirmaciones relacionadas con el informe de gestión, ¿cuál se sostiene con los datos de matrícula y de capacidad?",
+  "opciones": {
+   "A": "en 2024 la matrícula superó la capacidad en 160 estudiantes",
+   "B": "en 2026 las aulas quedaron sobreocupadas en 10 estudiantes",
+   "C": "en 2025 la matrícula volvió exactamente al mismo nivel de 2023"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: la capacidad es 26 × 40 = 1 040 estudiantes y en 2024 hubo 1 200; el exceso fue de 160, lo que desmiente la última frase del rector.",
+   "B": "Sale de aceptar los 1 050 estudiantes del rector; con 1 008 reales hay 32 cupos libres sobre 1 040.",
+   "C": "En 2025 hubo 960 estudiantes, 40 menos que en 2023; bajar 20 % sobre 1 200 no devuelve a 1 000."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Base equivocada",
+   "C": "Razón equivocada"
+  },
+  "justificacion": "**La regla.** Una afirmación se contrasta recalculando cada dato que menciona con la información disponible; basta un año que la contradiga para descartar una afirmación universal como «en ningún año». **Interpretación.** El informe contiene tres afirmaciones y ninguna resiste la revisión; la pregunta pide la que sí se sostiene. **En este caso.** Capacidad: 26 × 40 = 1 040. Matrículas: 1 200 (2024), 960 (2025) y 1 008 (2026). En 2024 el exceso fue 1 200 − 1 040 = 160 estudiantes. En 2026 la ocupación es 1 008 ÷ 1 040 ≈ 96,9 %. **Las trampas.** Repetir los supuestos del rector (2025 igual a 2023; 2026 con 1 050) en lugar de recalcular.",
+  "recordatorio": "Contraste cada afirmación con datos recalculados; un caso basta para refutar «nunca».",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-037",
+  "id_situacion": "RQ-s19",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Conteo y probabilidad en contexto",
+  "situacion": "Para la prueba piloto de un simulador de química, el docente Jairo Santamaría, de la Institución Educativa Técnica Guillermo León Valencia, de Duitama, sorteará 2 cupos entre los 30 estudiantes de grado 10A; un mismo estudiante no puede recibir los dos cupos. Del grupo, 12 estudiantes tienen computador en casa y 18 no lo tienen. El simulador funciona en la sala de sistemas los miércoles y la licencia de prueba dura un mes. La rectora quiere que el sorteo favorezca la inclusión y pregunta qué tan probable es que los cupos lleguen a quienes no tienen computador.",
+  "pregunta": "¿Cuál es la probabilidad de que los dos cupos queden en estudiantes que no tienen computador en casa?",
+  "opciones": {
+   "A": "36 %, porque cada sorteo tiene 18 de 30 posibilidades",
+   "B": "60 %, la proporción del grupo sin computador",
+   "C": "cerca de 35,2 %, con 18/30 y luego 17/29"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "(18/30)² supone que el primer ganador vuelve a participar; el enunciado dice que nadie puede recibir los dos cupos.",
+   "B": "18/30 es la probabilidad del primer cupo; para los dos cupos hay que multiplicar por la del segundo, ya sin reposición.",
+   "C": "Es correcta: (18/30)(17/29) = 306/870 ≈ 35,2 %, porque el primer ganador ya no participa en el segundo sorteo."
+  },
+  "tipo_por_opcion": {
+   "A": "Concepción alternativa",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En sorteos sin reposición, la probabilidad de que ocurran dos eventos seguidos es el producto de la probabilidad del primero por la del segundo, actualizada tras el primero. **Interpretación.** Después de asignar el primer cupo quedan 29 estudiantes, de los cuales 17 no tienen computador si el primero fue uno de ellos. **En este caso.** P = 18/30 × 17/29 = 306/870 ≈ 0,352, es decir, cerca de 35,2 %. **Las trampas.** Suponer reposición, que da 36 %, y quedarse en el primer sorteo, que da 60 %; el día de uso de la sala y la duración de la licencia no intervienen.",
+  "recordatorio": "Sin reposición, el segundo sorteo tiene un caso favorable y uno posible menos.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-038",
+  "id_situacion": "RQ-s19",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Conteo y probabilidad en contexto",
+  "situacion": "Para la prueba piloto de un simulador de química, el docente Jairo Santamaría, de la Institución Educativa Técnica Guillermo León Valencia, de Duitama, sorteará 2 cupos entre los 30 estudiantes de grado 10A; un mismo estudiante no puede recibir los dos cupos. Del grupo, 12 estudiantes tienen computador en casa y 18 no lo tienen. El simulador funciona en la sala de sistemas los miércoles y la licencia de prueba dura un mes. La rectora quiere que el sorteo favorezca la inclusión y pregunta qué tan probable es que los cupos lleguen a quienes no tienen computador.",
+  "pregunta": "¿Cuántas parejas distintas de ganadores son posibles y cuántas de ellas incluyen al menos un estudiante sin computador en casa?",
+  "opciones": {
+   "A": "870 parejas, de las cuales 738 incluyen a alguien sin computador",
+   "B": "435 parejas, de las cuales 216 incluyen a alguien sin computador",
+   "C": "435 parejas, de las cuales 369 incluyen a alguien sin computador"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Cuenta con orden (30 × 29), aunque los dos cupos son iguales; cada pareja aparece dos veces.",
+   "B": "18 × 12 = 216 cuenta solo las parejas con exactamente un estudiante sin computador; faltan las 153 en que ambos carecen de él.",
+   "C": "Es correcta: C(30,2) = 435; las parejas en que ambos tienen computador son C(12,2) = 66; 435 − 66 = 369."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Paso omitido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Si los cupos son iguales, las parejas se cuentan con combinaciones; «al menos uno» se resuelve por complemento: total menos los casos en que no hay ninguno. **Interpretación.** El complemento de «al menos uno sin computador» es «los dos tienen computador». **En este caso.** Total: C(30,2) = 30 × 29 ÷ 2 = 435. Ambos con computador: C(12,2) = 66. Al menos uno sin computador: 435 − 66 = 369, que equivale a 216 parejas mixtas más C(18,2) = 153. **Las trampas.** Contar con orden y confundir «al menos uno» con «exactamente uno».",
+  "recordatorio": "«Al menos uno» = total − ninguno.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-039",
+  "id_situacion": "RQ-s20",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Validez de una afirmación con datos",
+  "situacion": "En la Institución Educativa Nacionalizado de Piedecuesta, los dos grupos de grado 6 presentaron la misma prueba diagnóstica de pensamiento numérico, calificada de 1 a 5. El grupo 6-1 obtuvo un promedio de 3,8 y el grupo 6-2, uno de 3,2. Para un proyecto de aula, la docente Paola Arenas reunió ambos grupos en uno solo y reportó a la coordinación que «el promedio conjunto es 3,5». La prueba tenía 20 preguntas y se aplicó en la sala de sistemas. En el reporte no aparece cuántos estudiantes tenía cada grupo, y la coordinación devolvió el documento para revisión.",
+  "pregunta": "Para saber si el promedio conjunto de 3,5 que reportó Paola es correcto, ¿qué dato es indispensable?",
+  "opciones": {
+   "A": "la nota máxima de cada grupo, porque un extremo altera mucho el promedio",
+   "B": "el número de estudiantes de cada grupo, para ponderar los promedios",
+   "C": "la desviación estándar de cada grupo, para medir la dispersión"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El efecto de cualquier nota ya está incluido en el promedio de su grupo; conocer el máximo no permite recalcular el promedio conjunto.",
+   "B": "Es correcta: el promedio conjunto es (n1·3,8 + n2·3,2)/(n1 + n2); solo da 3,5 si ambos grupos tienen el mismo número de estudiantes.",
+   "C": "La dispersión describe cómo se reparten las notas, pero no cambia el promedio conjunto, que depende solo de los promedios y los tamaños."
+  },
+  "tipo_por_opcion": {
+   "A": "Razón equivocada",
+   "B": "Correcta",
+   "C": "Dato de relleno"
+  },
+  "justificacion": "**La regla.** El promedio de la unión de dos grupos es el promedio ponderado de sus promedios, con pesos iguales al número de integrantes de cada grupo. **Interpretación.** El promedio simple de 3,8 y 3,2 da 3,5, pero solo es el promedio conjunto si ambos grupos tienen el mismo tamaño, algo que el reporte no informa. **En este caso.** Promedio conjunto = (n1·3,8 + n2·3,2) ÷ (n1 + n2); da 3,5 solo si n1 = n2, y en cualquier otro caso queda más cerca del promedio del grupo más numeroso. Sin n1 y n2, el reporte no puede verificarse. **Las trampas.** Pedir datos de dispersión o de extremos, que no cambian el promedio conjunto; el número de preguntas y el lugar de aplicación no intervienen.",
+  "recordatorio": "Unir grupos: pondere cada promedio por el tamaño de su grupo.",
+  "dificultad": 2,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ },
+ {
+  "id": "RQ-040",
+  "id_situacion": "RQ-s20",
+  "componente": "Razonamiento cuantitativo",
+  "tema": "Promedios ponderados y medidas de tendencia",
+  "situacion": "En la Institución Educativa Nacionalizado de Piedecuesta, los dos grupos de grado 6 presentaron la misma prueba diagnóstica de pensamiento numérico, calificada de 1 a 5. El grupo 6-1 obtuvo un promedio de 3,8 y el grupo 6-2, uno de 3,2. Para un proyecto de aula, la docente Paola Arenas reunió ambos grupos en uno solo y reportó a la coordinación que «el promedio conjunto es 3,5». La prueba tenía 20 preguntas y se aplicó en la sala de sistemas. En el reporte no aparece cuántos estudiantes tenía cada grupo, y la coordinación devolvió el documento para revisión.",
+  "pregunta": "Si el grupo 6-1 tenía 18 estudiantes y el 6-2 tenía 27, ¿cuál es el promedio conjunto real de los 45 estudiantes?",
+  "opciones": {
+   "A": "3,44, ponderando cada promedio por su número de estudiantes",
+   "B": "3,56, al ponderar el 3,8 por 27 estudiantes y el 3,2 por 18",
+   "C": "3,50, que es el promedio simple de los dos promedios"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es correcta: (18 × 3,8 + 27 × 3,2) ÷ 45 = (68,4 + 86,4) ÷ 45 = 154,8 ÷ 45 = 3,44.",
+   "B": "Usa la ponderación correcta pero intercambia los tamaños de los grupos; el grupo 6-1, de promedio 3,8, es el de 18 estudiantes.",
+   "C": "Da el mismo peso a 18 y a 27 estudiantes; como el grupo de menor promedio es más numeroso, el conjunto queda por debajo de 3,5."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Razón equivocada",
+   "C": "Base equivocada"
+  },
+  "justificacion": "**La regla.** El promedio conjunto es la suma total de puntajes dividida entre el total de estudiantes, lo que equivale a ponderar cada promedio por el tamaño de su grupo. **Interpretación.** El resultado queda más cerca del promedio del grupo más numeroso. **En este caso.** Suma del 6-1: 18 × 3,8 = 68,4. Suma del 6-2: 27 × 3,2 = 86,4. Total: 154,8 puntos entre 45 estudiantes = 3,44, más cerca de 3,2 que de 3,8 porque el 6-2 es más grande. **Las trampas.** Promediar los promedios sin ponderar e intercambiar los pesos de los grupos.",
+  "recordatorio": "El promedio conjunto se acerca al del grupo más numeroso.",
+  "dificultad": 3,
+  "fuente": "Cálculo verificado con Python (RQ_verifica.py)",
+  "v": true
+ }
+]
