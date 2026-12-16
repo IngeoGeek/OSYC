@@ -622,7 +622,7 @@ const ACT = {
   discardStart: () => { closeModal(); const p = window.__pendSes; window.__pendSes = null; sesClear(); if(p) startSession(...p); },
   closeM: () => closeModal(),
   espDel: () => confirmSheet('¿Quitar su banco personal de este teléfono? Su avance se conserva, pero esas preguntas dejan de aparecer.', 'espDelNow'),
-  espDelNow: async () => { closeModal(); await Store.del('esp', 'blobs'); ESP = null; rebuildCatalog(); render(); toast('Banco personal quitado.'); },
+  espDelNow: async () => { closeModal(); await Store.del('esp', 'blobs'); ESP = null; ESPMSG = null; rebuildCatalog(); render(); toast('Banco personal quitado.'); },
   expDown: () => download('osyc-'+MODE()+'-avance-'+today()+'.json', backup()),
   expCopy: () => copy(backup()),
   impPaste: () => { const e = $('#impTxt'); const err = restore(e ? e.value : ''); if(err) return toast(err); toast('Avance restaurado.'); render(); },
