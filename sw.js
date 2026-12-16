@@ -1,5 +1,5 @@
 /* Service worker: la app completa queda guardada en el teléfono y funciona sin internet */
-const CACHE = 'osyc-docente-d957e16b03';
+const CACHE = 'osyc-docente-1d1cf4be72';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));

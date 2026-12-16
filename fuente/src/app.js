@@ -474,10 +474,10 @@ VIEWS.datos = () => {
   const m = MODE();
   const espInfo = ESP ? `<p class="small"><b>Cargado:</b> ${ESP.n} preguntas, ${ESP.nimg} con figura. Simulacros: ${ESP.sims.map(s => esc(s.id)).join(', ')}. En esta área: ${espSims(m).map(s => esc(s.id)).join(', ') || 'ninguno'}.</p><button class="btn sm red" data-act="espDel">Quitar mi banco de este teléfono</button>` : '<p class="small">Todavía no ha cargado su archivo.</p>';
   return `<div class="card"><h3>Cargar mi banco de simulacros (JSON personal)</h3><p class="small">Elija su archivo de banco de preguntas (por ejemplo, <i>Banco_preguntas_Doces.json</i>). La app toma la parte «Banco de preguntas especializadas» tal como viene, con sus imágenes, y la guarda solo en este teléfono. No se sube a ningún lado.</p>
-      <input type="file" id="espFile" accept=".json,application/json" data-chg="espFile">${espInfo}</div>
+      <input type="file" id="espFile" data-chg="espFile">${ESPMSG ? `<p class="small ${ESPMSG.ok?'':'warn'}" id="espMsg"><b>${ESPMSG.ok?'Listo:':'No se pudo cargar:'}</b> ${esc(ESPMSG.msg)}</p>` : ''}${espInfo}</div>
     <div class="card"><h3>Copia de seguridad de ${esc(MODES[m].short)}</h3><p class="small">Guarda las respuestas, el repaso y los simulacros de esta área. La otra área tiene su propia copia.</p>
       <div class="grid2"><button class="btn" data-act="expDown">Descargar copia</button><button class="btn" data-act="expCopy">Copiar al portapapeles</button></div>
-      <label class="f" for="impFile">Restaurar desde un archivo</label><input type="file" id="impFile" accept=".json,application/json" data-chg="impFile">
+      <label class="f" for="impFile">Restaurar desde un archivo</label><input type="file" id="impFile" data-chg="impFile">
       <label class="f" for="impTxt">O pegue el texto de la copia</label><textarea id="impTxt"></textarea><button class="btn full" style="margin-top:8px" data-act="impPaste">Restaurar</button></div>`;
 };
 VIEWS.ajustes = () => `<div class="card"><h3>Tema</h3><div class="seg">${[['auto','Automático'],['claro','Claro'],['oscuro','Oscuro']].map(([v,t]) => `<button class="${S.settings.theme===v?'on':''}" data-act="theme" data-v="${v}">${t}</button>`).join('')}</div>
@@ -485,10 +485,57 @@ VIEWS.ajustes = () => `<div class="card"><h3>Tema</h3><div class="seg">${[['auto
   <div class="card"><h3>Borrar el avance de ${esc(MODES[MODE()].short)}</h3><p class="small">Borra respuestas, repaso y simulacros de esta área en este teléfono. La otra área y su banco personal no se tocan.</p><button class="btn red" data-act="reset">Borrar avance de esta área</button></div>`;
 
 /* ---------- banco personal ---------- */
-async function espLoad(text){
-  let obj; try{ obj = JSON.parse(text); }catch(e){ return { ok:false, msg:'El archivo no es un JSON válido.' }; }
-  const raw = obj && obj['Banco de preguntas especializadas'] ? obj['Banco de preguntas especializadas'] : obj;
-  if(!raw || !Array.isArray(raw.preguntas) || !Array.isArray(raw.simulacros)) return { ok:false, msg:'No encontré la parte «Banco de preguntas especializadas» con sus simulacros.' };
+let ESPMSG = null;
+const mb = n => n < 102400 ? Math.max(1, Math.round(n/1024))+' KB' : (n/1048576).toLocaleString('es-CO', { maximumFractionDigits:1 })+' MB';
+async function unzipJson(u8){
+  // busca la primera entrada .json de un .zip (sin compresión o con deflate)
+  const dv = new DataView(u8.buffer, u8.byteOffset, u8.byteLength); let eocd = -1;
+  for(let i = u8.length - 22; i >= Math.max(0, u8.length - 66000); i--) if(dv.getUint32(i, true) === 0x06054b50){ eocd = i; break; }
+  if(eocd < 0) throw new Error('el .zip está incompleto');
+  let off = dv.getUint32(eocd + 16, true); const n = dv.getUint16(eocd + 10, true); const td = new TextDecoder();
+  for(let k = 0; k < n; k++){
+    if(dv.getUint32(off, true) !== 0x02014b50) break;
+    const meth = dv.getUint16(off + 10, true), csz = dv.getUint32(off + 20, true), nl = dv.getUint16(off + 28, true), el = dv.getUint16(off + 30, true), cl = dv.getUint16(off + 32, true), lho = dv.getUint32(off + 42, true);
+    const name = td.decode(u8.subarray(off + 46, off + 46 + nl)); off += 46 + nl + el + cl;
+    if(!/\.json$/i.test(name) || /^__MACOSX\//.test(name)) continue;
+    const start = lho + 30 + dv.getUint16(lho + 26, true) + dv.getUint16(lho + 28, true); const data = u8.subarray(start, start + csz);
+    if(meth === 0) return data;
+    if(meth !== 8) throw new Error('el .zip usa una compresión que el teléfono no abre');
+    if(typeof DecompressionStream === 'undefined') throw new Error('este navegador no abre .zip; descomprímalo primero');
+    return new Uint8Array(await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
+  }
+  throw new Error('el .zip no trae ningún archivo .json');
+}
+async function espText(input){
+  if(typeof input === 'string') return input;
+  let u8 = new Uint8Array(input);
+  if(!u8.length) throw new Error('el archivo llegó vacío (0 bytes). Descárguelo otra vez');
+  if(u8[0] === 0x50 && u8[1] === 0x4b) u8 = await unzipJson(u8);
+  if(u8[0] === 0x1f && u8[1] === 0x8b){ if(typeof DecompressionStream === 'undefined') throw new Error('el archivo está comprimido (.gz)'); u8 = new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()); }
+  let enc = 'utf-8'; if(u8[0] === 0xff && u8[1] === 0xfe) enc = 'utf-16le'; else if(u8[0] === 0xfe && u8[1] === 0xff) enc = 'utf-16be';
+  return new TextDecoder(enc).decode(u8);
+}
+function findEsp(o, depth){
+  if(!o || typeof o !== 'object' || depth > 3) return null;
+  if(Array.isArray(o.preguntas) && Array.isArray(o.simulacros)) return o;
+  const ks = Object.keys(o); const k = ks.find(x => /especializad/i.test(x));
+  if(k){ const r = findEsp(o[k], depth + 1); if(r) return r; }
+  for(const x of ks){ const r = findEsp(o[x], depth + 1); if(r) return r; }
+  return null;
+}
+async function espLoad(input){
+  let text; try{ text = await espText(input); }catch(e){ return { ok:false, msg:'No pude abrir el archivo: '+e.message+'.' }; }
+  text = text.replace(/^\uFEFF/, '').trim();
+  const size = (input && input.byteLength) || text.length;
+  if(!text) return { ok:false, msg:'El archivo llegó vacío. Descárguelo otra vez y elíjalo de nuevo.' };
+  if(text[0] === '<') return { ok:false, msg:'Ese archivo es una página web ('+mb(size)+'), no el banco. En Drive use «Descargar» y elija el archivo descargado.' };
+  if(text[0] !== '{' && text[0] !== '[') return { ok:false, msg:'Ese archivo no es el banco en JSON: empieza por «'+text.slice(0, 20)+'». Elija banco-simulacros-osyc.json.' };
+  let obj; try{ obj = JSON.parse(text); }catch(e){
+    const cut = !/[}\]]$/.test(text);
+    return { ok:false, msg: cut ? 'El archivo llegó incompleto ('+mb(size)+' leídos; el banco completo pesa unos 3,4 MB). Descárguelo otra vez cuando termine la descarga.' : 'El archivo tiene un error de formato JSON ('+mb(size)+' leídos): '+e.message+'.' };
+  }
+  const raw = findEsp(obj, 0);
+  if(!raw) return { ok:false, msg:'El JSON se leyó bien ('+mb(size)+'), pero no trae la parte «Banco de preguntas especializadas» con sus preguntas y simulacros.' };
   const conv = espConvert(raw); if(!conv.n) return { ok:false, msg:'El archivo no trae preguntas que la app pueda leer.' };
   const keep = { simulacros: raw.simulacros, recursos: raw.recursos || {}, preguntas: raw.preguntas };
   try{ await Store.set('esp', keep, 'blobs'); }catch(e){ return { ok:false, msg:'No se pudo guardar en este teléfono: '+e.message }; }
@@ -496,11 +543,12 @@ async function espLoad(text){
   return { ok:true, msg:`Banco cargado: ${conv.n} preguntas, ${conv.sims.length} simulacros, ${conv.nimg} con figura.`, n: conv.n };
 }
 const readFile = f => f.text ? f.text() : new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = () => rej(r.error); r.readAsText(f); });
+const readBytes = f => f.arrayBuffer ? f.arrayBuffer() : new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = () => rej(r.error); r.readAsArrayBuffer(f); });
 
 /* ---------- copias de seguridad por modo ---------- */
 function backup(){ const m = MODE(); return JSON.stringify({ app:'osyc-docente', modo:m, version:APPV, fecha:today(), datos:S.m[m] }); }
 function restore(text){
-  let o; try{ o = JSON.parse(text); }catch(e){ return 'El texto no es una copia válida.'; }
+  let o; try{ o = JSON.parse(String(text).replace(/^\uFEFF/, '').trim()); }catch(e){ return 'El texto no es una copia válida.'; }
   if(!o || o.app !== 'osyc-docente' || !o.datos) return 'Esa no es una copia de esta app.';
   if(o.modo !== MODE()) return `Esa copia es de ${MODES[o.modo] ? MODES[o.modo].short : 'otra área'}. Cambie a esa área para restaurarla.`;
   const d = o.datos, nb = blank(); MKEYS.forEach(k => { if(d[k] && typeof d[k] === 'object') nb[k] = d[k]; }); if(!Array.isArray(nb.sims)) nb.sims = [];
@@ -582,8 +630,10 @@ const ACT = {
   resetNow: async () => { closeModal(); S.m[MODE()] = blank(); MKEYS.forEach(k => save(k)); sesClear(); await flush(); render(); toast('Avance borrado.'); }
 };
 const CHG = {
-  espFile: async (el) => { const f = el.files && el.files[0]; if(!f) return; toast('Leyendo el archivo…'); try{ const r = await espLoad(await readFile(f)); toast(r.msg); }catch(e){ toast('No se pudo leer el archivo.'); } render(); },
-  impFile: async (el) => { const f = el.files && el.files[0]; if(!f) return; try{ const err = restore(await readFile(f)); toast(err || 'Avance restaurado.'); }catch(e){ toast('No se pudo leer el archivo.'); } render(); }
+  espFile: async (el) => { const f = el.files && el.files[0]; if(!f) return; toast('Leyendo el archivo…'); let r; try{ r = await espLoad(f.arrayBuffer || typeof FileReader !== 'undefined' ? await readBytes(f) : await readFile(f)); }catch(e){ r = { ok:false, msg:'El teléfono no dejó leer el archivo ('+(e && e.message || e)+'). Si lo eligió desde Drive, descárguelo primero y elíjalo desde Descargas.' }; } ESPMSG = r; toast(r.msg); render(); },
+  impFile: async (el) => { const f = el.files && el.files[0]; if(!f) return; try{ const txt = await readFile(f); let err = restore(txt);
+    if(err){ let o = null; try{ o = JSON.parse(String(txt).replace(/^\uFEFF/, '').trim()); }catch(e){} if(findEsp(o, 0)){ const r = await espLoad(txt); ESPMSG = r; err = r.ok ? 'Ese archivo era su banco de simulacros, y quedó cargado: '+r.msg : r.msg; } }
+    toast(err || 'Avance restaurado.'); }catch(e){ toast('No se pudo leer el archivo.'); } render(); }
 };
 function confirmSheet(msg, act){ modal(`<h3>${esc(msg)}</h3><div class="grid2"><button class="btn red" data-act="${act}">Sí</button><button class="btn" data-act="closeM">No</button></div>`); return false; }
 
@@ -606,6 +656,6 @@ async function boot(){
   rebuildCatalog(); applyTheme(); parseHash(); render();
   if('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')){ navigator.serviceWorker.register('sw.js').catch(()=>{}); }
 }
-window.__OSYC = { ACT, S, M, espLoad, setMode, restore, backup, examPick, get QS(){ return QS; }, get QMAP(){ return QMAP; }, get SES(){ return SES; }, get PAUSED(){ return PAUSED; }, get ESP(){ return ESP; }, get route(){ return route; } };
+window.__OSYC = { ACT, CHG, S, M, espLoad, setMode, restore, backup, examPick, get QS(){ return QS; }, get QMAP(){ return QMAP; }, get SES(){ return SES; }, get PAUSED(){ return PAUSED; }, get ESP(){ return ESP; }, get route(){ return route; } };
 boot();
 })();
