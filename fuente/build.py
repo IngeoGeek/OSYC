@@ -60,6 +60,7 @@ def compact(q, src):
     for a, b in (('familia', 'f'), ('recordatorio', 'r'), ('regla', 'g'), ('fuente', 'fu'), ('casi_duplicado_de', 'cd')):
         if q.get(a): r[b] = q[a]
     if q.get('v') is False: r['v'] = False
+    if q.get('referente'): r['rf'] = list(q['referente'])
     return r
 
 # ---- generales revisadas ----
@@ -94,7 +95,11 @@ cntd = Counter((q['k'], q['d']) for q in QS)
 META = {'version': '', 'fecha': __import__('datetime').date.today().isoformat(), 'nuevas': NUEV,
         'conteo': {k: {'g': cnt[(k, 'g')], 'n': cnt[(k, 'n')], 'd': [cntd[(k, d)] for d in (1, 2, 3)]} for k in COMP.values()}}
 DATA = {'meta': META, 'qs': QS, 'sit': SIT,
-        'sobre': open(os.path.join(CONTENT, 'sobre.md'), encoding='utf-8').read()}
+        'sobre': open(os.path.join(CONTENT, 'sobre.md'), encoding='utf-8').read(),
+        'refs': json.load(open(os.path.join(CONTENT, 'referentes.json'), encoding='utf-8'))}
+_rid = {r['id'] for r in DATA['refs']}
+for q in QS:
+    assert all(x in _rid for x in q.get('rf', [])), ('referente desconocido', q['id'])
 
 # ---- ensamblar ----
 src = os.path.join(ROOT, 'src'); fs = os.path.join(ROOT, 'fonts')

@@ -103,8 +103,35 @@ window.addEventListener('pagehide', () => { flush(); if(SES && !SES.done) sesSto
 document.addEventListener('visibilitychange', () => { if(document.hidden){ flush(); if(route === 'quiz' && SES && !SES.done) sesStore(); } });
 
 /* ---------- catálogo ---------- */
-const toQ = r => ({ id:r.id, k:r.k, t:r.t, c:DATA.sit[r.s]||'', s:r.s, p:r.p, o:r.o.map(([L,t,fb,ty]) => ({ L, t, fb, ty, ok: L === r.a })), a:r.a, d:r.d, f:r.f, j:r.j, r:r.r, g:r.g, src:r.src, fu:r.fu, v:r.v, cd:r.cd });
+const toQ = r => ({ id:r.id, k:r.k, t:r.t, c:DATA.sit[r.s]||'', s:r.s, p:r.p, o:r.o.map(([L,t,fb,ty]) => ({ L, t, fb, ty, ok: L === r.a })), a:r.a, d:r.d, f:r.f, j:r.j, r:r.r, g:r.g, src:r.src, fu:r.fu, v:r.v, cd:r.cd, rf:r.rf });
 const GEN = DATA.qs.map(toQ);
+/* ---------- referentes del MEN: lecturas y enlaces desde las explicaciones ---------- */
+const REFS = DATA.refs || [], REFM = {};
+REFS.forEach(r => { REFM[r.id] = r; r._re = (r.re || []).map(p => { try{ return new RegExp(p, /[A-Z]{2,}/.test(p) ? '' : 'i'); }catch(e){ return null; } }).filter(Boolean); });
+const REFC = new WeakMap();
+function refsOf(q){
+  if(!q) return []; if(REFC.has(q)) return REFC.get(q);
+  const txt = [q.c, q.p, q.j, q.g, q.r, q.fu, q.comp, q.com, q.t].concat((q.o || []).map(o => (o.t || '') + ' ' + (o.fb || ''))).filter(Boolean).join('\n');
+  const out = (q.rf || []).filter(id => REFM[id]);
+  const lim = q.src === 'e' || q.k === 'PED' ? null : (q.k === 'MA' || q.k === 'CN') ? ['ebc', 'dba'] : [];
+  REFS.forEach(r => { if(!out.includes(r.id) && (!lim || lim.includes(r.id)) && r._re.some(x => x.test(txt))) out.push(r.id); });
+  REFC.set(q, out); return out;
+}
+function refChips(q){ const ids = refsOf(q); if(!ids.length) return '';
+  return `<div class="refrow"><span class="tiny muted"><b>Repasar el referente:</b></span>${ids.map(id => `<button class="chip ver" data-act="refOpen" data-v="${esc(id)}">${esc(REFM[id].sh || REFM[id].t)}</button>`).join('')}</div>`; }
+function refBody(r){
+  const html = md(r.md).replace(/\((verificar[^)]*)\)/g, '<span class="chip pend">$1</span>');
+  return `<p class="small muted" style="margin-top:0">${esc(r.sub)}${(r.pend || []).length ? ` · <span class="chip pend">${r.pend.length} ${r.pend.length === 1 ? 'punto' : 'puntos'} por verificar</span>` : ` · <span class="chip of">verificado en la fuente oficial</span>`}</p>
+    <div class="lesson">${html}</div>
+    <div class="card tight tiny muted" style="margin-top:10px"><b>Fuentes leídas:</b> ${r.fu.map(esc).join(' · ')}</div>`;
+}
+const refCases = id => QS.filter(q => (q.rf || []).includes(id));
+const refCites = id => QS.filter(q => !(q.rf || []).includes(id) && refsOf(q).includes(id));
+function refBtns(r){
+  const c = refCases(r.id).length, m = refCites(r.id).length;
+  if(SES && !SES.done) return `<p class="tiny muted">Para practicar este referente, termine o pause primero la sesión que tiene abierta.</p>`;
+  return `<div class="grid2" style="margin-top:10px"><button class="btn pri" data-act="startRef" data-v="${esc(r.id)}" data-w="c" ${c ? '' : 'disabled'}>Casos del referente (${c})</button><button class="btn" data-act="startRef" data-v="${esc(r.id)}" data-w="m" ${m ? '' : 'disabled'}>Preguntas que lo citan (${m})</button></div>`;
+}
 let ESP = null;          // { sims:[...], qs:[...] } desde el archivo personal
 let QALL = {}, QS = [], QMAP = {};
 const isImg = u => typeof u === 'string' && /^data:image\/(png|jpe?g|gif|webp|svg\+xml);base64,[A-Za-z0-9+/=\s]+$/.test(u);
@@ -187,7 +214,7 @@ function go(r){ location.hash = r; }
 function parseHash(){ const h = decodeURIComponent(location.hash.replace(/^#/, '')) || 'inicio'; const i = h.indexOf('-'); route = i > 0 ? h.slice(0, i) : h; routeArg = i > 0 ? h.slice(i+1) : ''; }
 window.addEventListener('hashchange', () => { const prev = route; parseHash(); if(prev === 'quiz' && route !== 'quiz' && SES && !SES.done) pauseSession(); render(); window.scrollTo(0,0); });
 
-const TITLES = { inicio:'OSYC · Concurso docente 2026', practica:'Practicar', sims:'Simulacros', avance:'Avance', mas:'Más', quiz:'Pregunta', res:'Resultados', rev:'Repaso del simulacro', banco:'Banco de preguntas', sobre:'Sobre el concurso', datos:'Copias y banco personal', ajustes:'Ajustes' };
+const TITLES = { inicio:'OSYC · Concurso docente 2026', practica:'Practicar', sims:'Simulacros', avance:'Avance', mas:'Más', quiz:'Pregunta', res:'Resultados', rev:'Repaso del simulacro', banco:'Banco de preguntas', refs:'Referentes para repasar', ref:'Referente', sobre:'Sobre el concurso', datos:'Copias y banco personal', ajustes:'Ajustes' };
 const TABOF = { inicio:'inicio', practica:'practica', banco:'practica', quiz:'practica', sims:'sims', res:'sims', rev:'sims', avance:'avance' };
 function render(){
   const tab = TABOF[route] || 'mas';
@@ -224,6 +251,7 @@ VIEWS.inicio = () => {
    <button class="btn full" style="margin-top:10px" data-act="startExam">Simulacro tipo examen · 140 en 5 h</button>
    ${last ? `<p class="small" style="margin:10px 0 0">Último simulacro: <b>${pct(last.ok,last.n)}%</b> el ${esc(fmtFecha(last.date))}. <a href="#rev-${M().sims.length-1}">Repasarlo</a></p>` : ''}</div>` + espC +
   (S.settings.mode ? modeCard() : '') +
+  `<div class="card tight read" data-go="refs"><b>Referentes para repasar</b><div class="small muted">Guías 31, 34, 49 y 59, Estándares, DBA, PEI, SIEE, DUA y PIAR: qué son, lo más importante y casos de práctica.</div></div>` +
   `<div class="card tight small"><a href="#sobre">Sobre el concurso</a>: qué se sabe de la prueba y qué debe verificar en cnsc.gov.co.</div>`;
 };
 
@@ -307,7 +335,7 @@ function fundHtml(q){
     ${q.comp ? `<dt>Competencia</dt><dd>${esc(q.comp)}</dd>` : ''}
     ${q.f ? `<dt>Familia</dt><dd>${esc(q.f)}</dd>` : ''}
     <dt>Origen</dt><dd>${esc(srcName(q))}${q.fu ? ' · '+esc(q.fu) : ''}${q.v === false ? ' <span class="chip pend">fuente por verificar</span>' : ''}</dd>
-  </dl>${q.com ? `<p class="small" style="margin:6px 0 0">${esc(q.com)}</p>` : ''}${q.r ? `<div class="recuerda" style="margin-bottom:0">${esc(q.r)}</div>` : ''}</div>`;
+  </dl>${q.com ? `<p class="small" style="margin:6px 0 0">${esc(q.com)}</p>` : ''}${q.r ? `<div class="recuerda" style="margin-bottom:0">${esc(q.r)}</div>` : ''}${refChips(q)}</div>`;
 }
 AFTER.quiz = () => {
   clearInterval(window.__tm);
@@ -466,10 +494,16 @@ VIEWS.avance = () => {
 
 /* ---------- más ---------- */
 VIEWS.mas = () => {
-  const items = [['sobre','Sobre el concurso','Qué se sabe de la prueba y qué verificar en cnsc.gov.co'],['banco','Banco de preguntas','Cuántas hay por componente, nivel y origen'],['datos','Cargar mi banco de simulacros (JSON personal)','Su archivo, guardado solo en este teléfono'],['datos','Copias de seguridad','Exportar e importar el avance de esta área'],['ajustes','Ajustes','Tema oscuro, tamaño de letra, borrar avance']];
+  const items = [['refs','Referentes para repasar','Guías 31, 34, 49 y 59, Estándares, DBA, PEI, SIEE, DUA y PIAR, con casos de práctica'],['sobre','Sobre el concurso','Qué se sabe de la prueba y qué verificar en cnsc.gov.co'],['banco','Banco de preguntas','Cuántas hay por componente, nivel y origen'],['datos','Cargar mi banco de simulacros (JSON personal)','Su archivo, guardado solo en este teléfono'],['datos','Copias de seguridad','Exportar e importar el avance de esta área'],['ajustes','Ajustes','Tema oscuro, tamaño de letra, borrar avance']];
   return modeCard() + items.map(([r, t, d]) => `<div class="card tight read" data-go="${r}"><b>${esc(t)}</b><div class="small muted">${esc(d)}</div></div>`).join('') + `<p class="tiny muted">Versión ${esc(APPV)} · ${esc(DATA.meta.fecha)}. Funciona sin internet una vez abierta.</p>`;
 };
 VIEWS.sobre = () => `<div class="card lesson">${md(DATA.sobre)}</div>`;
+VIEWS.refs = () => `<p class="small">Lecturas cortas de los referentes que citan las explicaciones: qué es cada uno, lo más importante y qué tener en cuenta en el examen. Lo que no se pudo confirmar en la fuente oficial aparece marcado <span class="chip pend">verificar</span>.</p>` +
+  REFS.map(r => { const c = refCases(r.id).length, m = refCites(r.id).length;
+    return `<div class="card tight read" data-go="ref-${esc(r.id)}"><b>${esc(r.t)}</b><div class="small muted">${esc(r.sub)}</div><div class="tiny muted" style="margin-top:4px">${c} casos de práctica · ${m} preguntas del banco lo citan en este modo${(r.pend || []).length ? ' · ' + r.pend.length + ' por verificar' : ''}</div></div>`; }).join('') +
+  (REFS.length ? `<button class="btn full" data-act="startRefAll">Practicar 10 casos de todos los referentes</button>` : '');
+VIEWS.ref = arg => { const r = REFM[arg]; if(!r) return '<p>Ese referente no está en esta versión.</p><button class="btn" data-go="refs">Ver los referentes</button>';
+  return `<div class="card"><h2 style="margin:0 0 4px">${esc(r.t)}</h2>${refBody(r)}${refBtns(r)}</div><button class="btn ghost full" data-go="refs">← Todos los referentes</button>`; };
 VIEWS.datos = () => {
   const m = MODE();
   const espInfo = ESP ? `<p class="small"><b>Cargado:</b> ${ESP.n} preguntas, ${ESP.nimg} con figura. Simulacros: ${ESP.sims.map(s => esc(s.id)).join(', ')}. En esta área: ${espSims(m).map(s => esc(s.id)).join(', ') || 'ninguno'}.</p><button class="btn sm red" data-act="espDel">Quitar mi banco de este teléfono</button>` : '<p class="small">Todavía no ha cargado su archivo.</p>';
@@ -628,6 +662,10 @@ const ACT = {
   discardNow: () => { closeModal(); sesClear(); render(); toast('Sesión descartada.'); },
   discardStart: () => { closeModal(); const p = window.__pendSes; window.__pendSes = null; sesClear(); if(p) startSession(...p); },
   closeM: () => closeModal(),
+  refOpen: d => { const r = REFM[d.v]; if(!r) return; modal(`<h3 style="margin-top:0">${esc(r.t)}</h3>${refBody(r)}${refBtns(r)}<button class="btn ghost full" style="margin-top:8px" data-act="closeM">Cerrar</button>`); },
+  startRef: d => { closeModal(); const r = REFM[d.v]; if(!r) return; const pool = d.w === 'm' ? refCites(r.id) : refCases(r.id);
+    startSession(d.w === 'm' ? groupBySit(adaptivePick(10, pool)) : pool.map(q => q.id), 'prac', { title: (d.w === 'm' ? 'Preguntas que citan: ' : 'Casos: ') + (r.sh || r.t) }); },
+  startRefAll: () => { const pool = QS.filter(q => (q.rf || []).length); startSession(groupBySit(adaptivePick(10, pool)), 'prac', { title: 'Referentes del MEN' }); },
   espDel: () => confirmSheet('¿Quitar su banco personal de este teléfono? Su avance se conserva, pero esas preguntas dejan de aparecer.', 'espDelNow'),
   espDelNow: async () => { closeModal(); await Store.del('esp', 'blobs'); ESP = null; ESPMSG = null; rebuildCatalog(); render(); toast('Banco personal quitado.'); },
   expDown: () => download('osyc-'+MODE()+'-avance-'+today()+'.json', backup()),
@@ -663,6 +701,6 @@ async function boot(){
   rebuildCatalog(); applyTheme(); parseHash(); render();
   if('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')){ navigator.serviceWorker.register('sw.js').catch(()=>{}); }
 }
-window.__OSYC = { ACT, CHG, S, M, espLoad, setMode, restore, backup, examPick, get QS(){ return QS; }, get QMAP(){ return QMAP; }, get SES(){ return SES; }, get PAUSED(){ return PAUSED; }, get ESP(){ return ESP; }, get route(){ return route; } };
+window.__OSYC = { ACT, CHG, S, M, espLoad, refsOf, setMode, restore, backup, examPick, get QS(){ return QS; }, get QMAP(){ return QMAP; }, get SES(){ return SES; }, get PAUSED(){ return PAUSED; }, get ESP(){ return ESP; }, get route(){ return route; } };
 boot();
 })();

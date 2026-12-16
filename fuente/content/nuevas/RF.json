@@ -1,0 +1,1064 @@
+[
+ {
+  "id": "RF-001",
+  "id_situacion": "RF-s01",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 31, evaluación de desempeño",
+  "situacion": "En una institución oficial de Paipa, la rectora termina la evaluación anual de desempeño del docente Hernán Rojas, nombrado en propiedad por el Decreto 1278 de 2002. En las ocho competencias funcionales obtuvo un promedio de 80 puntos. En las tres competencias comportamentales concertadas obtuvo 70, 60 y 44, con promedio de 58. Un compañero del comité de convivencia, que lleva veinte años en el colegio, le dice a Hernán que «con una competencia por debajo de 60 la evaluación completa queda no satisfactoria».",
+  "pregunta": "Según la ponderación y la escala de la Guía 31 del MEN, la calificación de Hernán y lo que sigue es…",
+  "opciones": {
+   "A": "73,4 puntos, satisfactorio, y el plan de desarrollo personal y profesional se centra en la competencia de 44 puntos",
+   "B": "58 puntos, no satisfactorio, porque el resultado lo determina el bloque con menor promedio, que es el comportamental",
+   "C": "69 puntos, satisfactorio, porque se promedian por igual las once competencias sin distinguir los dos tipos"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Funcionales pesan 70 % y comportamentales 30 %: 0,7 × 80 + 0,3 × 58 = 56 + 17,4 = 73,4, que está en el rango satisfactorio (60 a 89). La competencia con 44 va al plan de desarrollo",
+   "B": "La guía no toma el bloque más bajo como calificación: pondera los dos bloques. Una competencia baja no arrastra toda la evaluación a no satisfactoria",
+   "C": "Promediar las once competencias por igual ignora que la guía fija 70 % para las funcionales y 30 % para las comportamentales"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Regla inventada",
+   "C": "Ponderación omitida"
+  },
+  "justificacion": "**La regla.** La Guía 31 (2008) pondera las competencias funcionales con el 70 % y las comportamentales con el 30 %, y usa una escala de 1 a 100: sobresaliente de 90 a 100, satisfactorio de 60 a 89 y no satisfactorio de 1 a 59. Con el resultado se acuerda un plan de desarrollo personal y profesional, centrado en las competencias con menos de 60. **Interpretación.** Primero se obtiene el promedio de cada bloque y luego se pondera; una competencia baja se trabaja en el plan, no cambia la regla de cálculo. **En este caso.** 0,7 × 80 = 56; 0,3 × 58 = 17,4; total 73,4, satisfactorio. La competencia de 44 puntos va al plan de desarrollo. **Las trampas.** B convierte el bloque más bajo en la nota final; C promedia once competencias por igual (da 69). La antigüedad del compañero no cambia la norma.",
+  "recordatorio": "Evaluación anual del 1278: 70 % funcionales + 30 % comportamentales; lo que salga por debajo de 60 va al plan de desarrollo.",
+  "dificultad": 3,
+  "fuente": "Guía n.º 31 del MEN, 2008; cálculo verificado",
+  "v": true,
+  "referente": [
+   "g31"
+  ]
+ },
+ {
+  "id": "RF-002",
+  "id_situacion": "RF-s02",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 31, evaluación de desempeño",
+  "situacion": "En un colegio oficial de Duitama, la coordinadora académica Liliana Pérez, nombrada en propiedad por el Decreto 1278 de 2002 y con todo el año laborado, recibe un correo del rector: como él está sobrecargado con la jornada única, propone que este año la evalúe el docente con más antigüedad del área de Ciencias, que la conoce bien. Liliana responde que prefiere que la evalúe directamente la secretaría de educación, porque «los coordinadores son directivos».",
+  "pregunta": "De acuerdo con la Guía 31 del MEN, la evaluación anual de desempeño de Liliana corresponde…",
+  "opciones": {
+   "A": "a la secretaría de educación, porque los coordinadores son directivos docentes y a ellos los evalúa su superior en esa entidad",
+   "B": "al rector del establecimiento, porque la guía le asigna evaluar a los docentes y a los coordinadores de su institución",
+   "C": "al docente más antiguo del área, porque el rector puede delegar la evaluación en quien conozca mejor el trabajo de la coordinadora"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La guía reserva la evaluación por la secretaría para rectores y directores rurales; al coordinador lo evalúa el rector, aunque sea directivo docente",
+   "B": "El rector o director rural evalúa a docentes y coordinadores; los rectores y directores rurales son evaluados por su superior en la secretaría de educación",
+   "C": "La guía no prevé que un par docente evalúe a un directivo; la carga de trabajo del rector no cambia quién es el evaluador"
+  },
+  "tipo_por_opcion": {
+   "A": "Silla equivocada",
+   "B": "Correcta",
+   "C": "Delegación sin norma"
+  },
+  "justificacion": "**La regla.** Según la Guía 31, el rector o director rural evalúa a los docentes y a los coordinadores; a los rectores y directores rurales los evalúa su superior jerárquico en la secretaría de educación o el servidor que designe el nominador. **Interpretación.** Ser directivo docente no lleva por sí mismo la evaluación a la secretaría: lo que decide es el cargo. El coordinador está bajo la dirección del rector. **En este caso.** Liliana es coordinadora; la evalúa el rector, aunque esté ocupado. **Las trampas.** A aplica a la coordinadora la regla del rector; C inventa una delegación en un par docente. La jornada única es un dato de relleno.",
+  "recordatorio": "Al docente y al coordinador los evalúa el rector; al rector, su superior en la secretaría.",
+  "dificultad": 3,
+  "fuente": "Guía n.º 31 del MEN, 2008",
+  "v": true,
+  "referente": [
+   "g31"
+  ]
+ },
+ {
+  "id": "RF-003",
+  "id_situacion": "RF-s03",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 31, evaluación de desempeño",
+  "situacion": "Al iniciar el año en una institución de Sogamoso, el rector reúne a los docentes del Decreto 1278 de 2002 para la evaluación anual de desempeño. Entrega a cada uno un formato con las ocho competencias funcionales y cinco competencias comportamentales ya marcadas, «para que todos queden con las mismas y sea más fácil comparar». La docente Marcela Niño, de Matemáticas, le pide revisar ese punto antes de firmar.",
+  "pregunta": "Frente a la elección de competencias comportamentales, según la Guía 31 del MEN, el rector debe…",
+  "opciones": {
+   "A": "concertar con cada docente tres de las siete competencias comportamentales, porque la guía pide escogerlas de común acuerdo",
+   "B": "mantener las cinco que marcó para todos, porque la guía permite al evaluador fijarlas para garantizar comparaciones más justas",
+   "C": "evaluar las siete competencias comportamentales a todos los docentes, porque así se obtiene una valoración completa del año"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La guía define siete comportamentales y pide elegir tres por evaluado, de común acuerdo entre evaluador y evaluado",
+   "B": "La guía no deja al evaluador imponer las comportamentales ni fija cinco: son tres y se concertan con cada evaluado",
+   "C": "Evaluar las siete desconoce que la guía selecciona tres; la valoración «completa» no es lo que establece el instrumento"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Imposición",
+   "C": "Exceso"
+  },
+  "justificacion": "**La regla.** La Guía 31 establece siete competencias comportamentales comunes a docentes y directivos (compromiso social e institucional, iniciativa, orientación al logro, liderazgo, relaciones interpersonales y comunicación, trabajo en equipo, negociación y mediación) y pide escoger tres por evaluado, de común acuerdo con el evaluador. Pesan el 30 % de la evaluación. **Interpretación.** La concertación es parte del proceso: el evaluado conoce desde el inicio sobre qué se le evaluará. **En este caso.** El rector impuso cinco iguales para todos; debe concertar tres con cada docente. **Las trampas.** B convierte la comparación entre docentes en justificación para imponer; C evalúa las siete, que no es lo que dice el instrumento. Que Marcela sea de Matemáticas no importa.",
+  "recordatorio": "Comportamentales: siete en la guía, tres por evaluado, siempre concertadas.",
+  "dificultad": 3,
+  "fuente": "Guía n.º 31 del MEN, 2008",
+  "v": true,
+  "referente": [
+   "g31"
+  ]
+ },
+ {
+  "id": "RF-004",
+  "id_situacion": "RF-s04",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 31, evaluación de desempeño",
+  "situacion": "A finales de noviembre, en un colegio oficial de Moniquirá, el rector va a calificar la evaluación anual del docente Álvaro Suárez, del Decreto 1278 de 2002. Durante el año no abrió la carpeta de evidencias ni aplicó encuestas, y tiene solo las notas de una visita de aula hecha la semana pasada, en la que el grupo estuvo inquieto porque había simulacro de evacuación. Quiere calificar hoy mismo con esa visita.",
+  "pregunta": "Según la Guía 31 del MEN, la forma correcta de valorar el desempeño de Álvaro es…",
+  "opciones": {
+   "A": "con la visita de aula, porque es la evidencia más directa y la guía deja al rector escoger una sola fuente para calificar",
+   "B": "aplazar la calificación al año siguiente y sumar las dos vigencias, porque este año no se recogieron evidencias suficientes",
+   "C": "con las evidencias reunidas durante el año en la carpeta y con los instrumentos de apoyo, porque la evaluación es continua"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Una sola visita, además en un día atípico, no es una base suficiente; la guía exige evidencias del año y varios instrumentos",
+   "B": "La guía no prevé sumar dos años: la evaluación es anual. La falta de evidencias se corrige recogiéndolas, no aplazando",
+   "C": "La guía organiza la evaluación con carpeta de evidencias, tabla resumen e instrumentos como encuestas y pautas de observación, a lo largo del año"
+  },
+  "tipo_por_opcion": {
+   "A": "Evidencia insuficiente",
+   "B": "Plazo inventado",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La Guía 31 plantea la evaluación anual como un proceso continuo basado en evidencias: carpeta de evidencias con su tabla resumen, instrumentos de apoyo (encuestas, pautas de observación, entrevistas) y protocolo de evaluación. **Interpretación.** La calificación se sustenta en lo que se recoge durante el año, no en un momento aislado. **En este caso.** El rector solo tiene una visita en un día de simulacro; debe sustentar la valoración en las evidencias del periodo y completar la carpeta con el docente. **Las trampas.** A presenta una visita aislada como evidencia suficiente; B inventa una evaluación bianual. El simulacro de evacuación es un dato de relleno que muestra por qué una sola visita es poco representativa.",
+  "recordatorio": "Sin evidencias del año no hay evaluación anual bien hecha: carpeta, instrumentos y seguimiento.",
+  "dificultad": 3,
+  "fuente": "Guía n.º 31 del MEN, 2008; página del MEN sobre evaluación anual de desempeño (2026)",
+  "v": true,
+  "referente": [
+   "g31"
+  ]
+ },
+ {
+  "id": "RF-005",
+  "id_situacion": "RF-s05",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 34, mejoramiento institucional",
+  "situacion": "En la autoevaluación institucional de un colegio de Garagoa, el equipo de gestión revisa el proceso «clima escolar». Encuentra que hay acciones planeadas y articuladas (bienvenida a estudiantes nuevos, mesas de diálogo por grado y un buzón de sugerencias), que docentes, estudiantes y familias las conocen y participan en ellas, pero que nunca se han medido sus resultados ni se han ajustado desde que empezaron hace dos años. La orientadora propone calificarlo con el nivel más alto «porque funciona bien».",
+  "pregunta": "Según la escala de autoevaluación de la Guía 34 del MEN, el proceso debe valorarse en…",
+  "opciones": {
+   "A": "mejoramiento continuo, porque las acciones funcionan, están articuladas y la comunidad participa activamente en ellas",
+   "B": "apropiación, porque las acciones están articuladas y la comunidad las conoce, pero no se evalúan ni se ajustan con periodicidad",
+   "C": "pertinencia, porque aunque existen acciones planeadas, todavía no han logrado que la comunidad las reconozca como algo propio"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El nivel 4 exige que los procesos se evalúen periódicamente para ajustarlos; aquí nunca se han medido ni ajustado",
+   "B": "Apropiación (nivel 3) describe acciones articuladas y conocidas por la comunidad; el paso a mejoramiento continuo requiere evaluación periódica",
+   "C": "Pertinencia (nivel 2) corresponde a principios de planeación sin apropiación; el caso dice que la comunidad conoce y participa"
+  },
+  "tipo_por_opcion": {
+   "A": "Nivel inflado",
+   "B": "Correcta",
+   "C": "Nivel subestimado"
+  },
+  "justificacion": "**La regla.** La Guía 34 (2008) valora cada proceso en cuatro niveles: existencia (incipiente o desordenado), pertinencia (principios de planeación y articulación), apropiación (acciones articuladas y conocidas por la comunidad) y mejoramiento continuo (procesos consolidados que se evalúan periódicamente para ajustarlos). **Interpretación.** Lo que separa el nivel 3 del 4 no es que «funcione», sino que haya evaluación y ajuste sistemáticos. **En este caso.** Las acciones están articuladas y la comunidad participa, pero nunca se han medido: apropiación. **Las trampas.** A confunde buen funcionamiento con mejoramiento continuo; C subestima un proceso que la comunidad ya conoce. Los dos años de funcionamiento no cambian el nivel.",
+  "recordatorio": "Mejoramiento continuo = consolidado + evaluado y ajustado con periodicidad.",
+  "dificultad": 3,
+  "fuente": "Guía n.º 34 del MEN, 2008",
+  "v": true,
+  "referente": [
+   "g34"
+  ]
+ },
+ {
+  "id": "RF-006",
+  "id_situacion": "RF-s06",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 34, mejoramiento institucional",
+  "situacion": "En una institución de Chiquinquirá, el rector reparte entre las áreas de gestión de la Guía 34 los hallazgos de la autoevaluación. Tres hallazgos quedan sin asignar: el inventario de tabletas sin mantenimiento preventivo, la falta de un protocolo para atender a estudiantes con discapacidad que llegan a mitad de año y la ausencia de un plan escolar de gestión del riesgo. El coordinador propone ponerlos todos en gestión académica, «porque afectan las clases».",
+  "pregunta": "Según la estructura de la Guía 34 del MEN (versión 2008), la ubicación correcta de los tres hallazgos es…",
+  "opciones": {
+   "A": "gestión académica para los tres, porque el proceso «gestión de aula» abarca todo lo que afecta el desarrollo diario de las clases",
+   "B": "gestión administrativa y financiera para las tabletas; gestión de la comunidad para la inclusión y para la prevención de riesgos",
+   "C": "gestión directiva para los tres, porque el rector responde por el horizonte institucional y por los riesgos del colegio"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Que algo afecte las clases no lo vuelve gestión académica; la guía tiene procesos propios para recursos, inclusión y riesgos",
+   "B": "Administración de la planta física y de los recursos es gestión administrativa y financiera; inclusión y prevención de riesgos son procesos de la gestión de la comunidad",
+   "C": "La responsabilidad final del rector no ubica los procesos en la gestión directiva; cada proceso tiene su área en la guía"
+  },
+  "tipo_por_opcion": {
+   "A": "Silla equivocada",
+   "B": "Correcta",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** La Guía 34 (2008) organiza los procesos en cuatro áreas. La gestión administrativa y financiera incluye la administración de la planta física y de los recursos; la gestión de la comunidad incluye inclusión, proyección a la comunidad, participación y convivencia, y prevención de riesgos. **Interpretación.** El área se define por la naturaleza del proceso, no por quién sufre sus efectos ni por quién responde al final. **En este caso.** Tabletas: administrativa y financiera. Protocolo de inclusión y plan de riesgo: gestión de la comunidad. **Las trampas.** A usa el efecto en las clases como criterio; C usa la responsabilidad del rector. Ambas razones suenan bien, pero no son las de la guía.",
+  "recordatorio": "Recursos y planta física: administrativa. Inclusión y prevención de riesgos: comunidad.",
+  "dificultad": 3,
+  "fuente": "Guía n.º 34 del MEN, 2008",
+  "v": true,
+  "referente": [
+   "g34"
+  ]
+ },
+ {
+  "id": "RF-007",
+  "id_situacion": "RF-s07",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 34, mejoramiento institucional",
+  "situacion": "Terminada la autoevaluación de un colegio rural de Ventaquemada, el equipo identificó como oportunidad de mejoramiento la baja comprensión lectora en básica secundaria. El rector, entusiasmado, quiere arrancar al día siguiente con tres actividades: una feria del libro, una hora diaria de lectura y un concurso de cuento, y deja «para más adelante» escribir lo demás del plan. La docente de Lenguaje recuerda que en marzo hay pruebas externas.",
+  "pregunta": "Siguiendo la ruta de la Guía 34 del MEN, antes de ejecutar las actividades el colegio debe…",
+  "opciones": {
+   "A": "ejecutar ya las actividades y luego evaluar su efecto con las pruebas externas, porque el seguimiento es la tercera etapa de la ruta",
+   "B": "repetir la autoevaluación con encuestas a las familias, porque solo con nuevos datos se justifica destinar tiempo a la lectura",
+   "C": "formular objetivos, metas e indicadores, y luego definir actividades, responsables, cronograma y recursos, y divulgar el plan"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Saltar a las actividades deja el seguimiento sin metas ni indicadores contra los cuales medir",
+   "B": "La autoevaluación ya identificó la oportunidad de mejoramiento; repetirla no es el paso que sigue en la ruta",
+   "C": "La segunda etapa de la ruta, el plan de mejoramiento, empieza por objetivos, metas e indicadores y luego fija actividades, responsables, cronograma, recursos y divulgación"
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Paso repetido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La Guía 34 propone tres etapas: autoevaluación, elaboración del plan de mejoramiento y seguimiento. La elaboración del plan incluye formular objetivos, metas e indicadores; definir actividades y responsables; elaborar el cronograma; definir recursos y divulgar el plan. **Interpretación.** Sin metas e indicadores no hay forma de saber si las actividades mejoraron algo. **En este caso.** La oportunidad ya está identificada; ahora toca construir el plan antes de ejecutar. **Las trampas.** A salta del diagnóstico a la acción; B repite una etapa ya cumplida. Las pruebas de marzo podrían ser un indicador, pero solo si el plan lo define.",
+  "recordatorio": "Autoevaluación → objetivos, metas e indicadores → actividades → seguimiento.",
+  "dificultad": 3,
+  "fuente": "Guía n.º 34 del MEN, 2008",
+  "v": true,
+  "referente": [
+   "g34"
+  ]
+ },
+ {
+  "id": "RF-008",
+  "id_situacion": "RF-s08",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 49, convivencia escolar",
+  "situacion": "En un colegio de Tunja, la docente Carolina Ruiz descubre que desde hace tres semanas un grupo de estudiantes de 8.° publica todos los días memes burlones sobre un compañero en un chat del curso. El estudiante no tiene lesiones, pero ha faltado a clase y dice que no quiere volver. Uno de los estudiantes del grupo es hijo de un concejal. El director de grupo sugiere hablar con los implicados en el salón y cerrar el tema «para no hacer escándalo».",
+  "pregunta": "De acuerdo con el Decreto 1965 de 2013, la situación y la actuación que corresponde son…",
+  "opciones": {
+   "A": "tipo I: reunir de inmediato a las partes, mediar y dejar constancia, porque no hay lesiones físicas ni incapacidad",
+   "B": "tipo III: informar de inmediato a la Policía Nacional, porque el ciberacoso siempre es un delito que excede al colegio",
+   "C": "tipo II: informar de inmediato a los acudientes, proteger al afectado y activar el protocolo con el comité escolar de convivencia"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "No es esporádica: es sistemática y repetida durante tres semanas, lo que la saca del tipo I aunque no haya lesiones",
+   "B": "El ciberacoso que no constituye delito es tipo II; el tipo III es para presuntos delitos, no para todo ciberacoso",
+   "C": "Ciberacoso repetido que no es delito es tipo II: se informa de inmediato a padres o acudientes, se adoptan medidas de protección y lo lidera el presidente del comité"
+  },
+  "tipo_por_opcion": {
+   "A": "Clasificación por daño físico",
+   "B": "Exageración",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El Decreto 1965 de 2013 (art. 40) clasifica como tipo II la agresión, el acoso o el ciberacoso que no son delito y que se presentan de forma repetida o sistemática o causan daño al cuerpo o a la salud sin incapacidad. El protocolo (art. 43) pide atención en salud si hay daño, informar de inmediato a padres o acudientes, medidas de protección, acciones restaurativas, acta y reporte en el sistema de información. **Interpretación.** La repetición basta para el tipo II; no hace falta lesión. **En este caso.** Tres semanas de publicaciones diarias: tipo II. **Las trampas.** A clasifica solo por el daño físico; B trata todo ciberacoso como delito. Que un implicado sea hijo de un concejal no cambia el protocolo.",
+  "recordatorio": "Repetido o sistemático, sin delito: tipo II, con acudientes informados y medidas de protección.",
+  "dificultad": 3,
+  "fuente": "Decreto 1965 de 2013, arts. 40 y 43; Guía n.º 49 del MEN",
+  "v": true,
+  "referente": [
+   "g49"
+  ]
+ },
+ {
+  "id": "RF-009",
+  "id_situacion": "RF-s09",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 49, convivencia escolar",
+  "situacion": "Una estudiante de 10.° de un colegio de Sogamoso le cuenta a su profesora de Biología que un hombre adulto que trabaja en la tienda escolar le hace tocamientos cuando ella va sola. Le pide que no le diga a nadie, porque tiene miedo de que la cambien de colegio. La profesora piensa citar a la estudiante y al tendero a una reunión de conciliación con la orientadora, ya que el tendero lleva quince años en la institución.",
+  "pregunta": "Según el protocolo del Decreto 1965 de 2013, la actuación adecuada es…",
+  "opciones": {
+   "A": "informar al presidente del comité de convivencia para que avise de inmediato a la Policía Nacional y se informe a los acudientes",
+   "B": "convocar la conciliación con la orientadora, porque permite escuchar a ambas partes antes de acusar a un trabajador con tanta antigüedad",
+   "C": "guardar reserva como pidió la estudiante y vigilar la tienda, porque revelar el caso sin su permiso podría causarle un daño mayor"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Un presunto delito contra la libertad, integridad y formación sexual es tipo III: el presidente del comité informa de inmediato a la Policía Nacional y a los acudientes, y se adoptan medidas de protección",
+   "B": "En un tipo III no procede la conciliación con el presunto agresor; además expone a la víctima",
+   "C": "La confidencialidad protege a la víctima frente a terceros, pero no autoriza a ocultar un presunto delito ni a omitir el protocolo"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Mediación indebida",
+   "C": "Omisión"
+  },
+  "justificacion": "**La regla.** El Decreto 1965 de 2013 (art. 40) define como tipo III las situaciones que pueden ser delitos contra la libertad, integridad y formación sexual u otros delitos. El protocolo (art. 44) pide atención en salud si hay daño, informar a padres o acudientes y que el presidente del comité escolar de convivencia ponga la situación de inmediato en conocimiento de la Policía Nacional; luego se cita al comité y se adoptan medidas de protección. **Interpretación.** En el tipo III el colegio no decide la responsabilidad: activa a la autoridad. **En este caso.** Tocamientos de un adulto: presunto delito sexual, tipo III. **Las trampas.** B propone mediar con el agresor; C confunde reserva con silencio. La antigüedad del tendero no cambia nada.",
+  "recordatorio": "Presunto delito, en especial sexual: tipo III, Policía de inmediato, nunca conciliación.",
+  "dificultad": 3,
+  "fuente": "Decreto 1965 de 2013, arts. 40 y 44; Guía n.º 49 del MEN",
+  "v": true,
+  "referente": [
+   "g49"
+  ]
+ },
+ {
+  "id": "RF-010",
+  "id_situacion": "RF-s10",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 49, convivencia escolar",
+  "situacion": "En el descanso, en un colegio de Samacá, dos estudiantes de 6.° discuten por un balón y se empujan una sola vez. Ninguno se lastima y nunca habían tenido problemas. El coordinador quiere reportarlo de inmediato al comité escolar de convivencia y llamar a la Policía de Infancia y Adolescencia «para que aprendan». La docente que vigilaba el patio fue quien separó a los estudiantes.",
+  "pregunta": "Según el Decreto 1965 de 2013, la actuación que corresponde es…",
+  "opciones": {
+   "A": "reportar el caso al comité escolar de convivencia para que defina sanciones, porque todo empujón es una agresión física",
+   "B": "reunir de inmediato a los dos estudiantes, mediar de forma pedagógica, acordar una solución y dejar constancia, con seguimiento",
+   "C": "llamar a la Policía de Infancia y Adolescencia, porque el contacto físico entre estudiantes exige activar a las autoridades competentes"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Un conflicto esporádico sin daño es tipo I; el comité interviene si la solución no funciona, no como primer paso",
+   "B": "Es una situación tipo I: el protocolo pide reunir de inmediato a las partes, mediación pedagógica, solución justa, constancia y seguimiento",
+   "C": "La Policía se activa en el tipo III; un empujón único sin daño no es un presunto delito"
+  },
+  "tipo_por_opcion": {
+   "A": "Escalamiento indebido",
+   "B": "Correcta",
+   "C": "Exageración"
+  },
+  "justificacion": "**La regla.** El Decreto 1965 de 2013 (art. 40) define el tipo I como los conflictos manejados de forma inadecuada y las situaciones esporádicas que no causan daño al cuerpo ni a la salud. El protocolo (art. 42) pide reunir de inmediato a las partes, mediar pedagógicamente, fijar una solución equitativa, dejar constancia y hacer seguimiento; si no hay solución, se pasa a los protocolos de los artículos 43 o 44. **Interpretación.** Esporádico y sin daño es tipo I aunque haya contacto físico. **En este caso.** Un solo empujón, sin lesión y sin antecedentes. **Las trampas.** A y C escalan sin que la situación lo exija; el deseo de «dar ejemplo» no cambia la clasificación.",
+  "recordatorio": "Esporádico y sin daño: tipo I, mediación pedagógica y constancia.",
+  "dificultad": 3,
+  "fuente": "Decreto 1965 de 2013, arts. 40 y 42; Guía n.º 49 del MEN",
+  "v": true,
+  "referente": [
+   "g49"
+  ]
+ },
+ {
+  "id": "RF-011",
+  "id_situacion": "RF-s11",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 49, convivencia escolar",
+  "situacion": "El rector de una institución de Villa de Leyva decide actualizar el manual de convivencia para incluir el uso del celular. Redacta él mismo el texto en vacaciones, lo publica en la página web y anuncia que empieza a regir al inicio de clases. Una madre de familia del consejo de padres reclama que nadie fue consultado. El rector responde que «el manual es un reglamento y los reglamentos los expide el rector».",
+  "pregunta": "De acuerdo con la Ley 115 de 1994 y el Decreto 1965 de 2013, la actualización del manual debe…",
+  "opciones": {
+   "A": "construirse con la comunidad educativa bajo la coordinación del comité escolar de convivencia y adoptarse por el consejo directivo",
+   "B": "expedirse por resolución rectoral y socializarse después con las familias, porque el rector representa legalmente al establecimiento",
+   "C": "aprobarse por la asamblea de padres de familia, porque las normas sobre el celular afectan sobre todo la vida en el hogar"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El Decreto 1965 (art. 29) pide construir el manual con la comunidad bajo la coordinación del comité, y la Ley 115 (art. 144) da al consejo directivo la función de adoptar el reglamento",
+   "B": "Representar al establecimiento no le da al rector la adopción del manual; socializar después no reemplaza la participación",
+   "C": "La asamblea de padres no es el órgano que adopta el manual; el consejo directivo lo adopta, con participación de toda la comunidad"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Órgano equivocado",
+   "C": "Órgano equivocado"
+  },
+  "justificacion": "**La regla.** El manual de convivencia es parte del PEI (Decreto 1860, art. 17). El Decreto 1965 de 2013 (art. 29, parágrafo 2) dispone que la comunidad educativa lo construya bajo la coordinación del comité escolar de convivencia, y la Ley 115 (art. 144) asigna al consejo directivo adoptar el reglamento de la institución. **Interpretación.** El rector participa y lidera, pero no expide solo el manual. **En este caso.** Hay que abrir la construcción con la comunidad, coordinarla desde el comité y llevarla al consejo directivo. **Las trampas.** B confunde representación legal con competencia para adoptar; C asigna la decisión a un órgano que no la tiene. Que el tema sea el celular no cambia el procedimiento.",
+  "recordatorio": "Manual de convivencia: lo construye la comunidad, lo coordina el comité, lo adopta el consejo directivo.",
+  "dificultad": 3,
+  "fuente": "Decreto 1965 de 2013, art. 29; Ley 115 de 1994, arts. 87 y 144; Decreto 1860 de 1994, art. 17",
+  "v": true,
+  "referente": [
+   "g49"
+  ]
+ },
+ {
+  "id": "RF-012",
+  "id_situacion": "RF-s12",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 59, gestión del riesgo",
+  "situacion": "En un colegio de Soatá, ubicado junto a una ladera con antecedentes de deslizamientos, el rector muestra con orgullo el plan escolar de gestión del riesgo: rutas de evacuación señalizadas, brigadas de primeros auxilios y dos simulacros al año. No hay mapa de riesgos ni registro de eventos pasados, y el tema no aparece en el PEI ni en ninguna área. La docente de Ciencias, que dirige el PRAE, ofrece ayudar.",
+  "pregunta": "De acuerdo con los lineamientos de la Guía 59 del MEN y la Ley 1523 de 2012, lo que le falta al plan es…",
+  "opciones": {
+   "A": "más simulacros y brigadas mejor dotadas, porque el manejo de la emergencia es la parte central de un plan escolar de gestión del riesgo",
+   "B": "contratar un estudio técnico de la ladera, porque el colegio no puede elaborar el plan sin un concepto geotécnico previo",
+   "C": "conocer el riesgo con mapa y registro de eventos y reducirlo con acciones formativas y curriculares, articuladas al PEI y al PRAE"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Simulacros y brigadas son manejo de desastres; el plan necesita también conocimiento y reducción del riesgo",
+   "B": "Los lineamientos piden que la comunidad caracterice el riesgo con sus herramientas; esperar un estudio externo deja sin plan al colegio",
+   "C": "La gestión del riesgo tiene tres procesos: conocimiento, reducción y manejo. Al plan le faltan los dos primeros y su articulación con el PEI y el PRAE"
+  },
+  "tipo_por_opcion": {
+   "A": "Parte por el todo",
+   "B": "Condición inventada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los lineamientos de la Guía 59 retoman los tres procesos de la Ley 1523 de 2012: conocimiento del riesgo, reducción del riesgo y manejo de desastres. Proponen herramientas como la línea del tiempo, el mapa de riesgos y la matriz de escenarios, y piden articular el plan con el PEI, el plan de mejoramiento y el PRAE. **Interpretación.** Un plan que solo prepara la evacuación cubre un proceso de tres. **En este caso.** Falta caracterizar el riesgo de la ladera y reducirlo desde lo pedagógico. **Las trampas.** A refuerza lo que ya existe; B convierte un apoyo técnico en requisito previo. Que la docente dirija el PRAE es la pista de la articulación.",
+  "recordatorio": "Plan escolar de riesgo = conocer, reducir y manejar, dentro del PEI.",
+  "dificultad": 3,
+  "fuente": "Lineamientos para planes escolares de gestión del riesgo (Guía n.º 59 del MEN); Ley 1523 de 2012",
+  "v": true,
+  "referente": [
+   "g59",
+   "pei"
+  ]
+ },
+ {
+  "id": "RF-013",
+  "id_situacion": "RF-s13",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Guía 59, gestión del riesgo",
+  "situacion": "Una nueva rectora llega a una institución de Paz de Río que ya tiene un plan de emergencias de 2019, con brigadas y rutas, aunque desactualizado. Para cumplir con los lineamientos del Ministerio sobre planes escolares de gestión del riesgo, el contratista de la alcaldía le propone archivar ese documento y reemplazarlo por uno nuevo que él mismo redactará en dos semanas, sin reuniones «para no quitar tiempo de clase».",
+  "pregunta": "Según los lineamientos de la Guía 59 del MEN, la rectora debe…",
+  "opciones": {
+   "A": "aceptar el documento del contratista, porque la alcaldía tiene la competencia técnica y así se cumple más rápido con el Ministerio",
+   "B": "enriquecer el plan existente con un equipo de directivos, docentes, estudiantes y familias, e incluirlo en el plan de mejoramiento",
+   "C": "actualizar solo las fechas y los responsables del plan de 2019, porque los lineamientos se refieren únicamente a las brigadas"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Un documento hecho por un tercero sin participación contradice el carácter participativo del plan y su articulación con la vida escolar",
+   "B": "Los lineamientos piden enriquecer el plan de emergencias que ya existe, con participación de la comunidad, e institucionalizarlo en el plan de mejoramiento",
+   "C": "Cambiar fechas y nombres no incorpora el conocimiento ni la reducción del riesgo que piden los lineamientos"
+  },
+  "tipo_por_opcion": {
+   "A": "Participación omitida",
+   "B": "Correcta",
+   "C": "Actualización superficial"
+  },
+  "justificacion": "**La regla.** Los lineamientos de la Guía 59 presentan el plan escolar de gestión del riesgo como una herramienta de planeación participativa. Señalan que la mayoría de colegios ya tienen plan de emergencias, que debe enriquecerse y no reemplazarse, y proponen un equipo con directivos, docentes, administrativos, estudiantes, familias y organizaciones del entorno, con el plan incluido en el plan de mejoramiento. **Interpretación.** La rapidez no reemplaza la participación ni la articulación. **En este caso.** La rectora debe partir del plan de 2019 y construir con la comunidad. **Las trampas.** A cambia participación por rapidez; C reduce el plan a una actualización de forma.",
+  "recordatorio": "El plan de riesgo se construye con la comunidad y se suma a lo que ya existe.",
+  "dificultad": 3,
+  "fuente": "Lineamientos para planes escolares de gestión del riesgo (Guía n.º 59 del MEN)",
+  "v": true,
+  "referente": [
+   "g59",
+   "g34"
+  ]
+ },
+ {
+  "id": "RF-014",
+  "id_situacion": "RF-s14",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Estándares Básicos de Competencias",
+  "situacion": "En grado 7.° de un colegio de Tibasosa, el profesor Javier Molina propone esta actividad: los estudiantes lanzan dos dados 60 veces, registran la suma en una tabla de frecuencias, comparan lo obtenido con lo que esperaban y construyen un diagrama para predecir qué suma saldrá más en 600 lanzamientos. Luego explican por escrito su predicción. El coordinador dice que es pensamiento numérico, «porque se suman números».",
+  "pregunta": "Según los Estándares Básicos de Competencias en Matemáticas, la actividad trabaja principalmente…",
+  "opciones": {
+   "A": "el pensamiento numérico y el proceso de formular, comparar y ejercitar procedimientos, porque los estudiantes suman los puntos de los dados",
+   "B": "el pensamiento variacional y el proceso de razonar, porque la suma de los dados cambia en cada lanzamiento",
+   "C": "el pensamiento aleatorio y sistemas de datos, con los procesos de modelar y comunicar, porque predicen y explican con datos"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Sumar los puntos es un paso menor; el objeto de la actividad son los datos, la frecuencia y la predicción",
+   "B": "Que un resultado cambie no lo vuelve variacional: el pensamiento variacional estudia cómo cambia una cantidad en relación con otra",
+   "C": "Registrar frecuencias, comparar con lo esperado y predecir es pensamiento aleatorio; construir el diagrama para predecir es modelar, y explicar por escrito es comunicar"
+  },
+  "tipo_por_opcion": {
+   "A": "Rasgo superficial",
+   "B": "Confusión de pensamientos",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los Estándares de Matemáticas se organizan en cinco pensamientos (numérico, espacial, métrico, aleatorio y variacional, cada uno con sus sistemas) y cinco procesos generales (formular y resolver problemas; modelar; comunicar; razonar; y formular, comparar y ejercitar procedimientos y algoritmos). **Interpretación.** El pensamiento se identifica por el objeto central de la actividad, no por la operación que aparece de paso. **En este caso.** Frecuencias, comparación con lo esperado y predicción: aleatorio; el diagrama para predecir es modelar y la explicación escrita es comunicar. **Las trampas.** A se queda con la suma; B confunde variabilidad del azar con variación funcional.",
+  "recordatorio": "El pensamiento lo define el objeto central de la tarea, no la operación que aparece de paso.",
+  "dificultad": 3,
+  "fuente": "Estándares Básicos de Competencias en Matemáticas, MEN, 2006",
+  "v": true,
+  "referente": [
+   "ebc"
+  ]
+ },
+ {
+  "id": "RF-015",
+  "id_situacion": "RF-s15",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Estándares Básicos de Competencias",
+  "situacion": "En grado 9.° de un colegio de Nobsa, la profesora Diana Vargas pide a sus estudiantes averiguar de qué depende el tiempo que tarda un péndulo en ir y volver. Ellos plantean hipótesis, deciden qué variable cambiar y cuáles mantener fijas, miden con cronómetro, registran los datos en tablas y comparan sus conclusiones con las de otros grupos. El tema es de física, y la rectora pregunta en qué columna de los estándares se ubica principalmente la actividad.",
+  "pregunta": "Según los Estándares Básicos de Competencias en Ciencias Naturales, la actividad desarrolla sobre todo…",
+  "opciones": {
+   "A": "«…me aproximo al conocimiento como científico natural», porque lo central es plantear hipótesis, controlar variables y medir",
+   "B": "«…manejo conocimientos propios de las ciencias naturales», en entorno físico, porque el péndulo es un tema clásico de la mecánica y la física",
+   "C": "«…desarrollo compromisos personales y sociales», porque los estudiantes trabajan en grupo y comparan conclusiones"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La primera columna reúne las acciones de indagación: preguntar, formular hipótesis, diseñar experimentos, medir, registrar, analizar y comunicar",
+   "B": "El tema es del entorno físico, pero la actividad no se centra en un concepto sino en el proceso de indagación",
+   "C": "El trabajo en grupo aparece, pero es secundario frente al diseño experimental, que ocupa toda la actividad"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Tema por proceso",
+   "C": "Rasgo secundario"
+  },
+  "justificacion": "**La regla.** Los Estándares de Ciencias Naturales se organizan en tres columnas: «…me aproximo al conocimiento como científico(a) natural», «…manejo conocimientos propios de las ciencias naturales» (entorno vivo, entorno físico y ciencia, tecnología y sociedad) y «…desarrollo compromisos personales y sociales». **Interpretación.** La columna la decide la acción principal de los estudiantes, no el tema. **En este caso.** Hipótesis, control de variables, medición, registro y análisis: primera columna. **Las trampas.** B confunde el tema (entorno físico) con lo que se hace; C toma el trabajo en grupo, que es un rasgo secundario. La pregunta de la rectora es de relleno.",
+  "recordatorio": "En los estándares de Ciencias manda la acción: indagar es la primera columna aunque el tema sea físico.",
+  "dificultad": 3,
+  "fuente": "Estándares Básicos de Competencias en Ciencias Naturales (Guía n.º 7 del MEN y compilación de 2006)",
+  "v": true,
+  "referente": [
+   "ebc"
+  ]
+ },
+ {
+  "id": "RF-016",
+  "id_situacion": "RF-s16",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Estándares Básicos de Competencias",
+  "situacion": "En la reunión de área de un colegio de Paipa, el docente nuevo de Matemáticas de 8.°, Ricardo León, propone planear el año solo con los Estándares «del grado octavo» y dejar los DBA para primaria, «porque los DBA son para niños pequeños». La jefa de área tiene a mano los Estándares Básicos de Competencias y los Derechos Básicos de Aprendizaje, versión 2, de Matemáticas.",
+  "pregunta": "De acuerdo con esos referentes del MEN, la planeación de Ricardo debe…",
+  "opciones": {
+   "A": "tomar los estándares del grupo 8.° y 9.° y los DBA de 8.° en el plan de área, porque unos van por grupos de grados y otros por grado",
+   "B": "tomar solo los DBA de grado 8.°, porque desde 2016 reemplazaron a los estándares y son el único referente vigente para planear",
+   "C": "tomar solo los estándares de grado 8.°, porque los estándares se definen grado por grado y los DBA llegan únicamente hasta el grado quinto"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Los estándares se agrupan por conjuntos de grados (8.° y 9.°) y los DBA de Matemáticas, versión 2, van de 1.° a 11.°; se articulan en el plan de área",
+   "B": "Los DBA guardan coherencia con los estándares y los lineamientos; no los reemplazan",
+   "C": "No hay estándares «del grado 8.°» sueltos, sino del grupo 8.° y 9.°, y los DBA de Matemáticas llegan hasta 11.°"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Sustitución inventada",
+   "C": "Doble error"
+  },
+  "justificacion": "**La regla.** Los Estándares Básicos de Competencias se agrupan por conjuntos de grados (1.° a 3.°, 4.° y 5.°, 6.° y 7.°, 8.° y 9.°, 10.° y 11.°). Los DBA de Matemáticas, versión 2 (2016), van de 1.° a 11.°, explicitan aprendizajes estructurantes por grado y se diseñaron en coherencia con los lineamientos y los estándares. **Interpretación.** Son referentes complementarios: los estándares dan la meta del grupo de grados y los DBA marcan la ruta grado a grado. **En este caso.** Ricardo debe usar los estándares de 8.° y 9.° y los DBA de 8.°. **Las trampas.** B convierte complemento en reemplazo; C inventa estándares por grado y limita los DBA a primaria.",
+  "recordatorio": "Estándares: por grupos de grados. DBA: por grado, de 1.° a 11.°. Se usan juntos.",
+  "dificultad": 3,
+  "fuente": "Estándares Básicos de Competencias, MEN, 2006; DBA Matemáticas versión 2, MEN, 2016",
+  "v": true,
+  "referente": [
+   "ebc",
+   "dba"
+  ]
+ },
+ {
+  "id": "RF-017",
+  "id_situacion": "RF-s17",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Derechos Básicos de Aprendizaje",
+  "situacion": "La rectora de un colegio de Guateque, para «modernizar el currículo», ordena que este año cada docente borre su plan de área y lo reemplace por la lista de DBA de su grado, copiados tal como vienen, con sus ejemplos como actividades obligatorias. El docente de Ciencias Naturales advierte que el PEI del colegio tiene énfasis agropecuario y que varios ejemplos no tienen que ver con la región.",
+  "pregunta": "Según el MEN, la decisión que mejor se ajusta a lo que son los DBA es…",
+  "opciones": {
+   "A": "reemplazar el plan de área por los DBA, porque son el currículo nacional que el Ministerio definió para cada grado y área",
+   "B": "no usar los DBA, porque el énfasis agropecuario del PEI le permite al colegio apartarse de los referentes nacionales",
+   "C": "articular los DBA con el plan de área y de aula dentro del PEI, adaptando los ejemplos al contexto agropecuario"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El MEN aclara que los DBA por sí solos no son una propuesta curricular; no reemplazan el plan de área",
+   "B": "La autonomía del PEI no autoriza ignorar los referentes nacionales; los DBA se articulan con el énfasis del colegio",
+   "C": "Los DBA deben articularse con los enfoques, metodologías y contextos de cada colegio, dentro de su PEI y sus planes de área y de aula; el ejemplo es ilustrativo"
+  },
+  "tipo_por_opcion": {
+   "A": "Sustitución",
+   "B": "Autonomía mal entendida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Según el MEN, los DBA explicitan los aprendizajes estructurantes de cada grado y área, en coherencia con los lineamientos y los estándares, y por sí solos no constituyen una propuesta curricular: se articulan con el PEI y con los planes de área y de aula. Cada DBA tiene enunciado, evidencias de aprendizaje y un ejemplo que las concreta. **Interpretación.** El enunciado y las evidencias orientan; el ejemplo se puede adaptar. **En este caso.** Hay que integrar los DBA al plan de área y llevar los ejemplos al contexto agropecuario. **Las trampas.** A convierte los DBA en currículo; B convierte la autonomía en excusa para ignorarlos. La palabra «modernizar» es de relleno.",
+  "recordatorio": "Los DBA no son un currículo: se articulan con el PEI y el plan de área, y su ejemplo se adapta.",
+  "dificultad": 3,
+  "fuente": "Colombia Aprende, colección DBA; DBA Ciencias Naturales versión 1 y Matemáticas versión 2, MEN, 2016",
+  "v": true,
+  "referente": [
+   "dba",
+   "pei"
+  ]
+ },
+ {
+  "id": "RF-018",
+  "id_situacion": "RF-s18",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Derechos Básicos de Aprendizaje",
+  "situacion": "En grado 6.° de un colegio de Santa Rosa de Viterbo, la profesora Nubia Castro trabaja el DBA 1 de Ciencias Naturales, sobre cómo los cuerpos se cargan eléctricamente y su relación con la atracción y la repulsión. Al planear la evaluación duda entre tres tareas. El colegio acaba de recibir un kit de circuitos con bombillos, pilas y cables, que el rector quiere ver usado esta semana.",
+  "pregunta": "La tarea que mejor recoge las evidencias de aprendizaje de ese DBA es…",
+  "opciones": {
+   "A": "armar un circuito en serie con pila y bombillo, y explicar por qué se enciende, aprovechando el kit que llegó al colegio",
+   "B": "frotar distintos materiales, predecir si se atraen o se repelen y explicar el resultado con cargas iguales o contrarias",
+   "C": "copiar y memorizar la definición de carga eléctrica y de electrón, y responder un cuestionario escrito sobre ellas"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Un circuito con pila trata la corriente eléctrica, no la carga por frotamiento ni la atracción y repulsión que pide este DBA",
+   "B": "Las evidencias del DBA son cargar cuerpos por frotamiento y contacto con distintos materiales e identificar si las cargas son iguales o contrarias por la atracción o repulsión",
+   "C": "Memorizar definiciones no muestra las evidencias del DBA, que piden hacer y explicar el fenómeno"
+  },
+  "tipo_por_opcion": {
+   "A": "Tema vecino",
+   "B": "Correcta",
+   "C": "Memoria sin desempeño"
+  },
+  "justificacion": "**La regla.** El DBA 1 de Ciencias Naturales de 6.° (versión 1, 2016) dice que el estudiante comprende cómo los cuerpos se cargan eléctricamente y asocia la carga con efectos de atracción y repulsión. Sus evidencias: usar frotamiento y contacto con distintos materiales para cargar un cuerpo, e identificar si las cargas son iguales o contrarias por los efectos que producen. **Interpretación.** Una tarea está alineada con un DBA si pone al estudiante a hacer lo que dicen sus evidencias. **En este caso.** Frotar, predecir y explicar con cargas iguales o contrarias es la tarea alineada. **Las trampas.** A se va a la corriente eléctrica, un tema vecino; C se queda en la memoria. Que el kit haya llegado no decide la evaluación.",
+  "recordatorio": "Una tarea se alinea con un DBA cuando el estudiante hace lo que piden sus evidencias.",
+  "dificultad": 3,
+  "fuente": "DBA Ciencias Naturales, versión 1, MEN, 2016, grado 6.°, DBA 1",
+  "v": true,
+  "referente": [
+   "dba"
+  ]
+ },
+ {
+  "id": "RF-019",
+  "id_situacion": "RF-s19",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Derechos Básicos de Aprendizaje",
+  "situacion": "En grado 7.° de un colegio de Aquitania, el profesor Óscar Patiño trabaja el DBA 1 de Matemáticas (versión 2), sobre comprender y resolver problemas con números racionales y sus operaciones en contextos escolares y fuera de la escuela. Planea tres actividades para la misma semana. Los estudiantes son en su mayoría hijos de cultivadores de cebolla, y en la vereda acaban de subir el precio del bulto.",
+  "pregunta": "La actividad más alineada con ese DBA es…",
+  "opciones": {
+   "A": "resolver cuarenta ejercicios de suma y multiplicación de fracciones con distinto denominador, sin contexto, para afianzar los algoritmos",
+   "B": "calcular el aumento porcentual del precio del bulto de cebolla, decidir si conviene vender ahora o esperar y justificar con números racionales",
+   "C": "contar los bultos vendidos en la vereda durante el mes y ordenarlos de mayor a menor, porque se trabaja con datos reales de la comunidad"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Los algoritmos sin contexto ejercitan procedimientos, pero el DBA pide comprender y resolver problemas en contextos",
+   "B": "Variaciones porcentuales y operaciones con racionales en un problema real de la comunidad, con una decisión justificada: es lo que pide el enunciado y sus evidencias",
+   "C": "Contar y ordenar bultos trabaja números naturales, no racionales; el contexto real no basta si no se usa el objeto del DBA"
+  },
+  "tipo_por_opcion": {
+   "A": "Algoritmo sin problema",
+   "B": "Correcta",
+   "C": "Contexto sin objeto"
+  },
+  "justificacion": "**La regla.** El DBA 1 de Matemáticas de 7.° (versión 2, 2016) dice que el estudiante comprende y resuelve problemas con números racionales y sus operaciones (suma, resta, multiplicación, división, potenciación y radicación) en contextos escolares y fuera de la escuela; entre sus evidencias está resolver problemas de variaciones porcentuales. **Interpretación.** Hacen falta las dos cosas: el objeto matemático del DBA y un problema en contexto. **En este caso.** El aumento porcentual del bulto, con una decisión justificada, cumple ambas. **Las trampas.** A tiene el objeto sin el problema; C tiene el contexto sin el objeto. El precio de la cebolla es el contexto útil, no un dato de relleno.",
+  "recordatorio": "Alineación con un DBA: objeto matemático correcto + problema en contexto.",
+  "dificultad": 3,
+  "fuente": "DBA Matemáticas, versión 2, MEN, 2016, grado 7.°, DBA 1",
+  "v": true,
+  "referente": [
+   "dba"
+  ]
+ },
+ {
+  "id": "RF-020",
+  "id_situacion": "RF-s20",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: Derechos Básicos de Aprendizaje",
+  "situacion": "En la jornada pedagógica de un colegio de Monguí, la coordinadora explica la estructura de los DBA. Un docente sostiene que el ejemplo de cada DBA es la «actividad oficial» que debe aplicarse igual en todo el país, y que las evidencias de aprendizaje son «temas» que se deben dictar en orden. Otro docente pregunta para qué sirven entonces las evidencias.",
+  "pregunta": "Según la estructura de los DBA definida por el MEN, la respuesta correcta para los docentes es…",
+  "opciones": {
+   "A": "el ejemplo es la actividad obligatoria y las evidencias son los temas del periodo, porque así se garantiza que todos enseñen lo mismo",
+   "B": "las evidencias son indicios que le muestran al docente si el estudiante está logrando el aprendizaje, y el ejemplo las concreta",
+   "C": "el enunciado es opcional y lo que se evalúa es el ejemplo, porque el ejemplo es la parte más concreta y fácil de verificar"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El ejemplo concreta las evidencias, pero no es una actividad obligatoria; las evidencias no son una lista de temas",
+   "B": "Cada DBA tiene enunciado, evidencias de aprendizaje (indicios para el docente) y un ejemplo que las concreta y complementa",
+   "C": "El enunciado es el aprendizaje estructurante; no es opcional. El ejemplo ilustra, no es lo que se evalúa"
+  },
+  "tipo_por_opcion": {
+   "A": "Rigidez inventada",
+   "B": "Correcta",
+   "C": "Inversión de partes"
+  },
+  "justificacion": "**La regla.** Según el MEN, cada DBA tiene tres elementos: el enunciado, que refiere el aprendizaje estructurante; las evidencias de aprendizaje, que son indicios que le muestran al docente si se está alcanzando; y el ejemplo, que concreta y complementa las evidencias. **Interpretación.** Las evidencias orientan la planeación y la evaluación; el ejemplo ilustra y puede adaptarse. **En este caso.** El docente confunde el ejemplo con una actividad obligatoria y las evidencias con temas. **Las trampas.** A da rigidez nacional a lo que es orientación; C invierte la importancia de las partes.",
+  "recordatorio": "DBA = enunciado (qué) + evidencias (cómo saber si se logra) + ejemplo (una ilustración).",
+  "dificultad": 3,
+  "fuente": "DBA Ciencias Naturales versión 1 y Matemáticas versión 2, MEN, 2016",
+  "v": true,
+  "referente": [
+   "dba"
+  ]
+ },
+ {
+  "id": "RF-021",
+  "id_situacion": "RF-s21",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: PEI y gobierno escolar",
+  "situacion": "El rector de una institución oficial de Ramiriquí reformó el PEI para incluir un énfasis en emprendimiento rural. Redactó el documento con la secretaria académica y lo adoptó mediante resolución rectoral firmada el mismo día. Dos docentes del consejo académico se enteraron por la página web. El rector explica que él es el representante legal y que «así se ahorra tiempo».",
+  "pregunta": "De acuerdo con el Decreto 1860 de 1994, la adopción de la reforma del PEI…",
+  "opciones": {
+   "A": "es válida, porque el rector como representante legal del establecimiento tiene la facultad de adoptar y reformar el PEI",
+   "B": "es válida si el rector la socializa con los padres en la siguiente reunión, porque así se garantiza la participación de la comunidad",
+   "C": "no es válida, porque el PEI se formula con los estamentos y lo adopta el consejo directivo, previa consulta al consejo académico"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "La representación legal no le da al rector la adopción del PEI; esa función es del consejo directivo",
+   "B": "Socializar después no reemplaza la deliberación previa ni la adopción por el órgano competente",
+   "C": "El art. 15 del Decreto 1860 fija la formulación y deliberación con los estamentos y la adopción por el consejo directivo, que consulta al consejo académico"
+  },
+  "tipo_por_opcion": {
+   "A": "Órgano equivocado",
+   "B": "Participación tardía",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El Decreto 1860 de 1994 (art. 15) reconoce autonomía al establecimiento para formular su PEI, con tres pasos: formulación y deliberación con los estamentos, adopción por el consejo directivo previa consulta al consejo académico, y trámite de modificaciones ante el rector siguiendo un procedimiento similar. La Ley 115 (art. 73) exige que el PEI se elabore con la comunidad educativa. **Interpretación.** El rector impulsa y ejecuta, pero no adopta solo. **En este caso.** La resolución rectoral salta la deliberación y la adopción por el consejo directivo. **Las trampas.** A confunde representación con competencia; B cambia deliberación previa por información posterior. El énfasis en emprendimiento puede ser bueno; el problema es el procedimiento.",
+  "recordatorio": "PEI: lo construye la comunidad, lo consulta el académico y lo adopta el directivo.",
+  "dificultad": 3,
+  "fuente": "Decreto 1860 de 1994, art. 15; Ley 115 de 1994, art. 73",
+  "v": true,
+  "referente": [
+   "pei"
+  ]
+ },
+ {
+  "id": "RF-022",
+  "id_situacion": "RF-s22",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: PEI y gobierno escolar",
+  "situacion": "La docente de Ciencias de un colegio de Tota quiere que el grado 10.° tenga una asignatura optativa de «Química del agua» relacionada con el lago de la región. Le pregunta al coordinador cómo hacerlo. Él responde que el plan de estudios lo fija el Ministerio de Educación para todo el país y que solo se puede pedir el cambio a la secretaría de educación. El año escolar empieza en tres meses.",
+  "pregunta": "Según la Ley 115 de 1994 y el Decreto 1860 de 1994, la docente debe…",
+  "opciones": {
+   "A": "presentarla al consejo académico, porque el colegio puede crear optativas en su PEI y ese órgano organiza el plan de estudios",
+   "B": "enviar la solicitud al Ministerio de Educación, porque el plan de estudios es nacional y solo el Ministerio puede agregar asignaturas",
+   "C": "incluirla directamente en su plan de aula sin consultar a nadie, porque la autonomía escolar es de cada docente en su asignatura"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La Ley 115 (art. 77) da autonomía para introducir optativas y adaptar áreas; el consejo académico organiza el plan de estudios (Decreto 1860, art. 24)",
+   "B": "El Ministerio da lineamientos, pero el plan de estudios lo organiza cada establecimiento dentro de su PEI",
+   "C": "La autonomía es del establecimiento, no de cada docente por separado; el plan de estudios se decide en las instancias del colegio"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Centralismo inventado",
+   "C": "Autonomía mal ubicada"
+  },
+  "justificacion": "**La regla.** La Ley 115 de 1994 (art. 77) reconoce autonomía a las instituciones para organizar las áreas, introducir asignaturas optativas y adaptar áreas a las necesidades regionales, siguiendo los lineamientos del Ministerio. El plan de estudios incluye áreas obligatorias y optativas (art. 79), y el consejo académico organiza el plan de estudios (Decreto 1860, art. 24). **Interpretación.** La autonomía es institucional y se ejerce por los órganos del gobierno escolar. **En este caso.** La propuesta va al consejo académico. **Las trampas.** B centraliza lo que la ley descentralizó; C individualiza lo que es institucional. Los tres meses dan tiempo para tramitarla.",
+  "recordatorio": "Optativas y plan de estudios: autonomía del colegio, por el consejo académico.",
+  "dificultad": 3,
+  "fuente": "Ley 115 de 1994, arts. 77 y 79; Decreto 1860 de 1994, art. 24",
+  "v": true,
+  "referente": [
+   "pei"
+  ]
+ },
+ {
+  "id": "RF-023",
+  "id_situacion": "RF-s23",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: PEI y gobierno escolar",
+  "situacion": "En un colegio de Iza, los docentes de Ciencias, Matemáticas y Sociales notan que la quebrada que pasa junto al colegio recibe aguas sin tratar. Quieren que los estudiantes de 8.° midan la calidad del agua durante un semestre, grafiquen los datos y presenten una propuesta a la junta de acción comunal. El coordinador sugiere que cada área haga «su parte» por separado para no complicar los horarios.",
+  "pregunta": "Según el Decreto 1860 de 1994, la mejor forma de organizar el trabajo es…",
+  "opciones": {
+   "A": "que cada área desarrolle por separado su parte del tema, porque el plan de estudios se organiza por áreas y asignaturas",
+   "B": "un proyecto pedagógico que integre las áreas para resolver un problema del entorno, con intensidad y duración definidas en el plan de estudios",
+   "C": "una actividad extracurricular voluntaria en la jornada contraria, porque los proyectos con la comunidad no hacen parte del plan de estudios"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Separar el trabajo pierde lo que el decreto busca con los proyectos pedagógicos: integrar conocimientos de varias áreas",
+   "B": "El art. 36 define los proyectos pedagógicos como actividades del plan de estudios que integran áreas para resolver problemas del entorno, con intensidad y duración en el plan",
+   "C": "Los proyectos pedagógicos son parte del plan de estudios, no actividades extracurriculares"
+  },
+  "tipo_por_opcion": {
+   "A": "Fragmentación",
+   "B": "Correcta",
+   "C": "Exclusión del plan"
+  },
+  "justificacion": "**La regla.** El Decreto 1860 de 1994 (art. 36) define el proyecto pedagógico como una actividad del plan de estudios que ejercita al estudiante en la solución de problemas cotidianos de su entorno, integrando conocimientos, habilidades, actitudes y valores de varias áreas; su intensidad horaria y duración se fijan en el plan de estudios. **Interpretación.** Un problema real que pide varias áreas es la situación típica de un proyecto pedagógico, como el PRAE. **En este caso.** Medir, graficar y proponer a la comunidad integra Ciencias, Matemáticas y Sociales. **Las trampas.** A fragmenta; C saca el proyecto del plan de estudios. Los horarios se resuelven en el plan, no son razón para separar.",
+  "recordatorio": "Problema real que pide varias áreas = proyecto pedagógico dentro del plan de estudios.",
+  "dificultad": 3,
+  "fuente": "Decreto 1860 de 1994, art. 36",
+  "v": true,
+  "referente": [
+   "pei"
+  ]
+ },
+ {
+  "id": "RF-024",
+  "id_situacion": "RF-s24",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: SIEE, Decreto 1290",
+  "situacion": "En marzo, durante el primer periodo, una estudiante de 4.° de un colegio de Cómbita muestra desempeños superiores en todas las áreas. Su docente y la madre quieren que pase a 5.°. El rector dice que basta con su firma en una resolución y que no hace falta acta, porque «es una buena noticia y no perjudica a nadie».",
+  "pregunta": "De acuerdo con el Decreto 1290 de 2009, la promoción anticipada procede así…",
+  "opciones": {
+   "A": "el rector la decide con resolución en cualquier periodo del año, porque la promoción anticipada es una facultad propia del rector",
+   "B": "el consejo académico la recomienda al consejo directivo con el consentimiento de los padres, y la decisión queda en acta y en el registro escolar",
+   "C": "la comisión de evaluación la aprueba al final del año escolar, porque solo con las notas de los cuatro periodos se demuestra el desempeño superior"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La decisión no es del rector solo y se hace durante el primer periodo, no en cualquier momento",
+   "B": "El art. 7 dice que en el primer periodo el consejo académico, con el consentimiento de los padres, recomienda al consejo directivo; la decisión queda en el acta de este y en el registro escolar",
+   "C": "La promoción anticipada es en el primer periodo, no al final del año"
+  },
+  "tipo_por_opcion": {
+   "A": "Órgano y plazo equivocados",
+   "B": "Correcta",
+   "C": "Plazo equivocado"
+  },
+  "justificacion": "**La regla.** El Decreto 1290 de 2009 (art. 7) dispone que durante el primer periodo del año escolar el consejo académico, previo consentimiento de los padres, recomiende ante el consejo directivo la promoción anticipada al grado siguiente del estudiante que demuestre un rendimiento superior. La decisión se consigna en el acta del consejo directivo y, si es positiva, en el registro escolar. **Interpretación.** Es una decisión de órganos colegiados, con un momento definido. **En este caso.** Marzo, primer periodo: el académico recomienda y el directivo decide. **Las trampas.** A da la decisión al rector; C la corre al final del año.",
+  "recordatorio": "Promoción anticipada: primer periodo, recomienda el académico, decide el directivo, con acta.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, art. 7",
+  "v": true,
+  "referente": [
+   "siee"
+  ]
+ },
+ {
+  "id": "RF-025",
+  "id_situacion": "RF-s25",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: SIEE, Decreto 1290",
+  "situacion": "En junio, el rector de un colegio de Saboyá decide que, desde el tercer periodo, la nota mínima aprobatoria del SIEE suba de 3,0 a 3,5 para «elevar la exigencia». Lo anuncia por circular a los padres el viernes y pide a los docentes aplicarlo desde el lunes. El SIEE fue aprobado en febrero por el consejo directivo y está incorporado al PEI.",
+  "pregunta": "Según el Decreto 1290 de 2009, la modificación del SIEE debe…",
+  "opciones": {
+   "A": "aplicarse desde el lunes, porque el rector es el responsable de la evaluación institucional y la circular informó a las familias",
+   "B": "aplicarse solo a los estudiantes nuevos, porque los antiguos tienen derecho a que se les mantengan las reglas de la matrícula",
+   "C": "seguir el mismo procedimiento de su creación: socialización, aprobación del consejo directivo con acta, incorporación al PEI y divulgación"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Una circular no reemplaza el procedimiento del art. 8: el SIEE lo aprueba el consejo directivo y se modifica de la misma forma",
+   "B": "El decreto no crea un régimen distinto para estudiantes antiguos; exige que toda modificación siga el procedimiento de creación",
+   "C": "El art. 8 dice que, cuando el establecimiento considere necesario modificar el SIEE, debe seguir el mismo procedimiento con el que lo creó"
+  },
+  "tipo_por_opcion": {
+   "A": "Atajo",
+   "B": "Regla inventada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El Decreto 1290 de 2009 (art. 8) fija los pasos para crear el SIEE: definirlo, socializarlo con la comunidad, aprobarlo en el consejo directivo con acta, incorporarlo al PEI, divulgar los procedimientos de reclamación e informar a los nuevos estudiantes, padres y docentes. Cuando se quiera modificar, se sigue el mismo procedimiento. Los padres tienen derecho a conocer el sistema desde el inicio del año (art. 14). **Interpretación.** El SIEE no se cambia por decisión unilateral. **En este caso.** El cambio de junio por circular no tiene validez. **Las trampas.** A da al rector un poder que el decreto no le da; B inventa una regla de transición. «Elevar la exigencia» es la motivación, no el procedimiento.",
+  "recordatorio": "El SIEE se modifica igual que se crea: con la comunidad y el consejo directivo.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, arts. 8 y 14",
+  "v": true,
+  "referente": [
+   "siee"
+  ]
+ },
+ {
+  "id": "RF-026",
+  "id_situacion": "RF-s26",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: SIEE, Decreto 1290",
+  "situacion": "Al cerrar el año en un colegio oficial de Chíquiza, un estudiante de 9.° no es promovido según los criterios del SIEE. Su acudiente solicita la matrícula para repetir el grado. El rector responde que «no hay cupo para repitentes» porque prefiere dar esos cupos a estudiantes que llegan de otra vereda, y le sugiere buscar otro colegio. El estudiante no tiene procesos disciplinarios.",
+  "pregunta": "De acuerdo con el Decreto 1290 de 2009, el colegio debe…",
+  "opciones": {
+   "A": "garantizarle el cupo para que siga su proceso formativo, porque no ser promovido no autoriza a sacarlo del colegio",
+   "B": "negarle el cupo si hay demanda de estudiantes nuevos, porque el colegio puede dar prioridad a quienes nunca han repetido",
+   "C": "condicionar el cupo a que apruebe un examen de suficiencia en enero, porque así se demuestra que puede repetir con éxito"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El art. 6 dice que, cuando un estudiante no es promovido, el establecimiento debe garantizarle en todos los casos el cupo para que continúe su proceso formativo",
+   "B": "El decreto no permite desplazar al repitente por estudiantes nuevos; la garantía de cupo es expresa",
+   "C": "El decreto no condiciona el cupo a un examen; la garantía es para continuar el proceso formativo"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Prioridad inventada",
+   "C": "Condición inventada"
+  },
+  "justificacion": "**La regla.** El Decreto 1290 de 2009 (art. 6) dispone que cada establecimiento defina sus criterios de promoción y que, cuando determine que un estudiante no puede ser promovido al grado siguiente, le garantice en todos los casos el cupo para que continúe con su proceso formativo. **Interpretación.** La no promoción es una consecuencia académica, no una causa para sacar al estudiante. **En este caso.** El colegio debe matricularlo para repetir 9.°. **Las trampas.** B inventa una prioridad; C inventa una condición. La falta de procesos disciplinarios es un dato de relleno.",
+  "recordatorio": "No promovido no es excluido: el colegio le garantiza el cupo.",
+  "dificultad": 3,
+  "fuente": "Decreto 1290 de 2009, art. 6",
+  "v": true,
+  "referente": [
+   "siee"
+  ]
+ },
+ {
+  "id": "RF-027",
+  "id_situacion": "RF-s27",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: DUA",
+  "situacion": "En grado 8.° de un colegio de Duitama, el profesor Andrés Gil va a enseñar el sistema circulatorio. En el grupo hay una estudiante sorda que usa lengua de señas con intérprete, un estudiante con dificultades de lectura sin diagnóstico y varios estudiantes que aprenden mejor con modelos. Él piensa dar la clase magistral de siempre y, «cuando llegue el diagnóstico», adaptar algo para quien lo necesite.",
+  "pregunta": "Según el Decreto 1421 de 2017, la planeación más ajustada al Diseño Universal para el Aprendizaje es…",
+  "opciones": {
+   "A": "mantener la clase magistral para todos y preparar después una guía simplificada solo para la estudiante sorda, porque ella es quien tiene discapacidad",
+   "B": "esperar el diagnóstico del estudiante con dificultades de lectura para definir los ajustes, porque sin diagnóstico no hay a quién adaptar la clase",
+   "C": "planear desde el inicio varias formas de presentar el tema y de mostrar lo aprendido para todo el grupo, y dejar en el PIAR solo lo que siga siendo individual"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El DUA se aplica desde la planeación y para todos; adaptar después para una sola estudiante es lo contrario del diseño universal",
+   "B": "El DUA no espera un diagnóstico: diseña para la diversidad del grupo desde el comienzo",
+   "C": "El DUA diseña desde el comienzo para que lo puedan usar todos en la mayor medida posible; los ajustes razonables quedan en el PIAR de cada estudiante con discapacidad"
+  },
+  "tipo_por_opcion": {
+   "A": "Ajuste tardío",
+   "B": "Espera indebida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El Decreto 1421 de 2017 (art. 2.3.3.5.1.4, num. 6) define el Diseño Universal del Aprendizaje como el diseño de productos, entornos, programas y servicios que puedan usar todas las personas, en la mayor medida posible, sin adaptación posterior. Los ajustes razonables para un estudiante concreto (num. 4) se registran en su PIAR (num. 11). **Interpretación.** Primero se diseña para la diversidad del grupo; después se ajusta lo que el diseño no alcance. **En este caso.** Texto, imagen, modelo, intérprete y varias formas de mostrar lo aprendido, desde la planeación. **Las trampas.** A deja el diseño igual y adapta tarde; B condiciona todo a un diagnóstico. El tema del sistema circulatorio no cambia la regla.",
+  "recordatorio": "DUA: diseñar desde el inicio para todos; PIAR: lo que siga siendo individual.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017, art. 2.3.3.5.1.4, num. 4, 6 y 11",
+  "v": true,
+  "referente": [
+   "dua",
+   "piar"
+  ]
+ },
+ {
+  "id": "RF-028",
+  "id_situacion": "RF-s28",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: DUA",
+  "situacion": "En un colegio de Belén, la docente de Matemáticas Sandra Torres hace dos cambios para el periodo: presenta cada tema con explicación oral, video con subtítulos y material manipulable, y deja que todos elijan entre un informe escrito, una exposición o un modelo para mostrar lo aprendido. Además, para Tomás, que tiene baja visión, prepara todas las fichas en letra ampliada y le da cinco minutos más en cada prueba. La coordinadora le pide clasificar las medidas para el informe de inclusión.",
+  "pregunta": "De acuerdo con el Decreto 1421 de 2017, la clasificación correcta es…",
+  "opciones": {
+   "A": "las formas múltiples de presentar y evaluar son DUA; la letra ampliada y el tiempo extra de Tomás son ajustes razonables de su PIAR",
+   "B": "todas las medidas son ajustes razonables, porque se hicieron pensando en que en el grupo hay un estudiante con discapacidad",
+   "C": "todas las medidas son DUA, porque cualquier apoyo pedagógico que se dé en el aula hace parte del diseño universal para el aprendizaje"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Lo que se ofrece a todos desde la planeación es DUA; lo que se hace para un estudiante concreto con discapacidad es ajuste razonable y va en su PIAR",
+   "B": "Las opciones que se ofrecen a todo el grupo no son ajustes razonables, aunque la presencia de Tomás haya motivado pensarlas",
+   "C": "Un apoyo pensado para un estudiante concreto, como la letra ampliada, no es diseño universal sino ajuste razonable"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Todo individual",
+   "C": "Todo universal"
+  },
+  "justificacion": "**La regla.** El Decreto 1421 de 2017 (art. 2.3.3.5.1.4) define el DUA (num. 6) como diseño para que todos puedan usar en la mayor medida posible, y los ajustes razonables (num. 4) como acciones, adaptaciones, estrategias, apoyos, recursos o modificaciones necesarias y adecuadas para el estudiante, que se recogen en el PIAR (num. 11). **Interpretación.** El criterio es para quién se diseña la medida: el grupo o un estudiante concreto. **En este caso.** Formatos múltiples para todos: DUA. Letra ampliada y tiempo extra para Tomás: ajustes razonables de su PIAR. **Las trampas.** B y C borran la diferencia entre los dos conceptos.",
+  "recordatorio": "Para todos desde la planeación: DUA. Para un estudiante concreto: ajuste razonable en el PIAR.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017, art. 2.3.3.5.1.4, num. 4, 6 y 11",
+  "v": true,
+  "referente": [
+   "dua",
+   "piar"
+  ]
+ },
+ {
+  "id": "RF-029",
+  "id_situacion": "RF-s29",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: PIAR, Decreto 1421",
+  "situacion": "En un colegio de Tunja, la orientadora decide elaborar sola, en octubre, los PIAR de los cinco estudiantes con discapacidad del colegio, con base en los informes médicos que llegaron. Los docentes de aula le dicen que no tienen tiempo para reuniones. La madre de uno de los estudiantes pide participar, y la orientadora le responde que «es un documento técnico».",
+  "pregunta": "Según el Decreto 1421 de 2017, el PIAR debe elaborarse…",
+  "opciones": {
+   "A": "por la orientadora con los informes médicos, en cualquier momento del año, porque es la profesional encargada de la inclusión en el colegio",
+   "B": "por los docentes de aula con el docente de apoyo, la familia y el estudiante, durante el primer trimestre, y actualizarse cada año",
+   "C": "por el médico tratante, con copia al colegio, porque los ajustes razonables dependen del diagnóstico clínico del estudiante"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El decreto no asigna el PIAR a una sola profesional ni deja la fecha libre: fija el primer trimestre",
+   "B": "El decreto establece que lo elaboran los docentes de aula con el docente de apoyo, la familia y el estudiante, durante el primer trimestre, con actualización anual",
+   "C": "Los informes de salud aportan al PIAR, pero el PIAR es pedagógico y lo construye el equipo del colegio con la familia"
+  },
+  "tipo_por_opcion": {
+   "A": "Una sola persona",
+   "B": "Correcta",
+   "C": "Silla equivocada"
+  },
+  "justificacion": "**La regla.** El Decreto 1421 de 2017 (art. 2.3.3.5.2.3.5) establece que el PIAR lo elaboran los docentes de aula con el docente de apoyo, la familia y el estudiante (según la organización escolar, también directivos y orientador), durante el primer trimestre del año escolar, y que se actualiza anualmente. Los informes de profesionales de salud son uno de sus insumos. **Interpretación.** Es una construcción colectiva y pedagógica. **En este caso.** La orientadora sola, en octubre y sin la familia, incumple quién, cuándo y con quién. **Las trampas.** A da el PIAR a una sola persona; C lo vuelve clínico. La falta de tiempo de los docentes no cambia la norma.",
+  "recordatorio": "PIAR: docentes de aula + docente de apoyo + familia + estudiante, primer trimestre, cada año.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017, art. 2.3.3.5.2.3.5",
+  "v": true,
+  "referente": [
+   "piar"
+  ]
+ },
+ {
+  "id": "RF-030",
+  "id_situacion": "RF-s30",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: PIAR, Decreto 1421",
+  "situacion": "El 10 de agosto ingresa a un colegio de Sotaquirá, por traslado de su familia, un estudiante de 5.° con discapacidad intelectual. No trae PIAR del colegio anterior. El coordinador dice que, como el primer trimestre ya pasó, lo correcto es esperar al próximo año para hacerle el PIAR y, mientras tanto, «que se adapte al grupo».",
+  "pregunta": "Según el Decreto 1421 de 2017, el PIAR de este estudiante debe estar…",
+  "opciones": {
+   "A": "en el primer trimestre del año siguiente, porque el plazo del primer trimestre es el único que fija el decreto para elaborar el PIAR",
+   "B": "en un plazo máximo de treinta días desde su ingreso, porque el decreto fija ese plazo para quienes llegan después de iniciado el año",
+   "C": "cuando la secretaría de educación asigne docente de apoyo, porque sin ese profesional el colegio no puede elaborar ningún PIAR"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El decreto prevé un plazo especial para quienes llegan tarde; no deja al estudiante sin PIAR el resto del año",
+   "B": "El parágrafo 1 del art. 2.3.3.5.2.3.5 fija un plazo máximo de 30 días para estudiantes que ingresan después de iniciado el año",
+   "C": "El decreto no condiciona el PIAR a la llegada del docente de apoyo ni fija esa espera como plazo"
+  },
+  "tipo_por_opcion": {
+   "A": "Plazo general mal aplicado",
+   "B": "Correcta",
+   "C": "Condición inventada"
+  },
+  "justificacion": "**La regla.** El Decreto 1421 de 2017 (art. 2.3.3.5.2.3.5) fija el primer trimestre como momento general para elaborar el PIAR y, para los estudiantes que ingresan después de iniciado el año, un plazo máximo de 30 días (parágrafo 1). **Interpretación.** La regla especial desplaza a la general cuando el estudiante llega tarde. **En este caso.** Ingresó el 10 de agosto: hay 30 días para su PIAR, no un año. **Las trampas.** A aplica la regla general donde rige la especial; C inventa una condición. El traslado de la familia es solo el contexto.",
+  "recordatorio": "Llega tarde: PIAR en máximo 30 días. No se espera al año siguiente.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017, art. 2.3.3.5.2.3.5, parágrafo 1",
+  "v": true,
+  "referente": [
+   "piar"
+  ]
+ },
+ {
+  "id": "RF-031",
+  "id_situacion": "RF-s31",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: PIAR, Decreto 1421",
+  "situacion": "En un colegio de Tuta, el equipo terminó el PIAR de una estudiante de 3.° con discapacidad auditiva. Para el acta de acuerdo, el rector propone que firmen solo el docente de apoyo y la docente titular, porque la madre trabaja en Bogotá y el coordinador está de vacaciones. La madre envía un audio diciendo que está de acuerdo y que firmará cuando venga en diciembre.",
+  "pregunta": "De acuerdo con el Decreto 1421 de 2017, el acta de acuerdo del PIAR la deben firmar…",
+  "opciones": {
+   "A": "el acudiente, el directivo, el docente de apoyo y los docentes a cargo del estudiante, porque el decreto vincula a todos con lo acordado",
+   "B": "solo los docentes que aplican los ajustes, porque son ellos quienes se comprometen con lo pedagógico y la familia puede firmar más tarde",
+   "C": "el rector y el médico tratante, porque el acta formaliza ante la secretaría de educación los ajustes que se derivan del diagnóstico"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El art. 2.3.3.5.2.3.6 indica que el acta la firman el acudiente, el directivo del establecimiento, el docente de apoyo y los docentes a cargo",
+   "B": "La familia no es un firmante opcional: el acta es un compromiso de todas las partes, incluido el acudiente",
+   "C": "El médico no es firmante del acta; el acta es un acuerdo pedagógico entre colegio y familia"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Firmantes incompletos",
+   "C": "Firmantes equivocados"
+  },
+  "justificacion": "**La regla.** El Decreto 1421 de 2017 (art. 2.3.3.5.2.3.6) dispone que, una vez elaborado el PIAR, se firme un acta de acuerdo por el acudiente, el directivo del establecimiento, el docente de apoyo y los docentes a cargo del estudiante, con los compromisos de cada parte. **Interpretación.** El acta vincula al colegio y a la familia; nadie del acuerdo queda por fuera. **En este caso.** Faltan la madre y un directivo; hay que buscar la forma de que firmen, no reducir los firmantes. **Las trampas.** B deja a la familia por fuera; C cambia los firmantes por otros. Las vacaciones del coordinador no cambian la norma: firma un directivo.",
+  "recordatorio": "Acta del PIAR: acudiente, directivo, docente de apoyo y docentes a cargo.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017, art. 2.3.3.5.2.3.6",
+  "v": true,
+  "referente": [
+   "piar"
+  ]
+ },
+ {
+  "id": "RF-032",
+  "id_situacion": "RF-s32",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: PIAR, Decreto 1421",
+  "situacion": "Al terminar el año, en un colegio de Firavitoba, el PIAR de un estudiante de 7.° con discapacidad física incluía ajustes en la evaluación de Matemáticas y Lenguaje. La docente de Matemáticas pregunta si basta con poner la nota en el boletín como para todos o si debe hacer algo más, porque el estudiante seguirá en el colegio y el próximo año llega un nuevo docente de apoyo.",
+  "pregunta": "Según el Decreto 1421 de 2017, lo que corresponde al cierre del año es…",
+  "opciones": {
+   "A": "poner solo la nota en el boletín, porque los ajustes ya quedaron en el PIAR y el nuevo docente de apoyo hará uno nuevo desde cero",
+   "B": "que el docente de apoyo escriba solo un resumen para la secretaría de educación, porque la secretaría es la que hace el seguimiento",
+   "C": "anexar un informe anual de competencias, hecho por la docente con el docente de apoyo, que hace parte del boletín y de la historia escolar"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Si el PIAR fijó ajustes en la evaluación, el decreto exige anexar el informe anual de competencias; además, ese informe alimenta el PIAR siguiente",
+   "B": "El informe lo elaboran el docente de aula con el de apoyo y queda en el boletín y la historia escolar del estudiante, no en un resumen para la secretaría",
+   "C": "El art. 2.3.3.5.2.3.7 ordena, cuando el PIAR definió ajustes evaluativos, anexar el informe anual de competencias, que forma parte del boletín final y de la historia escolar"
+  },
+  "tipo_por_opcion": {
+   "A": "Paso omitido",
+   "B": "Destinatario equivocado",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El Decreto 1421 de 2017 (art. 2.3.3.5.2.3.7) dispone que, si el PIAR definió ajustes particulares en la evaluación, al final del año se anexe un informe anual de competencias (o de proceso pedagógico en preescolar), elaborado por el docente de aula con el docente de apoyo. Ese informe forma parte del boletín final, de la historia escolar y es insumo para el PIAR del año siguiente. **Interpretación.** El PIAR tiene continuidad: no se empieza de cero. **En este caso.** Hubo ajustes evaluativos en dos áreas: va el informe. **Las trampas.** A omite el informe; B lo manda al destinatario equivocado. La llegada de otro docente de apoyo es justamente la razón de dejar el informe.",
+  "recordatorio": "Si hubo ajustes en la evaluación: informe anual de competencias, en el boletín y en la historia escolar.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017, art. 2.3.3.5.2.3.7",
+  "v": true,
+  "referente": [
+   "piar"
+  ]
+ },
+ {
+  "id": "RF-033",
+  "id_situacion": "RF-s33",
+  "componente": "Conocimientos pedagógicos",
+  "tema": "Referentes: PIAR, Decreto 1421",
+  "situacion": "Un estudiante de 6.° con discapacidad visual se traslada de un colegio de Paipa a otro de Duitama. La madre pide que le entreguen «todo lo de inclusión» para llevarlo. Al mismo tiempo, un padre de familia del mismo curso, miembro del consejo de padres, pide ver los PIAR del grupo «para saber qué ajustes se están haciendo». El secretario del colegio pregunta qué hacer en los dos casos.",
+  "pregunta": "Según el Decreto 1421 de 2017, el manejo de la historia escolar debe ser…",
+  "opciones": {
+   "A": "entregarla al nuevo colegio, conservar una copia y negar el acceso al otro padre, porque la historia escolar es confidencial",
+   "B": "entregar el original a la madre y mostrar los PIAR al padre del consejo, porque la participación de las familias es un principio de la inclusión",
+   "C": "conservar el original en el colegio de origen sin entregarlo, porque la historia escolar no sale del establecimiento que la elaboró"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La historia escolar es confidencial; en un traslado se entrega al nuevo establecimiento y el colegio conserva copia; otro padre no tiene acceso",
+   "B": "La participación de las familias no da a un tercero acceso a la información confidencial de otro estudiante",
+   "C": "El decreto prevé que la historia escolar se entregue al nuevo establecimiento en caso de traslado; retenerla corta la continuidad del proceso"
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Confidencialidad violada",
+   "C": "Continuidad rota"
+  },
+  "justificacion": "**La regla.** El Decreto 1421 de 2017 (art. 2.3.3.5.2.3.8) define la historia escolar del estudiante con discapacidad como un registro complementario con su información de inclusión (PIAR, informes y actas). Es confidencial; en caso de traslado se entrega al nuevo establecimiento, en caso de retiro a la familia, y el colegio conserva una copia. **Interpretación.** La información sigue al estudiante para dar continuidad, pero no se abre a terceros. **En este caso.** Se entrega al colegio de Duitama, se guarda copia y se niega el acceso al otro padre. **Las trampas.** B viola la confidencialidad; C rompe la continuidad. Que el padre pertenezca al consejo de padres no le da acceso.",
+  "recordatorio": "Historia escolar: confidencial, viaja al nuevo colegio, queda copia.",
+  "dificultad": 3,
+  "fuente": "Decreto 1421 de 2017, art. 2.3.3.5.2.3.8",
+  "v": true,
+  "referente": [
+   "piar"
+  ]
+ }
+]

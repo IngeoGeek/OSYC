@@ -15,3 +15,6 @@
 .comprow{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:8px 0;border-top:2px dashed color-mix(in srgb,var(--line) 20%,transparent)}
 .comprow:first-child{border-top:0}
 #espMsg.warn{color:var(--bad);background:var(--badbg);padding:8px;border-radius:8px}#espMsg{padding:8px 0}
+.refrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
+button.chip{font-family:inherit;cursor:pointer;color:inherit}
+button.chip.ver{color:#123E7A}:root[data-theme=dark] button.chip.ver{color:#B9D4FF}

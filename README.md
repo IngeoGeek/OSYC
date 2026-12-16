@@ -16,6 +16,7 @@ Cada modo tiene su propio avance, estadísticas, repaso de errores, simulacros, 
 - Simulacro tipo examen: 140 preguntas en 300 minutos (48 pedagógicas, 26 psicotécnicas, 12 de lectura crítica, 12 de razonamiento cuantitativo, 42 disciplinares), una por familia, con prioridad al tercer nivel. Es una referencia de práctica, no la estructura oficial de 2026.
 - Simulacros a la medida desde 5 preguntas, con mezcla de niveles, tiempo y retroalimentación inmediata opcional.
 - Pausar y retomar, repaso por simulacro, repaso espaciado, modo oscuro, exportar e importar el avance.
+- **Referentes para repasar** (Inicio y Más): diez lecturas cortas en palabras propias sobre la Guía 31 (evaluación anual de desempeño), la Guía 34 (mejoramiento institucional), la Guía 49 y la convivencia escolar (Ley 1620 y Decreto 1965 de 2013), la Guía 59 (gestión del riesgo), los Estándares Básicos de Competencias, los DBA, el PEI, el SIEE (Decreto 1290 de 2009), el DUA y el PIAR (Decreto 1421 de 2017). Cada una dice qué es, lo más importante y qué tener en cuenta en el examen, con las fuentes leídas; lo que no se pudo confirmar aparece marcado «verificar». Hay 33 casos de tercer nivel sobre su aplicación (en los dos modos), y las explicaciones que citan un referente traen el botón para abrir su lectura sin salir de la pregunta.
 - Pantalla «Sobre el concurso» con la referencia de 2022 y la indicación de verificar todo en cnsc.gov.co.
 
 ## Banco personal de simulacros
@@ -38,5 +39,8 @@ python3 build.py --sync   # además copia las preguntas nuevas desde la carpeta 
 Genera `index.html`, `sw.js` (caché versionada por el contenido), `manifest.webmanifest`, `icons/` y la descarga de un solo archivo. Los cambios de la revisión de preguntas están en `fuente/content/CAMBIOS_generales.md`.
 
 ## Fuentes y verificación
+
+Las lecturas de referentes se escribieron leyendo los documentos del Ministerio de Educación (Guías 31, 34, 49 y 59, Estándares, DBA de Ciencias y Matemáticas) y las normas (Ley 115 de 1994, Decretos 1860 de 1994, 1965 de 2013, 1290 de 2009 y 1421 de 2017). Están en `fuente/content/referentes.json`, y sus casos en `fuente/content/nuevas/RF.json`.
+
 
 La estructura y los tiempos del concurso de 2026 no estaban publicados al construir esta app. Las cifras de 2022 son solo referencia; la convocatoria vigente está en cnsc.gov.co.
