@@ -500,7 +500,7 @@ VIEWS.mas = () => {
 VIEWS.sobre = () => `<div class="card lesson">${md(DATA.sobre)}</div>`;
 VIEWS.refs = () => `<p class="small">Lecturas cortas de los referentes que citan las explicaciones: qué es cada uno, lo más importante y qué tener en cuenta en el examen. Lo que no se pudo confirmar en la fuente oficial aparece marcado <span class="chip pend">verificar</span>.</p>` +
   REFS.map(r => { const c = refCases(r.id).length, m = refCites(r.id).length;
-    return `<div class="card tight read" data-go="ref-${esc(r.id)}"><b>${esc(r.t)}</b><div class="small muted">${esc(r.sub)}</div><div class="tiny muted" style="margin-top:4px">${c} casos de práctica · ${m} preguntas del banco lo citan en este modo${(r.pend || []).length ? ' · ' + r.pend.length + ' por verificar' : ''}</div></div>`; }).join('') +
+    return `<div class="card tight read" data-go="ref-${esc(r.id)}"><b>${esc(r.t)}</b><div class="small muted">${esc(r.sub)}</div><div class="tiny muted" style="margin-top:4px">${c} ${c === 1 ? 'caso' : 'casos'} de práctica · ${m} ${m === 1 ? 'pregunta del banco lo cita' : 'preguntas del banco lo citan'} en este modo${(r.pend || []).length ? ' · ' + r.pend.length + ' por verificar' : ''}</div></div>`; }).join('') +
   (REFS.length ? `<button class="btn full" data-act="startRefAll">Practicar 10 casos de todos los referentes</button>` : '');
 VIEWS.ref = arg => { const r = REFM[arg]; if(!r) return '<p>Ese referente no está en esta versión.</p><button class="btn" data-go="refs">Ver los referentes</button>';
   return `<div class="card"><h2 style="margin:0 0 4px">${esc(r.t)}</h2>${refBody(r)}${refBtns(r)}</div><button class="btn ghost full" data-go="refs">← Todos los referentes</button>`; };
