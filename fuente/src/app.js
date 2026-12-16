@@ -537,10 +537,17 @@ async function espLoad(input){
   const raw = findEsp(obj, 0);
   if(!raw) return { ok:false, msg:'El JSON se leyó bien ('+mb(size)+'), pero no trae la parte «Banco de preguntas especializadas» con sus preguntas y simulacros.' };
   const conv = espConvert(raw); if(!conv.n) return { ok:false, msg:'El archivo no trae preguntas que la app pueda leer.' };
-  const keep = { simulacros: raw.simulacros, recursos: raw.recursos || {}, preguntas: raw.preguntas };
+  let keep = { simulacros: raw.simulacros, recursos: raw.recursos || {}, preguntas: raw.preguntas };
+  // si ya hay un banco cargado (por ejemplo, el de la otra área), se juntan sin borrar nada
+  let prev = null; try{ prev = await Store.get('esp', 'blobs'); }catch(e){}
+  if(prev && Array.isArray(prev.preguntas) && Array.isArray(prev.simulacros)){
+    const byId = (a, b) => { const m = new Map(); a.concat(b).forEach(x => { if(x && x.id != null) m.set(String(x.id), x); }); return [...m.values()]; };
+    keep = { simulacros: byId(prev.simulacros, keep.simulacros), recursos: Object.assign({}, prev.recursos || {}, keep.recursos), preguntas: byId(prev.preguntas, keep.preguntas) };
+  }
   try{ await Store.set('esp', keep, 'blobs'); }catch(e){ return { ok:false, msg:'No se pudo guardar en este teléfono: '+e.message }; }
-  ESP = conv; rebuildCatalog();
-  return { ok:true, msg:`Banco cargado: ${conv.n} preguntas, ${conv.sims.length} simulacros, ${conv.nimg} con figura.`, n: conv.n };
+  const all = keep === null ? conv : espConvert(keep); ESP = all; rebuildCatalog();
+  const extra = all.n > conv.n ? ` En total tiene ${all.n} preguntas y los simulacros ${all.sims.map(x => x.id).join(', ')}.` : '';
+  return { ok:true, msg:`Banco cargado: ${conv.n} preguntas, ${conv.sims.length} simulacros, ${conv.nimg} con figura.`+extra, n: all.n };
 }
 const readFile = f => f.text ? f.text() : new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = () => rej(r.error); r.readAsText(f); });
 const readBytes = f => f.arrayBuffer ? f.arrayBuffer() : new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = () => rej(r.error); r.readAsArrayBuffer(f); });
