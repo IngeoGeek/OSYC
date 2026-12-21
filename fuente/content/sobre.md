@@ -6,7 +6,7 @@ Esta app sirve para entrenar. **No reemplaza la guía de orientación ni el acue
 
 Según fuentes secundarias sobre la convocatoria de 2022 (no la guía oficial de 2026), las pruebas escritas tuvieron tres partes:
 
-- **Conocimientos específicos y pedagógicos.** En esta app: el componente de su área (Ciencias Naturales y Educación Ambiental, o Matemáticas) y Conocimientos pedagógicos.
+- **Conocimientos específicos y pedagógicos.** En esta app: el componente de su área (Ciencias Naturales y Educación Ambiental, Matemáticas o Idioma extranjero: Inglés) y Conocimientos pedagógicos.
 - **Aptitudes y competencias básicas.** En esta app: Lectura crítica y Razonamiento cuantitativo.
 - **Psicotécnica.** En esta app: Prueba psicotécnica (casos de juicio situacional del docente).
 
@@ -24,3 +24,5 @@ En esas referencias las preguntas tenían **tres opciones** y una sola correcta,
 - **Nivel 1:** se resuelve con un paso o una regla directa.
 - **Nivel 2:** pide aplicar una regla con un distractor fuerte.
 - **Nivel 3:** exige combinar al menos dos condiciones (dos reglas, un cálculo de varios pasos, separar el dato decisivo del relleno o elegir la actuación más ajustada entre varias válidas).
+
+**Perfil de Inglés.** Para el docente de área Idioma extranjero: Inglés, la app usa los mismos componentes comunes y 180 preguntas propias del área en cuatro bloques: dominio de la lengua (gramática en contexto, vocabulario y pronunciación, nivel B2), comprensión de lectura y discurso, didáctica de la lengua extranjera, y evaluación y referentes colombianos (Guía 22, DBA y Currículo sugerido de inglés, MCER, Ley 1651 de 2013, Saber 11). Estos ejes se tomaron de guías de preparación y de los documentos del Ministerio de Educación, no de una guía oficial del concurso 2026 para inglés: verifique los ejes temáticos en la guía de orientación al aspirante que publique la CNSC.

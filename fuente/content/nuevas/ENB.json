@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "ENB-001",
+  "id_situacion": "ENB-s001",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión de lectura: idea principal",
+  "familia": "ENB-art-apicultura",
+  "situacion": "La docente Liliana Rojas prepara una lectura para 11.° grado (34 estudiantes) en una institución oficial de Duitama; el grupo obtuvo un promedio B1 en la prueba diagnóstica y el texto se usará también en un proyecto transversal con Ciencias Naturales, aunque la evaluación será solo de inglés. Texto: «Rooftop beekeeping has become fashionable in many large cities, and at first glance the trend looks like pure good news. Supporters point out that honeybees pollinate urban gardens and that local honey sells well at farmers' markets. However, a growing number of ecologists are urging caution. Honeybees, they argue, are managed livestock, not wild animals, and when hives multiply in a small area they compete with native bees for the same limited flowers. In one study district, researchers found that wild bee visits to flowers dropped as the number of hives rose. None of this means city hives should be banned. It does suggest that planting more flowering trees and shrubs would do more for pollinators than adding yet another box of bees to a roof.»",
+  "pregunta": "Which statement best expresses the main idea of the text that Liliana will use with her group?",
+  "opciones": {
+   "A": "Planting flowers helps pollinators more than adding hives, which can harm wild bees",
+   "B": "City hives should be banned because honeybees destroy the flowers wild bees need",
+   "C": "Urban honey sells well, which is why rooftop beekeeping keeps spreading in big cities"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Recoge la tesis completa del autor: la competencia de las colmenas con las abejas nativas y la conclusión de que sembrar flores ayuda más.",
+   "B": "El texto rechaza expresamente la prohibición («None of this means city hives should be banned») y no dice que las abejas destruyan flores.",
+   "C": "Es un argumento de los partidarios en el primer bloque del texto, no la idea que el autor defiende al final."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Conclusión extrema que el texto descarta",
+   "C": "Detalle tomado por idea principal"
+  },
+  "justificacion": "**La regla.** La idea principal de un texto argumentativo es la tesis que el autor sostiene; suele aparecer después de un giro adversativo (however, yet) y se confirma en la conclusión. Los argumentos ajenos que el autor presenta para matizarlos no son la idea principal. **Interpretación.** Hay que separar lo que dicen los partidarios de la apicultura urbana de lo que concluye el autor. **En este caso.** El texto abre con las ventajas que citan los defensores, gira con «However» hacia la advertencia de los ecólogos y cierra recomendando sembrar árboles y arbustos con flores en lugar de sumar colmenas. **Las trampas.** Una opción convierte la cautela en prohibición, que el autor rechaza de forma explícita; otra toma por tesis el argumento de los partidarios sobre la venta de miel. Que el grupo tenga promedio B1 o que el texto sirva a un proyecto transversal no cambia la respuesta.",
+  "recordatorio": "La idea principal es lo que concluye el autor, no lo que dicen otros antes del «however».",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (Leer para informarse y argumentar: reconocer la línea argumental); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-002",
+  "id_situacion": "ENB-s001",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Cohesión: referencia pronominal",
+  "familia": "ENB-art-apicultura",
+  "situacion": "La docente Liliana Rojas prepara una lectura para 11.° grado (34 estudiantes) en una institución oficial de Duitama; el grupo obtuvo un promedio B1 en la prueba diagnóstica y el texto se usará también en un proyecto transversal con Ciencias Naturales, aunque la evaluación será solo de inglés. Texto: «Rooftop beekeeping has become fashionable in many large cities, and at first glance the trend looks like pure good news. Supporters point out that honeybees pollinate urban gardens and that local honey sells well at farmers' markets. However, a growing number of ecologists are urging caution. Honeybees, they argue, are managed livestock, not wild animals, and when hives multiply in a small area they compete with native bees for the same limited flowers. In one study district, researchers found that wild bee visits to flowers dropped as the number of hives rose. None of this means city hives should be banned. It does suggest that planting more flowering trees and shrubs would do more for pollinators than adding yet another box of bees to a roof.»",
+  "pregunta": "In the sentence “It does suggest that planting more flowering trees and shrubs would do more for pollinators…”, “It” refers to…",
+  "opciones": {
+   "A": "the idea of banning hives from city rooftops altogether",
+   "B": "the evidence that hives compete with wild bees for flowers",
+   "C": "the number of hives counted in the study district"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La prohibición es justamente lo que la oración anterior niega; no puede ser lo que «sugiere» sembrar más flores.",
+   "B": "«It» retoma «this» de la oración anterior («None of this…»), que encapsula los hallazgos sobre la competencia y la caída de visitas de abejas silvestres.",
+   "C": "El número de colmenas es un dato dentro de la evidencia, no lo que se retoma; un número aislado no sugiere una política."
+  },
+  "tipo_por_opcion": {
+   "A": "Antecedente cercano pero equivocado",
+   "B": "Correcta",
+   "C": "Detalle en lugar del conjunto"
+  },
+  "justificacion": "**La regla.** Los pronombres it y this pueden remitir no a un sustantivo sino a todo un segmento previo (referencia extendida o encapsuladora, Halliday y Hasan, 1976); el antecedente se identifica por coherencia semántica con el verbo, no por cercanía. **Interpretación.** «It» es correferente con «this» de «None of this means…», y ambos resumen lo expuesto antes. **En este caso.** Lo que «no significa prohibir» pero «sí sugiere sembrar flores» es la evidencia de que las colmenas compiten con las abejas silvestres. **Las trampas.** «Banned» es la palabra más cercana, pero es lo que se niega; el número de colmenas es solo una pieza de la evidencia. El promedio B1 del grupo y el proyecto transversal son datos de relleno.",
+  "recordatorio": "Antes de buscar el sustantivo más cercano, pregunte qué idea puede hacer lo que dice el verbo.",
+  "dificultad": 3,
+  "fuente": "Halliday y Hasan (1976), Cohesion in English (referencia extendida); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-003",
+  "id_situacion": "ENB-s002",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pragmática: acto de habla en un correo",
+  "familia": "ENB-correo-intercambio",
+  "situacion": "La docente Marcela Palacios, de una institución oficial de Quibdó, mantiene un intercambio virtual con un colegio de Inglaterra; su grupo de 9.° grado tiene 29 estudiantes y la conexión de la sede solo es estable en la mañana. Recibe este correo y lo usará como modelo de lectura con el grupo: «Hi Marcela, Thanks so much for sending the photos of your students' posters – my Year 9s were really impressed, and a couple of them have already started learning a few words of Spanish! I was wondering whether your group might be up for a live video call before the end of term. I know your timetable is tight, so no pressure at all, but Thursdays after 2 pm (our time) would work best for us. If that's tricky, we could always record short videos and swap them instead. Let me know what you think. Best wishes, Hannah»",
+  "pregunta": "¿Qué hace principalmente Hannah con este correo, si se lo considera como un acto comunicativo completo?",
+  "opciones": {
+   "A": "confirma una videollamada ya acordada para el jueves después de las 2",
+   "B": "agradece los carteles y da por cerrado el intercambio del periodo",
+   "C": "propone una videollamada sin presionar y deja abierta otra opción"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Nada está acordado: «would work best for us» y «Let me know what you think» muestran que el jueves es solo una sugerencia.",
+   "B": "El agradecimiento es un preámbulo; el correo no cierra el intercambio, al contrario, busca ampliarlo con una llamada o con videos.",
+   "C": "«I was wondering whether…», «no pressure at all» y «we could always…» forman una propuesta atenuada con una alternativa: intercambiar videos grabados."
+  },
+  "tipo_por_opcion": {
+   "A": "Propuesta leída como acuerdo",
+   "B": "Preámbulo tomado por propósito",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El propósito de un mensaje se identifica por el acto de habla dominante, no por el primer enunciado: los agradecimientos iniciales suelen preparar la petición o la propuesta (Searle, 1975, actos de habla indirectos). **Interpretación.** Fórmulas como «I was wondering whether…» realizan una propuesta indirecta y cortés. **En este caso.** Hannah agradece los carteles, propone una videollamada antes del fin del periodo, sugiere los jueves, ofrece la alternativa de los videos y pide la opinión de Marcela. **Las trampas.** Leer «Thursdays after 2 pm» como cita ya acordada ignora «would work best» y «Let me know»; tomar el agradecimiento como propósito confunde el preámbulo con el núcleo. La conexión de la sede de Quibdó es un dato de relleno.",
+  "recordatorio": "En un correo, busque el «I was wondering…»: ahí suele estar el propósito, no en el «thanks».",
+  "dificultad": 3,
+  "fuente": "Searle (1975), actos de habla indirectos; Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (Leer correspondencia)",
+  "v": true
+ },
+ {
+  "id": "ENB-004",
+  "id_situacion": "ENB-s002",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pragmática: cortesía y atenuación",
+  "familia": "ENB-correo-intercambio",
+  "situacion": "La docente Marcela Palacios, de una institución oficial de Quibdó, mantiene un intercambio virtual con un colegio de Inglaterra; su grupo de 9.° grado tiene 29 estudiantes y la conexión de la sede solo es estable en la mañana. Recibe este correo y lo usará como modelo de lectura con el grupo: «Hi Marcela, Thanks so much for sending the photos of your students' posters – my Year 9s were really impressed, and a couple of them have already started learning a few words of Spanish! I was wondering whether your group might be up for a live video call before the end of term. I know your timetable is tight, so no pressure at all, but Thursdays after 2 pm (our time) would work best for us. If that's tricky, we could always record short videos and swap them instead. Let me know what you think. Best wishes, Hannah»",
+  "pregunta": "¿Con qué fin pragmático escribe Hannah «so no pressure at all» justo después de mencionar el horario apretado de Marcela?",
+  "opciones": {
+   "A": "indicar que a su grupo británico la llamada no le interesa demasiado",
+   "B": "advertir que el plazo es corto y que la decisión debe tomarse de inmediato",
+   "C": "reducir la imposición para que Marcela pueda declinar sin incomodidad"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El resto del correo muestra interés (los estudiantes ya aprenden español, se ofrecen alternativas); la frase no resta importancia a la llamada.",
+   "B": "Dice lo contrario: «no pressure» quita urgencia; el fin del periodo marca un marco temporal, no una exigencia inmediata.",
+   "C": "Es una estrategia de cortesía negativa: reconoce las limitaciones de la otra persona y le deja libertad de responder que no."
+  },
+  "tipo_por_opcion": {
+   "A": "Atenuación leída como desinterés",
+   "B": "Sentido invertido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En la teoría de la cortesía (Brown y Levinson, 1987), las estrategias de cortesía negativa reducen la imposición sobre el destinatario: reconocen sus limitaciones, dan opciones y evitan presionar. **Interpretación.** Una atenuación no expresa desinterés del hablante, sino respeto por la libertad del otro. **En este caso.** Hannah menciona el horario apretado de Marcela y añade «no pressure at all»; luego ofrece una alternativa más sencilla (videos). Todo apunta a facilitar un posible «no». **Las trampas.** Interpretar la atenuación como falta de interés contradice el entusiasmo del resto del correo; leerla como urgencia invierte su sentido. El tamaño del grupo de 9.° no interviene.",
+  "recordatorio": "«No pressure» no significa «no me importa»: significa «puede decir que no».",
+  "dificultad": 3,
+  "fuente": "Brown y Levinson (1987), Politeness: Some Universals in Language Usage",
+  "v": true
+ },
+ {
+  "id": "ENB-005",
+  "id_situacion": "ENB-s003",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión auditiva: información específica",
+  "familia": "ENB-anuncio-bus",
+  "situacion": "El docente Fabián Cuéllar, de una institución oficial de Pitalito, usará con 10.° grado (31 estudiantes) la transcripción de un audio de 50 segundos que grabó un colega nativo de visita en el municipio. Transcripción: «Attention, please. Passengers travelling on the 10:45 service to Riverton are advised that, due to roadworks on the main bridge, this service will now depart from bay 12 instead of bay 4. Passengers holding tickets for the 11:15 service to Riverton may board the 10:45 service at no extra cost, as the later service has been cancelled. Please note that the café on the upper level will close at 11 o'clock today. We apologise for any inconvenience.»",
+  "pregunta": "According to the announcement, what should a passenger holding a ticket for the 11:15 bus to Riverton do?",
+  "opciones": {
+   "A": "Go to bay 12 and take the 10:45 bus without paying more",
+   "B": "Wait at bay 4, since only the 10:45 bus has been moved to bay 12",
+   "C": "Pay a small fee to change to the earlier bus at bay 12"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El servicio de las 11:15 se canceló; sus pasajeros pueden tomar el de las 10:45 «at no extra cost», que ahora sale del andén 12.",
+   "B": "No habrá bus a las 11:15 porque fue cancelado; esperar en el andén 4 deja al pasajero sin transporte.",
+   "C": "El anuncio dice expresamente «at no extra cost»: no hay que pagar ningún recargo."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Dato cierto mal combinado",
+   "C": "Detalle contradicho por el texto"
+  },
+  "justificacion": "**La regla.** En la escucha de información específica, la respuesta suele exigir combinar dos datos del audio: aquí, el cambio de andén y la cancelación del servicio posterior. **Interpretación.** Las expresiones «may board… at no extra cost» y «has been cancelled» son las claves que el oyente debe retener. **En este caso.** El bus de las 10:45 sale ahora del andén 12, y los pasajeros del de las 11:15, que fue cancelado, pueden subir a él sin pagar más. **Las trampas.** Una opción aplica bien el cambio de andén pero olvida la cancelación; otra inventa un recargo que el anuncio niega. El cierre de la cafetería a las 11 es un dato de relleno, colocado a propósito para distraer.",
+  "recordatorio": "En un anuncio, el dato decisivo casi siempre está en el «because/as…» que explica el cambio.",
+  "dificultad": 2,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión auditiva (Comprender anuncios e instrucciones); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-006",
+  "id_situacion": "ENB-s003",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Didáctica de la escucha: tarea según propósito",
+  "familia": "ENB-anuncio-bus",
+  "situacion": "El docente Fabián Cuéllar, de una institución oficial de Pitalito, usará con 10.° grado (31 estudiantes) la transcripción de un audio de 50 segundos que grabó un colega nativo de visita en el municipio. Transcripción: «Attention, please. Passengers travelling on the 10:45 service to Riverton are advised that, due to roadworks on the main bridge, this service will now depart from bay 12 instead of bay 4. Passengers holding tickets for the 11:15 service to Riverton may board the 10:45 service at no extra cost, as the later service has been cancelled. Please note that the café on the upper level will close at 11 o'clock today. We apologise for any inconvenience.»",
+  "pregunta": "Fabián quiere que el grupo practique la escucha selectiva de información con este audio. ¿Qué tarea se ajusta mejor a ese propósito?",
+  "opciones": {
+   "A": "transcribir el anuncio palabra por palabra antes de comentar su contenido",
+   "B": "completar una tabla con hora, destino, andén y cambio mientras escuchan",
+   "C": "escuchar una vez y escribir un resumen libre de lo que recuerden del audio"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El dictado completo trabaja la decodificación palabra por palabra, no la selección de la información relevante que pide el propósito.",
+   "B": "Una tabla de transferencia de información dirige la atención a los datos clave (hora, andén, cancelación) y permite verificar la escucha selectiva.",
+   "C": "Un resumen libre apunta a la comprensión global y a la memoria; no obliga a localizar los datos específicos del anuncio."
+  },
+  "tipo_por_opcion": {
+   "A": "Tarea de otra destreza",
+   "B": "Correcta",
+   "C": "Propósito de escucha equivocado"
+  },
+  "justificacion": "**La regla.** La tarea de escucha debe corresponder al propósito: la escucha selectiva (para información específica) se trabaja con tareas que piden localizar y registrar datos concretos, como tablas o formularios de transferencia de información. **Interpretación.** El MCER distingue entre comprender la idea general, los detalles y la información específica de anuncios. **En este caso.** El anuncio contiene datos discretos (servicio, hora, andén, cancelación, costo) que caben en una tabla; completarla mientras escuchan es la tarea más ajustada. **Las trampas.** La transcripción literal es válida para otros fines, pero no entrena la selección; el resumen libre trabaja la comprensión global. Que el audio lo haya grabado un colega nativo no cambia la elección.",
+  "recordatorio": "Escucha selectiva = buscar datos concretos; la tabla es su herramienta natural.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión auditiva (Comprender anuncios e instrucciones)",
+  "v": true
+ },
+ {
+  "id": "ENB-007",
+  "id_situacion": "ENB-s004",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pragmática: acto de habla indirecto",
+  "familia": "ENB-dialogo-hotel",
+  "situacion": "La docente Yolanda Arrieta, de una institución oficial de Montería, prepara una unidad de turismo para 10.° grado (36 estudiantes); el colegio tiene un convenio con un hotel local para prácticas de los estudiantes de la media técnica. Lleva este diálogo: «GUEST: Excuse me, it's a bit chilly in room 214. / RECEPTIONIST: Oh, I'm sorry about that. The heating's been playing up on the second floor. I could move you to the third floor, or I can send someone up with an extra heater. / GUEST: A heater would be fine – I've already unpacked. / RECEPTIONIST: Of course. Someone will be up in ten minutes.»",
+  "pregunta": "Al decir «Excuse me, it's a bit chilly in room 214», ¿qué acto de habla realiza principalmente el huésped en esta conversación?",
+  "opciones": {
+   "A": "un comentario sobre el clima para iniciar una conversación amable",
+   "B": "una petición indirecta de que se solucione el problema de la habitación",
+   "C": "una queja formal con la que exige la devolución de lo que pagó por la noche"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "No es charla trivial: habla de su habitación, no del clima, y la respuesta de la recepcionista confirma que se interpretó como problema.",
+   "B": "La forma es una afirmación, pero en recepción funciona como petición: la recepcionista lo entiende así y ofrece dos soluciones.",
+   "C": "«A bit chilly» y «Excuse me» atenúan el enunciado; no hay exigencia de reembolso ni tono formal de reclamo."
+  },
+  "tipo_por_opcion": {
+   "A": "Lectura literal de la forma",
+   "B": "Correcta",
+   "C": "Intensidad exagerada del acto"
+  },
+  "justificacion": "**La regla.** En un acto de habla indirecto la forma gramatical (una afirmación) no coincide con la función (una petición); el oyente infiere la función por el contexto y por las condiciones de la situación (Searle, 1975). **Interpretación.** La respuesta del interlocutor es una buena prueba de cómo se interpretó el enunciado. **En este caso.** El huésped describe una condición de su habitación ante quien puede resolverla; la recepcionista se disculpa y ofrece cambiar de piso o llevar un calentador, es decir, lo trata como petición. **Las trampas.** Tomarlo como comentario del clima es quedarse en la forma; tomarlo como reclamo formal exagera la fuerza de un enunciado atenuado («a bit»). El convenio del colegio con un hotel es dato de relleno.",
+  "recordatorio": "Si la respuesta es una solución, el enunciado era una petición, aunque tuviera forma de afirmación.",
+  "dificultad": 3,
+  "fuente": "Searle (1975), actos de habla indirectos",
+  "v": true
+ },
+ {
+  "id": "ENB-008",
+  "id_situacion": "ENB-s004",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión de diálogo: inferencia",
+  "familia": "ENB-dialogo-hotel",
+  "situacion": "La docente Yolanda Arrieta, de una institución oficial de Montería, prepara una unidad de turismo para 10.° grado (36 estudiantes); el colegio tiene un convenio con un hotel local para prácticas de los estudiantes de la media técnica. Lleva este diálogo: «GUEST: Excuse me, it's a bit chilly in room 214. / RECEPTIONIST: Oh, I'm sorry about that. The heating's been playing up on the second floor. I could move you to the third floor, or I can send someone up with an extra heater. / GUEST: A heater would be fine – I've already unpacked. / RECEPTIONIST: Of course. Someone will be up in ten minutes.»",
+  "pregunta": "Why does the guest choose the extra heater instead of moving to a room on the third floor? Choose the answer the dialogue supports.",
+  "opciones": {
+   "A": "The third floor has the same problem with the heating",
+   "B": "The receptionist says the heater is the better of the two options",
+   "C": "Moving would mean packing up the things already put away"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El problema se ubica en el segundo piso («on the second floor»); por eso el tercero se ofrece como solución.",
+   "B": "La recepcionista presenta dos opciones con «or», sin recomendar ninguna.",
+   "C": "«I've already unpacked» explica la preferencia: cambiar de habitación obligaría a empacar de nuevo."
+  },
+  "tipo_por_opcion": {
+   "A": "Dato contradicho por el texto",
+   "B": "Recomendación inexistente",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Una inferencia válida en un diálogo se apoya en lo que el hablante dice y en su relación con lo que se le ofrece; no se completa con suposiciones externas. **Interpretación.** La razón de una elección suele aparecer justo después de ella, a menudo tras una raya o un conector implícito. **En este caso.** El huésped acepta el calentador y añade «I've already unpacked»: la mudanza implicaría volver a empacar. **Las trampas.** Afirmar que el tercer piso tiene el mismo problema contradice «on the second floor»; atribuir una recomendación a la recepcionista ignora que solo ofrece dos alternativas coordinadas con «or». El número de estudiantes y el convenio con el hotel no intervienen.",
+  "recordatorio": "La razón de una elección suele venir pegada a ella: lea lo que sigue a la raya.",
+  "dificultad": 2,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión auditiva (Comprender la interacción entre hablantes); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-009",
+  "id_situacion": "ENB-s005",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Lectura crítica: ironía",
+  "familia": "ENB-resena-ironia",
+  "situacion": "El docente Óscar Benavides, de una institución oficial de Pasto, trabaja reseñas con 11.° grado (27 estudiantes) y quiere que identifiquen la ironía; después el grupo escribirá reseñas de restaurantes cercanos a la plaza principal. Texto: «If you enjoy waiting, The Copper Pan will not disappoint. Our table, booked three weeks in advance, was ready a mere forty minutes after the agreed time, which gave us plenty of opportunity to admire the décor. To be fair, once the food arrived it was genuinely excellent: the lamb was tender, the sauces were balanced, and the lemon tart alone was almost worth the evening. The staff, though clearly overstretched, were charming throughout. I will go back – but I will eat a sandwich before I leave home.»",
+  "pregunta": "¿Qué función cumple la primera oración de la reseña, «If you enjoy waiting, The Copper Pan will not disappoint»?",
+  "opciones": {
+   "A": "critica con ironía la larga espera fingiendo que es un atractivo",
+   "B": "elogia la calma del lugar para quienes prefieren comer sin prisa",
+   "C": "describe de forma neutral el sistema de reservas del restaurante"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La oración dice lo contrario de lo que significa: presenta la espera como virtud para criticarla, como confirma «a mere forty minutes».",
+   "B": "Leerla como elogio ignora la ironía que sostiene «a mere forty minutes» y «plenty of opportunity to admire the décor».",
+   "C": "No es neutral: «will not disappoint» y el resto del párrafo cargan la frase de evaluación negativa."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Lectura literal de la ironía",
+   "C": "Neutralidad que el texto no tiene"
+  },
+  "justificacion": "**La regla.** La ironía verbal expresa una evaluación opuesta al sentido literal; se reconoce por la incongruencia con los hechos narrados y por marcas como «a mere», «plenty of opportunity» o elogios desproporcionados. **Interpretación.** El MCER ubica en B2 y C1 la capacidad de captar actitudes y significados implícitos en textos de opinión. **En este caso.** Una mesa reservada con tres semanas de antelación estuvo lista 40 minutos tarde; presentarlo como algo que «no decepcionará» a quien disfruta esperar es una crítica irónica. **Las trampas.** El elogio de la calma toma la frase al pie de la letra; la descripción neutral ignora su carga evaluativa. Que el grupo luego escriba reseñas de restaurantes de Pasto es dato de relleno.",
+  "recordatorio": "Si el «elogio» choca con los hechos que siguen, es ironía.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (C1: captar actitudes y significados implícitos); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-010",
+  "id_situacion": "ENB-s005",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pragmática: implicatura",
+  "familia": "ENB-resena-ironia",
+  "situacion": "El docente Óscar Benavides, de una institución oficial de Pasto, trabaja reseñas con 11.° grado (27 estudiantes) y quiere que identifiquen la ironía; después el grupo escribirá reseñas de restaurantes cercanos a la plaza principal. Texto: «If you enjoy waiting, The Copper Pan will not disappoint. Our table, booked three weeks in advance, was ready a mere forty minutes after the agreed time, which gave us plenty of opportunity to admire the décor. To be fair, once the food arrived it was genuinely excellent: the lamb was tender, the sauces were balanced, and the lemon tart alone was almost worth the evening. The staff, though clearly overstretched, were charming throughout. I will go back – but I will eat a sandwich before I leave home.»",
+  "pregunta": "¿Qué implica el autor con la oración final «I will go back – but I will eat a sandwich before I leave home»?",
+  "opciones": {
+   "A": "que espera volver a esperar mucho antes de que le sirvan la comida",
+   "B": "que las porciones del restaurante le parecieron demasiado pequeñas",
+   "C": "que prefiere la comida casera a la que se sirve en el restaurante"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La implicatura se apoya en el tema dominante de la reseña, la demora: comer antes de salir es la precaución contra otra larga espera.",
+   "B": "El texto no menciona el tamaño de las porciones; esa lectura no se conecta con ningún dato de la reseña.",
+   "C": "Contradice el elogio de la comida («genuinely excellent») y la decisión de volver al restaurante."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inferencia sin apoyo textual",
+   "C": "Contradicción con la valoración"
+  },
+  "justificacion": "**La regla.** Una implicatura conversacional (Grice, 1975) es lo que el hablante comunica sin decirlo, inferido a partir de lo dicho y del contexto; para ser válida debe ser la interpretación más relevante dada la información disponible. **Interpretación.** El contexto relevante de un cierre suele ser el tema central del texto. **En este caso.** Toda la reseña gira en torno a la demora; anunciar un sándwich antes de salir implica, con humor, que espera volver a esperar mucho. **Las trampas.** Las porciones pequeñas son una inferencia posible en abstracto, pero el texto no ofrece ningún indicio; la preferencia por la comida casera contradice el elogio explícito. El número de estudiantes del grupo de Óscar es dato de relleno.",
+  "recordatorio": "Una implicatura se ancla en el tema del texto, no en lo que podría pasar en cualquier restaurante.",
+  "dificultad": 3,
+  "fuente": "Grice (1975), Logic and Conversation (implicatura conversacional)",
+  "v": true
+ },
+ {
+  "id": "ENB-011",
+  "id_situacion": "ENB-s006",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Conectores: concesión y contraargumento",
+  "familia": "ENB-parrafo-tareas",
+  "situacion": "El docente Hernán Quintero, de una institución oficial de Zipaquirá, lee este texto en un curso virtual de actualización para docentes de inglés; la sesión dura 90 minutos y el tutor pide analizar la organización del párrafo antes de discutir la política de tareas del colegio. Texto: «Few school practices are defended as passionately, or with as little evidence, as homework for young children. Admittedly, homework can build routines and give parents a window into what their children are learning. Nevertheless, studies of primary-age pupils have found only a weak link between time spent on homework and achievement, while the costs – family conflict, fatigue, lost time for play – are easy to observe. It is not that homework is worthless; rather, its value appears to depend on age. Consequently, a sensible policy would keep tasks for younger pupils short and optional, reserving regular, substantial homework for adolescents, for whom the benefits are clearer.»",
+  "pregunta": "¿Qué función cumple «Admittedly» al comienzo de la segunda oración, teniendo en cuenta la postura que defiende el autor?",
+  "opciones": {
+   "A": "introducir la conclusión principal que el autor defiende en el texto",
+   "B": "añadir un argumento más en contra de las tareas para los niños pequeños",
+   "C": "conceder un argumento contrario antes de refutarlo con «Nevertheless»"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "La conclusión llega al final con «Consequently»; «Admittedly» introduce una concesión, no la tesis.",
+   "B": "Lo que introduce son argumentos a favor de las tareas, es decir, contrarios a la postura del autor.",
+   "C": "«Admittedly» reconoce beneficios de las tareas (rutinas, información a los padres) que el autor matiza enseguida con «Nevertheless»."
+  },
+  "tipo_por_opcion": {
+   "A": "Conector confundido con conclusión",
+   "B": "Función invertida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los conectores concesivos (admittedly, granted, it is true that) reconocen un argumento contrario a la tesis; suelen ir seguidos de un conector adversativo (nevertheless, however) que restablece la postura del autor. **Interpretación.** La pareja concesión-adversación es una estrategia argumentativa: el autor se muestra justo antes de contraargumentar. **En este caso.** «Admittedly» presenta dos ventajas de las tareas; «Nevertheless» introduce la evidencia de una relación débil con el rendimiento y los costos observables. **Las trampas.** Confundir la concesión con la conclusión ignora que esta llega con «Consequently»; tomarla como argumento en contra invierte su función. La duración de la sesión virtual es dato de relleno.",
+  "recordatorio": "«Admittedly…, nevertheless…»: primero concedo, después refuto.",
+  "dificultad": 3,
+  "fuente": "Halliday y Hasan (1976), conjunción adversativa y concesiva; Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (B2: reconocer estructuras del texto discursivo)",
+  "v": true
+ },
+ {
+  "id": "ENB-012",
+  "id_situacion": "ENB-s006",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Organización del texto argumentativo",
+  "familia": "ENB-parrafo-tareas",
+  "situacion": "El docente Hernán Quintero, de una institución oficial de Zipaquirá, lee este texto en un curso virtual de actualización para docentes de inglés; la sesión dura 90 minutos y el tutor pide analizar la organización del párrafo antes de discutir la política de tareas del colegio. Texto: «Few school practices are defended as passionately, or with as little evidence, as homework for young children. Admittedly, homework can build routines and give parents a window into what their children are learning. Nevertheless, studies of primary-age pupils have found only a weak link between time spent on homework and achievement, while the costs – family conflict, fatigue, lost time for play – are easy to observe. It is not that homework is worthless; rather, its value appears to depend on age. Consequently, a sensible policy would keep tasks for younger pupils short and optional, reserving regular, substantial homework for adolescents, for whom the benefits are clearer.»",
+  "pregunta": "¿Cuál de estas secuencias describe mejor la organización del párrafo que el tutor pide analizar a Hernán?",
+  "opciones": {
+   "A": "problema, causas, consecuencias y solución en orden cronológico",
+   "B": "tesis polémica, concesión, contraargumento, matiz y recomendación",
+   "C": "comparación de dos políticas, ventajas de cada una y conclusión neutral"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "No hay causas ni secuencia temporal; las consecuencias que aparecen (conflicto, fatiga) son costos dentro del contraargumento.",
+   "B": "Sigue el texto: afirmación polémica inicial, concesión («Admittedly»), contraargumento («Nevertheless»), matiz («It is not that… rather») y propuesta («Consequently»).",
+   "C": "No compara dos políticas ni concluye de forma neutral: el autor toma partido y recomienda una política concreta."
+  },
+  "tipo_por_opcion": {
+   "A": "Esquema textual de otro género",
+   "B": "Correcta",
+   "C": "Neutralidad inexistente"
+  },
+  "justificacion": "**La regla.** La organización de un texto se reconstruye siguiendo los conectores y la función de cada oración; el MCER sitúa en B2 la capacidad de reconocer estructuras como argumentos contrastados o problema-solución. **Interpretación.** Cada conector marca un movimiento retórico: concesión, adversación, rectificación, consecuencia. **En este caso.** El párrafo abre con una afirmación polémica, concede ventajas, las contrarresta con evidencia, matiza que el valor depende de la edad y termina en una recomendación. **Las trampas.** El esquema problema-causas-solución se parece por el cierre propositivo, pero no hay causas ni cronología; la comparación neutral ignora que el autor toma partido. La política de tareas del colegio de Zipaquirá es dato de relleno.",
+  "recordatorio": "Siga los conectores como señales de tránsito: cada uno marca un movimiento del argumento.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (B2: reconocer estructuras del texto discursivo)",
+  "v": true
+ },
+ {
+  "id": "ENB-013",
+  "id_situacion": "ENB-s007",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Lectura de infografías: conclusiones sustentadas",
+  "familia": "ENB-infografia",
+  "situacion": "La docente Diana Mahecha, de una institución oficial de Yopal, prepara una clase para 8.° grado (33 estudiantes) con esta infografía descrita en texto; la coordinadora pidió que el próximo periodo se usen datos del propio colegio. Infografía: «HOW WE GET TO SCHOOL – Greenfield Secondary (survey of 600 students, 2025). Walk: 41% · Bus: 27% · Car: 18% · Bicycle: 9% · Other: 5%. Did you know? Bicycle use has doubled since 2022, when the new cycle lane opened. Car journeys fell from 26% to 18% over the same period.»",
+  "pregunta": "Which conclusion is fully supported by the information in the infographic, without adding assumptions of your own?",
+  "opciones": {
+   "A": "The new cycle lane explains the whole fall in car journeys",
+   "B": "In 2022, cycling accounted for less than 5% of journeys",
+   "C": "More than half of the students now walk to school"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La infografía muestra que ambos cambios ocurrieron en el mismo periodo, pero no prueba que la ciclorruta cause toda la caída del uso del carro.",
+   "B": "Si el uso de la bicicleta se duplicó hasta el 9 %, en 2022 era de alrededor del 4,5 %, es decir, menos del 5 %.",
+   "C": "Caminar corresponde al 41 %, que es la mayor proporción, pero no supera la mitad de los estudiantes."
+  },
+  "tipo_por_opcion": {
+   "A": "Correlación tomada por causalidad",
+   "B": "Correcta",
+   "C": "Lectura imprecisa de la cifra"
+  },
+  "justificacion": "**La regla.** Leer una infografía exige distinguir lo que los datos muestran de lo que el lector supone: una coincidencia temporal no prueba causalidad, y las relaciones (se duplicó, cayó de… a…) permiten calcular valores no escritos. **Interpretación.** «Doubled since 2022» significa que el valor de 2022 era la mitad del actual. **En este caso.** La bicicleta pasó a 9 %; en 2022 era cerca de 4,5 %, menos del 5 %. **Las trampas.** Atribuir toda la caída del carro (8 puntos) a la ciclorruta es una inferencia causal sin sustento, más aún cuando la bicicleta solo subió unos 4,5 puntos; afirmar que más de la mitad camina confunde «la mayoría relativa» (41 %) con «más de la mitad». Que la coordinadora pida datos del propio colegio es dato de relleno.",
+  "recordatorio": "Coincidir en el tiempo no es causar; «se duplicó» le da el dato que no está escrito.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (B1: reunir información de diferentes partes de un texto); análisis de la infografía",
+  "v": true
+ },
+ {
+  "id": "ENB-014",
+  "id_situacion": "ENB-s007",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Didáctica de la lectura: tarea según nivel MCER",
+  "familia": "ENB-infografia",
+  "situacion": "La docente Diana Mahecha, de una institución oficial de Yopal, prepara una clase para 8.° grado (33 estudiantes) con esta infografía descrita en texto; la coordinadora pidió que el próximo periodo se usen datos del propio colegio. Infografía: «HOW WE GET TO SCHOOL – Greenfield Secondary (survey of 600 students, 2025). Walk: 41% · Bus: 27% · Car: 18% · Bicycle: 9% · Other: 5%. Did you know? Bicycle use has doubled since 2022, when the new cycle lane opened. Car journeys fell from 26% to 18% over the same period.»",
+  "pregunta": "Diana quiere que el grupo, de nivel A2, lea la infografía de forma comprensiva y no solo copie cifras. ¿Qué tarea es la más ajustada?",
+  "opciones": {
+   "A": "decidir si unas afirmaciones son verdaderas o falsas y justificarlas con datos",
+   "B": "copiar en el cuaderno todos los porcentajes en el orden en que aparecen",
+   "C": "escribir un ensayo de 300 palabras sobre la movilidad en su municipio"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Obliga a relacionar enunciados con datos y a justificarlos, lo que verifica comprensión real con una exigencia lingüística propia de A2.",
+   "B": "Copiar cifras es justamente lo que Diana quiere evitar: no exige interpretar ni relacionar la información.",
+   "C": "Un ensayo argumentativo de 300 palabras supera el nivel A2 y desplaza el foco de la lectura a la producción escrita."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Tarea mecánica",
+   "C": "Nivel MCER equivocado"
+  },
+  "justificacion": "**La regla.** Una buena tarea de lectura corresponde al propósito (comprender, no transcribir) y al nivel del grupo; en A2 se espera comprender textos breves y sencillos con información concreta y predecible. **Interpretación.** Las tareas de verdadero o falso con justificación obligan a volver al texto y a relacionar enunciados con datos, sin exigir producción extensa. **En este caso.** La infografía ofrece cifras y comparaciones que permiten redactar afirmaciones verificables y pedir la evidencia. **Las trampas.** Copiar porcentajes es la conducta que Diana quiere superar; el ensayo de 300 palabras es valioso en otro momento, pero exige un nivel de escritura superior a A2 y no evalúa la lectura. El número de estudiantes del grupo de Yopal no interviene.",
+  "recordatorio": "Verdadero o falso sin justificar es azar; con justificación, es comprensión.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, comprensión de lectura A2",
+  "v": true
+ },
+ {
+  "id": "ENB-015",
+  "id_situacion": "ENB-s008",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión de avisos: modalidad y fuerza normativa",
+  "familia": "ENB-aviso-biblioteca",
+  "situacion": "El docente Rafael Ibargüen, de una institución oficial de Turbo, llevará a 9.° grado (30 estudiantes) a la biblioteca municipal, que tiene un rincón bilingüe donado por una fundación; antes de la visita lee con el grupo este aviso: «NOTICE TO ALL VISITORS. Bags larger than A4 must be left in the lockers provided. Mobile phones may be used in the café area only. Visitors are kindly requested to keep conversation to a minimum in the reading rooms. Failure to comply with these regulations may result in visitors being asked to leave the premises.»",
+  "pregunta": "Según el aviso, ¿cuál de estas afirmaciones interpreta correctamente la fuerza de cada una de las normas para los visitantes?",
+  "opciones": {
+   "A": "Phones may be used anywhere in the library as long as their users are quiet",
+   "B": "Anyone who talks in the reading rooms will be asked to leave at once",
+   "C": "Large bags must go in the lockers; keeping quiet is politely requested"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "«May be used in the café area only» permite el uso solo en la cafetería; el silencio no amplía ese permiso.",
+   "B": "«May result in» expresa una posibilidad ante el incumplimiento, no una expulsión automática por hablar.",
+   "C": "«Must be left» expresa obligación; «are kindly requested to keep conversation to a minimum» es una petición cortés, no una prohibición."
+  },
+  "tipo_por_opcion": {
+   "A": "Permiso ampliado sin apoyo",
+   "B": "Posibilidad leída como certeza",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En los avisos formales, los modales y fórmulas marcan grados de fuerza: must expresa obligación; may + only restringe un permiso; be kindly requested expresa una petición cortés; may result in expresa una consecuencia posible, no segura. **Interpretación.** Comprender un aviso es reconocer qué es obligatorio, qué está permitido y qué solo se pide. **En este caso.** Dejar los bolsos grandes es obligatorio; hablar poco en las salas se solicita con cortesía; el teléfono solo se usa en la cafetería; la expulsión es una consecuencia posible del incumplimiento. **Las trampas.** Una opción amplía el permiso del teléfono; otra convierte la posibilidad («may result in») en expulsión inmediata. El rincón bilingüe donado es dato de relleno.",
+  "recordatorio": "Must obliga, may only restringe, kindly requested pide, may result in advierte.",
+  "dificultad": 3,
+  "fuente": "Swan (2016), Practical English Usage (modales); Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (Leer para orientarse: avisos)",
+  "v": true
+ },
+ {
+  "id": "ENB-016",
+  "id_situacion": "ENB-s008",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Registro: reescritura informal",
+  "familia": "ENB-aviso-biblioteca",
+  "situacion": "El docente Rafael Ibargüen, de una institución oficial de Turbo, llevará a 9.° grado (30 estudiantes) a la biblioteca municipal, que tiene un rincón bilingüe donado por una fundación; antes de la visita lee con el grupo este aviso: «NOTICE TO ALL VISITORS. Bags larger than A4 must be left in the lockers provided. Mobile phones may be used in the café area only. Visitors are kindly requested to keep conversation to a minimum in the reading rooms. Failure to comply with these regulations may result in visitors being asked to leave the premises.»",
+  "pregunta": "Rafael pide un cartel juvenil para el salón. ¿Qué versión informal conserva el sentido de «Mobile phones may be used in the café area only»?",
+  "opciones": {
+   "A": "Phones? Anywhere but the café, OK?",
+   "B": "Phones may be used solely in the café",
+   "C": "Phones? Only in the café, OK?"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es informal, pero invierte el sentido: permitiría el teléfono en todas partes menos en la cafetería.",
+   "B": "Conserva el sentido, pero no cambia de registro: «may be used» y «solely» siguen siendo formales.",
+   "C": "Mantiene la restricción («only in the café») con marcas de registro informal: elipsis, pregunta retórica y «OK?»."
+  },
+  "tipo_por_opcion": {
+   "A": "Sentido invertido",
+   "B": "Registro sin cambiar",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Cambiar de registro supone modificar la forma (voz pasiva, léxico formal, oraciones completas) sin alterar el contenido proposicional; el texto adaptado debe decir lo mismo con otros recursos. **Interpretación.** Rasgos del registro informal escrito: elipsis, preguntas cortas, marcadores como «OK?» y léxico cotidiano. **En este caso.** «Phones? Only in the café, OK?» conserva la restricción y usa recursos informales propios de un cartel juvenil. **Las trampas.** Una opción suena juvenil pero cambia «only» por «anywhere but», lo que invierte la norma; otra conserva el sentido con «solely» y la voz pasiva, que siguen siendo formales. Que la biblioteca de Turbo tenga un rincón bilingüe no interviene.",
+  "recordatorio": "Cambiar de registro es cambiar la forma, nunca el contenido.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, adecuación sociolingüística",
+  "v": true
+ },
+ {
+  "id": "ENB-017",
+  "id_situacion": "ENB-s009",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión auditiva: postura del hablante",
+  "familia": "ENB-podcast-apps",
+  "situacion": "La docente Natalia Cárdenas, de una institución oficial de Ocaña, usa la transcripción de un pódcast con 11.° grado (28 estudiantes) en una unidad sobre aprendizaje de idiomas; la mitad del grupo usa aplicaciones de idiomas en el celular. Transcripción: «TOM: So, language apps – are they actually any good? / NADIA: Well, it depends what you mean by ‘good’. For vocabulary, honestly, they're brilliant. Short daily sessions, instant feedback, all that. / TOM: But? / NADIA: But – and it's a big but – nobody ever learned to hold a conversation by tapping on pictures. At some point you have to open your mouth and get it wrong in front of a real person. / TOM: So you'd say they're a starting point rather than a method. / NADIA: Exactly. A very good warm-up, not the whole workout.»",
+  "pregunta": "What is Nadia's overall position on language apps, considering everything she says in the podcast extract?",
+  "opciones": {
+   "A": "Of little use, since they cannot teach real conversation",
+   "B": "Useful for vocabulary, but not enough to learn to speak",
+   "C": "Enough on their own, as long as learners use them daily"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Exagera la crítica: Nadia no dice que sirvan de poco, las llama «brilliant» para el vocabulario y «a very good warm-up».",
+   "B": "Nadia elogia las aplicaciones para el vocabulario («they're brilliant») y señala su límite: no enseñan a conversar.",
+   "C": "Contradice la objeción central: para hablar hay que equivocarse «in front of a real person», cosa que la aplicación no da."
+  },
+  "tipo_por_opcion": {
+   "A": "Postura llevada al extremo",
+   "B": "Correcta",
+   "C": "Lectura que ignora la objeción"
+  },
+  "justificacion": "**La regla.** La postura de un hablante se reconstruye a partir de todo lo que dice, incluidos los matices introducidos con «but» y las reformulaciones que acepta («Exactly»). **Interpretación.** Cuando un hablante confirma la paráfrasis de su interlocutor, esa paráfrasis resume su posición. **En este caso.** Nadia valora las aplicaciones para el vocabulario, objeta que no enseñan a conversar y acepta la síntesis de Tom: son un punto de partida, no un método. **Las trampas.** Una opción se queda solo con la objeción y exagera la crítica; otra se queda con el elogio y olvida «it's a big but». Que la mitad del grupo de Ocaña use aplicaciones en el celular es dato de relleno.",
+  "recordatorio": "Cuando alguien responde «Exactly», la paráfrasis anterior es su postura.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión auditiva (B2: comprender grabaciones y puntos de vista de los hablantes); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-018",
+  "id_situacion": "ENB-s009",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Significado por contexto: lenguaje figurado",
+  "familia": "ENB-podcast-apps",
+  "situacion": "La docente Natalia Cárdenas, de una institución oficial de Ocaña, usa la transcripción de un pódcast con 11.° grado (28 estudiantes) en una unidad sobre aprendizaje de idiomas; la mitad del grupo usa aplicaciones de idiomas en el celular. Transcripción: «TOM: So, language apps – are they actually any good? / NADIA: Well, it depends what you mean by ‘good’. For vocabulary, honestly, they're brilliant. Short daily sessions, instant feedback, all that. / TOM: But? / NADIA: But – and it's a big but – nobody ever learned to hold a conversation by tapping on pictures. At some point you have to open your mouth and get it wrong in front of a real person. / TOM: So you'd say they're a starting point rather than a method. / NADIA: Exactly. A very good warm-up, not the whole workout.»",
+  "pregunta": "En el contexto del pódcast, ¿qué quiere decir Nadia con la metáfora «A very good warm-up, not the whole workout»?",
+  "opciones": {
+   "A": "que las aplicaciones preparan, pero no sustituyen la práctica real",
+   "B": "que conviene usar las aplicaciones antes de hacer ejercicio físico",
+   "C": "que las aplicaciones cansan menos que las clases tradicionales"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La metáfora del calentamiento y la rutina completa retoma la idea de «a starting point rather than a method».",
+   "B": "Interpreta la metáfora de forma literal; en el pódcast no se habla de ejercicio físico.",
+   "C": "El pódcast no compara el cansancio de las aplicaciones con el de las clases; esa idea no se deriva de la metáfora."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Lectura literal de la metáfora",
+   "C": "Inferencia sin apoyo textual"
+  },
+  "justificacion": "**La regla.** El sentido de una expresión figurada se determina por el contexto: se busca qué idea del discurso retoma o ilustra. **Interpretación.** En una conversación, una metáfora final suele condensar una idea que ya se dijo de forma literal. **En este caso.** Tom propone «a starting point rather than a method» y Nadia lo confirma con la metáfora deportiva: el calentamiento prepara, pero no es el entrenamiento; las aplicaciones preparan, pero no sustituyen la conversación real. **Las trampas.** La lectura literal ignora que el tema es el aprendizaje de idiomas; la comparación de cansancio extrae de la imagen un rasgo que el contexto no activa. El uso de aplicaciones en el grupo es dato de relleno.",
+  "recordatorio": "Una metáfora al cierre suele repetir con imagen lo que ya se dijo en literal.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión auditiva (B2-C1: comprender expresiones idiomáticas en contexto); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-019",
+  "id_situacion": "ENB-s009",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Discurso oral: gestión de turnos",
+  "familia": "ENB-podcast-apps",
+  "situacion": "La docente Natalia Cárdenas, de una institución oficial de Ocaña, usa la transcripción de un pódcast con 11.° grado (28 estudiantes) en una unidad sobre aprendizaje de idiomas; la mitad del grupo usa aplicaciones de idiomas en el celular. Transcripción: «TOM: So, language apps – are they actually any good? / NADIA: Well, it depends what you mean by ‘good’. For vocabulary, honestly, they're brilliant. Short daily sessions, instant feedback, all that. / TOM: But? / NADIA: But – and it's a big but – nobody ever learned to hold a conversation by tapping on pictures. At some point you have to open your mouth and get it wrong in front of a real person. / TOM: So you'd say they're a starting point rather than a method. / NADIA: Exactly. A very good warm-up, not the whole workout.»",
+  "pregunta": "¿Qué hace Tom al intervenir solo con «But?» después de que Nadia elogia las aplicaciones de idiomas?",
+  "opciones": {
+   "A": "invita a Nadia a decir la objeción que su respuesta dejaba entrever",
+   "B": "expresa su desacuerdo con el elogio que Nadia acaba de hacer a las aplicaciones",
+   "C": "pide a Nadia que repita lo que dijo porque no la entendió bien"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "«It depends what you mean by ‘good’» anuncia una reserva; Tom la anticipa y cede el turno para que Nadia la exponga.",
+   "B": "Tom no discute el elogio; su intervención es una invitación a continuar y luego resume la postura de Nadia.",
+   "C": "No es una petición de repetición: Nadia no repite, sino que añade la objeción que Tom anticipaba."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Interrupción leída como desacuerdo",
+   "C": "Función conversacional equivocada"
+  },
+  "justificacion": "**La regla.** En la interacción oral, intervenciones mínimas como «But?», «And?» o «So?» gestionan el turno: el oyente anticipa la continuación del discurso del otro y lo invita a desarrollarla. **Interpretación.** El valor de una intervención mínima se deduce de lo que la precede y de lo que provoca. **En este caso.** Nadia abre con «it depends what you mean by ‘good’», señal de que vendrá una reserva; Tom pregunta «But?» y ella responde «But – and it's a big but –», exactamente lo anticipado. **Las trampas.** Leerlo como desacuerdo ignora que Tom luego resume la postura de Nadia sin discutirla; leerlo como petición de repetición no encaja con la respuesta, que agrega información nueva. El tamaño del grupo es dato de relleno.",
+  "recordatorio": "«But?» no discute: abre la puerta al «pero» que el otro ya venía anunciando.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión auditiva (Comprender la interacción entre hablantes); análisis del discurso",
+  "v": true
+ },
+ {
+  "id": "ENB-020",
+  "id_situacion": "ENB-s010",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión de relatos: inferencia sobre el personaje",
+  "familia": "ENB-relato-inferencia",
+  "situacion": "El docente Camilo Restrepo, de una institución oficial de Girardot, trabaja un relato breve con 10.° grado (32 estudiantes) dentro del plan lector; el texto se leerá primero en voz alta y luego en parejas. Texto: «Ana read the message again. ‘Results are on the board.’ She put her phone face down on the table and finished her coffee very slowly, then washed the cup, dried it and put it away. Only then did she pick up her bag. On the bus she stared out of the window the whole way, although she had seen the same streets every day for three years. At the school gate she stopped, took a deep breath, and walked straight past the notice board to her classroom.»",
+  "pregunta": "Which of the following best describes how Ana feels about the results, judging only from her actions in the story?",
+  "opciones": {
+   "A": "Indifferent, because she already knows what her results are",
+   "B": "Nervous, so she keeps putting off the moment of finding out",
+   "C": "Excited, so she hurries to school to check the notice board"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Nada indica que ya conozca los resultados; el mensaje dice justamente que están en el tablero.",
+   "B": "Cada acción retrasa el momento: termina el café «very slowly», lava y guarda la taza, respira hondo y pasa de largo frente al tablero.",
+   "C": "No se apresura: todo lo hace despacio y, al llegar, evita el tablero en lugar de revisarlo."
+  },
+  "tipo_por_opcion": {
+   "A": "Inferencia sin apoyo textual",
+   "B": "Correcta",
+   "C": "Emoción contraria a las acciones"
+  },
+  "justificacion": "**La regla.** En la narrativa, los sentimientos de un personaje a menudo no se nombran: se muestran mediante acciones, ritmo y detalles que el lector debe interpretar en conjunto. **Interpretación.** Una inferencia sólida se apoya en varias pistas convergentes, no en una sola. **En este caso.** Ana pone el teléfono boca abajo, termina el café muy despacio, lava y guarda la taza, mira por la ventana, respira hondo en la puerta y pasa de largo frente al tablero: todo indica nervios y aplazamiento. **Las trampas.** La indiferencia no explica la respiración profunda ni el rodeo; la emoción ansiosa por saber contradice la lentitud deliberada. La lectura en voz alta y luego en parejas es dato de relleno.",
+  "recordatorio": "Si el texto no nombra la emoción, súmela a partir de las acciones.",
+  "dificultad": 2,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (B1: comprender los sentimientos en narraciones sencillas); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-021",
+  "id_situacion": "ENB-s010",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Lectura literaria: función de un detalle",
+  "familia": "ENB-relato-inferencia",
+  "situacion": "El docente Camilo Restrepo, de una institución oficial de Girardot, trabaja un relato breve con 10.° grado (32 estudiantes) dentro del plan lector; el texto se leerá primero en voz alta y luego en parejas. Texto: «Ana read the message again. ‘Results are on the board.’ She put her phone face down on the table and finished her coffee very slowly, then washed the cup, dried it and put it away. Only then did she pick up her bag. On the bus she stared out of the window the whole way, although she had seen the same streets every day for three years. At the school gate she stopped, took a deep breath, and walked straight past the notice board to her classroom.»",
+  "pregunta": "¿Por qué incluye el autor el detalle «although she had seen the same streets every day for three years»?",
+  "opciones": {
+   "A": "para mostrar que Ana es nueva en la ciudad y aún no la conoce bien",
+   "B": "para describir la belleza del recorrido que hace Ana hasta el colegio",
+   "C": "para sugerir que mira por la ventana para no pensar, no por interés"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Dice lo contrario: lleva tres años viendo las mismas calles, por lo que conoce muy bien el recorrido.",
+   "B": "El texto no describe el paisaje ni lo valora; el detalle insiste en que las calles son conocidas, no bellas.",
+   "C": "«Although» crea un contraste: no hay nada nuevo que ver, así que mirar fijamente la ventana es una forma de distraerse de los resultados."
+  },
+  "tipo_por_opcion": {
+   "A": "Sentido invertido",
+   "B": "Función descriptiva inexistente",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En un relato, los detalles cumplen funciones: caracterizar, crear tensión o revelar el estado interior; los conectores concesivos (although) suelen marcar un comportamiento que no se explica por la causa esperada. **Interpretación.** Si alguien mira con insistencia algo que ya conoce, la causa no está en lo mirado sino en el personaje. **En este caso.** Ana «stared out of the window the whole way» aunque conoce esas calles desde hace tres años; el contraste revela que mira para no pensar en los resultados. **Las trampas.** Suponer que es nueva en la ciudad invierte el dato de los tres años; suponer una función descriptiva añade belleza que el texto no menciona. La lectura en parejas no interviene.",
+  "recordatorio": "Un «although» en un relato suele señalar que la causa real está dentro del personaje.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (B2-C1: leer textos literarios e interpretar detalles); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-022",
+  "id_situacion": "ENB-s011",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Cohesión: referencia anafórica (the latter)",
+  "familia": "ENB-code-switching",
+  "situacion": "La docente Paola Wilches, de una institución oficial de Riohacha, lee este texto en su maestría para reflexionar sobre el uso del español y del wayuunaiki en su clase de inglés de 7.° grado (35 estudiantes); la lectura se discutirá en un foro virtual. Texto: «Many bilingual speakers switch between languages within a single conversation. This practice, known as code-switching, was long regarded as evidence of poor proficiency. Researchers now see it differently: rather than a sign that speakers lack words, it is often a resource they use to signal identity, mark a change of topic, or quote someone. In classrooms, the picture is more complex. Some teachers ban it outright; others allow it during group work but not in presentations. The latter approach recognises its value while still protecting opportunities for sustained use of the target language.»",
+  "pregunta": "In the final sentence of the text, what exactly does the expression “The latter approach” refer to?",
+  "opciones": {
+   "A": "Banning code-switching from the classroom completely",
+   "B": "Using code-switching to signal identity or quote someone",
+   "C": "Allowing code-switching in group work but not in presentations"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es el primer elemento de la pareja («Some teachers ban it outright»), al que remitiría «the former».",
+   "B": "Son usos de los hablantes bilingües descritos antes, no un enfoque docente de la pareja contrastada.",
+   "C": "«The latter» remite al segundo de dos elementos mencionados: los docentes que lo permiten en grupo pero no en presentaciones."
+  },
+  "tipo_por_opcion": {
+   "A": "The former confundido con the latter",
+   "B": "Antecedente fuera de la pareja",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** The former y the latter son elementos de referencia anafórica que remiten, respectivamente, al primero y al segundo de dos elementos mencionados inmediatamente antes. **Interpretación.** Primero se identifica la pareja de elementos comparables (aquí, dos enfoques docentes) y luego se elige según el orden. **En este caso.** La oración anterior presenta dos enfoques: prohibir el cambio de código o permitirlo en el trabajo en grupo pero no en las presentaciones; «the latter» es el segundo. **Las trampas.** La prohibición corresponde a «the former»; los usos para marcar identidad o citar a alguien aparecen antes y no son enfoques de aula. La mención del wayuunaiki y del foro virtual es contexto de relleno.",
+  "recordatorio": "The former = el primero; the latter = el segundo de la pareja más cercana.",
+  "dificultad": 2,
+  "fuente": "Swan (2016), Practical English Usage (former, latter); Halliday y Hasan (1976)",
+  "v": true
+ },
+ {
+  "id": "ENB-023",
+  "id_situacion": "ENB-s011",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Lectura académica: postura implícita del autor",
+  "familia": "ENB-code-switching",
+  "situacion": "La docente Paola Wilches, de una institución oficial de Riohacha, lee este texto en su maestría para reflexionar sobre el uso del español y del wayuunaiki en su clase de inglés de 7.° grado (35 estudiantes); la lectura se discutirá en un foro virtual. Texto: «Many bilingual speakers switch between languages within a single conversation. This practice, known as code-switching, was long regarded as evidence of poor proficiency. Researchers now see it differently: rather than a sign that speakers lack words, it is often a resource they use to signal identity, mark a change of topic, or quote someone. In classrooms, the picture is more complex. Some teachers ban it outright; others allow it during group work but not in presentations. The latter approach recognises its value while still protecting opportunities for sustained use of the target language.»",
+  "pregunta": "¿Qué postura del autor sobre el cambio de código en el aula se deduce de la última oración del texto?",
+  "opciones": {
+   "A": "favorece de forma implícita permitirlo en unas actividades y no en otras",
+   "B": "presenta las dos prácticas docentes como igual de válidas, sin opinar",
+   "C": "recomienda prohibirlo para asegurar el máximo uso de la lengua meta"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La última oración evalúa solo el segundo enfoque y lo hace en términos positivos («recognises its value while still protecting…»).",
+   "B": "No es neutral: al primer enfoque no le atribuye ninguna virtud y al segundo le reconoce dos.",
+   "C": "La protección de la lengua meta se atribuye al enfoque mixto, no a la prohibición, que el texto no valora."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Neutralidad inexistente",
+   "C": "Argumento asignado al enfoque equivocado"
+  },
+  "justificacion": "**La regla.** En los textos académicos, la postura del autor suele expresarse de forma implícita mediante la evaluación selectiva: qué opción describe con términos valorativos positivos y cuál solo menciona. **Interpretación.** Verbos como «recognises» y construcciones como «while still protecting» atribuyen méritos y equilibrio. **En este caso.** El texto reconoce el valor del cambio de código y luego dedica la última oración a elogiar el enfoque que lo permite en el trabajo en grupo y protege el uso sostenido de la lengua meta en presentaciones. **Las trampas.** La lectura neutral ignora la evaluación asimétrica; la de prohibir toma el argumento de la lengua meta y lo asigna al enfoque que el texto no elogia. La maestría de Paola y el foro virtual son datos de relleno.",
+  "recordatorio": "La postura implícita se ve en a qué opción le da el autor los adjetivos y verbos positivos.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (C1: comprender actitudes y opiniones implícitas); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-024",
+  "id_situacion": "ENB-s012",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Tipología textual y propósito",
+  "familia": "ENB-folleto-persuasivo",
+  "situacion": "La docente Sandra Mosquera, de una institución oficial de Florencia, usará este folleto con 10.° grado (30 estudiantes) en una unidad sobre tecnología; el colegio acaba de recibir una dotación de tabletas. Folleto: «Ever dreamed of building your own game? At ByteForward Summer Camp, you will! In just two weeks, our expert mentors will take you from zero to your very first app. No experience? No problem. Places are limited, so book now and get 15% off with the code EARLY15. ‘The best two weeks of my summer!’ – Leo, 14. Ages 13–17. Laptops provided.»",
+  "pregunta": "¿Qué tipo de texto es este folleto y cuál es su propósito dominante, según los recursos lingüísticos que emplea?",
+  "opciones": {
+   "A": "informativo: describir con objetividad un programa de formación técnica",
+   "B": "publicitario: persuadir con preguntas retóricas, urgencia y un testimonio",
+   "C": "instructivo: explicar paso a paso cómo crear una primera aplicación"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Le faltan datos básicos de un texto informativo (fechas, precio, lugar) y su lenguaje es valorativo, no objetivo.",
+   "B": "Preguntas retóricas, apelación directa («you will!»), urgencia («Places are limited, so book now»), descuento y testimonio son marcas persuasivas.",
+   "C": "Promete que el campamento enseñará a crear una aplicación, pero no da ningún paso para hacerlo."
+  },
+  "tipo_por_opcion": {
+   "A": "Tipología por el tema, no por la función",
+   "B": "Correcta",
+   "C": "Tipología por una palabra del texto"
+  },
+  "justificacion": "**La regla.** La tipología textual se define por la función comunicativa dominante y se reconoce por sus recursos: el texto persuasivo-publicitario apela al lector, crea urgencia, ofrece incentivos y usa testimonios; el informativo prioriza datos verificables; el instructivo da pasos ordenados. **Interpretación.** El tema (tecnología, formación) no determina el tipo de texto. **En este caso.** El folleto pregunta al lector por sus sueños, promete resultados, limita cupos, ofrece un código de descuento y cita a un participante satisfecho. **Las trampas.** Clasificarlo como informativo confunde el tema con la función; como instructivo, toma la promesa de crear una aplicación por una explicación de cómo hacerlo. La dotación de tabletas es dato de relleno.",
+  "recordatorio": "El tipo de texto lo define lo que el texto quiere hacer con el lector, no de qué habla.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2001), MCER, cap. 4 (textos y géneros); Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (B2: distinguir informar de convencer)",
+  "v": true
+ },
+ {
+  "id": "ENB-025",
+  "id_situacion": "ENB-s012",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Didáctica de la lectura: pregunta de lectura crítica",
+  "familia": "ENB-folleto-persuasivo",
+  "situacion": "La docente Sandra Mosquera, de una institución oficial de Florencia, usará este folleto con 10.° grado (30 estudiantes) en una unidad sobre tecnología; el colegio acaba de recibir una dotación de tabletas. Folleto: «Ever dreamed of building your own game? At ByteForward Summer Camp, you will! In just two weeks, our expert mentors will take you from zero to your very first app. No experience? No problem. Places are limited, so book now and get 15% off with the code EARLY15. ‘The best two weeks of my summer!’ – Leo, 14. Ages 13–17. Laptops provided.»",
+  "pregunta": "Sandra quiere una pregunta que lleve al grupo, de nivel B1, a leer el folleto de forma crítica. ¿Cuál es la más adecuada?",
+  "opciones": {
+   "A": "What is the name of the summer camp and how many weeks does it last?",
+   "B": "What would a parent need to know before booking that the leaflet doesn't say?",
+   "C": "How old is Leo, and what did he say about his two weeks at the camp?"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es una pregunta literal: la respuesta está escrita en el texto y no exige evaluarlo.",
+   "B": "Obliga a notar lo que el folleto omite (precio, fechas, lugar) y a cuestionar el texto persuasivo; es una tarea crítica accesible en B1.",
+   "C": "También es literal; además, se apoya en el testimonio sin preguntarse por su función persuasiva."
+  },
+  "tipo_por_opcion": {
+   "A": "Pregunta literal",
+   "B": "Correcta",
+   "C": "Pregunta literal sobre un recurso persuasivo"
+  },
+  "justificacion": "**La regla.** Las preguntas de comprensión se escalonan en literales (lo que el texto dice), inferenciales (lo que implica) y críticas (lo que el lector evalúa, incluidas las omisiones y la intención). Para promover lectura crítica, la pregunta debe exigir evaluar el texto, no recuperar datos. **Interpretación.** En los textos persuasivos, preguntar qué falta es una vía eficaz y accesible para el nivel B1. **En este caso.** El folleto no da precio, fechas ni lugar; preguntar qué necesitaría saber un padre antes de reservar lleva a descubrirlo. **Las trampas.** Las otras dos preguntas recuperan datos explícitos; la del testimonio parece crítica porque toca a Leo, pero solo pide repetir lo que dijo. La dotación de tabletas no interviene.",
+  "recordatorio": "Lectura crítica de publicidad: pregunte qué no dice el texto.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (B2: distinguir información de persuasión); taxonomía literal-inferencial-crítica de la comprensión lectora",
+  "v": true
+ },
+ {
+  "id": "ENB-026",
+  "id_situacion": "ENB-s013",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Registro formal en la correspondencia",
+  "familia": "ENB-registro-correo",
+  "situacion": "El docente Iván Galindo, de una institución oficial de Barrancabermeja, revisa con 11.° grado (26 estudiantes) correos para pedir información a una universidad extranjera; tres estudiantes del grupo aspiran a una beca. Un estudiante escribió como cuerpo del correo: «Hey there! Just wanna know if u guys still have spots for the summer course, cuz I'd love to join. Thx!» El docente propone tres reescrituras de la oración central para el correo dirigido a la oficina de admisiones.",
+  "pregunta": "¿Cuál reescritura conserva el propósito del estudiante y se ajusta al registro de un correo formal a la oficina de admisiones?",
+  "opciones": {
+   "A": "I demand to know whether any places remain on the summer course right now",
+   "B": "Hi! Are there still any spots on the summer course? I'd really love to join",
+   "C": "I am writing to ask whether places are still available on the summer course"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El léxico es formal, pero «I demand to know» y «right now» resultan descorteses e inadecuados ante una institución.",
+   "B": "Corrige la ortografía, pero mantiene el registro informal: «Hi!», «spots» y la pregunta directa.",
+   "C": "Usa la fórmula de apertura formal («I am writing to…»), pregunta indirecta («whether») y léxico neutro («places are available»)."
+  },
+  "tipo_por_opcion": {
+   "A": "Formalidad sin cortesía",
+   "B": "Registro sin cambiar",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La adecuación sociolingüística exige ajustar el registro a la relación con el destinatario: en un correo formal a una institución se esperan fórmulas convencionales, preguntas indirectas y léxico neutro, combinados con cortesía. **Interpretación.** Formalidad y cortesía no son lo mismo: un enunciado puede ser formal y, aun así, descortés. **En este caso.** «I am writing to ask whether places are still available…» conserva el propósito (saber si hay cupos) con forma y tono adecuados. **Las trampas.** «I demand to know» suena formal pero impone; la versión con «Hi!» y «spots» solo corrige la ortografía. Que tres estudiantes aspiren a una beca es dato de relleno.",
+  "recordatorio": "Formal no basta: el correo a una institución debe ser formal y cortés a la vez.",
+  "dificultad": 2,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, adecuación sociolingüística",
+  "v": true
+ },
+ {
+  "id": "ENB-027",
+  "id_situacion": "ENB-s014",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión de lectura: tesis matizada",
+  "familia": "ENB-columna-matiz",
+  "situacion": "La docente Mónica Barrios, de una institución oficial de Lorica, lee esta columna en un club de lectura de docentes de inglés que se reúne cada quince días; luego la adaptará para 11.° grado (31 estudiantes). Texto: «The results of the four-day week trials have been greeted with understandable enthusiasm. Most participating companies reported stable productivity and happier staff, and few chose to return to a five-day schedule. Yet it would be premature to conclude that the model would work everywhere. The firms that volunteered were, almost by definition, those that expected it to succeed, and most were office-based. Whether a hospital, a factory or a school could compress its week without cutting services is a question the trials simply were not designed to answer.»",
+  "pregunta": "Which statement best captures the main point the columnist is making about the four-day week trials?",
+  "opciones": {
+   "A": "Their results may not apply elsewhere, as the firms chose to take part",
+   "B": "Their results should be ignored, since the trials were badly designed",
+   "C": "Their results prove the model also works in places like hospitals and schools"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Tras «Yet», el autor advierte que los resultados no se pueden generalizar porque las empresas se ofrecieron voluntariamente y eran de oficina.",
+   "B": "El autor no desecha los resultados: los llama motivo de «understandable enthusiasm»; solo limita su alcance.",
+   "C": "Dice lo contrario: los ensayos «were not designed to answer» si funcionaría en hospitales, fábricas o colegios."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Crítica llevada al extremo",
+   "C": "Generalización que el texto niega"
+  },
+  "justificacion": "**La regla.** En las columnas de opinión, la tesis suele ser una matización de una opinión extendida; se identifica tras el conector adversativo y por la argumentación que la sostiene. **Interpretación.** El autor puede aceptar los datos y discutir su alcance; eso no equivale a rechazarlos. **En este caso.** La columna reconoce resultados positivos y, con «Yet», advierte que sería prematuro generalizarlos: las empresas eran voluntarias, de oficina, y los ensayos no examinaron hospitales, fábricas ni colegios. **Las trampas.** Una opción convierte la cautela en rechazo; otra afirma justo la generalización que el texto niega. Que Mónica adapte luego el texto para 11.° es dato de relleno.",
+  "recordatorio": "Cuestionar el alcance de un resultado no es negarlo.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (B2: comprender artículos sobre problemas actuales con postura); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-028",
+  "id_situacion": "ENB-s014",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Inferencia: sesgo de selección",
+  "familia": "ENB-columna-matiz",
+  "situacion": "La docente Mónica Barrios, de una institución oficial de Lorica, lee esta columna en un club de lectura de docentes de inglés que se reúne cada quince días; luego la adaptará para 11.° grado (31 estudiantes). Texto: «The results of the four-day week trials have been greeted with understandable enthusiasm. Most participating companies reported stable productivity and happier staff, and few chose to return to a five-day schedule. Yet it would be premature to conclude that the model would work everywhere. The firms that volunteered were, almost by definition, those that expected it to succeed, and most were office-based. Whether a hospital, a factory or a school could compress its week without cutting services is a question the trials simply were not designed to answer.»",
+  "pregunta": "¿Qué inferencia justifica la expresión «almost by definition» en la penúltima oración de la columna?",
+  "opciones": {
+   "A": "que ofrecerse como voluntaria implica ya confiar en que el modelo funcione",
+   "B": "que la definición legal de empresa excluye a hospitales, fábricas y colegios",
+   "C": "que los ensayos definieron de antemano qué contaría como éxito"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Una empresa que se ofrece a probar la semana de cuatro días lo hace porque espera que funcione: la muestra está sesgada desde el inicio.",
+   "B": "Toma «definition» en sentido literal y jurídico; la expresión es un marcador de inferencia lógica, no una referencia a definiciones legales.",
+   "C": "El texto no habla de cómo se definió el éxito; la expresión se refiere a quiénes se ofrecieron, no a los criterios."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Lectura literal de la expresión",
+   "C": "Inferencia sin apoyo textual"
+  },
+  "justificacion": "**La regla.** Expresiones como «almost by definition» señalan que una conclusión se sigue casi necesariamente de una característica ya mencionada; el lector debe reconstruir el razonamiento implícito. **Interpretación.** Aquí la característica es que las empresas «volunteered»: quien se ofrece a una prueba tiende a esperar que salga bien, lo que constituye un sesgo de selección. **En este caso.** El autor usa esa inferencia para justificar que los resultados no se pueden generalizar a cualquier organización. **Las trampas.** Una opción interpreta la expresión de forma literal y jurídica; otra traslada el sesgo a los criterios de éxito, de los que el texto no dice nada. La frecuencia del club de lectura de Lorica es dato de relleno.",
+  "recordatorio": "«Almost by definition» anuncia una conclusión que se deriva casi sola de lo ya dicho.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (C1: comprender en detalle textos complejos e inferencias); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-029",
+  "id_situacion": "ENB-s015",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pragmática: rechazo atenuado",
+  "familia": "ENB-llamada-cortesia",
+  "situacion": "El docente Julián Pardo, de una institución oficial de Chiquinquirá, trabaja con 9.° grado (34 estudiantes) la transcripción de una llamada telefónica grabada por dos practicantes de la licenciatura. Transcripción: «RECEPTIONIST: Good morning, Hillside Dental Clinic, how can I help? / CALLER: Hi, I'd like to move my appointment on Friday, if possible. / RECEPTIONIST: Of course. Can I take your name? / CALLER: It's Mateo Ríos. / RECEPTIONIST: Thank you, Mr Ríos. I'm afraid Dr Patel is fully booked next week, but I could offer you Monday the 14th at 9:30, or I can put you on the cancellation list for this week. / CALLER: Monday's a bit far off… Could you put me on the list, and if nothing comes up, I'll take Monday? / RECEPTIONIST: No problem. I'll pencil you in for Monday, then, and we'll call you if anything comes up sooner.»",
+  "pregunta": "¿Qué hace la recepcionista con el enunciado «I'm afraid Dr Patel is fully booked next week» dentro de la llamada?",
+  "opciones": {
+   "A": "expresa su propio miedo ante la reacción que pueda tener el paciente",
+   "B": "se disculpa por un error de la clínica al programar la cita del viernes",
+   "C": "anuncia con cortesía que no puede atender la petición tal como se hizo"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Lee «afraid» en sentido literal; en esta fórmula no expresa miedo, sino que suaviza una negativa.",
+   "B": "No hay error de la clínica: el paciente pidió mover la cita y la recepcionista informa que no hay cupo la semana siguiente.",
+   "C": "«I'm afraid» es una fórmula convencional que atenúa una mala noticia; enseguida ofrece alternativas («but I could offer you…»)."
+  },
+  "tipo_por_opcion": {
+   "A": "Falso sentido literal",
+   "B": "Acto de habla equivocado",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** «I'm afraid (that)…» es una fórmula convencional de cortesía que introduce una información no deseada o una negativa; suele ir acompañada de alternativas para mitigar la amenaza a la imagen del interlocutor (Brown y Levinson, 1987). **Interpretación.** Las fórmulas convencionales se interpretan por su función, no por el significado literal de sus palabras. **En este caso.** El paciente quiere mover la cita a la semana siguiente; la recepcionista le dice con cortesía que no es posible y propone el lunes 14 o la lista de cancelaciones. **Las trampas.** La lectura literal de «afraid» como miedo es un error típico de transferencia; la disculpa por un error de programación supone un hecho que el diálogo no menciona. Que lo hayan grabado practicantes es dato de relleno.",
+  "recordatorio": "«I'm afraid…» no es miedo: es la antesala cortés de un «no».",
+  "dificultad": 3,
+  "fuente": "Brown y Levinson (1987), Politeness; Swan (2016), Practical English Usage (afraid)",
+  "v": true
+ },
+ {
+  "id": "ENB-030",
+  "id_situacion": "ENB-s015",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Significado por contexto: phrasal verb",
+  "familia": "ENB-llamada-cortesia",
+  "situacion": "El docente Julián Pardo, de una institución oficial de Chiquinquirá, trabaja con 9.° grado (34 estudiantes) la transcripción de una llamada telefónica grabada por dos practicantes de la licenciatura. Transcripción: «RECEPTIONIST: Good morning, Hillside Dental Clinic, how can I help? / CALLER: Hi, I'd like to move my appointment on Friday, if possible. / RECEPTIONIST: Of course. Can I take your name? / CALLER: It's Mateo Ríos. / RECEPTIONIST: Thank you, Mr Ríos. I'm afraid Dr Patel is fully booked next week, but I could offer you Monday the 14th at 9:30, or I can put you on the cancellation list for this week. / CALLER: Monday's a bit far off… Could you put me on the list, and if nothing comes up, I'll take Monday? / RECEPTIONIST: No problem. I'll pencil you in for Monday, then, and we'll call you if anything comes up sooner.»",
+  "pregunta": "En el contexto de la llamada, ¿qué significa la expresión «I'll pencil you in for Monday», dicha por la recepcionista?",
+  "opciones": {
+   "A": "escribirá a mano su nombre en una lista de papel en la recepción",
+   "B": "le hará una reserva provisional que podría cambiar si surge otra fecha",
+   "C": "cancelará definitivamente la cita del viernes y la pasará para el lunes"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es la lectura literal del lápiz; la expresión es idiomática y no describe cómo se anota.",
+   "B": "«Pencil someone in» significa agendar de forma tentativa; encaja con la lista de cancelaciones y con «if anything comes up sooner».",
+   "C": "Contradice el carácter provisional: la reserva del lunes depende de que no surja un cupo antes."
+  },
+  "tipo_por_opcion": {
+   "A": "Lectura literal",
+   "B": "Correcta",
+   "C": "Provisional tomado por definitivo"
+  },
+  "justificacion": "**La regla.** Para deducir el significado de una expresión idiomática se combinan el conocimiento léxico (pencil in = agendar de forma tentativa, porque lo escrito a lápiz se puede borrar) y las pistas del contexto. **Interpretación.** El contexto confirma o descarta la lectura: aquí, la condición «if anything comes up sooner» indica que la reserva puede cambiar. **En este caso.** La recepcionista agenda el lunes de manera provisional mientras el paciente espera en la lista de cancelaciones. **Las trampas.** La lectura literal se queda con el lápiz; la lectura definitiva ignora la condición que sigue. Que la clínica sea odontológica es un dato que no interviene en la respuesta.",
+  "recordatorio": "Lo escrito a lápiz se borra: pencil in = reserva tentativa.",
+  "dificultad": 2,
+  "fuente": "Cambridge Dictionary, entrada pencil in; análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-031",
+  "id_situacion": "ENB-s016",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Cohesión: completar un texto instructivo",
+  "familia": "ENB-instructivo-cohesion",
+  "situacion": "La docente Elena Vargas, de una institución oficial de Tumaco, prepara con 8.° grado (37 estudiantes) un texto instructivo para un proyecto con Ciencias Naturales; la sede tiene problemas de agua potable en temporada seca. Al texto le quitó una oración: «How to make a simple water filter. First, cut the bottom off a plastic bottle and turn it upside down. Next, push a piece of cotton cloth into the neck of the bottle. ___ Then add a layer of fine sand, followed by a layer of gravel. Finally, pour dirty water through the top and watch it come out clearer. Remember: the water is still not safe to drink until it has been boiled.»",
+  "pregunta": "Which sentence fits the gap best, considering both the meaning and the connectors used in the rest of the text?",
+  "opciones": {
+   "A": "After that, you can drink the water straight away",
+   "B": "This will stop the sand from falling through the neck",
+   "C": "Finally, take the cloth out before you add the layer of sand"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Contradice la advertencia final («not safe to drink until it has been boiled») y rompe el orden: aún no se ha filtrado nada.",
+   "B": "Explica la función de la tela recién colocada y prepara el paso siguiente (la arena); no rompe la secuencia First, Next, Then, Finally.",
+   "C": "Usa «Finally» en mitad del proceso y elimina la tela, que es la que impide que la arena caiga."
+  },
+  "tipo_por_opcion": {
+   "A": "Contradicción con el texto",
+   "B": "Correcta",
+   "C": "Conector fuera de secuencia"
+  },
+  "justificacion": "**La regla.** Para completar un hueco en un texto hay que respetar la cohesión (conectores de secuencia, referencias como «this») y la coherencia (que el contenido no contradiga el resto). **Interpretación.** En los textos instructivos, los pasos van marcados (First, Next, Then, Finally) y pueden intercalarse oraciones que explican para qué sirve un paso. **En este caso.** Tras colocar la tela, la oración «This will stop the sand from falling through the neck» explica su función con «this» y anticipa la arena del paso siguiente. **Las trampas.** Beber el agua de inmediato contradice la advertencia final; quitar la tela con «Finally» rompe la secuencia y el sentido. Los problemas de agua potable de la sede son contexto de relleno.",
+  "recordatorio": "Un hueco bien llenado encaja por adelante y por atrás: conector, referencia y sentido.",
+  "dificultad": 3,
+  "fuente": "Halliday y Hasan (1976), Cohesion in English; Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (Leer instrucciones)",
+  "v": true
+ },
+ {
+  "id": "ENB-032",
+  "id_situacion": "ENB-s016",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Tipología textual: función de un enunciado en un texto instructivo",
+  "familia": "ENB-instructivo-cohesion",
+  "situacion": "La docente Elena Vargas, de una institución oficial de Tumaco, prepara con 8.° grado (37 estudiantes) un texto instructivo para un proyecto con Ciencias Naturales; la sede tiene problemas de agua potable en temporada seca. Al texto le quitó una oración: «How to make a simple water filter. First, cut the bottom off a plastic bottle and turn it upside down. Next, push a piece of cotton cloth into the neck of the bottle. ___ Then add a layer of fine sand, followed by a layer of gravel. Finally, pour dirty water through the top and watch it come out clearer. Remember: the water is still not safe to drink until it has been boiled.»",
+  "pregunta": "¿Qué función cumple la oración final «Remember: the water is still not safe to drink until it has been boiled» en este texto instructivo?",
+  "opciones": {
+   "A": "advierte que el filtrado no basta para que el agua sea potable",
+   "B": "resume en una sola frase los pasos del procedimiento anterior",
+   "C": "anuncia el siguiente paso del filtro, que consiste en hervir la arena"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es una advertencia de seguridad, propia de los textos instructivos: el agua sale más clara, pero no es potable sin hervirla.",
+   "B": "No repite ni resume los pasos; añade información nueva sobre el límite del procedimiento.",
+   "C": "Lo que se hierve es el agua, no la arena; y la oración no añade un paso al filtro, sino una precaución."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Función de cierre equivocada",
+   "C": "Referente equivocado"
+  },
+  "justificacion": "**La regla.** Los textos instructivos incluyen, además de los pasos, enunciados con otras funciones: materiales, propósito de cada paso y advertencias de seguridad, a menudo introducidas por «Remember», «Warning» o «Note». **Interpretación.** «Still not» indica que, pese a lo logrado, persiste un límite. **En este caso.** El filtro aclara el agua, pero la oración final advierte que no la vuelve potable hasta hervirla. **Las trampas.** Confundir la advertencia con un resumen ignora que aporta información nueva; leer que hay que hervir la arena cambia el referente de «it». El proyecto con Ciencias Naturales es contexto de relleno.",
+  "recordatorio": "«Remember:» al final de unas instrucciones casi siempre introduce una advertencia.",
+  "dificultad": 1,
+  "fuente": "Consejo de Europa (2001), MCER, cap. 4 (textos y géneros); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-033",
+  "id_situacion": "ENB-s017",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión de noticias: elegir el titular",
+  "familia": "ENB-noticia-titular",
+  "situacion": "El docente Mauricio Lozano, de una institución oficial de Ipiales, usa esta noticia con 9.° grado (29 estudiantes); el grupo también tiene una huerta escolar y el rector quiere exponer el trabajo en la feria de la ciencia. Noticia: «Students at a secondary school in Millbrook have turned an abandoned plot behind their school into a vegetable garden that now supplies fresh produce to twenty local families. The town council agreed to lend the land for one year while it decides what to do with the site. ‘We wanted to show that young people can solve real problems,’ said Sofia, 16, one of the organisers. The group hopes to enter the project in a national environmental competition next spring.»",
+  "pregunta": "Which headline best reflects the content of the news article without adding any information that the article does not contain?",
+  "opciones": {
+   "A": "Students Win National Prize for Their School Vegetable Garden",
+   "B": "Council Agrees to Fund New Community Garden for Millbrook",
+   "C": "Students Turn Empty Plot Into Garden Feeding Local Families"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El grupo solo «hopes to enter» un concurso nacional la próxima primavera; no ha ganado ningún premio.",
+   "B": "El concejo solo presta el terreno por un año («lend the land»); no financia la huerta.",
+   "C": "Recoge el hecho central (terreno abandonado convertido en huerta) y su resultado (abastece a veinte familias), sin añadir nada."
+  },
+  "tipo_por_opcion": {
+   "A": "Expectativa leída como hecho",
+   "B": "Préstamo leído como financiación",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Un buen titular condensa el hecho principal de la noticia y su relevancia sin añadir ni deformar información; los titulares falsos suelen tomar un dato secundario y exagerarlo. **Interpretación.** Hay que contrastar cada verbo del titular con el del texto: «win» frente a «hopes to enter», «fund» frente a «lend». **En este caso.** El hecho central es que los estudiantes convirtieron un terreno abandonado en una huerta que abastece a veinte familias. **Las trampas.** Una opción convierte una aspiración en premio; otra convierte el préstamo del terreno en financiación. Que el grupo de Ipiales tenga su propia huerta escolar es dato de relleno.",
+  "recordatorio": "Compare verbo por verbo: el titular falso cambia «hopes» por «wins» o «lends» por «funds».",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (B1: reconocer los puntos significativos en noticias sencillas); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-034",
+  "id_situacion": "ENB-s017",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Didáctica de la lectura: pregunta inferencial",
+  "familia": "ENB-noticia-titular",
+  "situacion": "El docente Mauricio Lozano, de una institución oficial de Ipiales, usa esta noticia con 9.° grado (29 estudiantes); el grupo también tiene una huerta escolar y el rector quiere exponer el trabajo en la feria de la ciencia. Noticia: «Students at a secondary school in Millbrook have turned an abandoned plot behind their school into a vegetable garden that now supplies fresh produce to twenty local families. The town council agreed to lend the land for one year while it decides what to do with the site. ‘We wanted to show that young people can solve real problems,’ said Sofia, 16, one of the organisers. The group hopes to enter the project in a national environmental competition next spring.»",
+  "pregunta": "Mauricio quiere una pregunta de comprensión inferencial, no literal, para esta noticia y un grupo de nivel A2+. ¿Cuál es la más adecuada?",
+  "opciones": {
+   "A": "How many local families get fresh vegetables from the garden?",
+   "B": "What do the students hope to do with the project next spring?",
+   "C": "Why do you think the council lent the land for only one year?"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es literal: la respuesta («twenty») está explícita en la primera oración.",
+   "B": "También es literal: la noticia dice textualmente que esperan participar en un concurso nacional.",
+   "C": "La respuesta no está escrita: hay que inferirla de «while it decides what to do with the site»; es una inferencia guiada accesible en A2+."
+  },
+  "tipo_por_opcion": {
+   "A": "Pregunta literal",
+   "B": "Pregunta literal sobre un dato final",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Una pregunta inferencial pide al lector relacionar información del texto para llegar a algo que no está escrito; una literal pide recuperar un dato explícito. Para un nivel A2+ conviene que la inferencia esté anclada en una pista textual clara. **Interpretación.** El grado de dificultad depende de la distancia entre la pista y la respuesta. **En este caso.** La pista «while it decides what to do with the site» permite inferir que el concejo quiere conservar la opción de usar el terreno para otra cosa. **Las trampas.** Las otras dos preguntas son útiles para verificar la comprensión básica, pero su respuesta está escrita en el texto. La feria de la ciencia del colegio de Ipiales es dato de relleno.",
+  "recordatorio": "Si la respuesta se puede subrayar, la pregunta es literal.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, comprensión de lectura A2+; taxonomía literal-inferencial-crítica",
+  "v": true
+ },
+ {
+  "id": "ENB-035",
+  "id_situacion": "ENB-s018",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Discurso académico oral: marcadores",
+  "familia": "ENB-conferencia-marcadores",
+  "situacion": "La docente Gloria Méndez, de una institución oficial de Sogamoso, escucha esta conferencia en un curso de adquisición del lenguaje para docentes; el audio dura cuatro minutos y tiene subtítulos opcionales. Fragmento transcrito: «Right, so far we've looked at how children acquire the sounds of their first language. What I want to turn to now is something that puzzles a lot of parents: why does a child who says ‘went’ correctly at two suddenly start saying ‘goed’ at three? Now, you might assume this is a step backwards. In fact, it's quite the opposite. To put it another way, the child has stopped simply copying words and started applying a rule – add -ed for the past – even where the rule doesn't fit. So the ‘mistake’ is actually evidence of learning.»",
+  "pregunta": "¿Qué función discursiva cumple «Now, you might assume this is a step backwards» en la estructura de la exposición?",
+  "opciones": {
+   "A": "resumir lo que se explicó antes sobre la adquisición de los sonidos",
+   "B": "anticipar una idea errónea del oyente para refutarla enseguida",
+   "C": "presentar la conclusión principal que el conferencista defiende"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El resumen de lo anterior está en «so far we've looked at…»; esta oración ya pertenece al tema nuevo.",
+   "B": "«You might assume» introduce una creencia previsible del público que «In fact, it's quite the opposite» corrige de inmediato.",
+   "C": "Es lo contrario de la conclusión: la conclusión es que el «error» demuestra aprendizaje."
+  },
+  "tipo_por_opcion": {
+   "A": "Marcador de otra fase del discurso",
+   "B": "Correcta",
+   "C": "Idea refutada tomada por tesis"
+  },
+  "justificacion": "**La regla.** En las exposiciones orales, los marcadores organizan el discurso: «so far we've looked at» resume, «what I want to turn to now» cambia de tema, «you might assume» anticipa una objeción o un error común y «in fact» lo corrige, «to put it another way» reformula. **Interpretación.** Reconocer estos movimientos permite predecir lo que viene y separar la idea refutada de la tesis. **En este caso.** El conferencista anticipa que los padres verán «goed» como un retroceso y lo refuta de inmediato con «In fact, it's quite the opposite». **Las trampas.** Una opción la confunde con el resumen inicial; otra toma la idea refutada por la conclusión. Los subtítulos opcionales del audio son dato de relleno.",
+  "recordatorio": "«You might think…» casi siempre va seguido de «In fact…»: se plantea para derribarlo.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión auditiva (C1: seguir conferencias y reconocer su organización); análisis del discurso",
+  "v": true
+ },
+ {
+  "id": "ENB-036",
+  "id_situacion": "ENB-s018",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión auditiva: idea principal de una conferencia",
+  "familia": "ENB-conferencia-marcadores",
+  "situacion": "La docente Gloria Méndez, de una institución oficial de Sogamoso, escucha esta conferencia en un curso de adquisición del lenguaje para docentes; el audio dura cuatro minutos y tiene subtítulos opcionales. Fragmento transcrito: «Right, so far we've looked at how children acquire the sounds of their first language. What I want to turn to now is something that puzzles a lot of parents: why does a child who says ‘went’ correctly at two suddenly start saying ‘goed’ at three? Now, you might assume this is a step backwards. In fact, it's quite the opposite. To put it another way, the child has stopped simply copying words and started applying a rule – add -ed for the past – even where the rule doesn't fit. So the ‘mistake’ is actually evidence of learning.»",
+  "pregunta": "What is the main point the lecturer makes in this extract about a child who starts saying ‘goed’ instead of ‘went’?",
+  "opciones": {
+   "A": "The error shows that the child is applying a grammar rule",
+   "B": "The child has forgotten the past forms learned at age two",
+   "C": "Parents should correct the error so the rule is not fixed"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El niño pasó de copiar formas a aplicar la regla del pasado con -ed, incluso donde no corresponde: el «error» es evidencia de aprendizaje.",
+   "B": "Es la interpretación que el conferencista refuta («you might assume this is a step backwards»).",
+   "C": "El fragmento no da ningún consejo a los padres; solo explica qué revela el error."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Idea refutada tomada por tesis",
+   "C": "Recomendación inexistente"
+  },
+  "justificacion": "**La regla.** La sobrerregularización (goed, foots) es un fenómeno bien documentado en la adquisición del inglés como lengua materna: el niño aplica una regla productiva a formas irregulares que antes usaba correctamente por imitación (Marcus et al., 1992). **Interpretación.** La idea principal de un fragmento expositivo se encuentra en la reformulación y en la conclusión («To put it another way…», «So…»). **En este caso.** El conferencista explica que el niño dejó de copiar y empezó a aplicar la regla del -ed: el error es prueba de aprendizaje. **Las trampas.** El olvido es la creencia que el conferencista desmiente; la corrección por parte de los padres no aparece en el fragmento. La duración del audio es dato de relleno.",
+  "recordatorio": "En una conferencia, la idea principal suele llegar después de «To put it another way» y «So».",
+  "dificultad": 3,
+  "fuente": "Marcus et al. (1992), Overregularization in Language Acquisition; análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-037",
+  "id_situacion": "ENB-s019",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pragmática: implicatura en la conversación",
+  "familia": "ENB-chat-implicatura",
+  "situacion": "El docente Andrés Pinzón, de una institución oficial de Leticia, trabaja con 10.° grado (25 estudiantes) un chat entre dos amigos para analizar significados implícitos; el grupo usa un chat de clase para organizar tareas. Chat: «JAKE: Movie tomorrow at 7? / PRIYA: I've got my driving test at 6… / JAKE: Oh right! Good luck! The 9 o'clock showing, then? / PRIYA: Perfect. If I pass, popcorn's on me. / JAKE: Deal. And if you don't? / PRIYA: Then it's definitely on you.»",
+  "pregunta": "¿Qué comunica implícitamente Priya con su primera respuesta en el chat, «I've got my driving test at 6…»?",
+  "opciones": {
+   "A": "que probablemente no podrá llegar a la función de las 7",
+   "B": "que quiere que Jake la acompañe al examen de conducción",
+   "C": "que pregunta si la película empieza antes de las 6"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Por la máxima de relevancia, mencionar un examen a las 6 responde a la invitación: no le alcanzará el tiempo para la función de las 7.",
+   "B": "Nada en el chat sugiere una invitación al examen; Jake entiende el mensaje como un impedimento y propone otra hora.",
+   "C": "Jake ya dijo que la película es a las 7; el mensaje de Priya no pregunta nada, informa de un obstáculo."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inferencia sin apoyo textual",
+   "C": "Lectura que ignora el turno previo"
+  },
+  "justificacion": "**La regla.** Según Grice (1975), los hablantes asumen que una respuesta es relevante; cuando no responde de forma directa, el oyente infiere el significado que la hace relevante (implicatura conversacional). **Interpretación.** La reacción del interlocutor confirma cuál implicatura se activó. **En este caso.** Jake invita a la función de las 7; Priya menciona un examen a las 6, lo que implica que no llegará a tiempo. Jake lo entiende así: le desea suerte y propone la función de las 9. **Las trampas.** Pensar que pide compañía o que pregunta por la hora ignora la invitación previa y la reacción de Jake. Que el grupo use un chat de clase es dato de relleno.",
+  "recordatorio": "Si la respuesta no dice sí ni no, busque qué la hace relevante: ahí está la implicatura.",
+  "dificultad": 3,
+  "fuente": "Grice (1975), Logic and Conversation (máxima de relación)",
+  "v": true
+ },
+ {
+  "id": "ENB-038",
+  "id_situacion": "ENB-s019",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pragmática: humor y actos de habla",
+  "familia": "ENB-chat-implicatura",
+  "situacion": "El docente Andrés Pinzón, de una institución oficial de Leticia, trabaja con 10.° grado (25 estudiantes) un chat entre dos amigos para analizar significados implícitos; el grupo usa un chat de clase para organizar tareas. Chat: «JAKE: Movie tomorrow at 7? / PRIYA: I've got my driving test at 6… / JAKE: Oh right! Good luck! The 9 o'clock showing, then? / PRIYA: Perfect. If I pass, popcorn's on me. / JAKE: Deal. And if you don't? / PRIYA: Then it's definitely on you.»",
+  "pregunta": "En el cierre del chat, ¿qué hace Priya al responder «Then it's definitely on you» a la pregunta de Jake?",
+  "opciones": {
+   "A": "advierte en serio que no irá al cine si no aprueba el examen",
+   "B": "bromea con que Jake debe pagar para consolarla si no aprueba",
+   "C": "culpa de antemano a Jake por un posible resultado negativo"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La función ya está acordada («Perfect»); la frase habla de quién invita, no de si irá o no.",
+   "B": "Retoma «popcorn's on me» e invierte el compromiso: si no aprueba, Jake paga. «Definitely» y el «Deal» previo marcan el tono de broma.",
+   "C": "«It's on you» significa «tú invitas», no «es tu culpa»; el contexto de las palomitas fija ese sentido."
+  },
+  "tipo_por_opcion": {
+   "A": "Tono serio que el chat no tiene",
+   "B": "Correcta",
+   "C": "Falso sentido de la expresión"
+  },
+  "justificacion": "**La regla.** La expresión «it's on me/you» significa «yo invito/tú invitas»; en la conversación informal, el humor suele construirse retomando una fórmula del turno anterior y cambiando su referente. **Interpretación.** El sentido de «it» se recupera del turno previo: «popcorn's on me». **En este caso.** Priya promete invitar las palomitas si aprueba; ante «And if you don't?», responde que entonces invitará Jake, con más razón («definitely»), como consuelo. **Las trampas.** Leerlo como amenaza seria contradice el acuerdo ya cerrado; leer «on you» como culpa es un error de significado de la expresión. El chat de clase del grupo de Leticia es dato de relleno.",
+  "recordatorio": "It's on me = yo invito; el chiste está en cambiar quién paga.",
+  "dificultad": 3,
+  "fuente": "Cambridge Dictionary, entrada be on someone; Grice (1975)",
+  "v": true
+ },
+ {
+  "id": "ENB-039",
+  "id_situacion": "ENB-s020",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Propósito comunicativo de una carta formal",
+  "familia": "ENB-carta-reclamo",
+  "situacion": "La docente Luz Marina Celedón, jefa del área de inglés de una institución oficial de Mompox, escribió esta carta tras un viaje escolar y ahora la usa como modelo de carta formal con 11.° grado (33 estudiantes): «Dear Sir or Madam, I am writing regarding the school trip to Cartagena that your company organised for our Grade 10 group on 3–5 May (booking ref. TR-5521). While the guides were knowledgeable and friendly, the coach provided for the return journey broke down twice, and the group arrived home more than six hours late. No replacement vehicle was offered, and the students were not given meals during the delay. I would therefore be grateful if you could explain what went wrong and confirm what compensation you are able to offer. I look forward to hearing from you within fourteen days. Yours faithfully, L. M. Celedón, Head of English»",
+  "pregunta": "¿Cuál es el propósito comunicativo dominante de la carta que escribió Luz Marina, considerada como un todo?",
+  "opciones": {
+   "A": "agradecer a la empresa la amabilidad y el conocimiento de los guías",
+   "B": "informar a la empresa de los detalles del viaje que se va a realizar",
+   "C": "reclamar por el servicio y pedir una explicación y una compensación"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El elogio a los guías es una concesión subordinada («While…»); no es el propósito de la carta.",
+   "B": "El viaje ya se realizó («organised», «arrived home»); la carta no informa sobre un viaje futuro.",
+   "C": "Expone fallas (varado, seis horas de retraso, sin comidas), pide explicación y compensación y fija un plazo de respuesta."
+  },
+  "tipo_por_opcion": {
+   "A": "Concesión tomada por propósito",
+   "B": "Tiempo verbal mal leído",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El propósito dominante de una carta formal se identifica por su núcleo: los hechos que expone, lo que pide y cómo cierra (plazos, fórmulas como «I would be grateful if…»). **Interpretación.** Las cláusulas subordinadas concesivas («While…») presentan información secundaria frente a la principal. **En este caso.** La carta relata los problemas del regreso, pide una explicación y una compensación y fija catorce días para responder: es una carta de reclamo. **Las trampas.** El elogio a los guías está subordinado; el viaje ya ocurrió, como muestran los verbos en pasado. Que Luz Marina sea jefa de área es un dato que no decide la respuesta.",
+  "recordatorio": "El propósito de una carta está en lo que pide, no en lo que concede.",
+  "dificultad": 2,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (Leer correspondencia); análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-040",
+  "id_situacion": "ENB-s020",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Estrategia argumentativa: concesión en el reclamo",
+  "familia": "ENB-carta-reclamo",
+  "situacion": "La docente Luz Marina Celedón, jefa del área de inglés de una institución oficial de Mompox, escribió esta carta tras un viaje escolar y ahora la usa como modelo de carta formal con 11.° grado (33 estudiantes): «Dear Sir or Madam, I am writing regarding the school trip to Cartagena that your company organised for our Grade 10 group on 3–5 May (booking ref. TR-5521). While the guides were knowledgeable and friendly, the coach provided for the return journey broke down twice, and the group arrived home more than six hours late. No replacement vehicle was offered, and the students were not given meals during the delay. I would therefore be grateful if you could explain what went wrong and confirm what compensation you are able to offer. I look forward to hearing from you within fourteen days. Yours faithfully, L. M. Celedón, Head of English»",
+  "pregunta": "¿Qué efecto busca la autora al incluir «While the guides were knowledgeable and friendly» antes de exponer los problemas?",
+  "opciones": {
+   "A": "suavizar el reclamo hasta el punto de renunciar a pedir la compensación",
+   "B": "felicitar a los guías como propósito principal de toda la carta",
+   "C": "mostrarse justa al reconocer lo positivo y dar más peso al reclamo"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Atenúa el tono, pero la carta pide de forma expresa «what compensation you are able to offer»; no renuncia a nada.",
+   "B": "La cláusula está subordinada y ocupa una línea; el núcleo de la carta es el reclamo y la petición.",
+   "C": "La concesión proyecta imparcialidad: quien reconoce lo bueno resulta más creíble al señalar lo malo y al pedir compensación."
+  },
+  "tipo_por_opcion": {
+   "A": "Atenuación exagerada",
+   "B": "Detalle tomado por propósito",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En los textos de reclamo, una concesión inicial (While…, Although…) es una estrategia retórica: reconocer lo positivo proyecta imparcialidad y refuerza la credibilidad de la queja, sin debilitarla. **Interpretación.** La concesión no cambia la petición: hay que comprobar si la carta mantiene sus exigencias. **En este caso.** La autora reconoce a los guías y luego detalla el varado, el retraso y la falta de comidas, pide explicación y compensación y fija un plazo: la concesión da más peso al reclamo. **Las trampas.** Suponer que la cortesía implica renunciar a la compensación contradice la petición explícita; ver en la cláusula el propósito central confunde lo subordinado con lo principal. El grupo de 11.° que usa la carta como modelo es dato de relleno.",
+  "recordatorio": "En un reclamo, reconocer lo bueno no debilita la queja: la hace más creíble.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, comprensión de textos argumentativos; análisis del texto",
+  "v": true
+ },
+ {
+  "id": "ENB-041",
+  "id_situacion": "ENB-s021",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Didáctica de la lectura: comprensión global",
+  "familia": "ENB-tarea-global",
+  "situacion": "La docente Ruth Hinestroza, de una institución oficial de San Andrés, tiene un grupo de 11.° grado (24 estudiantes) con nivel B1 y quiere trabajar la comprensión global de esta entrada de blog antes de la lectura detallada; la clase dura 55 minutos. Blog: «Last July I spent three weeks volunteering at a turtle conservation project on the Caribbean coast. I had imagined days on the beach watching baby turtles head for the sea. The reality involved a lot more digging, counting and night patrols than I had expected – and far less sleep. Even so, the night I saw forty hatchlings reach the water made every sandy, exhausting hour worth it. If you are thinking of volunteering, my advice is simple: go for the cause, not for the photos.»",
+  "pregunta": "¿Qué tarea de primera lectura desarrolla mejor la comprensión global de esta entrada de blog en el grupo de Ruth?",
+  "opciones": {
+   "A": "elegir en dos minutos el mejor de tres títulos y justificar la elección",
+   "B": "subrayar todas las palabras desconocidas y buscarlas en el diccionario",
+   "C": "responder diez preguntas de detalle en el orden en que aparecen en el texto"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Obliga a leer rápido el texto completo para captar su sentido general (expectativa frente a realidad y consejo final) y a justificarlo.",
+   "B": "Centra la atención en palabras aisladas y en el diccionario, lo que fragmenta la lectura y contradice el propósito global.",
+   "C": "Las preguntas de detalle corresponden a la lectura detallada, que Ruth quiere dejar para después."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Estrategia que fragmenta la lectura",
+   "C": "Tarea de otra fase"
+  },
+  "justificacion": "**La regla.** La lectura global (skimming) busca captar la idea general y el propósito del texto; se trabaja con tareas rápidas que exigen ver el texto completo, como elegir un título o un resumen entre opciones. La lectura detallada viene después. **Interpretación.** La Guía 22 del MEN fija el nivel B1 como meta para 11.° grado, y en B1 se espera identificar la idea principal de textos sencillos. **En este caso.** La entrada contrasta la expectativa con la realidad del voluntariado y cierra con un consejo; elegir entre tres títulos y justificar la elección activa justamente esa comprensión global. **Las trampas.** El subrayado de palabras desconocidas fragmenta la lectura; las preguntas de detalle pertenecen a la fase siguiente. La duración de la clase es dato de relleno.",
+  "recordatorio": "Primero el bosque (título, idea general), después los árboles (detalles).",
+  "dificultad": 3,
+  "fuente": "MEN (2006), Guía 22, Estándares básicos de competencias en lenguas extranjeras: inglés (meta B1 en 11.°); Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (B1)",
+  "v": true
+ },
+ {
+  "id": "ENB-042",
+  "id_situacion": "ENB-s022",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Cohesión: relativo con antecedente oracional",
+  "familia": "ENB-referencia-relativo",
+  "situacion": "La docente Adriana Suárez, de una institución oficial de Málaga (Santander), recibe este correo de Daniel, estudiante de 11.° grado (un grupo de 28 estudiantes que prepara un ensayo para la feria de bilingüismo), y lo usa luego, con permiso, para analizar la cohesión: «Dear Ms Suárez, I'm sorry I missed Tuesday's class. My grandmother was taken to hospital in Bucaramanga, which meant I had to travel with my mother at very short notice. I know the essay is due on Friday. I was hoping you might be able to give me a couple more days, as I left my notes at home and only got back last night. I completely understand if this isn't possible. Kind regards, Daniel»",
+  "pregunta": "In Daniel's email, what does “which” refer to in the clause “which meant I had to travel with my mother at very short notice”?",
+  "opciones": {
+   "A": "The hospital in Bucaramanga where his grandmother was taken",
+   "B": "The fact that his grandmother was taken to hospital",
+   "C": "Tuesday's class, which Daniel was unable to attend"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Es el sustantivo más cercano, pero un hospital no «significa» que alguien deba viajar; el sentido exige el hecho completo.",
+   "B": "«Which» tras coma puede retomar toda la cláusula anterior: lo que lo obligó a viajar fue que su abuela fuera hospitalizada.",
+   "C": "La clase perdida es una consecuencia del viaje, no su causa; además, está en otra oración."
+  },
+  "tipo_por_opcion": {
+   "A": "Antecedente más cercano pero equivocado",
+   "B": "Correcta",
+   "C": "Causa y efecto invertidos"
+  },
+  "justificacion": "**La regla.** Una cláusula relativa no especificativa introducida por «which» puede tener como antecedente toda la oración anterior (relativo oracional), no solo el sustantivo más próximo: «He failed, which surprised everyone». **Interpretación.** El antecedente se comprueba sustituyendo y viendo si el verbo de la relativa tiene sentido. **En este caso.** «My grandmother was taken to hospital…, which meant I had to travel»: lo que significó viajar de urgencia fue la hospitalización, no el hospital como lugar. **Las trampas.** «Bucaramanga» y «hospital» están justo antes de la coma y tientan a quien busca el sustantivo más cercano; la clase perdida está en otra oración y es efecto, no causa. La feria de bilingüismo es dato de relleno.",
+  "recordatorio": "«…, which meant…» suele resumir todo lo anterior, no la última palabra.",
+  "dificultad": 3,
+  "fuente": "Swan (2016), Practical English Usage (relativos no especificativos con antecedente oracional); Halliday y Hasan (1976)",
+  "v": true
+ },
+ {
+  "id": "ENB-043",
+  "id_situacion": "ENB-s023",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Selección de textos según nivel MCER",
+  "familia": "ENB-nivel-texto",
+  "situacion": "El docente Wilmer Ospina, de una institución oficial de Puerto Asís, tiene un grupo de 7.° grado (38 estudiantes) cuyo diagnóstico lo ubica en A2; el grupo ganó el concurso municipal de deletreo el año pasado. Para una tarea de lectura independiente duda entre tres fragmentos. Texto 1: «My name is Lucas. I live in a small town near the mountains. Every Saturday I help my uncle in his shop. I like it because I meet a lot of people.» Texto 2: «Although the town's population has declined steadily, local authorities insist that the new tourism strategy will reverse the trend within a decade.» Texto 3: «Notwithstanding the ostensible benefits of decentralisation, its fiscal ramifications remain fiercely contested among economists.»",
+  "pregunta": "Para la tarea de lectura independiente del grupo diagnosticado en A2, ¿qué fragmento y por qué razón conviene elegir?",
+  "opciones": {
+   "A": "el texto 2, porque su tema local motiva aunque tenga léxico de B2",
+   "B": "el texto 1, por ser breve, de tema cotidiano y con léxico muy frecuente",
+   "C": "el texto 3, porque es corto y la brevedad compensa su complejidad"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "La subordinación concesiva y léxico como «declined steadily» o «reverse the trend» superan A2; el interés del tema no compensa la carga.",
+   "B": "El MCER describe la lectura A2 con textos breves y sencillos sobre asuntos cotidianos y vocabulario de alta frecuencia: es el texto 1.",
+   "C": "La extensión no mide la dificultad: «notwithstanding», «ostensible» y «fiscal ramifications» son léxico de nivel C."
+  },
+  "tipo_por_opcion": {
+   "A": "Motivación por encima del nivel",
+   "B": "Correcta",
+   "C": "Longitud tomada por dificultad"
+  },
+  "justificacion": "**La regla.** La adecuación de un texto a un nivel del MCER depende sobre todo de la frecuencia del léxico, la complejidad sintáctica y la familiaridad del tema; en A2 el lector comprende textos breves y sencillos sobre asuntos cotidianos con vocabulario muy frecuente. La longitud, por sí sola, no indica el nivel. **Interpretación.** Para lectura independiente se elige un texto que el grupo pueda leer sin apoyo constante. **En este caso.** El texto 1 usa presente simple, oraciones cortas y temas personales; los otros dos tienen subordinación compleja y léxico abstracto. **Las trampas.** Un tema local motiva, pero no hace accesible un texto B2; un texto breve puede ser de nivel C. Que el grupo ganara un concurso de deletreo es dato de relleno.",
+  "recordatorio": "Corto no es fácil: el nivel lo marcan el léxico y la sintaxis, no las líneas.",
+  "dificultad": 2,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, comprensión de lectura A2",
+  "v": true
+ },
+ {
+  "id": "ENB-044",
+  "id_situacion": "ENB-s024",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pragmática: desacuerdo cortés",
+  "familia": "ENB-desacuerdo-cortes",
+  "situacion": "La docente Lucía Arango, de una institución oficial de Manizales, participa en un taller de formación en inglés con un formador extranjero; asisten 18 docentes del municipio y el taller se graba para el repositorio de la secretaría. Fragmento: «TRAINER: So, shall we move the speaking test to the first week of term? / LUCÍA: That's an interesting idea. I just wonder whether the students will have had enough practice by then. / TRAINER: Fair point. What would you suggest? / LUCÍA: Maybe week three? That would give us two full weeks of speaking activities first.»",
+  "pregunta": "¿Qué hace Lucía en su primera intervención, «That's an interesting idea. I just wonder whether the students will have had enough practice by then»?",
+  "opciones": {
+   "A": "acepta la propuesta del formador y la elogia con entusiasmo",
+   "B": "pide al formador que explique mejor lo que quiso proponer",
+   "C": "expresa desacuerdo con cortesía y da la razón de su reserva"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "«That's an interesting idea» es un amortiguador, no una aceptación: lo que sigue cuestiona la propuesta.",
+   "B": "No pide aclaración: entiende la propuesta y plantea un problema concreto, la falta de práctica previa.",
+   "C": "Combina un elogio previo con una duda atenuada («I just wonder whether…») que funciona como objeción; el formador la entiende así: «Fair point»."
+  },
+  "tipo_por_opcion": {
+   "A": "Amortiguador tomado por acuerdo",
+   "B": "Acto de habla equivocado",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En inglés, el desacuerdo cortés suele construirse con un amortiguador positivo («That's an interesting idea») seguido de una objeción atenuada («I just wonder whether…», «I'm not sure that…»); es una estrategia de cortesía que protege la imagen del interlocutor (Brown y Levinson, 1987). **Interpretación.** La reacción del oyente confirma la función del enunciado. **En este caso.** Lucía duda de que los estudiantes hayan practicado lo suficiente; el formador responde «Fair point» y le pide una alternativa, señal de que entendió una objeción. **Las trampas.** Tomar el elogio inicial como aceptación ignora la objeción que sigue; leer la duda como petición de aclaración confunde el acto. Que el taller se grabe para la secretaría es dato de relleno.",
+  "recordatorio": "«Interesting idea… I just wonder…» es un «no estoy de acuerdo» dicho con guantes.",
+  "dificultad": 3,
+  "fuente": "Brown y Levinson (1987), Politeness; Consejo de Europa (2020), MCER Volumen complementario, interacción oral",
+  "v": true
+ },
+ {
+  "id": "ENB-045",
+  "id_situacion": "ENB-s025",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión de avisos: requisitos esenciales y deseables",
+  "familia": "ENB-requisitos-aviso",
+  "situacion": "El docente Hugo Patiño, de una institución oficial de Salento, usa este aviso con 11.° grado (27 estudiantes) en una unidad sobre turismo; varios estudiantes trabajan los fines de semana en fincas cafeteras. Aviso: «WEEKEND TOUR GUIDE WANTED – Coffee Region Walks. We are looking for a friendly, reliable guide to lead small groups on our Saturday and Sunday farm walks. Essential: fluent English and Spanish; aged 18 or over; able to walk up to 10 km on uneven paths. Desirable: first-aid certificate; knowledge of coffee production. Training provided. No previous guiding experience required. Send a short CV and a one-minute video introducing yourself in English.»",
+  "pregunta": "According to the advertisement, which of these candidates meets all the essential requirements for the tour guide job?",
+  "opciones": {
+   "A": "Camila, 19, bilingual, hikes often, but has never been a guide",
+   "B": "Tomás, 17, bilingual, has a first-aid certificate and farm experience",
+   "C": "Valeria, 24, bilingual coffee expert, unable to walk long distances"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Cumple los tres requisitos esenciales (idiomas, edad, caminar); la falta de experiencia no importa: «No previous guiding experience required».",
+   "B": "Tiene requisitos deseables, pero no cumple la edad mínima, que es esencial («aged 18 or over»).",
+   "C": "Su saber cafetero es deseable, pero no puede caminar hasta 10 km por senderos irregulares, que es esencial."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Deseable tomado por esencial",
+   "C": "Fortaleza que no compensa un requisito"
+  },
+  "justificacion": "**La regla.** En los avisos de empleo, los requisitos «essential» son excluyentes y los «desirable» solo suman; una fortaleza deseable no compensa la falta de un requisito esencial. **Interpretación.** Leer un aviso para tomar una decisión exige clasificar la información y contrastar cada caso con cada criterio. **En este caso.** Camila habla ambos idiomas, tiene 19 años y camina con frecuencia; no tener experiencia como guía no la excluye, porque el aviso dice que no se requiere. **Las trampas.** Tomás y Valeria tienen requisitos deseables atractivos (primeros auxilios, conocimiento del café), pero a uno le falta la edad y a la otra la capacidad de caminar. Que varios estudiantes trabajen en fincas cafeteras es dato de relleno.",
+  "recordatorio": "Esencial excluye, deseable suma: revise primero lo esencial.",
+  "dificultad": 3,
+  "fuente": "Consejo de Europa (2020), MCER Volumen complementario, escalas de comprensión de lectura (B1: localizar información en avisos y anuncios para tomar decisiones); análisis del texto",
+  "v": true
+ }
+]

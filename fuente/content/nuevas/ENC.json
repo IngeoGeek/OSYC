@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "ENC-001",
+  "id_situacion": "ENC-s001",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Métodos: gramática-traducción",
+  "familia": "ENC-metodos",
+  "situacion": "En una institución oficial de Málaga (Santander), el plan de área de grado 10 fija como meta que los 37 estudiantes expresen y sustenten opiniones oralmente y por escrito, en línea con los DBA de inglés. Un colega propone trabajar todo el año con gramática-traducción: reglas explicadas en español, listas de vocabulario y traducción de párrafos, porque «así se controla mejor el grupo». El salón tiene tablero nuevo y el colegio cumple 50 años este semestre.",
+  "pregunta": "Frente a la propuesta del colega y la meta del plan de área, la decisión más ajustada del docente de inglés sobre el método de trabajo es…",
+  "opciones": {
+   "A": "adoptarla como método base, porque la traducción sistemática da orden y la meta oral se alcanza después por sí sola",
+   "B": "no usarla como método base, porque no desarrolla la expresión oral de la meta, y reservar la traducción para contrastes puntuales",
+   "C": "rechazarla y prohibir toda referencia al español, porque el MEN exige que la clase de inglés se dicte solo en esa lengua"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Plantea que la producción oral surge sola de la traducción; el método no entrena la interacción ni la expresión de opiniones.",
+   "B": "El método debe servir a la meta comunicativa; la traducción puede ayudar en momentos breves de contraste, no como eje del curso.",
+   "C": "Atribuye al MEN una prohibición que no existe y descarta un recurso útil; el problema es el ajuste del método a la meta."
+  },
+  "tipo_por_opcion": {
+   "A": "Misma ventaja, objetivo ignorado",
+   "B": "Correcta",
+   "C": "Norma inexistente"
+  },
+  "justificacion": "**La regla.** El método se elige según el objetivo. La gramática-traducción se centra en reglas explícitas, vocabulario aislado y traducción de textos escritos, y concede poca atención a la comunicación oral. **Interpretación.** Si la meta es que los estudiantes expresen y defiendan opiniones, el método base debe ofrecer práctica de uso significativo; la traducción no queda vetada, pero cambia de función. **En este caso.** La meta del plan de área es oral y escrita con propósito comunicativo; el control del grupo no justifica un método que no la trabaja. El tablero nuevo y el aniversario no deciden nada. **Las trampas.** Adoptar el método asume que hablar surge de traducir. Prohibir el español inventa una norma del MEN y elimina un recurso que, usado con mesura, ayuda a contrastar estructuras.",
+  "recordatorio": "Primero la meta comunicativa; después el método que la sirve.",
+  "dificultad": 3,
+  "fuente": "Richards, J. C. y Rodgers, T. S., Approaches and Methods in Language Teaching; MEN, DBA de inglés grados 6.° a 11.°",
+  "v": true
+ },
+ {
+  "id": "ENC-002",
+  "id_situacion": "ENC-s002",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Métodos: audiolingüe",
+  "familia": "ENC-audiolingue",
+  "situacion": "En Tumaco (Nariño), un docente de grado 7 con 42 estudiantes enseña direcciones con un diálogo modelo: «Excuse me, where is the bank? – Go straight and turn left». Durante dos semanas hace repetición coral, sustitución y encadenamiento hasta que todos lo dicen sin errores. Luego entrega un mapa del barrio distinto, con otra ubicación del banco, y casi nadie logra indicar el camino. El grupo usa uniforme de educación física los martes.",
+  "pregunta": "A partir de lo observado con el mapa nuevo, ¿qué ajuste es el más apropiado para la secuencia de enseñanza de las direcciones?",
+  "opciones": {
+   "A": "aumentar la repetición coral del diálogo hasta automatizarlo del todo, porque el hábito todavía no se ha formado bien",
+   "B": "eliminar toda repetición y pasar directo a conversaciones libres sobre lugares del pueblo, sin modelo ni apoyo",
+   "C": "conservar una práctica controlada breve y añadir tareas con mapas distintos, en las que cada pareja decida qué decir"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Insiste en la formación de hábitos; los estudiantes ya repiten bien, lo que falla es usar la lengua en una situación nueva.",
+   "B": "Descarta la práctica controlada que sí ayuda a la pronunciación y deja a estudiantes de grado 7 sin andamiaje.",
+   "C": "Combina precisión inicial con práctica significativa en la que el estudiante elige el lenguaje según la información nueva."
+  },
+  "tipo_por_opcion": {
+   "A": "Más de lo mismo",
+   "B": "Reacción extrema",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El método audiolingüe concibe el aprendizaje como formación de hábitos mediante repetición y ejercicios estructurales; produce exactitud en lo practicado, pero transfiere poco a situaciones no ensayadas. **Interpretación.** La repetición sirve para fijar pronunciación y formas, pero el uso comunicativo exige elegir el lenguaje ante información que no se conoce de antemano. **En este caso.** Los estudiantes dominan el diálogo y fallan con un mapa nuevo: el vacío está en la transferencia. Lo que conviene es acortar la fase controlada y abrir tareas con información distinta. El uniforme de los martes es irrelevante. **Las trampas.** Repetir más refuerza lo que ya se logró. Suprimir toda práctica controlada deja sin apoyo a un grupo que la necesita para la pronunciación y la confianza inicial.",
+  "recordatorio": "Repetir fija la forma; decidir qué decir crea uso.",
+  "dificultad": 3,
+  "fuente": "Richards, J. C. y Rodgers, T. S., Approaches and Methods in Language Teaching",
+  "v": true
+ },
+ {
+  "id": "ENC-003",
+  "id_situacion": "ENC-s003",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Aprendizaje basado en tareas: fases",
+  "familia": "ENC-tbl",
+  "situacion": "En Pasto (Nariño), la docente de grado 9 (34 estudiantes) quiere aplicar el marco de aprendizaje basado en tareas de Jane Willis en una unidad cuyo producto es planear una salida de curso al lago Guamuez. Tiene tres borradores de secuencia y debe escoger el que respeta las fases del marco. La coordinadora pidió entregar los planes en formato institucional antes del viernes.",
+  "pregunta": "De los tres borradores de la unidad sobre la salida de curso, ¿cuál corresponde a las fases del marco de Willis?",
+  "opciones": {
+   "A": "pretarea con el tema y palabras clave; ciclo de tarea, planeación e informe; al final, análisis y práctica de formas surgidas",
+   "B": "explicación de «going to» con ejercicios controlados; luego la tarea de planear la salida; al final, cada grupo informa a la clase",
+   "C": "tarea de planear la salida sin introducción; corrección inmediata de errores; al final, presentación del tema y vocabulario"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Respeta el orden del marco: preparación, ciclo de tarea con informe público y foco en la forma al cierre.",
+   "B": "Es una secuencia PPP con una tarea al final; en el marco de Willis la forma se estudia después del ciclo de tarea.",
+   "C": "Invierte el orden: la presentación del tema va al inicio y durante la tarea no se corrige cada error."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Silla equivocada: PPP",
+   "C": "Orden de fases alterado"
+  },
+  "justificacion": "**La regla.** Willis organiza la clase en tres momentos: pretarea (tema, activación y consigna), ciclo de tarea (tarea, planeación del informe e informe) y foco en el lenguaje (análisis y práctica). **Interpretación.** La atención explícita a la forma llega al final, a partir del lenguaje que los estudiantes necesitaron o usaron durante el ciclo, no antes de la tarea. **En este caso.** El primer borrador sigue ese orden. El segundo es PPP disfrazado, porque la gramática se enseña antes de la tarea. El tercero desordena las fases. El plazo de la coordinadora no cambia la respuesta. **Las trampas.** Quien ve una tarea en la secuencia puede creer que ya es aprendizaje basado en tareas; lo que define el marco es el lugar del foco en la forma y la presencia del ciclo completo.",
+  "recordatorio": "Willis: pretarea, ciclo (tarea, planeación, informe) y foco en el lenguaje.",
+  "dificultad": 3,
+  "fuente": "Willis, J. (1996). A Framework for Task-Based Learning. Longman",
+  "v": true
+ },
+ {
+  "id": "ENC-004",
+  "id_situacion": "ENC-s004",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Aprendizaje basado en tareas: rol del docente",
+  "familia": "ENC-tbl",
+  "situacion": "En Chiquinquirá (Boyacá), 36 estudiantes de grado 8 están en la fase de tarea: en parejas comparan sus planes del fin de semana para encontrar un momento libre en común. El docente pasa por las mesas y oye: «I go to visit my grandmother tomorrow, so Saturday is impossible». La pareja se entiende y sigue negociando. Afuera, la banda marcial ensaya para el desfile.",
+  "pregunta": "Según el marco de tareas, ¿qué debe hacer el docente con el error de futuro que oye mientras la pareja negocia su plan?",
+  "opciones": {
+   "A": "detener a la pareja y explicar la diferencia entre presente simple y «going to», para que no fijen el error",
+   "B": "dejar pasar el error y no volver sobre él, porque en el enfoque por tareas la forma no se enseña",
+   "C": "dejar que la pareja siga, anotar la frase y retomarla en el foco en el lenguaje al cierre de la clase"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Interrumpe la tarea centrada en el significado justo cuando la pareja negocia; la forma se atiende después.",
+   "B": "Confunde aplazar con omitir: el marco reserva una fase final de análisis y práctica de las formas.",
+   "C": "Protege la fluidez durante la tarea y aprovecha el error en la fase de análisis prevista por el marco."
+  },
+  "tipo_por_opcion": {
+   "A": "Corrección que interrumpe la fluidez",
+   "B": "Inacción",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En el ciclo de tarea, el docente monitorea y anima, pero no corrige cada error: la prioridad es que los estudiantes usen lo que saben para lograr el resultado. La atención a la forma tiene su lugar en la fase de foco en el lenguaje. **Interpretación.** Aplazar la corrección no equivale a ignorarla; el docente recoge muestras para el análisis posterior. **En este caso.** La pareja se entiende y negocia: es la condición que la tarea busca. Anotar «I go to visit… tomorrow» permite trabajar el futuro con intención al final. La banda marcial no influye. **Las trampas.** Detener la pareja rompe la tarea. No volver nunca sobre el error malinterpreta el enfoque como si no tuviera foco en la forma.",
+  "recordatorio": "Durante la tarea, anotar; al final, analizar.",
+  "dificultad": 3,
+  "fuente": "Willis, J. (1996). A Framework for Task-Based Learning. Longman",
+  "v": true
+ },
+ {
+  "id": "ENC-005",
+  "id_situacion": "ENC-s005",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Aprendizaje basado en tareas: fase de planeación",
+  "familia": "ENC-tbl",
+  "situacion": "En Sincelejo (Sucre), grupos de grado 10 terminaron una tarea en la que diseñaron una ruta segura del colegio a la casa. Ahora, en la fase de planeación, preparan el informe que presentarán ante sus 39 compañeros. Un grupo le pregunta a la docente cómo decir «nos tocó caminar dos horas por la trocha» y si su oración «The road is more dangerous that the other» está bien. Es semana de izadas de bandera.",
+  "pregunta": "Ante las dos consultas del grupo durante la planeación del informe, ¿qué decisión corresponde a la docente en esta fase?",
+  "opciones": {
+   "A": "ayudar con la expresión y la comparación pedidas, porque al preparar un informe público importan la precisión y la organización",
+   "B": "negarse a ayudar, porque en el aprendizaje basado en tareas el docente nunca interviene en la forma antes de la fase final de análisis",
+   "C": "escribirles el informe completo en inglés correcto para que lo memoricen palabra por palabra y lo expongan sin errores"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "En la planeación el docente actúa como asesor de lengua; el grupo pide ayuda para un producto que expondrá ante la clase.",
+   "B": "Aplica a la planeación la regla de la fase de tarea; aquí la precisión sí es pertinente.",
+   "C": "Resuelve la precisión quitando la autoría; el grupo deja de construir su propio texto."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Regla aplicada en la fase equivocada",
+   "C": "Ayuda que sustituye al estudiante"
+  },
+  "justificacion": "**La regla.** En el marco de Willis, la planeación prepara un informe que se presenta en público; por eso el foco se desplaza hacia la precisión y la organización, y el docente actúa como consejero de lengua. **Interpretación.** La regla de no corregir aplica mientras se hace la tarea; al preparar el informe, el estudiante quiere y necesita hablar con corrección. **En este caso.** El grupo pide dos cosas concretas: una expresión nueva y revisar «more dangerous that», que debe ser «than». Ayudar ahí es lo esperado. Las izadas de bandera no cuentan. **Las trampas.** Negarse traslada a la planeación una regla de otra fase. Escribirles el texto elimina la elaboración propia, que es el aprendizaje de esta etapa.",
+  "recordatorio": "En la planeación el docente asesora la lengua; no la escribe por ellos.",
+  "dificultad": 3,
+  "fuente": "Willis, J. (1996). A Framework for Task-Based Learning. Longman",
+  "v": true
+ },
+ {
+  "id": "ENC-006",
+  "id_situacion": "ENC-s006",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Aprendizaje basado en tareas: tarea frente a ejercicio",
+  "familia": "ENC-tarea-def",
+  "situacion": "En Duitama (Boyacá), un docente de grado 9 (33 estudiantes) debe incluir en su plan una actividad que cumpla los criterios de tarea comunicativa: atención principal al significado, algún tipo de vacío, uso de los propios recursos lingüísticos y un resultado verificable. Revisa tres actividades del libro de la biblioteca, que tiene la portada rota pero el contenido completo.",
+  "pregunta": "De las tres actividades que el docente revisa, ¿cuál cumple los criterios de tarea comunicativa que debe incluir en su plan?",
+  "opciones": {
+   "A": "completar un texto sobre una persona famosa con el pasado simple de los verbos que aparecen entre paréntesis",
+   "B": "leer en voz alta un diálogo modelo en parejas cambiando únicamente los nombres y la ciudad de los personajes por los suyos",
+   "C": "con horarios de bus distintos, cada pareja acuerda una ruta para llegar a Tunja antes del mediodía y la reporta"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es un ejercicio de forma: el resultado es la forma correcta del verbo, no un propósito comunicativo.",
+   "B": "No hay vacío ni decisión: el contenido está dado y solo cambian nombres; es práctica controlada.",
+   "C": "Hay vacío de información, foco en el significado, recursos propios y un resultado comprobable: la ruta acordada."
+  },
+  "tipo_por_opcion": {
+   "A": "Ejercicio de forma",
+   "B": "Práctica controlada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Una tarea, según Ellis, se centra en el significado, contiene un vacío (de información, de razonamiento u opinión), exige que el estudiante use sus propios recursos y tiene un resultado distinto del uso de la lengua por sí mismo. **Interpretación.** Un ejercicio se centra en la forma y su resultado es una respuesta lingüísticamente correcta; ambos son útiles, pero no cumplen la misma función. **En este caso.** Solo la ruta con horarios diferentes obliga a intercambiar información y decidir algo verificable. Completar verbos y leer un diálogo son ejercicios. La portada rota no afecta. **Las trampas.** La lectura del diálogo parece comunicativa porque hay dos personas que hablan, pero nadie necesita la información del otro ni decide nada.",
+  "recordatorio": "Tarea: significado, vacío, recursos propios y resultado.",
+  "dificultad": 2,
+  "fuente": "Ellis, R. (2003). Task-based Language Learning and Teaching. Oxford University Press",
+  "v": true
+ },
+ {
+  "id": "ENC-007",
+  "id_situacion": "ENC-s007",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "AICLE (CLIL): las 4C",
+  "familia": "ENC-aicle",
+  "situacion": "En una sede rural de Guática (Risaralda), la docente de ciencias y el docente de inglés planean una unidad AICLE sobre la planta de café para 28 estudiantes de grado 7. El plan incluye las partes de la planta (contenido), un banco de palabras y estructuras para describir (comunicación) y tareas de clasificar y comparar (cognición). La sede tiene un vivero escolar y la unidad dura cuatro semanas.",
+  "pregunta": "Según el marco de las 4C de AICLE, ¿qué ajuste completa mejor la planeación de la unidad sobre la planta de café?",
+  "opciones": {
+   "A": "traducir todo el contenido al español en una guía aparte, para asegurar que los conceptos científicos se entiendan",
+   "B": "incorporar la dimensión cultural, relacionando la caficultura local con la de otras regiones y con su comunidad",
+   "C": "ampliar la lista de vocabulario técnico de botánica, porque la comunicación es el componente más débil"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "No completa ningún componente del marco y debilita el uso de la lengua extranjera como vehículo del contenido.",
+   "B": "Falta la cuarta C: cultura o comunidad, que conecta el contenido con la identidad propia y con otras perspectivas.",
+   "C": "La comunicación ya está prevista en el plan; más vocabulario no suple el componente que falta."
+  },
+  "tipo_por_opcion": {
+   "A": "Respuesta ajena al marco",
+   "B": "Correcta",
+   "C": "Componente ya cubierto"
+  },
+  "justificacion": "**La regla.** Coyle, Hood y Marsh proponen que una unidad AICLE integre cuatro elementos: contenido, comunicación, cognición y cultura (también formulada como comunidad). **Interpretación.** La cultura no es un adorno: sitúa el aprendizaje en la identidad del estudiante y lo abre a otras perspectivas, lo que da sentido al uso de la lengua. **En este caso.** El plan ya cubre contenido, comunicación y cognición. La caficultura local, presente en el vivero y en las familias, permite integrar la cuarta C de forma natural. La duración de cuatro semanas no decide. **Las trampas.** Ampliar el vocabulario refuerza lo que ya está. Traducir todo al español no responde al marco y resta exposición a la lengua.",
+  "recordatorio": "AICLE: contenido, comunicación, cognición y cultura.",
+  "dificultad": 3,
+  "fuente": "Coyle, D., Hood, P. y Marsh, D. (2010). CLIL: Content and Language Integrated Learning. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENC-008",
+  "id_situacion": "ENC-s008",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "AICLE (CLIL): tipos de lenguaje",
+  "familia": "ENC-aicle",
+  "situacion": "En Puerto Boyacá, 31 estudiantes de grado 6 aprenden el ciclo del agua en inglés. Reconocen y escriben bien «evaporation», «condensation» y «precipitation», pero cuando deben explicar el proceso en grupos se quedan en palabras sueltas o pasan al español. La docente nota que les falta cómo encadenar pasos y causas: «First…, then…, because…, it turns into…». El salón tiene un mural del río Magdalena.",
+  "pregunta": "Según la distinción de tipos de lenguaje en AICLE, ¿qué conviene andamiar para que los estudiantes expliquen el ciclo del agua?",
+  "opciones": {
+   "A": "más lenguaje del aprendizaje, con nuevos términos del ciclo del agua, sus definiciones en inglés y un glosario ilustrado",
+   "B": "el lenguaje a través del aprendizaje, esperando que las expresiones surjan solas en la discusión",
+   "C": "el lenguaje para el aprendizaje, con marcos para secuenciar y explicar causas durante la tarea grupal"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Los términos del contenido ya están dominados; el vacío está en cómo usarlos para explicar.",
+   "B": "Ese lenguaje emerge del uso, pero aquí el vacío es previsible y conviene darlo explícitamente.",
+   "C": "Lo que falta es lenguaje funcional para operar en la tarea: secuenciar, explicar y relacionar causas."
+  },
+  "tipo_por_opcion": {
+   "A": "Componente ya cubierto",
+   "B": "Inacción",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Coyle distingue el lenguaje del aprendizaje (términos propios del contenido), el lenguaje para el aprendizaje (lo necesario para operar en la tarea: explicar, comparar, secuenciar) y el lenguaje a través del aprendizaje (el que surge en el proceso). **Interpretación.** Si los estudiantes conocen los términos pero no logran explicar, el apoyo debe ir a las funciones discursivas que permiten usarlos. **En este caso.** Dominan «evaporation» y «condensation»; les falta «First…, then…, because…». Eso es lenguaje para el aprendizaje, y se andamia con marcos de oración. El mural no decide. **Las trampas.** Más términos refuerzan lo que ya dominan. Esperar que las expresiones surjan solas deja a un grado 6 sin recursos ante un vacío ya identificado.",
+  "recordatorio": "Saber las palabras del tema no basta: hay que dar el lenguaje para explicar.",
+  "dificultad": 3,
+  "fuente": "Coyle, D., Hood, P. y Marsh, D. (2010). CLIL: Content and Language Integrated Learning. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENC-009",
+  "id_situacion": "ENC-s009",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "PPP frente a TTT",
+  "familia": "ENC-ppp-ttt",
+  "situacion": "En Sogamoso (Boyacá), el docente de grado 9 (35 estudiantes) va a trabajar el presente perfecto para hablar de experiencias. En un juego de la semana anterior escuchó que muchos ya dicen «Have you ever been to…?» por canciones y videojuegos, aunque con fallas en participios irregulares como «I have ate». Tiene dos sesiones de 55 minutos para el tema y el colegio está en jornada única.",
+  "pregunta": "Con lo que el docente observó en el juego, ¿qué organización de las dos sesiones sobre el presente perfecto es la más ajustada?",
+  "opciones": {
+   "A": "PPP completo desde cero: explicación de la estructura, ejercicios controlados y al final una conversación libre",
+   "B": "TTT: una tarea inicial de entrevistas sobre experiencias, enseñanza de lo que falló y una nueva tarea similar",
+   "C": "omitir el tema, porque los estudiantes ya lo usan y los errores de participio se corregirán solos con la exposición"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Ignora lo que el grupo ya usa; dedica tiempo a presentar lo conocido y deja poco para el vacío real.",
+   "B": "Parte de lo que los estudiantes ya saben, detecta el vacío real (los participios) y comprueba el avance.",
+   "C": "Supone que el error se resolverá sin intervención; el docente ya identificó un vacío concreto."
+  },
+  "tipo_por_opcion": {
+   "A": "Diagnóstico ignorado",
+   "B": "Correcta",
+   "C": "Inacción"
+  },
+  "justificacion": "**La regla.** PPP presenta primero la forma, la practica de manera controlada y luego la libera. TTT invierte el orden: una primera tarea revela lo que el grupo sabe, se enseña lo que falta y una segunda tarea comprueba el avance. **Interpretación.** TTT resulta más eficiente cuando el grupo tiene conocimiento previo parcial, porque concentra la enseñanza en el vacío real. **En este caso.** El grupo ya usa «Have you ever…?» y falla en participios irregulares: es el escenario de TTT. La jornada única no cambia la decisión. **Las trampas.** El PPP desde cero repite lo conocido. Omitir el tema confía en que la exposición corrija un error ya identificado.",
+  "recordatorio": "Si el grupo ya sabe algo, primero ponlo a prueba y luego enseña lo que falta.",
+  "dificultad": 3,
+  "fuente": "Harmer, J., The Practice of English Language Teaching; Scrivener, J., Learning Teaching",
+  "v": true
+ },
+ {
+  "id": "ENC-010",
+  "id_situacion": "ENC-s010",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "PPP frente a TTT",
+  "familia": "ENC-ppp",
+  "situacion": "En Riohacha (La Guajira), una docente recibe un grado 6 de 40 estudiantes que en primaria casi no tuvieron inglés. Necesita que describan su salón y su casa con «there is / there are» y preposiciones de lugar. Un colega le insiste en que siempre debe empezar con una tarea libre para diagnosticar (TTT). En la primera clase, nadie logró decir una frase completa en inglés. El salón tiene ventiladores nuevos.",
+  "pregunta": "Para este grupo principiante y esta forma nueva, ¿qué secuencia de clase conviene más, pese a la recomendación del colega?",
+  "opciones": {
+   "A": "TTT, porque siempre es preferible diagnosticar con una tarea libre antes de presentar cualquier forma",
+   "B": "producción libre desde el primer día, pidiendo una descripción escrita extensa de la casa y del barrio con ayuda del diccionario",
+   "C": "PPP: presentar la forma en un contexto visual del salón, practicarla de modo controlado y luego describir su casa"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Aplica una preferencia general donde no sirve: con principiantes absolutos la primera tarea no revela nada útil.",
+   "B": "Exige producción extensa sin modelo ni práctica a un grupo que no produce frases completas.",
+   "C": "Con principiantes y una forma nueva y sencilla, la presentación clara y la práctica guiada preparan la producción."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla aplicada fuera de contexto",
+   "B": "Andamiaje ausente",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** PPP es apropiado cuando la forma es nueva para el grupo y relativamente simple, y los estudiantes necesitan un modelo y práctica guiada antes de producir. **Interpretación.** TTT supone algún conocimiento previo que la primera tarea pueda revelar; si no existe, la tarea inicial no informa y puede frustrar. **En este caso.** El grupo no produjo una sola frase completa: no hay base para diagnosticar con una tarea libre. Presentar «there is / there are» con el salón como contexto y cerrar con la descripción de la casa es la ruta adecuada. Los ventiladores no cuentan. **Las trampas.** La preferencia del colega es una regla general aplicada donde no corresponde. La producción libre extensa omite los pasos que hacen posible producir.",
+  "recordatorio": "Sin conocimiento previo, primero el modelo; con conocimiento previo, primero la prueba.",
+  "dificultad": 3,
+  "fuente": "Harmer, J., The Practice of English Language Teaching; Scrivener, J., Learning Teaching",
+  "v": true
+ },
+ {
+  "id": "ENC-011",
+  "id_situacion": "ENC-s011",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Enfoque léxico: colocaciones",
+  "familia": "ENC-lexico",
+  "situacion": "En Armenia (Quindío), la docente revisa los diarios de 32 estudiantes de grado 10 y encuentra repetidamente: «I did a mistake in the exam», «I have to make my homework» y «We made a party». Los estudiantes dicen que en español todo es «hacer». La semana anterior la clase visitó una finca cafetera y escribió sobre la experiencia.",
+  "pregunta": "Desde el enfoque léxico, ¿cuál es la intervención más ajustada para los errores con «make» y «do» que aparecen en los diarios?",
+  "opciones": {
+   "A": "trabajar las combinaciones completas como bloques, que los estudiantes detecten en textos y registren en un cuaderno",
+   "B": "enseñar una regla general que distinga «make» (crear algo) de «do» (realizar una actividad) y pedir que la apliquen en cada caso",
+   "C": "traducir al inglés cada aparición de «hacer» en sus textos y corregir siempre con el verbo más frecuente"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Trata «make a mistake», «do homework» y «have a party» como colocaciones que se aprenden como unidades.",
+   "B": "La distinción no se reduce a una regla fiable; muchas combinaciones son convencionales y se aprenden como bloques.",
+   "C": "Refuerza la transferencia palabra por palabra que causa el error; el problema es la combinación, no el verbo suelto."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Regla abstracta donde rige la colocación",
+   "C": "Traducción literal"
+  },
+  "justificacion": "**La regla.** El enfoque léxico, propuesto por Michael Lewis, sostiene que buena parte de la lengua está formada por bloques prefabricados (colocaciones, expresiones fijas y semifijas) que se aprenden como unidades. **Interpretación.** Errores como «do a mistake» no se corrigen con una regla general sobre verbos, sino ayudando a notar y almacenar la combinación completa. **En este caso.** Los tres errores son de colocación con verbos de alta frecuencia. Detectar y registrar «make a mistake», «do homework» y «have a party» en textos reales es la intervención coherente. La visita a la finca es relleno. **Las trampas.** La regla make/do parece útil, pero tiene demasiadas excepciones. La traducción de «hacer» reproduce el error de origen.",
+  "recordatorio": "Se aprende la pareja, no la palabra sola.",
+  "dificultad": 3,
+  "fuente": "Lewis, M. (1993). The Lexical Approach. Language Teaching Publications",
+  "v": true
+ },
+ {
+  "id": "ENC-012",
+  "id_situacion": "ENC-s012",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Enfoque léxico: bloques funcionales",
+  "familia": "ENC-lexico",
+  "situacion": "En Santa Marta (Magdalena), el docente de grado 7 (38 estudiantes) prepara un juego de roles en un restaurante típico. Los estudiantes necesitan pedir con cortesía: «I'd like the fish, please», «Could I have some water?». Una colega le dice que primero debe explicar el condicional y los verbos modales, porque «sin eso no entienden lo que dicen». El juego se hará el día de la feria gastronómica del colegio.",
+  "pregunta": "Para preparar el juego de roles en el restaurante, ¿qué decisión es la más ajustada frente a la sugerencia de la colega?",
+  "opciones": {
+   "A": "posponer el juego de roles hasta haber explicado el condicional y los verbos modales, para que comprendan bien la estructura que usan",
+   "B": "enseñar «I'd like…» y «Could I have…?» como bloques útiles, practicarlos en el juego y analizar la forma más adelante",
+   "C": "reemplazar las expresiones por «I want…» y «Give me…», porque son más simples y no requieren explicar modales"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Supedita el uso comunicativo a un análisis gramatical que no hace falta para pedir en un restaurante.",
+   "B": "Los bloques permiten comunicar desde ya; el análisis de su estructura puede hacerse cuando el grupo esté listo.",
+   "C": "Simplifica perdiendo la cortesía que la situación exige; el registro forma parte de la competencia comunicativa."
+  },
+  "tipo_por_opcion": {
+   "A": "Gramática antes que uso",
+   "B": "Correcta",
+   "C": "Registro inadecuado"
+  },
+  "justificacion": "**La regla.** El enfoque léxico considera que muchas expresiones funcionales se adquieren como bloques sin analizar y que su uso puede preceder al análisis gramatical. **Interpretación.** Un estudiante de grado 7 puede usar «I'd like…» con propiedad sin conocer el condicional; con el tiempo, el bloque puede descomponerse y servir de base para la regla. **En este caso.** El objetivo es pedir con cortesía en un juego de roles. Las expresiones como bloques permiten lograrlo de inmediato. La feria gastronómica es solo el escenario. **Las trampas.** Posponer el juego invierte las prioridades. Cambiar a «I want» o «Give me» resuelve la forma pero crea un problema de registro.",
+  "recordatorio": "Primero se usa el bloque; el análisis puede esperar.",
+  "dificultad": 3,
+  "fuente": "Lewis, M. (1993). The Lexical Approach. Language Teaching Publications",
+  "v": true
+ },
+ {
+  "id": "ENC-013",
+  "id_situacion": "ENC-s013",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión de lectura: antes de leer",
+  "familia": "ENC-lectura",
+  "situacion": "En Barrancabermeja (Santander), una docente de grado 10 (41 estudiantes) usará un texto de 350 palabras sobre la protección de humedales. Identificó 15 palabras posiblemente desconocidas; de ellas, solo «wetland», «drain» y «species» son indispensables para la tarea y no se deducen del contexto. Las demás se entienden por el contexto o por su parecido con el español. El texto trae una foto de la ciénaga de San Silvestre.",
+  "pregunta": "Con la información que tiene la docente sobre el vocabulario del texto, ¿qué actividad previa a la lectura es la más adecuada?",
+  "opciones": {
+   "A": "enseñar las quince palabras con su traducción antes de leer, para que nadie se bloquee durante la lectura",
+   "B": "leer de inmediato sin ninguna preparación, para que los estudiantes enfrenten el texto como en la vida real",
+   "C": "activar lo que saben de la ciénaga con la foto y preenseñar solo las tres palabras clave que no se deducen"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Sobrecarga la prelectura y elimina la oportunidad de inferir por contexto las palabras que sí lo permiten.",
+   "B": "Omite activar el conocimiento previo y deja sin apoyo las tres palabras que no se deducen y son clave.",
+   "C": "Activa los esquemas previos y limita la preenseñanza a lo indispensable; el resto se infiere al leer."
+  },
+  "tipo_por_opcion": {
+   "A": "Exceso de preenseñanza",
+   "B": "Inacción",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Antes de leer, conviene activar el conocimiento previo, despertar interés y preenseñar solo el vocabulario indispensable para la tarea que no puede inferirse del contexto. **Interpretación.** Preenseñar todo reduce la práctica de inferencia y alarga la clase; no preparar nada deja al lector sin los esquemas que facilitan la comprensión. **En este caso.** De quince palabras, solo tres cumplen ambos criterios. La foto de la ciénaga sirve para activar lo que saben del tema. La extensión del texto no cambia la decisión. **Las trampas.** Preenseñar las quince parece prudente, pero quita trabajo cognitivo útil. Leer sin preparación se presenta como autenticidad y desaprovecha la prelectura.",
+  "recordatorio": "Antes de leer: activar lo que saben y enseñar solo lo indispensable.",
+  "dificultad": 3,
+  "fuente": "Grabe, W. y Stoller, F., Teaching and Researching Reading; Nuttall, C., Teaching Reading Skills in a Foreign Language",
+  "v": true
+ },
+ {
+  "id": "ENC-014",
+  "id_situacion": "ENC-s014",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión de lectura: durante la lectura",
+  "familia": "ENC-lectura",
+  "situacion": "En Florencia (Caquetá), un docente de grado 9 (37 estudiantes) entrega un artículo sobre el turismo en el río Hacha y pide traducirlo línea por línea al cuaderno antes de responder cinco preguntas. Pasada media hora, la mayoría va en el segundo párrafo y no sabe de qué trata el texto. El artículo tiene subtítulos y una foto del puente colgante.",
+  "pregunta": "Para que el grupo comprenda el artículo sobre el río Hacha, ¿qué ajuste de la fase de lectura es el más apropiado?",
+  "opciones": {
+   "A": "una primera lectura rápida para la idea global, como elegir el mejor título, y luego otra para datos puntuales",
+   "B": "mantener la traducción, pero permitir el diccionario del celular para avanzar más rápido en cada línea",
+   "C": "cambiar el artículo por otro más corto sobre el mismo tema y pedir también la traducción completa antes de responder las preguntas"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Organiza la lectura de lo global a lo específico con un propósito claro para cada pasada.",
+   "B": "Acelera la traducción sin cambiar el problema: los estudiantes siguen sin construir el sentido global.",
+   "C": "Acorta el texto, pero conserva una estrategia que impide la comprensión global."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Más de lo mismo",
+   "C": "Cambio superficial"
+  },
+  "justificacion": "**La regla.** Durante la lectura, cada pasada debe tener un propósito: primero una visión de conjunto (skimming) y después la búsqueda de información específica (scanning) o la comprensión detallada. **Interpretación.** La traducción palabra por palabra consume la atención en lo local e impide construir la idea general del texto. **En este caso.** Tras media hora, el grupo no sabe de qué trata el texto. Una tarea global apoyada en los subtítulos y la foto, seguida de una pasada para datos concretos, resuelve el problema. El puente colgante es solo el tema. **Las trampas.** Permitir el diccionario o acortar el texto parecen ajustes, pero mantienen la traducción lineal como estrategia única.",
+  "recordatorio": "Primero de qué trata; después los detalles.",
+  "dificultad": 3,
+  "fuente": "Grabe, W. y Stoller, F., Teaching and Researching Reading; Nuttall, C., Teaching Reading Skills in a Foreign Language",
+  "v": true
+ },
+ {
+  "id": "ENC-015",
+  "id_situacion": "ENC-s015",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión auditiva",
+  "familia": "ENC-escucha",
+  "situacion": "En Valledupar (Cesar), la docente de grado 8 (36 estudiantes) pone una sola vez un pronóstico del tiempo de dos minutos y pide escribir «todo lo que entiendan». La mayoría deja la hoja en blanco y algunos copian palabras sueltas. La docente concluye que «el audio es muy difícil para ellos». El audio tiene buena calidad y el parlante del salón es nuevo.",
+  "pregunta": "Para que los estudiantes logren comprender el pronóstico del tiempo, ¿qué rediseño de la actividad es el más apropiado?",
+  "opciones": {
+   "A": "cambiar el audio por uno más lento y repetir la misma consigna de escribir todo lo que entiendan, otra vez con una sola escucha del audio",
+   "B": "predecir el contenido con un mapa, dar una tarea concreta antes de escuchar y usar varias escuchas con fines distintos",
+   "C": "leer primero la transcripción completa en voz alta y luego poner el audio para que confirmen lo que ya leyeron"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Cambia el material sin corregir el diseño: sigue sin propósito definido y con una sola escucha.",
+   "B": "Activa expectativas, orienta la atención y permite pasar de lo global a lo específico en sucesivas escuchas.",
+   "C": "Convierte la escucha en lectura y elimina el entrenamiento en la decodificación del habla."
+  },
+  "tipo_por_opcion": {
+   "A": "Cambio de material, mismo diseño",
+   "B": "Correcta",
+   "C": "Escucha convertida en lectura"
+  },
+  "justificacion": "**La regla.** Una actividad de escucha suele incluir preparación (contexto y predicción), una tarea definida antes de escuchar y varias escuchas con propósitos distintos, de lo global a lo específico. **Interpretación.** La consigna «escriba todo lo que entienda» no orienta la atención; con una sola escucha, el fracaso refleja el diseño y no necesariamente el nivel del audio. **En este caso.** La conclusión de la docente atribuye al audio un problema de diseño. Un mapa para predecir, una tabla de ciudades y temperaturas y dos o tres escuchas corrigen el diseño. El parlante nuevo no influye. **Las trampas.** Bajar la velocidad no da propósito a la escucha. Leer antes la transcripción elimina la habilidad que se quiere desarrollar.",
+  "recordatorio": "Antes de escuchar, un propósito; después, varias escuchas.",
+  "dificultad": 3,
+  "fuente": "Field, J., Listening in the Language Classroom; Harmer, J., The Practice of English Language Teaching",
+  "v": true
+ },
+ {
+  "id": "ENC-016",
+  "id_situacion": "ENC-s016",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Comprensión auditiva con pocos recursos",
+  "familia": "ENC-escucha",
+  "situacion": "En una sede rural de Mapiripán (Meta), sin internet y con electricidad solo algunas horas, un docente de grado 6 (22 estudiantes) quiere trabajar la comprensión auditiva de presentaciones personales. No tiene grabadora ni parlante. Ha pensado en saltarse la escucha hasta que la sede reciba equipos, prometidos para el próximo año. La sede queda a tres horas en lancha de la cabecera.",
+  "pregunta": "Sin grabadora ni parlante en la sede, ¿qué decisión es la más apropiada para trabajar la escucha de presentaciones personales?",
+  "opciones": {
+   "A": "leer él mismo textos orales breves a un ritmo cercano al natural, con cambios de voz, pausas y varias lecturas",
+   "B": "aplazar la escucha hasta que lleguen los equipos y concentrarse por ahora en lectura y gramática",
+   "C": "leer los textos palabra por palabra, muy despacio y traduciendo cada frase al español, para que todos entiendan cada detalle"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La voz del docente es un recurso de escucha válido si se lee con naturalidad y propósito.",
+   "B": "Deja de trabajar una habilidad por falta de un aparato, cuando existe un recurso disponible.",
+   "C": "Elimina las características del habla real y convierte la escucha en traducción."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Inacción",
+   "C": "Input deformado"
+  },
+  "justificacion": "**La regla.** La comprensión auditiva puede trabajarse con la voz del docente: lectura de diálogos, relatos breves o descripciones, con ritmo natural, entonación y varias escuchas con propósitos distintos. **Interpretación.** La falta de equipos no justifica suprimir la habilidad; lo importante es conservar los rasgos del habla y una tarea clara. **En este caso.** El docente puede leer presentaciones personales cambiando de voz para cada personaje y con una tabla para completar. La distancia de la cabecera no cambia la decisión. **Las trampas.** Aplazar la habilidad hasta tener equipos deja a los estudiantes un año sin escucha. Leer palabra por palabra con traducción produce un input que no se parece al habla.",
+  "recordatorio": "La voz del docente también es material de escucha.",
+  "dificultad": 2,
+  "fuente": "Field, J., Listening in the Language Classroom; Harmer, J., The Practice of English Language Teaching",
+  "v": true
+ },
+ {
+  "id": "ENC-017",
+  "id_situacion": "ENC-s017",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Escritura como proceso",
+  "familia": "ENC-escritura",
+  "situacion": "En Tunja (Boyacá), el docente de grado 10 (38 estudiantes) pide en cada unidad un correo de 120 palabras escrito en 40 minutos de clase. Lo recoge, marca en rojo todos los errores, pone la nota y lo devuelve. Los estudiantes miran la nota y guardan la hoja; en el siguiente correo repiten los mismos errores. El grupo ganó el concurso de ortografía en español del municipio.",
+  "pregunta": "Para que los errores dejen de repetirse de un correo a otro, ¿qué cambio en la enseñanza de la escritura es el más ajustado?",
+  "opciones": {
+   "A": "más ejercicios de gramática antes de cada correo, para que lleguen a escribir sin cometer esos errores",
+   "B": "corregir con más detalle cada correo, explicando al margen todas las reglas y reescribiendo las frases erradas",
+   "C": "organizar la escritura en etapas: ideas, borrador, revisión entre pares con lista de chequeo, reescritura y versión final"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Supone que el error se resuelve antes de escribir; el problema está en que no revisan ni reescriben.",
+   "B": "Aumenta el trabajo del docente sin exigir que el estudiante procese la retroalimentación.",
+   "C": "La escritura como proceso obliga a revisar y reescribir, de modo que la retroalimentación se usa."
+  },
+  "tipo_por_opcion": {
+   "A": "Prevención sin revisión",
+   "B": "Más corrección, mismo estudiante pasivo",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La escritura como proceso entiende el texto como resultado de etapas: generar ideas, planear, redactar un borrador, revisar (con pares o con el docente), reescribir y editar. **Interpretación.** La retroalimentación sirve cuando el estudiante tiene que usarla en una nueva versión; si solo recibe una nota final, no hay motivo para procesarla. **En este caso.** Los estudiantes guardan la hoja tras ver la nota y repiten errores: falta la reescritura. Las etapas con revisión entre pares y versión final resuelven ese vacío. El concurso de ortografía es relleno. **Las trampas.** Más gramática previa y más corrección detallada mantienen al estudiante como receptor pasivo de una hoja que no vuelve a trabajar.",
+  "recordatorio": "Sin borrador ni reescritura, la corrección no se aprovecha.",
+  "dificultad": 3,
+  "fuente": "Hedge, T. (2000). Teaching and Learning in the Language Classroom. OUP; Hyland, K., Second Language Writing",
+  "v": true
+ },
+ {
+  "id": "ENC-018",
+  "id_situacion": "ENC-s018",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Retroalimentación escrita",
+  "familia": "ENC-escritura-retro",
+  "situacion": "En Montería (Córdoba), una docente con dos grados 11 (88 estudiantes en total) recibe borradores de una reseña de 150 palabras. Tiene una semana para devolverlos y quiere que la retroalimentación sirva para la versión final. Los errores más frecuentes son el pasado simple y la falta de conectores; hay además errores aislados de ortografía y artículos. La reseña es sobre una película elegida por cada estudiante.",
+  "pregunta": "Con 88 borradores y una semana de plazo, ¿qué estrategia de retroalimentación es la más adecuada para mejorar la versión final?",
+  "opciones": {
+   "A": "marcar con un código solo los dos patrones prioritarios y pedir que cada estudiante corrija su borrador",
+   "B": "corregir directamente todos los errores de cada borrador, escribiendo encima de cada uno la forma correcta",
+   "C": "devolver los borradores solo con una nota numérica, para que cada estudiante busque y corrija por su cuenta sus propios errores"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Selectiva y orientada a la autocorrección: concentra la atención en patrones y hace trabajar al estudiante.",
+   "B": "Con 88 borradores es inviable y el estudiante solo copia la corrección sin procesarla.",
+   "C": "Sin indicación de qué revisar, el estudiante no tiene cómo encontrar ni priorizar sus errores."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Corrección exhaustiva",
+   "C": "Retroalimentación vacía"
+  },
+  "justificacion": "**La regla.** La retroalimentación escrita resulta más útil cuando es selectiva (se centra en patrones frecuentes) y lleva al estudiante a procesarla, por ejemplo mediante códigos que indican el tipo de error sin dar la forma corregida. **Interpretación.** Corregir todo abruma y vuelve pasivo al estudiante; una nota sin indicaciones no orienta la revisión. **En este caso.** Los patrones dominantes son el pasado y los conectores. Codificarlos y pedir la autocorrección permite una versión final mejor con un esfuerzo manejable para 88 borradores. El tema de la película no influye. **Las trampas.** La corrección exhaustiva parece más completa, pero no garantiza aprendizaje. La nota sola deja al estudiante sin pistas.",
+  "recordatorio": "Corregir menos y mejor: patrones, código y reescritura.",
+  "dificultad": 3,
+  "fuente": "Hyland, K. y Hyland, F., Feedback in Second Language Writing; Hedge, T. (2000). Teaching and Learning in the Language Classroom",
+  "v": true
+ },
+ {
+  "id": "ENC-019",
+  "id_situacion": "ENC-s019",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Habla: vacío de información",
+  "familia": "ENC-vacio-info",
+  "situacion": "En Girardot (Cundinamarca), el docente de grado 7 (40 estudiantes) da a cada pareja la misma lámina de una plaza de mercado y pide: «Describe the picture to your partner». Las parejas terminan en dos minutos y se quedan calladas, porque «los dos ya vemos lo mismo». Quiere que la actividad genere una necesidad real de hablar. Las láminas están plastificadas y se pueden reutilizar.",
+  "pregunta": "Para que las parejas tengan una razón real para hablar sobre la plaza de mercado, ¿qué rediseño de la actividad conviene?",
+  "opciones": {
+   "A": "dar a cada miembro una versión con diferencias y pedir que, sin mostrarla, encuentren seis diferencias hablando",
+   "B": "añadir una lista de vocabulario del mercado y pedir que describan la misma lámina usando todas las palabras de la lista",
+   "C": "pedir que cada uno escriba la descripción de la lámina y luego la lea en voz alta a su compañero"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Crea un vacío de información: cada uno tiene datos que el otro necesita para completar la tarea.",
+   "B": "Amplía el lenguaje, pero no crea razón para comunicarse: ambos siguen viendo lo mismo.",
+   "C": "Convierte el habla en lectura de un texto y mantiene la ausencia de información nueva."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Más lenguaje, sin vacío",
+   "C": "Habla convertida en lectura"
+  },
+  "justificacion": "**La regla.** Una actividad de vacío de información distribuye los datos de manera que cada participante tiene algo que el otro necesita; la comunicación es el medio para completar la tarea. **Interpretación.** Si ambos poseen la misma información, hablar se vuelve un ejercicio sin propósito; el vacío convierte la descripción en algo necesario. **En este caso.** Con láminas distintas y la regla de no mostrarlas, la pareja tiene que preguntar y describir para encontrar las diferencias. Que las láminas sean plastificadas no decide. **Las trampas.** La lista de vocabulario ayuda, pero no genera necesidad. Escribir y leer cambia la habilidad trabajada.",
+  "recordatorio": "Si los dos saben lo mismo, nadie necesita hablar.",
+  "dificultad": 3,
+  "fuente": "Prabhu, N. S. (1987). Second Language Pedagogy. OUP; Harmer, J., The Practice of English Language Teaching",
+  "v": true
+ },
+ {
+  "id": "ENC-020",
+  "id_situacion": "ENC-s020",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Habla: tiempo de planeación",
+  "familia": "ENC-habla",
+  "situacion": "En Cartago (Valle del Cauca), los 34 estudiantes de grado 11 deben contar en un minuto un problema de su barrio y proponer una solución. Hablan de forma entrecortada y se quedan en blanco. Un grupo de docentes propone dos salidas: que escriban el texto completo y lo lean, o que hablen sin ninguna preparación para «ganar espontaneidad». La actividad se graba con el celular del docente.",
+  "pregunta": "Frente a las dos salidas que propone el grupo de docentes, ¿qué decisión es la más apropiada para mejorar la intervención oral?",
+  "opciones": {
+   "A": "dejar que escriban el texto completo y lo lean en voz alta, porque así se reduce el error y la ansiedad",
+   "B": "hablar siempre sin ninguna preparación previa, porque la espontaneidad solo se gana enfrentando la improvisación desde el inicio",
+   "C": "dar unos minutos de planeación con notas de palabras clave, sin guion completo, y luego hablar apoyados en ellas"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Leer un guion es una actividad de lectura en voz alta, no de habla; reduce la ansiedad a costa de la habilidad.",
+   "B": "Ignora que la planeación previa apoya la fluidez y la complejidad, sobre todo en niveles intermedios.",
+   "C": "Permite organizar ideas y lenguaje sin convertir la intervención en lectura; favorece fluidez y complejidad."
+  },
+  "tipo_por_opcion": {
+   "A": "Habla convertida en lectura",
+   "B": "Exposición sin apoyo",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La planeación previa a una tarea oral suele mejorar la fluidez y la complejidad de lo que se dice, siempre que el estudiante hable a partir de notas y no lea un texto. **Interpretación.** La planeación con palabras clave mantiene el carácter oral de la actividad y reduce los bloqueos sin eliminar la construcción en tiempo real. **En este caso.** El grupo se queda en blanco por falta de organización previa. Unos minutos con notas resuelven eso sin caer en la lectura. Grabar con el celular no cambia la decisión. **Las trampas.** El guion completo y la improvisación total son extremos: uno elimina el habla y el otro elimina el apoyo.",
+  "recordatorio": "Notas sí, guion no.",
+  "dificultad": 3,
+  "fuente": "Foster, P. y Skehan, P. (1996). The influence of planning and task type on second language performance. SSLA; Ellis, R. (2003). Task-based Language Learning and Teaching",
+  "v": true
+ },
+ {
+  "id": "ENC-021",
+  "id_situacion": "ENC-s021",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Andamiaje",
+  "familia": "ENC-andamiaje",
+  "situacion": "En Ibagué (Tolima), la docente de grado 7 (39 estudiantes) pide escribir una biografía corta de un familiar. No da modelo ni apoyos; al cabo de 30 minutos, la mayoría ha escrito dos líneas o nada. Al revisar, ve que conocen el pasado simple de verbos frecuentes y vocabulario de familia. La próxima semana el colegio celebra el día de la familia.",
+  "pregunta": "Para que el grupo logre escribir la biografía, ¿qué decisión mantiene la tarea y, al mismo tiempo, la hace alcanzable?",
+  "opciones": {
+   "A": "cambiarla por un ejercicio de copiar una biografía del libro, porque escribir es todavía muy difícil para ellos",
+   "B": "dar un texto modelo, construir uno juntos en el tablero y luego pedir el suyo con marcos de oración",
+   "C": "permitir escribir en español y pasarlo luego a inglés con un traductor del celular para entregarlo completo"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Rebaja la exigencia en lugar de apoyarla; los estudiantes tienen recursos que el andamiaje puede movilizar.",
+   "B": "Andamiaje gradual: modelo, construcción conjunta y producción individual con apoyos que se retirarán.",
+   "C": "El producto queda completo, pero la escritura en inglés no la hizo el estudiante."
+  },
+  "tipo_por_opcion": {
+   "A": "Simplificación que elimina la tarea",
+   "B": "Correcta",
+   "C": "Producto sin aprendizaje"
+  },
+  "justificacion": "**La regla.** El andamiaje es una ayuda temporal y ajustada que permite al estudiante realizar una tarea que aún no logra solo; se retira a medida que gana autonomía. **Interpretación.** La secuencia modelo, construcción conjunta y producción guiada (yo hago, hacemos, haces) es una forma habitual de andamiar la escritura. **En este caso.** El grupo sabe pasado simple y vocabulario de familia, pero no sabe organizar una biografía. El modelo y los marcos de oración cubren ese vacío. El día de la familia es solo motivación. **Las trampas.** Copiar baja el nivel de la tarea. El traductor completa el producto sin que el estudiante escriba en inglés.",
+  "recordatorio": "Andamiar es sostener la tarea, no rebajarla.",
+  "dificultad": 3,
+  "fuente": "Wood, D., Bruner, J. y Ross, G. (1976). The role of tutoring in problem solving; Hammond, J. y Gibbons, P., andamiaje en L2",
+  "v": true
+ },
+ {
+  "id": "ENC-022",
+  "id_situacion": "ENC-s022",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Andamiaje: retiro gradual",
+  "familia": "ENC-andamiaje",
+  "situacion": "En Pereira (Risaralda), durante tres semanas un docente de grado 8 (35 estudiantes) dio marcos de oración para describir personas («She has… hair», «He is… because…») y un banco de palabras. En la última tarea, la mayoría describe a un personaje con fluidez sin mirar los marcos, aunque los siguen teniendo pegados en el cuaderno. Seis estudiantes todavía dependen de ellos. El salón da hacia la cancha.",
+  "pregunta": "Con la evidencia de la última tarea de descripción, ¿qué decisión sobre los marcos de oración es la más ajustada ahora?",
+  "opciones": {
+   "A": "mantener los mismos marcos para todos durante otra unidad, porque así nadie queda sin apoyo",
+   "B": "retirar todos los apoyos para todo el grupo a la vez, incluidos los seis estudiantes que aún dependen de ellos",
+   "C": "retirar los marcos a quienes ya no los usan y reducirlos de modo gradual para los seis que aún los necesitan"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Mantiene una ayuda que la mayoría ya no necesita y no promueve la autonomía.",
+   "B": "Aplica el retiro de forma uniforme y deja sin sostén a quienes todavía lo requieren.",
+   "C": "Ajusta la ayuda a cada estudiante: retira donde sobra y la va reduciendo donde aún se necesita."
+  },
+  "tipo_por_opcion": {
+   "A": "Andamiaje que no se retira",
+   "B": "Retiro sin diferenciar",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El andamiaje es temporal: la ayuda se ajusta y se retira gradualmente a medida que el estudiante gana control de la tarea. **Interpretación.** El retiro no tiene por qué ser igual para todos; depende de la evidencia de autonomía de cada estudiante. **En este caso.** La mayoría ya no mira los marcos; seis aún los usan. Retirar donde sobran y reducir de forma gradual donde se necesitan es la decisión coherente. Que el salón dé hacia la cancha no influye. **Las trampas.** Mantener los marcos para todos los vuelve una muleta. Retirarlos para todos olvida a los que aún dependen de ellos.",
+  "recordatorio": "Andamio que no se retira se vuelve muleta.",
+  "dificultad": 3,
+  "fuente": "Wood, D., Bruner, J. y Ross, G. (1976). The role of tutoring in problem solving; Pearson, P. D. y Gallagher, M. (1983), liberación gradual de la responsabilidad",
+  "v": true
+ },
+ {
+  "id": "ENC-023",
+  "id_situacion": "ENC-s023",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Input comprensible (Krashen)",
+  "familia": "ENC-input",
+  "situacion": "En Neiva (Huila), un docente busca una lectura extensiva para 33 estudiantes de grado 9 con nivel cercano a A2. Tiene tres opciones: un artículo original de una revista científica, un relato graduado con lenguaje mayormente conocido, algunas formas nuevas apoyadas por ilustraciones y el contexto, y un texto que solo usa estructuras ya vistas en clase. La biblioteca tiene horario extendido los jueves.",
+  "pregunta": "Según la hipótesis del input de Krashen, ¿qué texto conviene más para la lectura extensiva y la adquisición de este grupo?",
+  "opciones": {
+   "A": "el artículo original de la revista, porque el material auténtico siempre favorece más la adquisición",
+   "B": "el relato graduado con lenguaje mayormente conocido y algunas formas nuevas apoyadas por el contexto",
+   "C": "el texto que solo usa estructuras ya vistas en clase, porque garantiza que todos lo entiendan por completo"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Supera de lejos el nivel del grupo; si no se comprende, no funciona como input para adquirir.",
+   "B": "Corresponde a i+1: comprensible gracias al contexto y un poco por encima del nivel actual.",
+   "C": "Es comprensible, pero no ofrece nada nuevo que adquirir; se queda en el nivel i."
+  },
+  "tipo_por_opcion": {
+   "A": "Input incomprensible",
+   "B": "Correcta",
+   "C": "Input sin avance"
+  },
+  "justificacion": "**La regla.** Krashen sostiene que se adquiere al comprender input que contiene estructuras un poco más allá del nivel actual (i+1), con la ayuda del contexto y del conocimiento previo. **Interpretación.** El input debe ser comprensible y, a la vez, ofrecer algo nuevo; un texto demasiado difícil no se comprende y uno sin novedad no aporta. **En este caso.** El relato graduado reúne ambas condiciones para un grupo A2. El artículo científico supera su nivel y el texto de estructuras vistas no ofrece novedad. El horario de la biblioteca es relleno. **Las trampas.** Que lo auténtico siempre sea mejor es una generalización. Comprenderlo todo no basta si no hay nada nuevo que adquirir.",
+  "recordatorio": "i+1: comprensible y un poco por encima.",
+  "dificultad": 3,
+  "fuente": "Krashen, S. (1982). Principles and Practice in Second Language Acquisition. Pergamon",
+  "v": true
+ },
+ {
+  "id": "ENC-024",
+  "id_situacion": "ENC-s024",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Filtro afectivo",
+  "familia": "ENC-filtro",
+  "situacion": "En Ipiales (Nariño), Esteban, de grado 8, se bloquea cada vez que el docente le pide hablar frente a sus 41 compañeros; la última vez algunos se rieron de su pronunciación. En sus trabajos escritos muestra buena comprensión. El docente quiere que Esteban participe oralmente sin aumentar su ansiedad. Esteban es el arquero del equipo del colegio.",
+  "pregunta": "Para que Esteban participe oralmente sin que aumente su ansiedad, ¿qué decisión del docente es la más apropiada?",
+  "opciones": {
+   "A": "acordar normas de respeto y dar práctica oral en parejas y grupos pequeños antes de intervenciones voluntarias",
+   "B": "pedirle que hable frente a todo el grupo con más frecuencia, porque la exposición repetida le hará perder poco a poco el miedo",
+   "C": "eximirlo de toda actividad oral y evaluarlo solo por escrito, para que no vuelva a pasar un mal momento"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Baja la ansiedad con un ambiente seguro y práctica de bajo riesgo, sin renunciar a la meta oral.",
+   "B": "Aumenta la exposición pública sin cambiar las condiciones que generaron el bloqueo.",
+   "C": "Protege a corto plazo, pero renuncia al desarrollo oral y refuerza la evitación."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Exposición forzada",
+   "C": "Inacción"
+  },
+  "justificacion": "**La regla.** La hipótesis del filtro afectivo de Krashen plantea que la ansiedad, la baja confianza y la poca motivación bloquean el input y dificultan la adquisición. **Interpretación.** Bajar el filtro no significa eximir, sino crear condiciones seguras: normas de respeto, práctica en grupos pequeños y participación pública cuando el estudiante esté listo. **En este caso.** Esteban comprende bien, pero las risas generaron el bloqueo. Normas claras y práctica en parejas atacan la causa. Ser arquero es dato de relleno. **Las trampas.** Forzar la exposición repite la situación de ansiedad. Eximirlo resuelve la incomodidad, pero abandona la meta oral.",
+  "recordatorio": "Bajar la ansiedad no es suprimir la meta.",
+  "dificultad": 3,
+  "fuente": "Krashen, S. (1982). Principles and Practice in Second Language Acquisition. Pergamon",
+  "v": true
+ },
+ {
+  "id": "ENC-025",
+  "id_situacion": "ENC-s025",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Hipótesis del output (Swain)",
+  "familia": "ENC-output",
+  "situacion": "En Bucaramanga, los 36 estudiantes de grado 11 entienden muy bien textos y audios de nivel B1, pero al hablar o escribir cometen los mismos errores y usan frases muy simples. Su docente propone aumentar aún más la lectura y la escucha, convencida de que «el input lo resuelve todo». El grupo tiene clase en el bloque C, recién pintado.",
+  "pregunta": "Según la hipótesis del output de Swain, ¿qué ajuste conviene para un grupo que comprende bien pero produce con pobreza?",
+  "opciones": {
+   "A": "aumentar todavía más la cantidad de lectura y escucha, porque la producción mejorará sola cuando el input sea suficiente",
+   "B": "añadir más pruebas escritas de gramática, para que demuestren el conocimiento de las reglas que fallan",
+   "C": "incluir tareas que exijan producir con precisión y reformular cuando no se entiende, para que noten sus vacíos"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Desconoce que comprender no exige procesar la sintaxis como lo exige producir; el grupo ya comprende bien.",
+   "B": "Mide la regla de forma aislada, pero no exige usarla para expresar ideas propias.",
+   "C": "Producir obliga a procesar la forma y a notar lo que falta; la reformulación empuja hacia la precisión."
+  },
+  "tipo_por_opcion": {
+   "A": "Solo input",
+   "B": "Evaluación en lugar de práctica",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Swain propone que la producción (output) cumple funciones propias: hace notar la distancia entre lo que se quiere decir y lo que se puede decir, permite probar hipótesis y lleva a reflexionar sobre la lengua. **Interpretación.** Comprender puede apoyarse en el significado; producir obliga a procesar la gramática. Por eso un grupo puede entender mucho y producir poco. **En este caso.** El grupo entiende B1 pero produce frases simples con errores repetidos: necesita output exigente. La pintura del bloque es relleno. **Las trampas.** Más input repite lo que ya funciona. Más pruebas de gramática evalúan sin obligar a usar la lengua.",
+  "recordatorio": "Entender no basta: producir hace notar lo que falta.",
+  "dificultad": 3,
+  "fuente": "Swain, M. (1985). Communicative competence: Some roles of comprehensible input and comprehensible output in its development",
+  "v": true
+ },
+ {
+  "id": "ENC-026",
+  "id_situacion": "ENC-s026",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Hipótesis de la interacción (Long)",
+  "familia": "ENC-interaccion",
+  "situacion": "En Yopal (Casanare), parejas de grado 9 (32 estudiantes) hacen una tarea de vacío de información sobre horarios de la terminal. Cuando no entienden algo del compañero, pasan de inmediato al español o le piden al docente que traduzca. El docente quiere que esas dificultades se conviertan en oportunidades de aprendizaje. La terminal de Yopal es uno de los temas del proyecto de aula.",
+  "pregunta": "Desde la hipótesis de la interacción de Long, ¿qué decisión es la más apropiada ante los malentendidos de las parejas?",
+  "opciones": {
+   "A": "traducir él mismo cada vez que una pareja no entienda, para que la tarea avance sin detenerse",
+   "B": "enseñar y practicar frases para pedir aclaración y comprobar comprensión, y exigir su uso antes de pedir ayuda",
+   "C": "permitir el español cuando haya dudas, porque la interacción en cualquier lengua produce el mismo aprendizaje del inglés"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Resuelve la dificultad por los estudiantes y elimina la negociación de significado entre ellos.",
+   "B": "Convierte los malentendidos en negociación de significado, que ajusta el input y llama la atención sobre la forma.",
+   "C": "La negociación en español no modifica el input en inglés, que es lo que favorece la adquisición."
+  },
+  "tipo_por_opcion": {
+   "A": "Silla equivocada",
+   "B": "Correcta",
+   "C": "Misma conclusión, razón errada"
+  },
+  "justificacion": "**La regla.** La hipótesis de la interacción de Long sostiene que la negociación de significado (pedir aclaración, comprobar comprensión, confirmar) ajusta el input y dirige la atención hacia la lengua, lo que favorece la adquisición. **Interpretación.** Para que la negociación ocurra en inglés, los estudiantes necesitan expresiones disponibles: «Sorry, could you repeat that?», «Do you mean…?». **En este caso.** Las parejas abandonan el inglés al primer malentendido. Darles las frases y exigir su uso transforma ese momento en aprendizaje. Que la terminal sea tema del proyecto no decide. **Las trampas.** Traducir el docente o pasar al español evita el malentendido, pero también la negociación que se busca.",
+  "recordatorio": "Un malentendido negociado en inglés es una oportunidad de aprender.",
+  "dificultad": 3,
+  "fuente": "Long, M. H. (1996). The role of the linguistic environment in second language acquisition",
+  "v": true
+ },
+ {
+  "id": "ENC-027",
+  "id_situacion": "ENC-s027",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Corrección de errores: reformulación",
+  "familia": "ENC-correccion-recast",
+  "situacion": "En Honda (Tolima), grado 8 (37 estudiantes) conversa en una actividad de fluidez sobre el fin de semana. Valentina, que casi nunca participa, cuenta con entusiasmo: «Yesterday I go to the river with my cousins and we catch a big fish!». El grupo la escucha con interés y la docente quiere sostener la conversación. El pasado simple se estudió hace un mes. Ese día llovió toda la mañana.",
+  "pregunta": "En esta actividad de fluidez, ¿qué respuesta de la docente al relato de Valentina es la más ajustada al momento?",
+  "opciones": {
+   "A": "Oh, you went to the river and caught a big fish! What did you do with it?",
+   "B": "Stop. Yesterday is past, so we say “went” and “caught”. Repeat the sentence, please",
+   "C": "Go? Catch? Think about the verb form and try the whole sentence again"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Reformula con la forma correcta sin interrumpir y mantiene la conversación con una pregunta genuina.",
+   "B": "Interrumpe a una estudiante tímida en plena actividad de fluidez y desplaza el foco del contenido a la forma.",
+   "C": "Es una pista útil en momentos de precisión, pero aquí corta el relato y expone a quien casi no participa."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Corrección que interrumpe la fluidez",
+   "C": "Técnica válida en el momento equivocado"
+  },
+  "justificacion": "**La regla.** Lyster y Ranta describen la reformulación (recast) como la repetición de lo dicho por el estudiante con la forma corregida, sin señalar el error de manera explícita; es poco intrusiva y mantiene el flujo. **Interpretación.** En actividades de fluidez, con un error que no impide entender y un estudiante tímido, la reformulación integrada en una respuesta al contenido es la opción menos disruptiva. **En este caso.** Valentina casi nunca participa y la actividad busca fluidez. Responder a su historia con «you went… caught» corrige sin detenerla. La lluvia de la mañana no influye. **Las trampas.** Detener la actividad para explicar puede funcionar en precisión, no aquí. La pista para autocorregir es buena técnica, pero en este momento expone a la estudiante.",
+  "recordatorio": "En fluidez, corrige respondiendo al contenido.",
+  "dificultad": 3,
+  "fuente": "Lyster, R. y Ranta, L. (1997). Corrective feedback and learner uptake. Studies in Second Language Acquisition, 19(1)",
+  "v": true
+ },
+ {
+  "id": "ENC-028",
+  "id_situacion": "ENC-s028",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Corrección de errores: elicitación",
+  "familia": "ENC-correccion-prompts",
+  "situacion": "En Zipaquirá (Cundinamarca), grado 7 (36 estudiantes) hace práctica controlada del pasado simple de verbos irregulares, estudiados la clase anterior. Julián dice: «Last Sunday my mother buyed a new bicycle». La docente ya reformuló dos veces ese mismo verbo en la clase y Julián repitió el error. La meta de la actividad es la precisión. La bicicleta era para ir al colegio.",
+  "pregunta": "Después de dos reformulaciones sin efecto y en práctica de precisión, ¿qué tipo de retroalimentación conviene dar a Julián?",
+  "opciones": {
+   "A": "otra reformulación: «Oh, she bought a new bicycle», porque es la menos intrusiva",
+   "B": "elicitación: «Last Sunday my mother…?», con una pausa para que Julián complete con la forma correcta",
+   "C": "dejar pasar el error, porque corregir en exceso aumenta la ansiedad y la forma se adquirirá con el tiempo"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Ya se usó dos veces sin efecto; en práctica de precisión conviene que el estudiante genere la forma.",
+   "B": "Lleva al estudiante a autocorregirse con una forma que ya estudió, en un momento centrado en la precisión.",
+   "C": "En una práctica de precisión el error sobre el objetivo de la clase sí debe atenderse."
+  },
+  "tipo_por_opcion": {
+   "A": "Técnica ya ineficaz en el caso",
+   "B": "Correcta",
+   "C": "Inacción"
+  },
+  "justificacion": "**La regla.** Lyster y Ranta clasifican la retroalimentación en tipos: corrección explícita, reformulación, petición de aclaración, pista metalingüística, elicitación y repetición. Las técnicas que llevan al estudiante a corregirse produjeron más reparaciones propias que las reformulaciones. **Interpretación.** La elicitación es apropiada cuando el estudiante conoce la forma y el momento es de precisión. **En este caso.** Julián estudió los irregulares la clase anterior y la reformulación ya falló dos veces. Una pausa en «my mother…?» lo obliga a recuperar «bought». Para qué era la bicicleta no importa. **Las trampas.** Insistir con la reformulación repite lo que no funcionó. Dejar pasar el error ignora la meta de precisión.",
+  "recordatorio": "Si el estudiante sabe la forma, haz que la produzca él.",
+  "dificultad": 3,
+  "fuente": "Lyster, R. y Ranta, L. (1997). Corrective feedback and learner uptake. Studies in Second Language Acquisition, 19(1)",
+  "v": true
+ },
+ {
+  "id": "ENC-029",
+  "id_situacion": "ENC-s029",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Corrección de errores: pista metalingüística",
+  "familia": "ENC-correccion-prompts",
+  "situacion": "En Facatativá (Cundinamarca), grado 11 (38 estudiantes) practica el primer condicional en una actividad de precisión. Sara escribe en el tablero: «If I will have money next year, I will travel to Leticia». La regla se explicó y practicó la semana anterior. La docente quiere que Sara corrija sin darle la respuesta y sin exponerla más de la cuenta. Leticia es el destino del viaje de grado.",
+  "pregunta": "Para que Sara corrija su oración condicional sin recibir la respuesta ni quedar expuesta, ¿qué intervención es la más ajustada?",
+  "opciones": {
+   "A": "una pista metalingüística breve: «Check the if-clause: which tense do we use there?»",
+   "B": "una corrección explícita: tachar «will have», escribir «have» y explicar de nuevo la regla al grupo",
+   "C": "una petición de aclaración: «Sorry, I don't understand what you mean. Can you say it again?»"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Orienta hacia la regla conocida sin dar la forma, de modo que Sara pueda autocorregirse.",
+   "B": "Da la respuesta y vuelve a explicar algo conocido; Sara no tiene que recuperar la regla.",
+   "C": "La oración se entiende; fingir no entender no orienta a Sara hacia el problema de forma."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Corrección que sustituye al estudiante",
+   "C": "Técnica inadecuada al error"
+  },
+  "justificacion": "**La regla.** La pista metalingüística da información o preguntas sobre la regla sin proporcionar la forma correcta. Es útil cuando el estudiante conoce la regla y puede aplicarla. **Interpretación.** La petición de aclaración sirve cuando el significado no se comprende; la corrección explícita sustituye el trabajo del estudiante. **En este caso.** La regla se estudió hace una semana; el error está en la cláusula con «if». Señalar esa parte permite a Sara cambiar «will have» por «have». Que Leticia sea el destino del viaje no cuenta. **Las trampas.** Tachar y explicar es eficaz para dar la forma, pero no para que Sara la recupere. Fingir no entender no aplica cuando el mensaje es claro.",
+  "recordatorio": "Pista metalingüística: se nombra la regla, no la respuesta.",
+  "dificultad": 3,
+  "fuente": "Lyster, R. y Ranta, L. (1997). Corrective feedback and learner uptake. Studies in Second Language Acquisition, 19(1)",
+  "v": true
+ },
+ {
+  "id": "ENC-030",
+  "id_situacion": "ENC-s030",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Corrección diferida",
+  "familia": "ENC-correccion-diferida",
+  "situacion": "En Popayán (Cauca), grado 10 (40 estudiantes) debate si el colegio debería prohibir los celulares. La discusión está animada y casi todos intervienen. El docente escucha errores recurrentes como «I am agree» y «People needs». Quiere atenderlos sin frenar el debate ni señalar a nadie. Quedan 15 minutos de clase y el debate se grabará para el periódico escolar.",
+  "pregunta": "Para atender los errores recurrentes sin frenar el debate ni señalar a nadie, ¿qué decisión del docente es la más apropiada?",
+  "opciones": {
+   "A": "interrumpir el debate cada vez que aparezca uno de esos errores, para que no se fosilicen",
+   "B": "anotar los errores sin nombres y, al cerrar, escribirlos en el tablero para que el grupo los corrija",
+   "C": "no atender esos errores, porque en actividades de fluidez solo importa que se comuniquen"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Frena la discusión cuando la meta es la fluidez y la participación está en su mejor momento.",
+   "B": "Corrección diferida y anónima: no interrumpe y convierte los errores frecuentes en aprendizaje común.",
+   "C": "Confunde no interrumpir con no corregir; los errores recurrentes merecen atención posterior."
+  },
+  "tipo_por_opcion": {
+   "A": "Corrección que interrumpe la fluidez",
+   "B": "Correcta",
+   "C": "Inacción"
+  },
+  "justificacion": "**La regla.** En actividades centradas en la fluidez se recomienda la corrección diferida: el docente registra errores mientras los estudiantes hablan y los trabaja al terminar. **Interpretación.** Presentar los errores sin nombres reduce la exposición y permite que todo el grupo analice los patrones más frecuentes. **En este caso.** El debate está animado y los errores se repiten. Anotarlos y usar los últimos minutos para corregirlos en el tablero cumple ambos fines. La grabación para el periódico no cambia la decisión. **Las trampas.** Interrumpir sacrifica la fluidez. No atender los errores malinterpreta lo que significa una actividad de fluidez.",
+  "recordatorio": "En fluidez: anotar ahora, corregir al cierre.",
+  "dificultad": 3,
+  "fuente": "Harmer, J., The Practice of English Language Teaching; Scrivener, J., Learning Teaching",
+  "v": true
+ },
+ {
+  "id": "ENC-031",
+  "id_situacion": "ENC-s031",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Precisión frente a fluidez",
+  "familia": "ENC-precision-fluidez",
+  "situacion": "En Chía (Cundinamarca), un docente nuevo corrige de inmediato cada error en todas las actividades: ejercicios de repetición, juegos de roles y conversaciones libres. Al mes, sus 35 estudiantes de grado 9 hablan cada vez menos y responden con una palabra. Su coordinador le pide revisar el manejo del error. El docente también dirige el club de ajedrez.",
+  "pregunta": "Para recuperar la participación oral del grupo, ¿qué principio debe guiar el ajuste del docente en el manejo del error?",
+  "opciones": {
+   "A": "dejar de corregir en todas las actividades, porque el error es parte natural del aprendizaje",
+   "B": "corregir solo por escrito, porque la corrección oral siempre genera ansiedad",
+   "C": "ajustar la corrección al objetivo: inmediata en práctica de precisión, diferida o discreta en fluidez"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Pasa al extremo opuesto y elimina la corrección también donde la precisión es el objetivo.",
+   "B": "Generaliza un efecto que depende del modo y del momento; la corrección oral es útil en práctica de precisión.",
+   "C": "Distingue el propósito de cada actividad y adapta el momento y el modo de corregir."
+  },
+  "tipo_por_opcion": {
+   "A": "Inacción",
+   "B": "Generalización indebida",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Las actividades de precisión buscan el uso correcto de formas concretas; las de fluidez, la comunicación sostenida. La corrección debe ajustarse al propósito de cada una. **Interpretación.** La corrección inmediata y sistemática en actividades de fluidez inhibe la participación, mientras que en la práctica controlada ayuda a fijar la forma. **En este caso.** El docente corrige igual en todo y el grupo dejó de hablar. Diferenciar por tipo de actividad responde al problema. El club de ajedrez es relleno. **Las trampas.** No corregir nunca o corregir solo por escrito son reglas generales que no distinguen el objetivo de cada momento.",
+  "recordatorio": "Primero el objetivo de la actividad; después cuándo corregir.",
+  "dificultad": 3,
+  "fuente": "Brumfit, C. (1984). Communicative Methodology in Language Teaching; Harmer, J., The Practice of English Language Teaching",
+  "v": true
+ },
+ {
+  "id": "ENC-032",
+  "id_situacion": "ENC-s032",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Corrección de errores: prioridad",
+  "familia": "ENC-correccion-prioridad",
+  "situacion": "En Cúcuta (Norte de Santander), un estudiante de grado 10 escribe a un amigo por correspondencia: «My town have a big park. The my brother study in Bogota. Yesterday my father the car crashed the truck». La docente, con 39 textos más por revisar, decide marcar solo el error más urgente. El estudiante pegó una foto del parque en la hoja.",
+  "pregunta": "Si la docente solo puede marcar un error en el texto del estudiante, ¿cuál conviene priorizar y por qué razón?",
+  "opciones": {
+   "A": "el orden de palabras de la última oración, porque impide saber quién chocó a quién",
+   "B": "la falta de concordancia en «My town have», porque es el error más frecuente en el grupo",
+   "C": "el artículo de más en «The my brother», porque refleja una transferencia directa del español"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Es un error global: altera la estructura de la oración y bloquea la comprensión del mensaje.",
+   "B": "Es un error local: no impide entender; puede atenderse después del que bloquea el sentido.",
+   "C": "Es local y no compromete el mensaje; su origen no lo vuelve prioritario."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Frecuencia por encima de comprensión",
+   "C": "Origen del error por encima del efecto"
+  },
+  "justificacion": "**La regla.** Burt y Kiparsky distinguen errores globales, que afectan la organización de la oración e impiden la comprensión, de errores locales, que afectan un elemento sin comprometer el mensaje. **Interpretación.** Cuando hay que priorizar, se atiende primero el error que bloquea la comunicación, aunque otros sean más frecuentes o más llamativos. **En este caso.** En «my father the car crashed the truck» no se sabe quién chocó; los otros errores no impiden entender. La foto del parque es relleno. **Las trampas.** La frecuencia y la transferencia del español explican errores, pero no deciden la prioridad cuando el criterio es la comprensión.",
+  "recordatorio": "Primero el error que impide entender.",
+  "dificultad": 3,
+  "fuente": "Burt, M. y Kiparsky, C. (1972). The Gooficon: A Repair Manual for English. Newbury House",
+  "v": true
+ },
+ {
+  "id": "ENC-033",
+  "id_situacion": "ENC-s033",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Uso estratégico del español",
+  "familia": "ENC-l1",
+  "situacion": "En Quibdó (Chocó), la docente de grado 6 (43 estudiantes, casi todos principiantes) explicó durante diez minutos, solo en inglés, un proyecto de afiches sobre animales del Pacífico con cuatro pasos y fecha de entrega. Al preguntar «Is it clear?», todos dijeron «yes», pero nadie supo por dónde empezar. Ella quiere sostener el uso del inglés en clase. La entrega coincide con la semana cultural.",
+  "pregunta": "Para sostener el inglés y asegurar que el grupo entienda el proyecto de afiches, ¿qué decisión hace un uso estratégico del español?",
+  "opciones": {
+   "A": "dar en adelante todas las instrucciones y explicaciones en español, porque el grupo es principiante y así no se pierde tiempo",
+   "B": "dar la consigna en inglés sencillo con demostración y pedir a un estudiante que la resuma en español",
+   "C": "repetir la explicación en inglés más despacio y en voz más alta, hasta que todos digan que la entienden"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Renuncia al inglés como lengua de clase y quita exposición en lo que los estudiantes sí pueden comprender.",
+   "B": "Mantiene el inglés y usa el español solo para comprobar comprensión de una instrucción compleja.",
+   "C": "Insiste en el canal que ya falló; la comprensión no se verificó con una pregunta cerrada como «Is it clear?»."
+  },
+  "tipo_por_opcion": {
+   "A": "Abandono de la lengua meta",
+   "B": "Correcta",
+   "C": "Más de lo mismo"
+  },
+  "justificacion": "**La regla.** El uso del español puede ser estratégico cuando ahorra tiempo o asegura la comprensión de algo complejo (consignas, comprobaciones, contrastes), sin reemplazar el inglés como lengua principal de la clase. **Interpretación.** Preguntar «Is it clear?» no verifica la comprensión; pedir que alguien reformule la consigna sí lo hace. **En este caso.** Un proyecto de cuatro pasos para principiantes justifica una consigna en inglés simple, demostrada, con una comprobación breve en español. La semana cultural no cambia la decisión. **Las trampas.** Pasar todo al español sacrifica exposición. Repetir más alto confía en el mismo canal que falló.",
+  "recordatorio": "El español sirve para asegurar la comprensión, no para reemplazar el inglés.",
+  "dificultad": 3,
+  "fuente": "Cook, V. (2001). Using the first language in the classroom. Canadian Modern Language Review, 57(3)",
+  "v": true
+ },
+ {
+  "id": "ENC-034",
+  "id_situacion": "ENC-s034",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Uso estratégico del español en grupos",
+  "familia": "ENC-l1",
+  "situacion": "En Villavicencio (Meta), grupos de grado 10 (38 estudiantes) preparan en inglés una propuesta para reducir el plástico en la cafetería. Mientras organizan ideas y se reparten tareas, hablan en español; la presentación final y el afiche son en inglés. Un colega le sugiere al docente bajar un punto por cada palabra en español. La cafetería la administra la asociación de padres.",
+  "pregunta": "Ante la sugerencia del colega de sancionar el español, ¿qué decisión es la más ajustada sobre el uso de la lengua materna en esta tarea?",
+  "opciones": {
+   "A": "aceptar algo de español en la organización, exigir inglés en el producto y dar frases útiles para negociar en inglés",
+   "B": "bajar un punto por cada palabra en español, para que se acostumbren a pensar solo en inglés",
+   "C": "aceptar que todo el trabajo, incluida la presentación, sea en español si el contenido de la propuesta es bueno"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Reconoce el valor cognitivo del español para planear y sostiene la meta en inglés con apoyo para ampliar su uso.",
+   "B": "Castiga un uso que puede apoyar la tarea y eleva la ansiedad sin dar recursos para hablar en inglés.",
+   "C": "Pierde la meta de lengua: el producto final es justamente el espacio de uso del inglés."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Sanción que sube el filtro afectivo",
+   "C": "Meta de lengua abandonada"
+  },
+  "justificacion": "**La regla.** El español puede apoyar procesos cognitivos de planeación y negociación entre principiantes e intermedios; el reto es que no sustituya el inglés donde se espera producción en la lengua meta. **Interpretación.** Dar expresiones como «What about…?», «I'll do the…» amplía el inglés también en la fase de organización. **En este caso.** El producto final es en inglés y el español aparece al organizar. Sostener la meta y dar frases para negociar es lo coherente. Quién administra la cafetería no influye. **Las trampas.** Sancionar cada palabra en español castiga sin enseñar. Aceptar todo en español abandona la meta de lengua.",
+  "recordatorio": "Español para pensar la tarea; inglés para el producto, con frases para ir más allá.",
+  "dificultad": 3,
+  "fuente": "Cook, V. (2001). Using the first language in the classroom. Canadian Modern Language Review, 57(3)",
+  "v": true
+ },
+ {
+  "id": "ENC-035",
+  "id_situacion": "ENC-s035",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Grupos grandes",
+  "familia": "ENC-grupos-grandes",
+  "situacion": "En Soledad (Atlántico), un docente tiene 48 estudiantes de grado 8 en un salón con pupitres unipersonales muy juntos. Cada vez que intenta trabajo en grupos de seis, pierde 15 de los 50 minutos moviendo pupitres y controlando el ruido. Por eso ha vuelto a dictar la clase desde el tablero, y casi nadie habla en inglés. El salón tiene dos ventanas hacia la calle.",
+  "pregunta": "Con 48 estudiantes y pupitres que no se pueden mover con facilidad, ¿qué organización permite más práctica oral?",
+  "opciones": {
+   "A": "seguir con la clase frontal desde el tablero, porque con 48 estudiantes el trabajo en grupo no es viable",
+   "B": "formar grupos de seis en todas las clases y dedicar más tiempo a enseñar a mover los pupitres",
+   "C": "trabajar en parejas con el vecino de puesto, con rutinas, señales de silencio y tiempos cortos y claros"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Evita el ruido, pero deja a casi todos sin práctica oral; hay formas de interacción que no exigen mover pupitres.",
+   "B": "Mantiene la organización que consume la clase; el problema es logístico y no se resuelve con más tiempo.",
+   "C": "Multiplica las oportunidades de hablar sin mover muebles y con rutinas que controlan el ruido."
+  },
+  "tipo_por_opcion": {
+   "A": "Inacción",
+   "B": "Más de lo mismo",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En grupos numerosos, el trabajo en parejas con el compañero de al lado es una de las formas más eficientes de aumentar el tiempo de habla de cada estudiante sin reorganizar el espacio. **Interpretación.** Las rutinas (señales, tiempos cortos, consignas claras) permiten manejar el volumen y retomar la atención del grupo. **En este caso.** Mover pupitres cuesta 15 minutos y la clase frontal anula la práctica. Las parejas de puesto resuelven ambos problemas. Las ventanas hacia la calle no deciden. **Las trampas.** La clase frontal confunde orden con aprendizaje. Insistir en grupos de seis repite la logística que fracasó.",
+  "recordatorio": "En salón lleno, el compañero de al lado es el mejor recurso.",
+  "dificultad": 3,
+  "fuente": "Harmer, J., The Practice of English Language Teaching; Hess, N. (2001). Teaching Large Multilevel Classes. CUP",
+  "v": true
+ },
+ {
+  "id": "ENC-036",
+  "id_situacion": "ENC-s036",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pocos recursos y sede rural",
+  "familia": "ENC-pocos-recursos",
+  "situacion": "En una sede rural de El Carmen de Bolívar, una docente de grado 7 (26 estudiantes) no tiene internet ni fotocopiadora y solo cuenta con un libro de texto para ella. Quiere trabajar la descripción de rutinas diarias. La rectoría prometió tabletas para el próximo año. Los estudiantes viven en fincas cercanas y muchos ayudan en el cultivo de aguacate.",
+  "pregunta": "Sin internet, sin fotocopiadora y con un solo libro, ¿qué decisión sobre los materiales para enseñar rutinas es la más apropiada?",
+  "opciones": {
+   "A": "esperar las tabletas para trabajar las rutinas con aplicaciones y, mientras tanto, copiar en clase las reglas del libro",
+   "B": "dictar el libro completo para que cada estudiante tenga su propia copia escrita en el cuaderno",
+   "C": "crear materiales propios con el contexto: tarjetas hechas por ellos, textos cortos en el tablero y rutinas de la finca"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Aplaza la enseñanza comunicativa por falta de tecnología y reduce la clase a copiar reglas.",
+   "B": "Consume el tiempo de clase en copiar y no aprovecha el contexto de los estudiantes.",
+   "C": "Aprovecha recursos disponibles y el contexto real de los estudiantes para dar sentido a la lengua."
+  },
+  "tipo_por_opcion": {
+   "A": "Inacción",
+   "B": "Copia en lugar de uso",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La falta de recursos tecnológicos no impide una enseñanza comunicativa: el contexto local, los materiales elaborados por docente y estudiantes, el tablero y los objetos reales son recursos válidos. **Interpretación.** Los materiales vinculados con la vida de los estudiantes aumentan la relevancia y la motivación. **En este caso.** Las rutinas de la finca y del cultivo de aguacate ofrecen contenido real para describir. Las tarjetas hechas por los estudiantes reemplazan las fotocopias. Las tabletas prometidas no deben frenar la clase. **Las trampas.** Esperar la tecnología o dictar el libro son respuestas que dejan de lado el uso de la lengua.",
+  "recordatorio": "Sin internet, el contexto es el mejor material.",
+  "dificultad": 2,
+  "fuente": "Harmer, J., The Practice of English Language Teaching; MEN, DBA de inglés grados 6.° a 11.°",
+  "v": true
+ },
+ {
+  "id": "ENC-037",
+  "id_situacion": "ENC-s037",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Aula multigrado",
+  "familia": "ENC-rural",
+  "situacion": "En una sede rural de Pore (Casanare), un docente atiende en la misma aula a 19 estudiantes de 3.° a 5.° de primaria y debe incluir inglés. Los de 3.° apenas reconocen colores y animales; los de 5.° ya forman frases como «The cow is big and brown». El docente tiene una hora semanal para el área. La escuela tiene una huerta con gallinas.",
+  "pregunta": "Con tres grados en la misma aula y una hora semanal, ¿qué organización de la clase de inglés es la más ajustada?",
+  "opciones": {
+   "A": "un tema común, como los animales de la finca, con tareas por nivel: nombrar y señalar para 3.° y describir para 5.°",
+   "B": "la misma actividad y la misma exigencia para todos los grados, porque así ningún niño se siente diferente",
+   "C": "tres clases separadas de veinte minutos, una por grado, mientras los otros dos grados esperan en silencio"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Permite trabajar juntos y atender niveles distintos con tareas de diferente demanda sobre el mismo contenido.",
+   "B": "Ignora la diferencia de niveles; una tarea única será demasiado fácil para unos o demasiado difícil para otros.",
+   "C": "Fragmenta la hora y deja a dos tercios del grupo sin actividad la mayor parte del tiempo."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Homogeneidad forzada",
+   "C": "Tiempo perdido"
+  },
+  "justificacion": "**La regla.** En el aula multigrado, una estrategia frecuente es trabajar un tema común con tareas diferenciadas por nivel, de modo que todos participan y cada uno enfrenta un reto acorde. **Interpretación.** La diferenciación puede darse en el producto, en los apoyos o en la complejidad de la tarea, manteniendo un contenido compartido. **En este caso.** La diferencia entre 3.° y 5.° es grande y la hora es corta. Un tema común con la huerta y tareas por nivel optimiza el tiempo. Las gallinas pueden ser material, pero no son el dato que decide. **Las trampas.** La tarea única ignora la diversidad. Dividir la hora deja a la mayoría esperando.",
+  "recordatorio": "Multigrado: un tema, varias tareas.",
+  "dificultad": 3,
+  "fuente": "Tomlinson, C. A., The Differentiated Classroom; MEN, orientaciones del modelo Escuela Nueva",
+  "v": true
+ },
+ {
+  "id": "ENC-038",
+  "id_situacion": "ENC-s038",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Motivación",
+  "familia": "ENC-motivacion",
+  "situacion": "En Sibundoy (Putumayo), varios estudiantes de grado 10 (31 en total) dicen: «¿Para qué inglés, si nunca vamos a salir del valle?». Muchas familias trabajan en artesanía y turismo, y los estudiantes consumen videos y videojuegos en inglés. La docente quiere aumentar el interés por la materia. El colegio organiza cada año el carnaval del perdón.",
+  "pregunta": "Ante la pregunta de los estudiantes sobre la utilidad del inglés, ¿qué estrategia es la más ajustada para aumentar su motivación?",
+  "opciones": {
+   "A": "dar una charla sobre la importancia del inglés para conseguir trabajo en otros países",
+   "B": "relacionar las tareas con su entorno e intereses, como presentar las artesanías a turistas o analizar sus juegos",
+   "C": "subir la nota de participación para que hablen más, aunque las actividades sigan igual"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Reitera una razón lejana que los estudiantes ya dicen no compartir; no conecta con sus intereses actuales.",
+   "B": "Hace visible la utilidad del inglés en su vida actual y aprovecha intereses existentes.",
+   "C": "Incentivo externo que puede aumentar la participación momentánea sin cambiar el interés por la materia."
+  },
+  "tipo_por_opcion": {
+   "A": "Argumento ajeno al estudiante",
+   "B": "Correcta",
+   "C": "Incentivo externo"
+  },
+  "justificacion": "**La regla.** Dörnyei incluye entre las estrategias motivacionales hacer relevantes los contenidos para los intereses y la vida de los estudiantes y fomentar actitudes positivas hacia la lengua. **Interpretación.** La motivación aumenta cuando el estudiante percibe la utilidad de la lengua en su presente y no solo en un futuro hipotético. **En este caso.** Las familias trabajan en artesanía y turismo y los jóvenes consumen contenidos en inglés: esos son los puntos de conexión. El carnaval es un dato de contexto que no decide. **Las trampas.** La charla sobre empleo en el exterior repite un argumento que el grupo ya rechazó. Subir la nota estimula la participación externa sin tocar el interés.",
+  "recordatorio": "La motivación nace de lo que el estudiante ya vive.",
+  "dificultad": 3,
+  "fuente": "Dörnyei, Z. (2001). Motivational Strategies in the Language Classroom. CUP",
+  "v": true
+ },
+ {
+  "id": "ENC-039",
+  "id_situacion": "ENC-s039",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Motivación y estructura de las actividades",
+  "familia": "ENC-motivacion",
+  "situacion": "En Sahagún (Córdoba), un docente de grado 8 (44 estudiantes) usa todas las clases concursos individuales de vocabulario con premio para el primero en responder. Siempre ganan los mismos cinco estudiantes; los demás dejan de intentarlo y algunos se distraen con el celular. El docente quiere recuperar la participación de todos. Los premios son dulces comprados por él.",
+  "pregunta": "Para recuperar la participación de quienes dejaron de intentarlo en los concursos, ¿qué ajuste es el más apropiado?",
+  "opciones": {
+   "A": "comprar premios más atractivos y entregarlos con más frecuencia, para que los demás estudiantes se esfuercen por ganar",
+   "B": "suprimir los juegos y volver a ejercicios individuales en el cuaderno, para evitar el desorden y la distracción del grupo",
+   "C": "cambiar a juegos por equipos en los que cada integrante aporte y cuenten el progreso y la participación"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Refuerza la misma estructura en la que solo ganan los más rápidos; el resto sigue sin posibilidades.",
+   "B": "Elimina el componente lúdico en lugar de corregir su estructura excluyente.",
+   "C": "La estructura cooperativa da a todos una oportunidad real de aportar y de tener éxito."
+  },
+  "tipo_por_opcion": {
+   "A": "Más de lo mismo",
+   "B": "Reacción extrema",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Entre las estrategias motivacionales se destacan dar expectativas de éxito alcanzables a todos y promover la cohesión del grupo; las estructuras cooperativas favorecen ambas. **Interpretación.** La competencia individual constante beneficia a los más rápidos y desmotiva a quienes perciben que no pueden ganar. **En este caso.** Siempre ganan los mismos cinco y el resto se retira: la estructura es el problema. Equipos que valoran el aporte de cada uno corrigen eso. Que los dulces los compre el docente no cuenta. **Las trampas.** Mejores premios intensifican la competencia excluyente. Eliminar los juegos sacrifica lo que sí funcionaba.",
+  "recordatorio": "Si siempre ganan los mismos, cambia el juego, no el premio.",
+  "dificultad": 3,
+  "fuente": "Dörnyei, Z. (2001). Motivational Strategies in the Language Classroom. CUP",
+  "v": true
+ },
+ {
+  "id": "ENC-040",
+  "id_situacion": "ENC-s040",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "TIC sin conectividad",
+  "familia": "ENC-tic",
+  "situacion": "En Chaparral (Tolima), el colegio no tiene internet y la mayoría de los 35 estudiantes de grado 9 tiene celular, pero sin datos. Tres estudiantes no tienen celular. El docente quiere más práctica oral fuera de clase y que pueda escuchar a cada uno. Cada semana va a la cabecera, donde sí hay wifi. El colegio tiene una sala de sistemas con equipos antiguos sin conexión.",
+  "pregunta": "Para aumentar la práctica oral fuera de clase con esta conectividad, ¿qué uso de la tecnología es el más ajustado?",
+  "opciones": {
+   "A": "notas de voz grabadas sin conexión en el celular, entregadas cuando haya señal, y una alternativa para quienes no tienen celular",
+   "B": "una aplicación de conversación en línea con inteligencia artificial que los estudiantes usen todas las noches",
+   "C": "prohibir el celular en todo lo relacionado con el área, porque no todos los estudiantes cuentan con uno"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Usa una función que no requiere internet, permite escuchar a cada uno y prevé una opción equitativa.",
+   "B": "Exige conexión permanente que los estudiantes no tienen y excluye a quienes no tienen celular.",
+   "C": "Renuncia a un recurso útil en lugar de buscar una alternativa para los tres estudiantes sin celular."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Herramienta inviable en el contexto",
+   "C": "Exclusión del recurso"
+  },
+  "justificacion": "**La regla.** La selección de una herramienta TIC debe considerar el objetivo pedagógico, la conectividad real y la equidad en el acceso. **Interpretación.** La grabadora de voz del celular funciona sin internet y permite al docente escuchar la producción oral individual; quienes no tienen celular pueden grabar en el equipo del colegio o hacerlo en clase. **En este caso.** No hay datos ni internet; sí hay celulares y el docente tiene wifi semanal. Las notas de voz se adaptan a eso. La sala con equipos antiguos puede servir de alternativa, pero no es lo que decide. **Las trampas.** La app en línea ignora la conectividad. Prohibir el celular sacrifica el recurso por una inequidad que tiene solución.",
+  "recordatorio": "La mejor herramienta es la que funciona donde están los estudiantes.",
+  "dificultad": 3,
+  "fuente": "Harmer, J., The Practice of English Language Teaching; Hockly, N. y Dudeney, G., Digital Literacies",
+  "v": true
+ },
+ {
+  "id": "ENC-041",
+  "id_situacion": "ENC-s041",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "TIC al servicio del objetivo",
+  "familia": "ENC-tic",
+  "situacion": "En Medellín (Antioquia), un colegio oficial con buena conectividad pide a los docentes usar un cuestionario interactivo de opción múltiple en todas las clases. La docente de grado 11 (40 estudiantes) tiene como objetivo de la semana que los estudiantes sostengan una conversación sobre planes de estudio. El cuestionario funciona bien para repasar vocabulario. Los estudiantes disfrutan la música del cuestionario.",
+  "pregunta": "Ante la directriz institucional y el objetivo de la semana, ¿qué decisión es la más ajustada para la clase de grado 11?",
+  "opciones": {
+   "A": "usar el cuestionario toda la clase, porque motiva al grupo y cumple con la directriz institucional",
+   "B": "usar el cuestionario solo como repaso breve de vocabulario y dar el resto del tiempo a conversaciones grabadas",
+   "C": "no usar ninguna tecnología esa semana, porque las herramientas digitales no sirven para trabajar la expresión oral"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Motiva, pero solo trabaja reconocimiento; no aporta a la meta de sostener una conversación.",
+   "B": "Elige la herramienta según el objetivo: cada recurso cumple la función para la que sirve.",
+   "C": "Generaliza: hay tecnologías útiles para la oralidad, como la grabación de conversaciones."
+  },
+  "tipo_por_opcion": {
+   "A": "Herramienta por encima del objetivo",
+   "B": "Correcta",
+   "C": "Generalización indebida"
+  },
+  "justificacion": "**La regla.** La tecnología se elige en función del objetivo de aprendizaje y no al revés; una misma herramienta puede ser adecuada para un fin y poco útil para otro. **Interpretación.** Un cuestionario de opción múltiple trabaja reconocimiento y repaso; la conversación necesita tiempo de interacción y, si se quiere tecnología, grabación o videollamada. **En este caso.** El objetivo es conversar. El cuestionario cabe como repaso breve y las conversaciones grabadas sirven a la meta. La música del cuestionario es relleno. **Las trampas.** Usar solo el cuestionario sacrifica el objetivo. Excluir toda tecnología desconoce herramientas útiles para la oralidad.",
+  "recordatorio": "Primero el objetivo; después la herramienta.",
+  "dificultad": 3,
+  "fuente": "Hockly, N. y Dudeney, G., Digital Literacies; Harmer, J., The Practice of English Language Teaching",
+  "v": true
+ },
+ {
+  "id": "ENC-042",
+  "id_situacion": "ENC-s042",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Enseñanza a niños de primaria",
+  "familia": "ENC-ninos",
+  "situacion": "En Garzón (Huila), una docente de grado 2 (34 niños de 7 años) dedica 20 minutos a explicar en el tablero cuándo se usa «has» y cuándo «have», con ejemplos escritos. Los niños se paran, juegan y pocos atienden. Su objetivo es que digan qué tienen y qué tienen sus compañeros. La clase es después del recreo.",
+  "pregunta": "Para que los niños de grado 2 logren decir qué tienen ellos y sus compañeros, ¿qué ajuste de la clase es el más apropiado?",
+  "opciones": {
+   "A": "alargar la explicación en español para que comprendan la regla antes de practicar",
+   "B": "reemplazar la explicación por una guía escrita con ejercicios para completar en silencio",
+   "C": "usar juegos, canciones y respuesta física con objetos reales, y practicar «I have…» y «She has…» como bloques"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "A esta edad la explicación metalingüística extensa no es la vía más eficaz y aumenta la inquietud.",
+   "B": "Sigue centrada en la forma escrita y en el trabajo individual, poco adecuados a niños de 7 años.",
+   "C": "Responde a la necesidad de movimiento y juego, y permite usar las formas sin explicación abstracta."
+  },
+  "tipo_por_opcion": {
+   "A": "Explicación inadecuada a la edad",
+   "B": "Actividad poco adecuada a la edad",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los niños de primaria aprenden mejor a través del juego, el movimiento, la repetición significativa y el contexto concreto; tienen periodos de atención cortos y aún no se benefician de explicaciones gramaticales abstractas. **Interpretación.** La respuesta física total (TPR) de Asher, las canciones y los juegos permiten usar la lengua sin metalenguaje. **En este caso.** El objetivo es oral y concreto: decir qué tienen. Juegos con objetos reales y bloques como «I have…» cumplen el objetivo. Que la clase sea después del recreo no cambia la decisión. **Las trampas.** Más explicación o una guía escrita mantienen un tratamiento propio de estudiantes mayores.",
+  "recordatorio": "Con niños: jugar, moverse y usar, no explicar reglas.",
+  "dificultad": 3,
+  "fuente": "Cameron, L. (2001). Teaching Languages to Young Learners. CUP; Asher, J., Learning Another Language Through Actions",
+  "v": true
+ },
+ {
+  "id": "ENC-043",
+  "id_situacion": "ENC-s043",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Enseñanza a adolescentes",
+  "familia": "ENC-adolescentes",
+  "situacion": "En Moniquirá (Boyacá), los 37 estudiantes de grado 9 se niegan a cantar canciones infantiles y a hacer juegos de roles frente a todos, porque les parecen «para niños». En cambio, comentan entre ellos series y música en inglés. El docente quiere más participación oral. El colegio tiene clubes de danza y de fútbol.",
+  "pregunta": "Para lograr más participación oral en este grupo de grado 9, ¿qué decisión se ajusta mejor a la etapa de los estudiantes?",
+  "opciones": {
+   "A": "usar temas de su interés, como series y música, con opciones de elección y trabajo en grupos pequeños",
+   "B": "mantener las canciones infantiles y los juegos de roles frente al grupo, con nota para asegurar que todos participen",
+   "C": "dejar la oralidad y trabajar solo guías escritas, porque los adolescentes no quieren hablar en clase"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Respeta la necesidad de identidad y de no exponerse, y aprovecha intereses reales para el habla.",
+   "B": "Obliga a actividades que el grupo percibe como infantilizantes y aumenta la exposición.",
+   "C": "Renuncia a la meta oral en lugar de ajustar el formato de las actividades."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Actividad inadecuada a la edad",
+   "C": "Inacción"
+  },
+  "justificacion": "**La regla.** En la adolescencia pesan la identidad, la imagen ante los pares y la necesidad de autonomía; las actividades funcionan mejor si son relevantes, dan opciones y no exponen innecesariamente. **Interpretación.** El trabajo en grupos pequeños reduce el riesgo social, y los temas elegidos por los estudiantes aumentan su implicación. **En este caso.** El grupo rechaza lo que percibe como infantil, pero comenta series y música en inglés: ese es el punto de partida. Los clubes de danza y fútbol no deciden. **Las trampas.** Imponer canciones infantiles con nota agrava el rechazo. Renunciar a la oralidad elimina la meta.",
+  "recordatorio": "Con adolescentes: relevancia, elección y poca exposición.",
+  "dificultad": 3,
+  "fuente": "Harmer, J., The Practice of English Language Teaching; Dörnyei, Z. (2001). Motivational Strategies in the Language Classroom",
+  "v": true
+ },
+ {
+  "id": "ENC-044",
+  "id_situacion": "ENC-s044",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Planeación: objetivo comunicativo",
+  "familia": "ENC-planeacion",
+  "situacion": "En Tuluá (Valle del Cauca), un docente de grado 8 (36 estudiantes) escribe en su plan de clase: «Objetivo: aprender el pasado simple». La coordinadora le pide redactar un objetivo comunicativo que describa lo que los estudiantes podrán hacer con la lengua, en coherencia con los DBA. La clase usa un libro con portada azul.",
+  "pregunta": "Según lo que pide la coordinadora, ¿cuál es la mejor reformulación del objetivo de la clase sobre el pasado simple?",
+  "opciones": {
+   "A": "conocer las reglas del pasado simple de verbos regulares e irregulares y aplicarlas en ejercicios",
+   "B": "contar a un compañero un paseo reciente usando el pasado simple y conectores de secuencia",
+   "C": "completar una lista de 30 verbos en pasado y memorizarlos para la evaluación de la próxima semana"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Sigue centrado en la forma y en ejercicios; no dice qué podrán hacer con la lengua.",
+   "B": "Describe una acción comunicativa observable e incluye los recursos lingüísticos que la hacen posible.",
+   "C": "Describe una actividad de memorización, no una capacidad comunicativa."
+  },
+  "tipo_por_opcion": {
+   "A": "Objetivo gramatical",
+   "B": "Correcta",
+   "C": "Actividad en lugar de objetivo"
+  },
+  "justificacion": "**La regla.** Un objetivo comunicativo expresa lo que los estudiantes serán capaces de hacer con la lengua en una situación (descriptores tipo «puede…» del MCER), e incluye los recursos lingüísticos como medio. **Interpretación.** Los DBA de inglés y el MCER describen desempeños de uso de la lengua, no listas de contenidos gramaticales. **En este caso.** Contar un paseo usando el pasado y conectores es observable, situado y comunicativo. El color del libro no importa. **Las trampas.** Conocer reglas o memorizar verbos son metas de forma o de actividad, no de comunicación.",
+  "recordatorio": "Un objetivo comunicativo dice qué podrán hacer con la lengua.",
+  "dificultad": 2,
+  "fuente": "Consejo de Europa, MCER; MEN, DBA de inglés grados 6.° a 11.°",
+  "v": true
+ },
+ {
+  "id": "ENC-045",
+  "id_situacion": "ENC-s045",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Planeación de una secuencia",
+  "familia": "ENC-planeacion",
+  "situacion": "En Mompox (Bolívar), una docente de grado 10 (35 estudiantes) planea una unidad de cuatro semanas cuyo producto final es un folleto turístico en inglés sobre el centro histórico, para entregarlo a visitantes. Tiene tres propuestas de secuencia. La alcaldía ofreció exhibir los mejores folletos en el muelle.",
+  "pregunta": "De las tres propuestas para la unidad del folleto turístico, ¿qué secuencia es la más coherente con el objetivo comunicativo?",
+  "opciones": {
+   "A": "explicar toda la gramática de la unidad en las tres primeras semanas y pedir el folleto en la última, sin modelos",
+   "B": "pedir el folleto final el primer día para conocer el nivel y dedicar el resto a corregirlo",
+   "C": "partir del folleto: analizar modelos, trabajar el lenguaje para describir lugares, hacer borradores y revisarlos"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Separa la forma del producto y no prepara las habilidades específicas que el folleto exige.",
+   "B": "Coloca el producto al inicio sin preparación y convierte la unidad en corrección.",
+   "C": "Diseño desde el producto final: cada paso prepara lo que el folleto exige y conduce a él."
+  },
+  "tipo_por_opcion": {
+   "A": "Gramática desconectada del producto",
+   "B": "Orden invertido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Planear hacia atrás significa partir del desempeño final esperado y derivar de él los pasos, el lenguaje y las evidencias necesarias. **Interpretación.** En una unidad con producto comunicativo, la secuencia suele ir de la exposición a modelos al trabajo del lenguaje necesario y a la producción con borradores y revisión. **En este caso.** El folleto exige describir lugares, recomendar y organizar información. Analizar modelos, practicar ese lenguaje y escribir borradores prepara el producto. La exhibición en el muelle motiva, pero no decide. **Las trampas.** La gramática al inicio no se conecta con el folleto. Pedir el folleto el primer día confunde diagnóstico con producto final.",
+  "recordatorio": "Planear desde el producto hacia atrás.",
+  "dificultad": 3,
+  "fuente": "Wiggins, G. y McTighe, J., Understanding by Design; Willis, J. (1996). A Framework for Task-Based Learning",
+  "v": true
+ }
+]

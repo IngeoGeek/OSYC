@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "ENA-001",
+  "id_situacion": "ENA-s001",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: present perfect y past perfect",
+  "familia": "ENA-perfect",
+  "situacion": "En una institución educativa oficial de Sogamoso (Boyacá), la docente Marcela Rincón revisa los textos de 34 estudiantes de grado 10.° sobre sus vacaciones; la actividad vale el 15 % del periodo y se califica con una rúbrica de cuatro criterios. Valentina escribió: «I have visited Cartagena last December, and I have never seen the sea before that trip.» El mismo patrón aparece en once textos, así que la docente quiere una retroalimentación escrita que corrija las dos formas verbales y explique la razón de cada una.",
+  "pregunta": "¿Cuál retroalimentación corrige las dos formas verbales de Valentina con la explicación acertada?",
+  "opciones": {
+   "A": "corregir a «I visited… I have never seen…»: solo la visita tiene una fecha terminada",
+   "B": "corregir a «I visited… I had never seen…»: hay un pasado fechado y algo anterior a él",
+   "C": "corregir a «I have visited… I had never seen…»: visitar es una experiencia de vida"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Corrige bien la primera forma, pero «have never seen» abarca la vida hasta hoy; el sentido es «hasta antes de ese viaje», que pide past perfect.",
+   "B": "«Last December» es un tiempo terminado y pide past simple; la experiencia previa a ese punto del pasado se expresa con past perfect: «I had never seen».",
+   "C": "Con un adverbio de tiempo terminado como «last December», el present perfect no es posible en inglés estándar, aunque la visita sea una experiencia."
+  },
+  "tipo_por_opcion": {
+   "A": "Corrección incompleta",
+   "B": "Correcta",
+   "C": "Regla aplicada fuera de contexto"
+  },
+  "justificacion": "**La regla.** El present perfect conecta el pasado con el presente y no admite adverbios de tiempo terminado (last December, in 2020, yesterday); con ellos se usa past simple. Para una situación anterior a otro punto del pasado se usa past perfect. **Interpretación.** El estudiante hispanohablante traslada el pretérito perfecto compuesto («he visitado») y no distingue el punto de referencia de la segunda acción. **En este caso.** «Last December» fija la visita en un pasado cerrado: «I visited». La segunda cláusula dice que nunca había visto el mar antes de ese viaje, es decir, hasta un punto del pasado: «I had never seen». **Las trampas.** Una opción corrige solo la primera forma y deja un present perfect que habla de toda la vida hasta hoy; la otra justifica el present perfect por ser «experiencia» e ignora el adverbio que lo bloquea.",
+  "recordatorio": "Con fecha terminada, past simple; antes de un punto del pasado, past perfect.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-002",
+  "id_situacion": "ENA-s002",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: present perfect continuous",
+  "familia": "ENA-perfect-cont",
+  "situacion": "El docente Julián Erazo, de una institución educativa oficial de Pasto (Nariño), lleva un club de lectura con 29 estudiantes de grado 11.° que se reúne los jueves en la biblioteca. Cada estudiante diligencia un registro mensual en inglés. Samuel escribió: «This month I've been reading three novels from the school library, and now I've started a fourth one.» En la reunión, Samuel cuenta que ya terminó esas tres novelas. El club prestó 87 libros este semestre, y el docente quiere comentar la primera cláusula sin tocar la segunda.",
+  "pregunta": "¿Qué comentario debe hacer el docente sobre la primera cláusula del registro de Samuel?",
+  "opciones": {
+   "A": "cambiar a «I've read», porque «read» es un verbo de estado que no admite la forma continua",
+   "B": "dejarla igual, porque «this month» es un periodo abierto que exige la forma continua",
+   "C": "cambiar a «I've read», porque al contar unidades terminadas se usa el perfecto simple"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Llega a la misma corrección por una razón falsa: «read» es un verbo de acción y admite la forma continua («I've been reading all afternoon»).",
+   "B": "Un periodo abierto admite tanto el perfecto simple como el continuo; lo que decide aquí es que se cuentan libros terminados.",
+   "C": "Cuando se dice cuántas unidades se completaron (three novels) se usa el present perfect simple; el continuo enfoca la actividad o su duración."
+  },
+  "tipo_por_opcion": {
+   "A": "Misma conclusión, razón errada",
+   "B": "Regla aplicada fuera de contexto",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** El present perfect continuous enfatiza la actividad en curso o su duración («I've been reading for two hours»); el present perfect simple presenta resultados completos y es el que se usa al indicar cuántas veces o cuántas unidades («I've read three novels»). **Interpretación.** No es un asunto del periodo de tiempo, porque ambos aspectos aceptan «this month»; tampoco del tipo de verbo, porque «read» es dinámico. **En este caso.** Samuel cuenta tres novelas que ya terminó, de modo que la forma esperada es «I've read three novels». La segunda cláusula ya es correcta. El dato de los 87 libros prestados no influye. **Las trampas.** Una opción acierta la corrección con una regla falsa sobre verbos de estado; la otra atribuye al periodo abierto una exigencia que no existe.",
+  "recordatorio": "Si cuentas cuántos terminaste, perfecto simple; si hablas de la actividad, continuo.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Biber, D. et al. (1999). Longman Grammar of Spoken and Written English. Longman",
+  "v": true
+ },
+ {
+  "id": "ENA-003",
+  "id_situacion": "ENA-s003",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: past perfect en la narración",
+  "familia": "ENA-narrativa",
+  "situacion": "En una institución educativa oficial de Montería (Córdoba), la docente Yuranis Petro prepara a 38 estudiantes de grado 9.° para un concurso municipal de cuentos cortos en inglés, que exige textos de máximo 250 palabras. Al revisar el borrador de Kevin encuentra: «When we got to the bus station, the last bus left, so we slept at my aunt's house.» Kevin le explica que perdieron el bus porque llegaron tarde. La docente quiere conservar ese sentido con el menor cambio posible.",
+  "pregunta": "Para que la oración exprese con claridad que perdieron el último bus, la segunda cláusula debe quedar así…",
+  "opciones": {
+   "A": "the last bus had left",
+   "B": "the last bus was leaving",
+   "C": "the last bus has left"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El past perfect ubica la salida del bus antes de la llegada; así queda claro que ya no estaba y que tuvieron que dormir donde la tía.",
+   "B": "El past continuous indica que el bus estaba saliendo en ese momento: aún podían alcanzarlo, y eso no encaja con «so we slept at my aunt's house».",
+   "C": "El present perfect conecta con el presente y no cabe en una narración en pasado introducida por «When we got…»."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Aspecto equivocado",
+   "C": "Tiempo fuera del marco narrativo"
+  },
+  "justificacion": "**La regla.** En una narración en pasado, el past perfect marca una acción anterior a otro punto del pasado; con «when» + past simple en ambas cláusulas se entiende que las acciones son sucesivas o casi simultáneas. **Interpretación.** «When we got there, the last bus left» sugiere que el bus salió justo al llegar ellos, lo que deja ambiguo si lo perdieron por llegar tarde. **En este caso.** Kevin aclara que llegaron tarde: la salida ocurrió antes, así que «the last bus had left» expresa la causa de dormir en casa de la tía. El límite de 250 palabras y el concurso son datos de relleno. **Las trampas.** El past continuous describe una salida en curso, compatible con alcanzar el bus; el present perfect rompe el marco temporal de la narración.",
+  "recordatorio": "Lo que ya había pasado cuando llegaste va en past perfect.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-004",
+  "id_situacion": "ENA-s004",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: formas de futuro",
+  "familia": "ENA-futuro",
+  "situacion": "El docente Wilmer Epiayú, de una institución educativa oficial de Riohacha (La Guajira), pide a 31 estudiantes de grado 8.° escribir un correo a un amigo sobre sus planes del fin de semana. Daniela escribió: «Next Saturday I will visit my grandmother in Maicao. I already bought the bus tickets, and she knows I'm coming.» El docente nota que la mitad del curso usa «will» para todo futuro y quiere aprovechar el caso; la sesión siguiente es de 55 minutos.",
+  "pregunta": "El docente quiere presentar la forma más natural para ese contexto y la razón que la sustenta. ¿Cuál explicación es la acertada?",
+  "opciones": {
+   "A": "usar «I visit», porque una acción futura con fecha fija se expresa en presente simple",
+   "B": "usar «I'm visiting», porque es un plan personal ya acordado, con boletos comprados",
+   "C": "usar «I will visit», porque la decisión se toma en el momento de escribir el correo"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El presente simple con valor de futuro se reserva para horarios y calendarios oficiales (the bus leaves at 6), no para planes personales.",
+   "B": "El presente continuo es la forma natural para arreglos personales ya hechos; los boletos comprados y la abuela avisada lo confirman.",
+   "C": "«Will» para decisiones espontáneas no encaja: el correo dice que los boletos ya se compraron, es decir, que el plan estaba decidido."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla aplicada fuera de contexto",
+   "B": "Correcta",
+   "C": "Razón contradicha por el caso"
+  },
+  "justificacion": "**La regla.** El inglés usa el presente continuo para arreglos personales ya fijados («I'm meeting Ana tomorrow»), «be going to» para intenciones, «will» para decisiones tomadas al hablar, predicciones y promesas, y el presente simple para horarios. **Interpretación.** «Will» no es agramatical aquí, pero no es la forma más natural: el texto aporta evidencia de un arreglo ya hecho. **En este caso.** Daniela ya compró los boletos y la abuela la espera; eso es un arreglo, de modo que «I'm visiting my grandmother» es la opción más ajustada («I'm going to visit» también sería natural, pero no figura entre las opciones). La duración de la sesión no cambia el análisis. **Las trampas.** El presente simple se confunde con el de horarios; «will» se justifica con una decisión espontánea que el propio texto contradice.",
+  "recordatorio": "Plan con boletos y cita: presente continuo; horario oficial: presente simple.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Biber, D. et al. (1999). Longman Grammar of Spoken and Written English. Longman",
+  "v": true
+ },
+ {
+  "id": "ENA-005",
+  "id_situacion": "ENA-s005",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: going to para predicción",
+  "familia": "ENA-futuro",
+  "situacion": "En una institución educativa oficial de Leticia (Amazonas), la docente Sandra Ahué trabaja el clima con 27 estudiantes de grado 7.° usando fotos del río y del cielo tomadas por ellos mismos. Muestra una foto de nubes negras sobre el río y escribe: «Look at those clouds! It's going to rain.» Una estudiante, Camila, pregunta por qué el libro no dice «It will rain», si en la unidad anterior aprendieron que «will» sirve para predicciones. La clase usa un libro de texto de 2018.",
+  "pregunta": "¿Cuál explicación debe dar la docente a la pregunta de Camila sobre «going to» y «will»?",
+  "opciones": {
+   "A": "la forma «will» solo se usa con sujetos personales y nunca con fenómenos del tiempo",
+   "B": "la forma «going to» señala una lluvia más lejana en el tiempo que la que expresa «will»",
+   "C": "la forma «going to» marca una predicción basada en una evidencia presente: las nubes"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Falso: «It will rain tomorrow, according to the forecast» es correcto; «will» no depende de que el sujeto sea una persona.",
+   "B": "La distancia temporal no distingue las formas; «going to» con evidencia suele indicar algo inminente, no algo lejano.",
+   "C": "Ambas expresan predicción, pero «going to» se prefiere cuando una evidencia presente anuncia el hecho, como las nubes negras."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla inventada",
+   "B": "Contraste invertido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** «Will» y «be going to» expresan predicciones. «Be going to» se prefiere cuando la predicción se apoya en una evidencia presente («Look at those clouds!»); «will» es habitual para predicciones basadas en opinión, conocimiento o información general. **Interpretación.** La duda de Camila es razonable: lo aprendido sobre «will» no es falso, pero le falta el matiz de la evidencia. **En este caso.** La exclamación «Look at those clouds!» introduce la evidencia visible, por eso el libro usa «It's going to rain». El año del libro y el origen de las fotos no deciden nada. **Las trampas.** Una opción inventa una restricción de sujeto para «will»; la otra invierte la relación temporal, pues «going to» con evidencia suele anunciar algo inminente.",
+  "recordatorio": "Si lo estás viendo venir, «going to».",
+  "dificultad": 2,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-006",
+  "id_situacion": "ENA-s006",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: primer y segundo condicional",
+  "familia": "ENA-condicional",
+  "situacion": "En una institución educativa oficial de Yopal (Casanare), el docente Hernán Cachay acompaña a 24 estudiantes de grado 10.° que presentan proyectos en la feria departamental de ciencia. Brayan, uno de los cinco finalistas, escribió en su bitácora: «If I win the science fair, I would buy a microscope for the school.» En la tutoría, Brayan explica que su proyecto quedó primero en la ronda local y que cree que tiene muy buenas opciones. La feria se hace dentro de dos semanas en el coliseo.",
+  "pregunta": "Dado lo que Brayan explicó sobre sus opciones, ¿cuál corrección respeta su intención comunicativa?",
+  "opciones": {
+   "A": "If I win the science fair, I will buy a microscope for the school",
+   "B": "If I won the science fair, I would buy a microscope for the school",
+   "C": "If I will win the science fair, I will buy a microscope for the school"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Primer condicional: condición real y probable (presente simple) con resultado futuro (will). Coincide con lo que Brayan cree de sus opciones.",
+   "B": "Es gramatical, pero el segundo condicional presenta la victoria como hipotética o poco probable, lo contrario de lo que Brayan expresó.",
+   "C": "En la cláusula con «if» que expresa una condición no se usa «will»: el futuro se marca solo en la cláusula principal."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Forma correcta, sentido cambiado",
+   "C": "Sobrecorrección"
+  },
+  "justificacion": "**La regla.** El primer condicional (if + presente simple, will + infinitivo) expresa condiciones reales o probables; el segundo (if + pasado, would + infinitivo) expresa condiciones hipotéticas, improbables o contrarias a la realidad presente. En la cláusula condicional no se usa «will» con valor de futuro. **Interpretación.** El error de Brayan mezcla los dos tipos; hay dos correcciones gramaticales posibles, y la elección depende de lo que el estudiante quiere decir. **En este caso.** Brayan es finalista, ganó la ronda local y cree tener buenas opciones: la condición es real, así que el primer condicional es el adecuado. La fecha y el lugar de la feria son relleno. **Las trampas.** El segundo condicional es correcto en forma, pero cambia el sentido; poner «will» en ambas cláusulas viola la regla de la cláusula con «if».",
+  "recordatorio": "Si es probable, if + presente y will; si es hipotético, if + pasado y would.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-007",
+  "id_situacion": "ENA-s007",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: condicional mixto",
+  "familia": "ENA-mixto",
+  "situacion": "En una institución educativa oficial de Duitama (Boyacá), la docente Liliana Pulido recibe de un colega una guía de condicionales para 33 estudiantes de grado 11.°, lista para imprimir en 40 copias. Uno de los ejercicios dice: «Find and correct the mistake: If I had studied medicine, I would be a doctor now.» La clave del colega indica que la respuesta es «I would have been a doctor now», con la nota «third conditional». La docente debe decidir antes de fotocopiar la guía.",
+  "pregunta": "¿Qué decisión debe tomar la docente sobre ese ítem de la guía antes de fotocopiarla para el grupo?",
+  "opciones": {
+   "A": "aceptar la clave, porque una condición pasada exige siempre «would have» + participio",
+   "B": "rechazarla: es un condicional mixto, condición pasada con resultado en el presente",
+   "C": "rechazarla, porque «had studied» debe pasar a «studied» para concordar con «would be»"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "El tercer condicional pide «would have» solo cuando el resultado también es pasado; aquí «now» sitúa el resultado en el presente.",
+   "B": "La oración es correcta: el condicional mixto combina «if» + past perfect con «would» + infinitivo para un resultado presente; «now» lo confirma.",
+   "C": "Rechaza la clave, pero propone otro cambio errado: «If I studied medicine» hablaría de una condición presente hipotética, no de una decisión pasada."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Correcta",
+   "C": "Misma conclusión, razón errada"
+  },
+  "justificacion": "**La regla.** El tercer condicional (if + past perfect, would have + participio) une condición y resultado pasados. El condicional mixto más frecuente une una condición pasada irreal (if + past perfect) con un resultado presente (would + infinitivo): «If I had studied medicine, I would be a doctor now». **Interpretación.** Una guía que obliga a «would have been» junto a «now» produce una oración anómala y enseña una regla rígida que el inglés no tiene. **En este caso.** La oración original no tiene error; el ítem debe reformularse o eliminarse. El número de copias es un dato de relleno. **Las trampas.** Una opción aplica el tercer condicional como regla única; la otra rechaza la clave, pero propone convertir la condición en presente, lo que cambia el sentido.",
+  "recordatorio": "Condición pasada con efecto hoy: had + participio y would + verbo.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-008",
+  "id_situacion": "ENA-s008",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: condicional mixto con resultado pasado",
+  "familia": "ENA-mixto",
+  "situacion": "La docente Diana Cubillos, de una institución educativa oficial de Chía (Cundinamarca), prepara un quiz de extensión de nivel B2 para los 12 estudiantes de grado 11.° con mejor desempeño, que aspiran a una beca municipal. Escribe el contexto: «Laura is a very shy person. Yesterday the principal asked for a volunteer to speak at the assembly, but Laura stayed silent.» Luego plantea el ítem: «If Laura weren't so shy, she ___ at the assembly yesterday.» El quiz tiene 15 ítems y dura 30 minutos.",
+  "pregunta": "¿Cuál forma completa el ítem de manera correcta y coherente con el contexto que escribió la docente?",
+  "opciones": {
+   "A": "would speak",
+   "B": "would have spoke",
+   "C": "would have spoken"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "«Would speak» expresaría un resultado presente o habitual; «yesterday» exige un resultado pasado irreal.",
+   "B": "La estructura es la adecuada, pero «spoke» es el pasado simple; después de «have» va el participio «spoken».",
+   "C": "Condicional mixto: condición presente y permanente (weren't so shy) con resultado pasado irreal (would have + participio), como pide «yesterday»."
+  },
+  "tipo_por_opcion": {
+   "A": "Resultado en el tiempo equivocado",
+   "B": "Participio mal formado",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Hay un segundo tipo de condicional mixto: condición presente o permanente irreal (if + past simple, con «were» posible para todas las personas) y resultado pasado irreal (would have + participio): «If Laura weren't so shy, she would have spoken». **Interpretación.** El ítem combina dos decisiones: el tiempo del resultado y la forma del participio de un verbo irregular. **En este caso.** La timidez es un rasgo permanente de Laura, por eso va en presente irreal; el hecho de no hablar ocurrió ayer, por eso el resultado va en pasado irreal: «would have spoken». La beca y el tiempo del quiz son relleno. **Las trampas.** «Would speak» ignora «yesterday»; «would have spoke» acierta la estructura, pero usa el pasado simple en lugar del participio, error frecuente con verbos irregulares.",
+  "recordatorio": "Rasgo permanente + hecho pasado: if + pasado, would have + participio.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-009",
+  "id_situacion": "ENA-s009",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: voz pasiva",
+  "familia": "ENA-pasiva",
+  "situacion": "El docente Jhon Freddy Mosquera, de una institución educativa oficial de Quibdó (Chocó), revisa con 30 estudiantes de grado 9.° unos reportes sobre lugares del barrio. Yeisón escribió: «The new library was build in 2019, and it is visit by many students every day.» El docente ya explicó la voz pasiva hace dos semanas con ejemplos sobre el río Atrato y quiere que la corrección deje explícita la estructura completa de la pasiva.",
+  "pregunta": "¿Cuál corrección deja explícita la estructura correcta de la voz pasiva en el reporte de Yeisón?",
+  "opciones": {
+   "A": "escribir «was built» e «is visited»: la pasiva es «be» conjugado más el participio pasado",
+   "B": "escribir «was builded» e «is visited»: el participio regular se forma siempre con -ed",
+   "C": "escribir «built» y «visits»: sin «be», el sujeto ya indica que recibe la acción"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "La pasiva se forma con «be» en el tiempo requerido más el participio: «was built» (build es irregular) e «is visited».",
+   "B": "«Build» es irregular (build–built–built); aplicar -ed a todo verbo es una sobregeneralización típica del aprendiz.",
+   "C": "Sin «be» no hay pasiva: «The library built in 2019…» y «it visits» cambian el sentido o dejan la oración incompleta."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Sobregeneralización",
+   "C": "Omisión del auxiliar"
+  },
+  "justificacion": "**La regla.** La voz pasiva se construye con el verbo «be» conjugado en el tiempo correspondiente y el participio pasado del verbo principal: «was built», «is visited». **Interpretación.** El estudiante sí marcó el auxiliar «be», pero dejó el verbo principal en forma base, un error frecuente cuando el participio irregular no se ha fijado. **En este caso.** «Build» es irregular y su participio es «built»; «visit» es regular y su participio es «visited». La referencia al río Atrato y el tiempo transcurrido son relleno. **Las trampas.** Una opción regulariza «build» con -ed; la otra elimina el auxiliar y convierte la oración en activa o incompleta.",
+  "recordatorio": "Pasiva: be conjugado + participio, también con verbos irregulares.",
+  "dificultad": 2,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-010",
+  "id_situacion": "ENA-s010",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: causativa have something done",
+  "familia": "ENA-causativa",
+  "situacion": "En una institución educativa oficial de Girardot (Cundinamarca), la docente Paola Sabogal pide a 28 estudiantes de grado 10.° un diario de la semana. Mateo escribió: «Yesterday I cut my hair at the barber's next to the park.» Al leerlo en voz alta, varios compañeros se rieron e imaginaron a Mateo cortándose el pelo solo frente al espejo de la barbería. Mateo aclara que fue el barbero quien lo hizo. El diario se lleva en un cuaderno cuadriculado.",
+  "pregunta": "¿Cuál versión expresa con claridad que fue otra persona quien le hizo el corte a Mateo?",
+  "opciones": {
+   "A": "Yesterday I cut myself the hair at the barber's",
+   "B": "Yesterday I had my hair cut at the barber's",
+   "C": "Yesterday I made cut my hair at the barber's"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Calca «me corté el pelo»: «cut myself» significa herirse, y el inglés usa el posesivo, no el artículo, con las partes del cuerpo.",
+   "B": "La estructura causativa «have + objeto + participio» indica que otra persona realiza el servicio: «I had my hair cut».",
+   "C": "Calca «me hice cortar»: el «make» causativo va con objeto + infinitivo sin «to» (made him wait) y aquí rompe ese orden."
+  },
+  "tipo_por_opcion": {
+   "A": "Calco del español",
+   "B": "Correcta",
+   "C": "Estructura causativa equivocada"
+  },
+  "justificacion": "**La regla.** Para servicios que otra persona realiza se usa la estructura causativa «have/get + objeto + participio pasado»: «I had my hair cut», «We got the roof repaired». **Interpretación.** En español, «me corté el pelo» suele entenderse como servicio; en inglés, «I cut my hair» indica que la persona lo hizo ella misma. **En este caso.** Mateo aclara que lo hizo el barbero, así que la forma adecuada es «I had my hair cut at the barber's». El tipo de cuaderno es relleno. **Las trampas.** Las dos opciones restantes son calcos del español: una traslada el reflexivo y el artículo («myself the hair»); la otra traslada la perífrasis «hacerse cortar» con «make», que en inglés significa obligar a alguien a hacer algo.",
+  "recordatorio": "Servicio que te hacen: have + objeto + participio.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Swan, M. y Smith, B. (eds.) (2001). Learner English (2.ª ed.), capítulo sobre hablantes de español y catalán. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-011",
+  "id_situacion": "ENA-s011",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: reported speech",
+  "familia": "ENA-reported",
+  "situacion": "El docente practicante Andrés Galvis, en una institución educativa oficial de Barrancabermeja (Santander), elaboró una guía de estilo indirecto para 35 estudiantes de grado 10.°. En un ítem, el texto dice: «The science teacher said, \"Water boils at 100 °C at sea level.\"» La clave acepta solo «The science teacher said that water boiled at 100 °C at sea level» y marca como error «…said that water boils…». Su tutora, la docente Gloria Ardila, revisa la guía antes del miércoles.",
+  "pregunta": "¿Qué ajuste debe pedir la tutora a la clave de ese ítem antes de que la guía llegue a los estudiantes?",
+  "opciones": {
+   "A": "mantenerla, porque tras un verbo introductor en pasado el cambio de tiempo es obligatorio",
+   "B": "cambiar la clave a «had boiled», porque el hecho ocurrió antes del momento del reporte",
+   "C": "aceptar «boils» y «boiled», porque el cambio es opcional si el hecho sigue siendo cierto"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "El retroceso de tiempo no es obligatorio cuando lo reportado sigue siendo verdadero al momento de reportarlo, como una ley física.",
+   "B": "«Had boiled» indicaría algo anterior y terminado; una verdad general no retrocede dos tiempos.",
+   "C": "Con verdades generales o situaciones vigentes, el inglés admite conservar el presente o retroceder; ambas respuestas deben aceptarse."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Retroceso doble",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En el estilo indirecto, después de un verbo introductor en pasado, el tiempo suele retroceder (is → was). Sin embargo, si lo dicho sigue siendo cierto al momento de reportarlo, el retroceso es opcional: «She said that water boils / boiled at 100 °C». **Interpretación.** Una clave que acepta solo una forma enseña como obligatoria una regla que el uso real no exige y penaliza una respuesta correcta. **En este caso.** El punto de ebullición del agua a nivel del mar es una verdad general; ambas formas son válidas y la guía debe aceptarlas. El día de revisión es relleno. **Las trampas.** Una opción aplica la regla general sin su excepción; la otra retrocede dos tiempos, como si se tratara de un hecho anterior y concluido.",
+  "recordatorio": "Si sigue siendo verdad, puedes no retroceder el tiempo.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-012",
+  "id_situacion": "ENA-s012",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: preguntas indirectas",
+  "familia": "ENA-reported-preg",
+  "situacion": "En una institución educativa oficial de Florencia (Caquetá), el docente Óscar Ninco trabaja con 32 estudiantes de grado 9.° un proyecto sobre la salud en la comunidad. Tras una visita al centro de salud, Luisa escribió en su informe: «The nurse asked me where did I live and if I had any allergies.» El docente nota que la segunda parte está bien construida y decide usar la primera como ejemplo en el tablero; el informe completo tiene 180 palabras.",
+  "pregunta": "¿Cuál versión corrige la oración de Luisa con el orden propio de la pregunta indirecta?",
+  "opciones": {
+   "A": "The nurse asked me where I lived and if I had any allergies",
+   "B": "The nurse asked me where did I lived and if I had any allergies",
+   "C": "The nurse asked me where I did live and if I had any allergies"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "En la pregunta indirecta va el orden de oración afirmativa (sujeto + verbo), sin «do» y con el tiempo retrocedido: «where I lived».",
+   "B": "Mantiene la inversión de la pregunta directa y además marca el pasado dos veces: «did… lived» es agramatical.",
+   "C": "Conserva un «did» innecesario; en la pregunta indirecta neutra no se usa el auxiliar «do», y «I did live» suena enfático."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Auxiliar duplicado",
+   "C": "Auxiliar enfático fuera de lugar"
+  },
+  "justificacion": "**La regla.** Las preguntas indirectas o reportadas no invierten sujeto y auxiliar ni usan «do/does/did»: llevan el orden de la oración afirmativa. «Where do you live?» pasa a «She asked me where I lived». Las preguntas de sí o no se introducen con «if» o «whether». **Interpretación.** La estudiante transfiere el orden de la pregunta directa, un error muy frecuente entre aprendices. **En este caso.** La forma correcta es «where I lived»; la segunda parte («if I had any allergies») ya estaba bien. La extensión del informe es relleno. **Las trampas.** Una opción conserva la inversión y duplica el pasado; la otra elimina la inversión, pero deja un «did» que solo cabría con valor enfático.",
+  "recordatorio": "En la pregunta indirecta, orden de afirmación y sin do.",
+  "dificultad": 2,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-013",
+  "id_situacion": "ENA-s013",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: modales de deducción en pasado",
+  "familia": "ENA-modales-ded",
+  "situacion": "La docente Katherine Palencia, de una institución educativa oficial de Sincelejo (Sucre), trabaja modales con 36 estudiantes de grado 11.°. Presenta este diálogo: «A: Andrés isn't answering his phone, and his bag is still here. B: He ___ his phone in the classroom this morning; he always forgets it.» Varios estudiantes completan con «must had left», y la docente quiere explicar la forma correcta junto con su razón. La clase dura 50 minutos.",
+  "pregunta": "¿Cuál explicación debe dar la docente para completar el diálogo de manera correcta?",
+  "opciones": {
+   "A": "usar «must had left», porque la deducción se refiere al pasado y pide el auxiliar «had»",
+   "B": "usar «must have left», porque deducir sobre el pasado pide modal + have + participio",
+   "C": "usar «had to leave», porque es el pasado de «must» en cualquiera de sus sentidos"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Después de un modal va siempre la forma base: «have», nunca «had». El pasado lo marca el perfecto, no el modal.",
+   "B": "Para una conclusión lógica y segura sobre el pasado se usa «must have» + participio: «He must have left his phone in the classroom».",
+   "C": "«Had to» es el pasado de «must» de obligación; para la deducción se usa «must have» + participio."
+  },
+  "tipo_por_opcion": {
+   "A": "Pasado marcado en el lugar equivocado",
+   "B": "Correcta",
+   "C": "Obligación en lugar de deducción"
+  },
+  "justificacion": "**La regla.** Los modales de deducción se refieren al pasado con la estructura modal + have + participio: «must have left» (casi seguro), «might have left» (posible), «can't have left» (imposible). Después de un modal va siempre la forma base. **Interpretación.** «Must» tiene dos sentidos: obligación y deducción. El pasado de la obligación es «had to», pero el de la deducción es «must have» + participio. **En este caso.** B deduce, por el hábito de Andrés, que dejó el teléfono en el salón: «He must have left his phone». La duración de la clase es relleno. **Las trampas.** «Must had left» marca el pasado en el lugar equivocado; «had to leave» traslada el pasado de la obligación a un contexto de deducción y diría que Andrés estaba obligado a dejarlo.",
+  "recordatorio": "Deducción en pasado: must/might/can't + have + participio.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-014",
+  "id_situacion": "ENA-s014",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: deducción negativa en pasado",
+  "familia": "ENA-modales-ded",
+  "situacion": "En una institución educativa oficial de Ipiales (Nariño), el docente Fabián Rosero revisa con 26 estudiantes de grado 11.° un texto sobre un día escolar. Natalia escribió: «Ms. Torres ___ the exams yesterday. She was in Bogotá at a training session all day, and she came back at midnight.» Natalia quiere expresar que está segura de que la profesora no calificó los exámenes ese día. La sesión hace parte de un refuerzo voluntario de los viernes.",
+  "pregunta": "¿Cuál forma, con su razón, expresa la deducción segura que Natalia quiere comunicar en su texto?",
+  "opciones": {
+   "A": "usar «might have graded», porque la evidencia solo permite expresar una posibilidad",
+   "B": "usar «shouldn't have graded», porque indica que no lo hizo por estar ausente",
+   "C": "usar «can't have graded», porque la evidencia descarta que lo haya hecho"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "«Might have» expresa una posibilidad abierta; la ausencia de todo el día y el regreso a medianoche permiten una deducción segura.",
+   "B": "«Shouldn't have graded» critica algo que sí se hizo; no expresa que la acción no ocurrió.",
+   "C": "«Can't have» + participio expresa una deducción negativa segura: la evidencia muestra que era imposible que calificara ese día."
+  },
+  "tipo_por_opcion": {
+   "A": "Grado de certeza equivocado",
+   "B": "Crítica en lugar de deducción",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Para deducciones sobre el pasado, «must have» expresa certeza afirmativa, «can't/couldn't have» certeza negativa y «might/may/could have» posibilidad. «Should/shouldn't have» no deduce: expresa crítica o arrepentimiento por algo que pasó o no pasó. **Interpretación.** La estudiante debe elegir el modal por el grado de certeza que aporta la evidencia y no por la traducción de «deber». **En este caso.** La profesora estuvo todo el día en Bogotá y volvió a medianoche: es imposible que haya calificado ese día, por eso «can't have graded». El carácter voluntario del refuerzo es relleno. **Las trampas.** Una opción baja la certeza a una mera posibilidad; la otra confunde deducción con crítica.",
+  "recordatorio": "Imposible en el pasado: can't have + participio.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-015",
+  "id_situacion": "ENA-s015",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: mustn't y don't have to",
+  "familia": "ENA-obligacion",
+  "situacion": "El docente Edwin Lozano, de una institución educativa oficial de Tuluá (Valle del Cauca), redacta en inglés las instrucciones del examen final para 40 estudiantes de grado 9.°. Quiere decir que el diccionario está prohibido y que la calculadora no es necesaria, aunque quien la traiga puede usarla. Escribe: «Tomorrow's exam: You ___ bring a dictionary; dictionaries are not allowed. You ___ bring a calculator, but you can use one if you want.» El examen será a las 7:00 a. m. en el aula 12.",
+  "pregunta": "¿Qué par de formas completa las instrucciones con el sentido que busca el docente?",
+  "opciones": {
+   "A": "mustn't … don't have to",
+   "B": "don't have to … mustn't",
+   "C": "mustn't … mustn't"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "«Mustn't» expresa prohibición (el diccionario no está permitido) y «don't have to», ausencia de obligación (la calculadora es opcional).",
+   "B": "Invierte los sentidos: prohibiría la calculadora, que sí se permite, y haría opcional el diccionario, que está prohibido.",
+   "C": "La segunda instrucción no prohíbe nada: dice que la calculadora puede usarse, por lo que «mustn't» contradice el resto de la oración."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Sentidos intercambiados",
+   "C": "Prohibición donde no la hay"
+  },
+  "justificacion": "**La regla.** En afirmativo, «must» y «have to» expresan obligación con matices cercanos; en negativo se separan: «mustn't» expresa prohibición y «don't have to», ausencia de obligación (no es necesario, pero se puede). **Interpretación.** El hispanohablante tiende a tratar «no tener que» y «no deber» como equivalentes, y el inglés exige distinguirlos. **En este caso.** El diccionario está prohibido: «You mustn't bring a dictionary». La calculadora es opcional: «You don't have to bring a calculator, but you can use one». La hora y el aula son relleno. **Las trampas.** Una opción intercambia los sentidos; la otra prohíbe ambas cosas, lo que choca con «but you can use one if you want».",
+  "recordatorio": "mustn't = prohibido; don't have to = no es necesario.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Swan, M. y Smith, B. (eds.) (2001). Learner English (2.ª ed.), capítulo sobre hablantes de español y catalán. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-016",
+  "id_situacion": "ENA-s016",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: needn't have y didn't need to",
+  "familia": "ENA-obligacion",
+  "situacion": "En una institución educativa oficial de Pamplona (Norte de Santander), la docente Mónica Jaimes atiende a 23 estudiantes de grado 11.° en una asesoría. Jerónimo cuenta que compró el cuadernillo de ejercicios por 45.000 pesos y que al día siguiente la institución entregó copias gratuitas a todos. Escribe: «I needn't have bought the workbook» y pregunta si es lo mismo que «I didn't need to buy the workbook». La docente quiere responder con precisión.",
+  "pregunta": "¿Cuál explicación debe darle la docente a Jerónimo sobre la diferencia entre las dos oraciones?",
+  "opciones": {
+   "A": "son equivalentes: ambas dicen siempre que compró algo que luego resultó innecesario",
+   "B": "la forma «needn't have bought» dice que la compra se hizo y que resultó innecesaria",
+   "C": "la forma «needn't have bought» dice que no compró nada porque sabía que no hacía falta"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "«Didn't need to» informa que algo no era necesario y suele implicar que no se hizo; por sí solo no asegura que la acción ocurrió.",
+   "B": "«Needn't have» + participio señala una acción realizada que resultó innecesaria, justo lo que le pasó a Jerónimo.",
+   "C": "Invierte el sentido: «needn't have bought» implica que sí compró; para decir que no lo hizo se usa «I didn't need to buy it»."
+  },
+  "tipo_por_opcion": {
+   "A": "Equivalencia falsa",
+   "B": "Correcta",
+   "C": "Sentido invertido"
+  },
+  "justificacion": "**La regla.** «Needn't have» + participio expresa que algo se hizo aunque no era necesario. «Didn't need to» + infinitivo expresa que algo no era necesario; por lo general implica que no se hizo, aunque el contexto puede indicar lo contrario. **Interpretación.** No son intercambiables: solo la primera asegura que la acción ocurrió. **En este caso.** Jerónimo compró el cuadernillo y luego le dieron una copia gratis, así que «I needn't have bought the workbook» describe con exactitud su situación. El precio es relleno. **Las trampas.** Una opción declara equivalentes las dos formas; la otra invierte el significado de «needn't have».",
+  "recordatorio": "needn't have + participio: lo hiciste y no hacía falta.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-017",
+  "id_situacion": "ENA-s017",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: cláusulas relativas definitorias",
+  "familia": "ENA-relativas",
+  "situacion": "La docente Johana Forero, de una institución educativa oficial de Chiquinquirá (Boyacá), revisa descripciones familiares de 30 estudiantes de grado 8.°. Sara escribió: «I have three brothers. My brother, who lives in Tunja, is a nurse. The other two are still at school.» La docente nota que Sara usa comas en todas las cláusulas con «who» porque así lo vio en un ejemplo del libro. La descripción se expondrá en una cartelera del pasillo.",
+  "pregunta": "¿Qué debe hacer la docente con la segunda oración de la descripción de Sara y por qué razón?",
+  "opciones": {
+   "A": "dejar las comas, porque toda cláusula con «who» que se refiere a personas va entre comas",
+   "B": "quitar las comas y cambiar «who» por «which», porque la cláusula define al hermano",
+   "C": "quitar las comas, porque, con tres hermanos, la cláusula identifica de cuál habla"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Las comas no dependen del relativo sino de la función: entre comas, la cláusula añade información sobre algo ya identificado.",
+   "B": "Acierta en quitar las comas, pero «which» no se usa para personas; en la cláusula definitoria va «who» o «that».",
+   "C": "Con tres hermanos, «who lives in Tunja» identifica a cuál se refiere: es una cláusula definitoria y va sin comas."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla aplicada fuera de contexto",
+   "B": "Corrección con error añadido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Las cláusulas relativas definitorias identifican al referente y van sin comas («My brother who lives in Tunja» = el que vive en Tunja). Las explicativas o no definitorias añaden información sobre un referente ya identificado y van entre comas («My brother, who lives in Tunja,» da a entender que solo hay un hermano). **Interpretación.** La coma cambia el significado, no solo la puntuación. **En este caso.** Sara tiene tres hermanos; la cláusula sirve para distinguir al que vive en Tunja, así que debe ir sin comas. La cartelera es relleno. **Las trampas.** Una opción asocia las comas al pronombre «who»; la otra quita las comas, pero introduce «which», que no se usa para personas.",
+  "recordatorio": "Con comas: dato extra sobre alguien ya identificado; sin comas: dice cuál.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-018",
+  "id_situacion": "ENA-s018",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: cláusulas relativas no definitorias",
+  "familia": "ENA-relativas",
+  "situacion": "En una institución educativa oficial de Valledupar (Cesar), el docente Rafael Maestre revisa con 34 estudiantes de grado 10.° un folleto turístico en inglés hecho por un equipo. Una oración dice: «Bogotá, that is the capital of Colombia, has a cold climate.» El equipo también incluyó dos fotos de la plaza principal de Valledupar y un mapa de la región. El docente pide al equipo corregir el relativo sin cambiar la puntuación.",
+  "pregunta": "¿Cuál corrección del pronombre relativo, con su razón, debe aceptar el docente en el folleto?",
+  "opciones": {
+   "A": "usar «which»: en las cláusulas explicativas, entre comas, no se usa «that»",
+   "B": "usar «where»: al hablar de una ciudad, el relativo debe ser siempre de lugar",
+   "C": "usar «who»: los nombres de ciudades capitales funcionan como nombres de persona"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "En una cláusula no definitoria se usa «which» para cosas o lugares y «who» para personas; «that» solo cabe en las definitorias.",
+   "B": "«Where» reemplaza una expresión de lugar (the city where I live); aquí el relativo es sujeto de «is», así que va «which».",
+   "C": "Las ciudades no se tratan como personas en inglés; «who» se reserva para personas y, a veces, para animales con nombre."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Relativo de lugar mal aplicado",
+   "C": "Regla inventada"
+  },
+  "justificacion": "**La regla.** En las cláusulas relativas no definitorias, separadas por comas, no se usa «that»: se usa «which» para cosas y lugares, y «who» para personas. «Where» sustituye a una expresión de lugar, no a un sujeto. **Interpretación.** El docente pidió conservar la puntuación, de modo que la cláusula sigue siendo explicativa: Bogotá ya está identificada y la cláusula solo añade información. **En este caso.** El relativo es sujeto de «is»: «Bogotá, which is the capital of Colombia, has a cold climate». Las fotos y el mapa son relleno. **Las trampas.** «Where» se elige solo porque Bogotá es un lugar, sin mirar la función del relativo; «who» inventa una regla para ciudades.",
+  "recordatorio": "Entre comas, nunca «that»: which para cosas, who para personas.",
+  "dificultad": 2,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-019",
+  "id_situacion": "ENA-s019",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: artículo genérico y to preposición",
+  "familia": "ENA-articulos",
+  "situacion": "El docente Luis Fernando Arrieta, de una institución educativa oficial de Lorica (Córdoba), asesora a 25 estudiantes de grado 11.° que escriben ensayos argumentativos para un foro municipal. María José inicia su ensayo con: «The education is the key to change our society.» El docente le explica que la oración tiene dos problemas distintos y quiere mostrarle una versión que corrija ambos. El foro se hará en la casa de la cultura.",
+  "pregunta": "¿Cuál versión corrige los dos problemas de la oración inicial del ensayo de María José?",
+  "opciones": {
+   "A": "Education is the key to change our society",
+   "B": "Education is the key to changing our society",
+   "C": "The education is the key to changing our society"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Corrige el artículo, pero deja «to change»: en «the key to», «to» es preposición y pide gerundio.",
+   "B": "Sin artículo, «education» se usa en sentido general; tras la preposición «to» de «the key to» va el gerundio «changing».",
+   "C": "Corrige el gerundio, pero mantiene «the» con un sustantivo abstracto en sentido general, calco de «la educación»."
+  },
+  "tipo_por_opcion": {
+   "A": "Corrección incompleta",
+   "B": "Correcta",
+   "C": "Artículo genérico del español"
+  },
+  "justificacion": "**La regla.** En inglés, los sustantivos incontables o plurales usados en sentido general no llevan artículo («Education is important», «Dogs are loyal»), a diferencia del español. Además, en expresiones como «the key to», «be used to» o «look forward to», «to» es preposición y va seguida de sustantivo o gerundio. **Interpretación.** La oración combina dos interferencias: el artículo genérico del español y la lectura de todo «to» como marca de infinitivo. **En este caso.** La versión correcta es «Education is the key to changing our society». El lugar del foro es relleno. **Las trampas.** Cada distractor corrige solo uno de los dos problemas, por lo que ambos parecen razonables a primera vista.",
+  "recordatorio": "Sentido general: sin «the»; «the key to» + -ing.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Swan, M. y Smith, B. (eds.) (2001). Learner English (2.ª ed.), capítulo sobre hablantes de español y catalán. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-020",
+  "id_situacion": "ENA-s020",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: artículo con profesiones",
+  "familia": "ENA-articulos",
+  "situacion": "En una institución educativa oficial de Garzón (Huila), la docente Ruth Perdomo trabaja la unidad de profesiones con 37 estudiantes de grado 6.°. Cada estudiante presenta a su familia con una foto. Juan Esteban escribe: «My mother is nurse and my father is engineer.» La docente nota que el error se repite en catorce presentaciones y decide hacer una corrección grupal al final de la clase, antes del descanso.",
+  "pregunta": "¿Cuál versión corrige la oración de Juan Esteban sobre las profesiones de sus padres?",
+  "opciones": {
+   "A": "My mother is the nurse and my father is the engineer",
+   "B": "My mother is nurse and my father is an engineer",
+   "C": "My mother is a nurse and my father is an engineer"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "«The nurse» indicaría una enfermera concreta ya conocida (la del colegio, por ejemplo), no la profesión de la madre.",
+   "B": "Corrige solo la segunda parte; con un sustantivo contable singular que indica profesión también se necesita «a».",
+   "C": "Con profesiones en singular, el inglés exige el artículo indefinido: «a nurse», y «an» ante sonido vocálico: «an engineer»."
+  },
+  "tipo_por_opcion": {
+   "A": "Artículo equivocado",
+   "B": "Corrección incompleta",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los sustantivos contables en singular necesitan determinante en inglés. Al decir la profesión de alguien se usa «a/an»: «She is a nurse», «He is an engineer»; «an» va ante sonido vocálico. **Interpretación.** En español se dice «es enfermera» sin artículo, y esa estructura se transfiere al inglés. **En este caso.** La oración correcta es «My mother is a nurse and my father is an engineer». El momento de la corrección es relleno. **Las trampas.** Una opción usa «the», que señala a una persona concreta y no la profesión; la otra corrige solo una de las dos profesiones.",
+  "recordatorio": "Profesión en singular: siempre a/an.",
+  "dificultad": 1,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Swan, M. y Smith, B. (eds.) (2001). Learner English (2.ª ed.), capítulo sobre hablantes de español y catalán. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-021",
+  "id_situacion": "ENA-s021",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: little, a little, few, a few",
+  "familia": "ENA-cuantificadores",
+  "situacion": "El docente Camilo Rentería, de una institución educativa oficial de Honda (Tolima), acompaña a 22 estudiantes de grado 10.° en un proyecto de reciclaje. En el reporte semanal, el equipo de Laura escribió: «We have few time for the project, but we have a little ideas.» En la asesoría, Laura explica: «El tiempo no nos alcanza, pero sí tenemos algunas ideas buenas». El reporte se publica en el blog de la institución.",
+  "pregunta": "¿Cuál versión corrige la oración del reporte y respeta lo que Laura quiso decir?",
+  "opciones": {
+   "A": "We have little time for the project, but we have a few ideas",
+   "B": "We have a few time for the project, but we have little ideas",
+   "C": "We have a little time for the project, but we have few ideas"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "«Little» va con incontables (time) e indica escasez; «a few» va con contables plurales (ideas) e indica una cantidad positiva.",
+   "B": "Mezcla los cuantificadores: «a few» no va con «time» (incontable) ni «little» con «ideas» (contable plural).",
+   "C": "Es gramatical, pero invierte el sentido: diría que hay algo de tiempo y casi ninguna idea, lo contrario de lo que explicó Laura."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Contable e incontable intercambiados",
+   "C": "Forma correcta, sentido invertido"
+  },
+  "justificacion": "**La regla.** «Little/a little» acompañan sustantivos incontables y «few/a few», contables en plural. Sin artículo («little», «few») el sentido es negativo (casi nada, insuficiente); con artículo («a little», «a few») el sentido es positivo (algo, unos cuantos). **Interpretación.** Hay dos decisiones: contable o incontable, y valor negativo o positivo. **En este caso.** Laura dice que el tiempo no alcanza (negativo, incontable: «little time») y que sí tienen algunas ideas (positivo, contable: «a few ideas»). El blog es relleno. **Las trampas.** Una opción mezcla cuantificadores y sustantivos; la otra respeta la gramática, pero invierte las valoraciones, error que solo se detecta si se lee la intención de Laura.",
+  "recordatorio": "Little/a little con incontables, few/a few con plurales; el «a» vuelve positivo.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-022",
+  "id_situacion": "ENA-s022",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: sustantivos incontables",
+  "familia": "ENA-cuantificadores",
+  "situacion": "En una institución educativa oficial de Aguachica (Cesar), la docente Adriana Quintero revisa con 33 estudiantes de grado 11.° cartas formales de agradecimiento a la orientadora escolar. Andrés escribió: «The counselor gave us many advices and useful informations about university programs.» La docente ya corrigió la fecha y el saludo de la carta y ahora se ocupa de esta oración, que se repite con pequeñas variaciones en siete cartas.",
+  "pregunta": "¿Cuál versión de la oración de la carta de Andrés es gramaticalmente correcta en inglés?",
+  "opciones": {
+   "A": "The counselor gave us many advice and useful information",
+   "B": "The counselor gave us a lot of advice and useful information",
+   "C": "The counselor gave us many pieces of advices and useful informations"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Quita los plurales, pero «many» solo va con contables en plural; con «advice» se usa «a lot of», «much» o «some».",
+   "B": "«Advice» e «information» son incontables en inglés: no llevan -s y se cuantifican con «a lot of», «much» o «a piece of».",
+   "C": "«Pieces of» es una buena idea, pero el sustantivo sigue siendo incontable: «pieces of advice», nunca «advices»."
+  },
+  "tipo_por_opcion": {
+   "A": "Cuantificador de contables",
+   "B": "Correcta",
+   "C": "Plural indebido"
+  },
+  "justificacion": "**La regla.** «Advice», «information», «furniture», «news» o «equipment» son incontables en inglés, aunque sus equivalentes en español sean contables («consejos», «informaciones»). No tienen plural y se cuantifican con «a lot of», «much», «some» o con unidades como «a piece of». **Interpretación.** El estudiante transfiere el plural del español y usa «many», reservado a contables. **En este caso.** La forma correcta es «a lot of advice and useful information». El arreglo de la fecha es relleno. **Las trampas.** Una opción corrige los plurales y deja «many»; la otra usa una unidad de medida válida, pero mantiene los plurales imposibles.",
+  "recordatorio": "Advice e information nunca llevan -s.",
+  "dificultad": 2,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Swan, M. y Smith, B. (eds.) (2001). Learner English (2.ª ed.), capítulo sobre hablantes de español y catalán. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-023",
+  "id_situacion": "ENA-s023",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: gerundio o infinitivo tras stop",
+  "familia": "ENA-gerundio",
+  "situacion": "La docente Claudia Mejía, de una institución educativa oficial de Puerto Asís (Putumayo), pide a 29 estudiantes de grado 9.° narrar su camino al colegio. Felipe escribió: «On the way to school, we stopped buying some bread at the bakery, and then we continued walking.» Felipe explica que se detuvieron en la panadería para comprar pan. La docente usa colores para marcar errores y quiere dejar una retroalimentación breve con la regla.",
+  "pregunta": "¿Cuál retroalimentación debe escribir la docente junto a «stopped buying» en el texto de Felipe?",
+  "opciones": {
+   "A": "se mantiene «buying», porque después de «stop» siempre va un verbo terminado en -ing",
+   "B": "escribir «stopped for buy», porque la preposición «for» expresa el propósito de la parada",
+   "C": "escribir «stopped to buy», porque el infinitivo expresa el propósito de detenerse"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "«Stop + -ing» significa dejar de hacer algo; diría que dejaron de comprar pan, lo contrario de lo que pasó.",
+   "B": "Calca «para comprar»: después de «for» iría un gerundio o un sustantivo, y el propósito con verbo se expresa con «to + infinitivo».",
+   "C": "«Stop + to + infinitivo» significa detenerse para hacer algo: «we stopped to buy some bread»."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla incompleta",
+   "B": "Calco del español",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Algunos verbos cambian de significado según los siga un gerundio o un infinitivo. «Stop + -ing» significa dejar de hacer algo («He stopped smoking»); «stop + to + infinitivo» significa detenerse para hacer otra cosa («We stopped to buy bread»). Algo parecido ocurre con «remember», «forget» o «try». **Interpretación.** No basta memorizar listas de verbos seguidos de -ing; hay que mirar el sentido. **En este caso.** Felipe se detuvo con el propósito de comprar, así que la forma es «we stopped to buy some bread». El uso de colores es relleno. **Las trampas.** Una opción aplica una lista memorizada sin atender al significado; la otra calca la preposición «para» del español.",
+  "recordatorio": "stop + -ing: dejar de; stop + to: parar para.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-024",
+  "id_situacion": "ENA-s024",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: to como preposición",
+  "familia": "ENA-gerundio-prep",
+  "situacion": "En una institución educativa oficial de Fusagasugá (Cundinamarca), el docente Nelson Cifuentes prepara a 20 estudiantes de grado 11.° para una entrevista de intercambio con una familia anfitriona. Isabela escribió en su correo de presentación: «I'm looking forward to meet you, and I'm used to speak English with tourists at my parents' shop.» El correo tiene 140 palabras y se enviará el lunes. El docente quiere explicar las dos formas con una sola regla.",
+  "pregunta": "¿Cuál explicación debe dar el docente sobre «to meet» y «to speak» en el correo de Isabela?",
+  "opciones": {
+   "A": "escribir «to meeting» y «to speaking»: en ambas expresiones «to» es preposición y pide -ing",
+   "B": "escribir «to meeting» y «to speak»: «be used to» va con infinitivo, igual que «used to»",
+   "C": "ambas quedan igual, porque «to» seguido de un verbo forma siempre el infinitivo"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "«Look forward to» y «be used to» terminan en la preposición «to», que va seguida de sustantivo o gerundio: «meeting», «speaking».",
+   "B": "Confunde «used to + infinitivo» (hábito pasado) con «be used to + -ing» (estar acostumbrado), que lleva gerundio.",
+   "C": "No todo «to» es partícula de infinitivo; en estas expresiones es preposición, y la preposición pide gerundio."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Confusión entre estructuras parecidas",
+   "C": "Regla general donde rige la excepción"
+  },
+  "justificacion": "**La regla.** Después de una preposición, el verbo va en gerundio. En expresiones como «look forward to», «be used to», «get used to» u «object to», «to» es preposición, no marca de infinitivo. En cambio, «used to + infinitivo» expresa un hábito pasado («I used to live in Neiva»). **Interpretación.** Una prueba útil es reemplazar el verbo por un sustantivo: «I'm looking forward to the trip» funciona, lo que muestra que «to» es preposición. **En este caso.** Isabela debe escribir «I'm looking forward to meeting you» y «I'm used to speaking English». La extensión del correo es relleno. **Las trampas.** Una opción mezcla «be used to» con «used to»; la otra aplica la regla general del infinitivo donde rige la excepción de la preposición.",
+  "recordatorio": "Si «to» admite un sustantivo después, es preposición: va -ing.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Swan, M. y Smith, B. (eds.) (2001). Learner English (2.ª ed.), capítulo sobre hablantes de español y catalán. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-025",
+  "id_situacion": "ENA-s025",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: inversión tras adverbio negativo",
+  "familia": "ENA-inversion",
+  "situacion": "La docente Esther Zapata, de una institución educativa oficial de Caucasia (Antioquia), prepara con 15 estudiantes de grado 11.° un discurso en inglés para la clausura de la feria de ciencias, que tuvo 42 stands. Mariana quiere empezar con énfasis y escribe: «Never I have seen so many students at the science fair.» La docente quiere mantener «Never» al inicio de la oración y conservar el tiempo verbal que eligió Mariana.",
+  "pregunta": "¿Cuál versión del discurso mantiene «Never» al inicio de la oración y es gramaticalmente correcta?",
+  "opciones": {
+   "A": "Never have I saw so many students at the science fair",
+   "B": "Never have I seen so many students at the science fair",
+   "C": "Never I had seen so many students at the science fair"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Hace la inversión, pero usa el pasado simple «saw» en lugar del participio «seen», que es lo que pide «have».",
+   "B": "Con un adverbio negativo al inicio, el auxiliar va antes del sujeto: «Never have I seen»; el participio es «seen».",
+   "C": "Cambia el tiempo a past perfect sin necesidad y no invierte sujeto y auxiliar, como exige «Never» al inicio."
+  },
+  "tipo_por_opcion": {
+   "A": "Participio mal formado",
+   "B": "Correcta",
+   "C": "Cambio de tiempo sin inversión"
+  },
+  "justificacion": "**La regla.** Cuando un adverbio o una expresión de sentido negativo o restrictivo (never, rarely, seldom, not only, hardly, little) se coloca al inicio de la oración para dar énfasis, se invierte el orden: auxiliar + sujeto + verbo. «Never have I seen…», «Rarely do we…». Es un rasgo de registro formal o retórico. **Interpretación.** Si se pide mantener «Never» al inicio, la inversión es obligatoria; la alternativa sin inversión sería «I have never seen…». **En este caso.** Con present perfect, el auxiliar es «have»: «Never have I seen so many students». El número de stands es relleno. **Las trampas.** Una opción invierte bien, pero usa el pasado simple en lugar del participio; la otra no invierte y además cambia el tiempo.",
+  "recordatorio": "Negativo al inicio: auxiliar antes del sujeto.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-026",
+  "id_situacion": "ENA-s026",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Gramática en contexto: inversión con not only",
+  "familia": "ENA-inversion",
+  "situacion": "En una institución educativa oficial de Mompox (Bolívar), el docente Ricardo Mier dirige un taller de escritura con 18 estudiantes de grado 10.° que preparan perfiles de artistas locales para la emisora escolar. Ana Sofía escribió: «Not only she sings in the choir, but she also plays the guitar.» El docente quiere conservar la estructura enfática «Not only… but also» al inicio y que la oración sea correcta. Cada perfil dura dos minutos al aire.",
+  "pregunta": "¿Cuál versión del perfil conserva el énfasis de «Not only» al inicio y es gramaticalmente correcta?",
+  "opciones": {
+   "A": "Not only she sings in the choir, but she also plays the guitar",
+   "B": "Not only sings she in the choir, but she also plays the guitar",
+   "C": "Not only does she sing in the choir, but she also plays the guitar"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es la oración original: con «Not only» al inicio de la oración, el inglés estándar exige invertir el auxiliar y el sujeto.",
+   "B": "Invierte el verbo léxico, como en español; en inglés moderno solo se invierte un auxiliar, por eso se necesita «does».",
+   "C": "En presente simple no hay auxiliar visible, así que se introduce «does»: «Not only does she sing»; la segunda parte no se invierte."
+  },
+  "tipo_por_opcion": {
+   "A": "Inversión omitida",
+   "B": "Inversión con verbo léxico",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Con «Not only» al inicio de la oración, la primera cláusula invierte el auxiliar y el sujeto. Si el verbo está en presente o pasado simple, se usa «do/does/did» como auxiliar: «Not only does she sing…». La segunda parte («but she also plays») conserva el orden normal. **Interpretación.** El hispanohablante tiende a invertir el verbo léxico («canta ella»), lo que en inglés moderno no se permite. **En este caso.** La forma correcta es «Not only does she sing in the choir, but she also plays the guitar». La duración del perfil es relleno. **Las trampas.** Una opción conserva el orden sin inversión; la otra invierte el verbo léxico en lugar de usar el auxiliar.",
+  "recordatorio": "Not only + does/did + sujeto + verbo base.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-027",
+  "id_situacion": "ENA-s027",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Vocabulario: colocaciones con make y do",
+  "familia": "ENA-colocaciones",
+  "situacion": "La docente Yolanda Ibargüen, de una institución educativa oficial de Tumaco (Nariño), lee los diarios de aprendizaje de 31 estudiantes de grado 8.°. Jhonier escribió: «I did a lot of mistakes in my homework, but I made my best.» La docente decide trabajar en la siguiente clase una lista de colocaciones con «make» y «do» y quiere empezar corrigiendo esta oración. El diario se escribe cada viernes durante 10 minutos.",
+  "pregunta": "¿Cuál versión de la oración de Jhonier usa las colocaciones correctas con «make» y «do»?",
+  "opciones": {
+   "A": "I made a lot of mistakes in my homework, but I did my best",
+   "B": "I made a lot of mistakes in my homework, but I made my best",
+   "C": "I did a lot of mistakes in my homework, but I did my best"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "En inglés se dice «make a mistake» y «do your best»; son colocaciones fijas que no se deducen del verbo «hacer».",
+   "B": "Corrige «make a mistake», pero «make my best» no es una colocación; con «best» se usa «do».",
+   "C": "Corrige «do my best», pero mantiene «do a mistake», que es un error; con «mistake» se usa «make»."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Corrección incompleta",
+   "C": "Corrección incompleta"
+  },
+  "justificacion": "**La regla.** «Make» y «do» se reparten las funciones del verbo «hacer» del español mediante colocaciones: «make a mistake, make a decision, make a noise, make progress» frente a «do homework, do your best, do someone a favour, do exercise». Hay tendencias (do para tareas y actividades; make para crear o producir), pero las colocaciones se aprenden en bloque. **Interpretación.** El estudiante elige el verbo al azar porque ambos traducen «hacer». **En este caso.** La oración correcta es «I made a lot of mistakes…, but I did my best». La frecuencia del diario es relleno. **Las trampas.** Cada distractor corrige una sola de las dos colocaciones.",
+  "recordatorio": "make a mistake; do your best.",
+  "dificultad": 2,
+  "fuente": "Oxford Collocations Dictionary for Students of English (2.ª ed., 2009). Oxford University Press; Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-028",
+  "id_situacion": "ENA-s028",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Vocabulario: colocaciones con adjetivos",
+  "familia": "ENA-colocaciones",
+  "situacion": "En una institución educativa oficial de Mocoa (Putumayo), el docente Germán Jojoa trabaja con 27 estudiantes de grado 10.° un reporte del clima para la emisora escolar. Valeria escribió: «There was very strong rain last night, and this morning the traffic on the main road was very heavy.» El docente quiere que el reporte suene natural y marca la oración para revisar las colocaciones; el reporte se graba con el celular del docente.",
+  "pregunta": "¿Qué ajuste de colocaciones debe pedir el docente en la oración del reporte de Valeria?",
+  "opciones": {
+   "A": "cambiar ambas a «strong», porque es el adjetivo de intensidad más general en inglés",
+   "B": "cambiar solo «strong rain» por «heavy rain»; «heavy traffic» ya es una colocación",
+   "C": "cambiar «heavy traffic» por «strong traffic», para mantener el mismo adjetivo"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "«Strong» combina con «wind» o «coffee», pero no con «rain» ni con «traffic»; la colocación no se elige por intensidad general.",
+   "B": "En inglés la lluvia intensa es «heavy rain» y el tráfico denso es «heavy traffic»; solo la primera combinación está mal.",
+   "C": "Cambia la colocación que estaba bien y deja la que estaba mal; «strong traffic» no es una combinación natural."
+  },
+  "tipo_por_opcion": {
+   "A": "Generalización de un adjetivo",
+   "B": "Correcta",
+   "C": "Corrección del elemento correcto"
+  },
+  "justificacion": "**La regla.** Las colocaciones son combinaciones de palabras que los hablantes prefieren por uso y no por lógica: «heavy rain», «heavy traffic», «strong wind», «strong coffee», «high temperature». Traducir el adjetivo del español («lluvia fuerte») produce combinaciones comprensibles, pero poco naturales. **Interpretación.** El docente debe distinguir qué combinación falla y cuál ya es correcta, sin uniformar por simetría. **En este caso.** «Very strong rain» debe pasar a «very heavy rain»; «heavy traffic» está bien. El celular es relleno. **Las trampas.** Una opción generaliza «strong» a todo; la otra corrige justo la colocación correcta en nombre de la coherencia.",
+  "recordatorio": "La lluvia y el tráfico son heavy; el viento y el café, strong.",
+  "dificultad": 3,
+  "fuente": "Oxford Collocations Dictionary for Students of English (2.ª ed., 2009). Oxford University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-029",
+  "id_situacion": "ENA-s029",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Vocabulario: verbos frasales con look",
+  "familia": "ENA-phrasal",
+  "situacion": "La docente Patricia Lemus, de una institución educativa oficial de Arauca (Arauca), corrige con 30 estudiantes de grado 9.° correos informales. Kevin quiere decir que este fin de semana debe cuidar a sus hermanitos porque su mamá está enferma, y que necesita consultar unas palabras en el diccionario para su ensayo. Su borrador dice: «This weekend I have to ___ my little brothers. I also need to ___ some words in the dictionary for my essay.» El correo va dirigido a un amigo en Saravena.",
+  "pregunta": "¿Qué par de verbos frasales completa el correo de Kevin con el sentido que él quiere darle?",
+  "opciones": {
+   "A": "look for … look after",
+   "B": "look up … look for",
+   "C": "look after … look up"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "«Look for» es buscar algo y «look after» es cuidar; las partículas quedan en el orden contrario al sentido.",
+   "B": "«Look up» no significa cuidar, y «look for» se usa para buscar algo perdido, no para consultar un diccionario.",
+   "C": "«Look after» significa cuidar (a los hermanos) y «look up» significa consultar una palabra en un diccionario o una fuente."
+  },
+  "tipo_por_opcion": {
+   "A": "Partículas intercambiadas",
+   "B": "Partícula equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** En los verbos frasales, la partícula cambia el significado del verbo base: «look after» (cuidar), «look for» (buscar algo que se ha perdido o que se quiere encontrar), «look up» (consultar información en un diccionario, una lista o una fuente). **Interpretación.** El aprendiz suele traducir «buscar» siempre como «look for», aunque «buscar una palabra en el diccionario» es «look up a word». **En este caso.** Kevin cuidará a sus hermanos («look after my little brothers») y consultará palabras («look up some words»). El destinatario del correo es relleno. **Las trampas.** Un distractor invierte las partículas; el otro usa «look for» para el diccionario, calco directo de «buscar».",
+  "recordatorio": "look after = cuidar; look up = consultar; look for = buscar.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Cambridge Dictionary (entradas «look after», «look up», «look for»)",
+  "v": true
+ },
+ {
+  "id": "ENA-030",
+  "id_situacion": "ENA-s030",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Vocabulario: verbos frasales separables",
+  "familia": "ENA-phrasal",
+  "situacion": "En una institución educativa oficial de San Andrés (San Andrés y Providencia), el docente Kenneth Archbold redacta con 19 estudiantes de grado 10.° las normas del laboratorio en inglés. Un estudiante propone: «Please turn off it before you leave the lab», refiriéndose al mechero. Otro dice que debería ser «turn it off», y un tercero opina que ambas son correctas. El laboratorio tiene 8 mesones y una ducha de seguridad.",
+  "pregunta": "¿Cuál explicación debe dar el docente para cerrar la discusión sobre la redacción de la norma?",
+  "opciones": {
+   "A": "escribir «turn it off»: con un frasal separable, el pronombre va entre el verbo y la partícula",
+   "B": "escribir «turn off it»: los verbos frasales se usan sin separar en cualquier caso",
+   "C": "ambas valen: con pronombre, el objeto puede ir antes o después de la partícula"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Con «turn off», un sustantivo puede ir antes o después de la partícula, pero el pronombre va siempre en medio: «turn it off».",
+   "B": "Muchos frasales transitivos son separables, y con pronombre la separación es obligatoria; «turn off it» es incorrecto.",
+   "C": "La libertad de posición vale para sustantivos (turn off the burner / turn the burner off), no para pronombres."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Regla falsa",
+   "C": "Regla de sustantivos aplicada a pronombres"
+  },
+  "justificacion": "**La regla.** En los verbos frasales transitivos separables, el objeto sustantivo puede ir antes o después de la partícula («turn off the burner», «turn the burner off»), pero el pronombre objeto va obligatoriamente entre el verbo y la partícula: «turn it off», nunca «turn off it». **Interpretación.** La discusión mezcla una regla válida para sustantivos con el caso del pronombre. **En este caso.** El objeto es el pronombre «it», así que la norma debe decir «Please turn it off before you leave the lab». El número de mesones es relleno. **Las trampas.** Una opción niega la separabilidad; la otra extiende a los pronombres la libertad que solo tienen los sustantivos.",
+  "recordatorio": "Con pronombre, siempre en medio: turn it off.",
+  "dificultad": 2,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-031",
+  "id_situacion": "ENA-s031",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Vocabulario: formación de palabras con prefijos negativos",
+  "familia": "ENA-formacion",
+  "situacion": "La docente Luz Marina Tovar, de una institución educativa oficial de Neiva (Huila), diseña un ejercicio de formación de palabras para 34 estudiantes de grado 10.°. Al revisar el texto de opinión de Brayan encuentra: «The instructions were not clear and it was not possible to finish; the teacher was not patient.» Le pide reescribir los tres adjetivos con prefijos negativos. Brayan obtuvo 3,8 en el periodo anterior.",
+  "pregunta": "¿Cuál serie de adjetivos con prefijo negativo debe aceptar la docente como correcta?",
+  "opciones": {
+   "A": "unclear, impossible, unpatient",
+   "B": "unclear, impossible, impatient",
+   "C": "inclear, impossible, impatient"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "«Unpatient» no existe: «patient» toma «im-», como «possible», porque el prefijo «in-» se asimila a «im-» ante /p/.",
+   "B": "Se usa «un-» con «clear», e «in-» asimilado como «im-» ante /p/ en «possible» y «patient»: impossible, impatient.",
+   "C": "«Inclear» no existe en inglés; el adjetivo negativo de «clear» se forma con «un-»: «unclear»."
+  },
+  "tipo_por_opcion": {
+   "A": "Prefijo por analogía",
+   "B": "Correcta",
+   "C": "Prefijo por analogía"
+  },
+  "justificacion": "**La regla.** Los prefijos negativos más frecuentes son «un-» e «in-». «In-» cambia por asimilación a «im-» ante /p/, /b/ y /m/ (impossible, impatient, immature), a «il-» ante /l/ (illegal) y a «ir-» ante /r/ (irregular). La elección entre «un-» e «in-» depende de cada palabra y debe aprenderse con el léxico. **Interpretación.** La tarea combina una regla general (la asimilación de «in-») con la memoria léxica de qué base toma cada prefijo. **En este caso.** La serie correcta es «unclear, impossible, impatient». La nota de Brayan es relleno. **Las trampas.** Una opción extiende «un-» a «patient» por analogía con «unclear»; la otra extiende «in-» a «clear» por analogía con «impossible».",
+  "recordatorio": "Ante p, b, m: im-; clear toma un-.",
+  "dificultad": 3,
+  "fuente": "Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press; Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-032",
+  "id_situacion": "ENA-s032",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Vocabulario: formación de sustantivos con sufijos",
+  "familia": "ENA-formacion",
+  "situacion": "En una institución educativa oficial de Villavicencio (Meta), el docente Jairo Baquero corrige ensayos de 36 estudiantes de grado 11.° sobre el futuro del departamento. Paula escribió: «The develop of the region depends on the educate of young people.» El docente le explica que en ambas posiciones se necesita un sustantivo abstracto y no un verbo. El ensayo debía tener entre 200 y 250 palabras.",
+  "pregunta": "¿Cuál versión del ensayo usa la forma de sustantivo que corresponde en ambas posiciones?",
+  "opciones": {
+   "A": "The developer of the region depends on the educator of young people",
+   "B": "The develop of the region depends on the educational of young people",
+   "C": "The development of the region depends on the education of young people"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Son sustantivos, pero de agente (-er, -or): la persona que desarrolla o educa, no el proceso; el sentido cambia.",
+   "B": "«Develop» sigue siendo verbo y «educational» es adjetivo; ninguno de los dos funciona después de «The… of».",
+   "C": "Los sufijos -ment y -tion forman sustantivos abstractos de proceso: «development» y «education»."
+  },
+  "tipo_por_opcion": {
+   "A": "Sufijo de agente",
+   "B": "Clase de palabra equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Los sufijos derivativos cambian la clase de palabra: -ment y -tion/-ion forman sustantivos de proceso o resultado (develop → development, educate → education); -er/-or forman sustantivos de agente (developer, educator); -al forma adjetivos (educational). **Interpretación.** Tras «The… of» se necesita un sustantivo, y además el que exprese la idea correcta: el proceso, no la persona. **En este caso.** La versión adecuada es «The development of the region depends on the education of young people». La extensión del ensayo es relleno. **Las trampas.** Una opción acierta la clase de palabra, pero no el significado; la otra deja un verbo y un adjetivo donde se necesitan sustantivos.",
+  "recordatorio": "Proceso: -ment, -tion; persona: -er, -or.",
+  "dificultad": 2,
+  "fuente": "Huddleston, R. y Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-033",
+  "id_situacion": "ENA-s033",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Vocabulario: falsos amigos (actually)",
+  "familia": "ENA-falsos",
+  "situacion": "La docente Carolina Pinzón, de una institución educativa oficial de Málaga (Santander), revisa perfiles personales de 24 estudiantes de grado 9.° para un intercambio virtual con un colegio de Canadá. Tomás escribió: «Actually, I live in Duitama with my grandparents, but next year I'm moving to Tunja.» Tomás no quiere corregir ni contradecir nada; solo quiere decir dónde vive en este momento. El intercambio será por videollamada cada quince días.",
+  "pregunta": "¿Qué debe señalar la docente sobre la palabra «Actually» en el perfil que escribió Tomás?",
+  "opciones": {
+   "A": "cambiarla por «Currently»: «actually» significa «en realidad», no «actualmente»",
+   "B": "mantenerla, porque «actually» traduce con exactitud el adverbio «actualmente»",
+   "C": "cambiarla por «Eventually», que en inglés indica una situación del momento actual"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "«Actually» introduce una corrección o un dato inesperado («en realidad»); para «actualmente» se usa «currently», «now» o «at the moment».",
+   "B": "Es un falso amigo: el parecido formal con «actualmente» no implica el mismo significado.",
+   "C": "«Eventually» es otro falso amigo: significa «al final, con el tiempo», no «actualmente» ni «eventualmente»."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Falso amigo",
+   "C": "Falso amigo"
+  },
+  "justificacion": "**La regla.** Los falsos amigos son palabras de forma parecida en dos lenguas con significados distintos. «Actually» significa «en realidad, de hecho» y suele introducir una corrección o una precisión; «actualmente» se dice «currently», «now» o «at present». «Eventually» significa «finalmente, con el tiempo». **Interpretación.** Tomás no corrige nada, solo informa su situación presente, de modo que «actually» transmite un matiz que no busca. **En este caso.** La oración natural es «Currently, I live in Duitama…» o «At the moment, I live in Duitama…». La frecuencia de las videollamadas es relleno. **Las trampas.** Ambos distractores caen en falsos amigos; el segundo, en uno distinto.",
+  "recordatorio": "actually = en realidad; currently = actualmente.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Swan, M. y Smith, B. (eds.) (2001). Learner English (2.ª ed.), capítulo sobre hablantes de español y catalán. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-034",
+  "id_situacion": "ENA-s034",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Vocabulario: falsos amigos (assist, embarrassed)",
+  "familia": "ENA-falsos",
+  "situacion": "En una institución educativa oficial de Ocaña (Norte de Santander), el docente Alexander Pacheco revisa relatos de 28 estudiantes de grado 10.° sobre una experiencia en el colegio. Daniela escribió: «Yesterday I assisted to the parents' meeting with my mother. She was very embarrassed because she forgot her ID at the entrance.» Al preguntarle, Daniela explica que su mamá sintió vergüenza frente al vigilante. La reunión duró dos horas.",
+  "pregunta": "¿Qué debe corregir el docente en el relato de Daniela, teniendo en cuenta lo que ella explicó?",
+  "opciones": {
+   "A": "ambas: «assisted to» por «attended to» y «embarrassed» por «ashamed»",
+   "B": "solo «assisted to», que debe ser «attended»; «embarrassed» está bien usado",
+   "C": "solo «embarrassed», porque es un falso amigo de «embarazada» y aquí no cabe"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "«Attended to» significa atender u ocuparse de algo; y «ashamed» indica una vergüenza moral, más fuerte que la que describe Daniela.",
+   "B": "«Assist» significa ayudar; asistir a un evento es «attend», sin «to». «Embarrassed» expresa bien la vergüenza que cuenta Daniela.",
+   "C": "«Embarrassed» sí es falso amigo de «embarazada», pero aquí significa «avergonzada», que es justo lo que Daniela quiere decir."
+  },
+  "tipo_por_opcion": {
+   "A": "Sobrecorrección",
+   "B": "Correcta",
+   "C": "Falso amigo sospechado donde no aplica"
+  },
+  "justificacion": "**La regla.** «Assist» significa ayudar; «asistir a» un evento se dice «attend», verbo transitivo sin preposición («attend the meeting»). «Attend to» significa atender u ocuparse de algo. «Embarrassed» significa «avergonzado» y es falso amigo de «embarazada» («pregnant»). **Interpretación.** El docente debe distinguir el falso amigo que produce error de la palabra que solo parece riesgosa. **En este caso.** Daniela debe escribir «I attended the parents' meeting»; «she was very embarrassed» describe con exactitud la vergüenza de la madre. La duración de la reunión es relleno. **Las trampas.** Una opción corrige de más y cambia el sentido de las dos palabras; la otra sospecha un falso amigo en el único lugar donde la palabra está bien usada.",
+  "recordatorio": "attend a meeting; assist = ayudar; embarrassed = avergonzado.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Swan, M. y Smith, B. (eds.) (2001). Learner English (2.ª ed.), capítulo sobre hablantes de español y catalán. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-035",
+  "id_situacion": "ENA-s035",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Vocabulario: falsos amigos (sensible, sensitive)",
+  "familia": "ENA-falsos",
+  "situacion": "La docente Elizabeth Murillo, de una institución educativa oficial de Buenaventura (Valle del Cauca), revisa descripciones de familiares de 32 estudiantes de grado 8.°. Valentina escribió: «My little sister is very sensible; she cries when someone shouts at her or when she sees a sad movie.» La docente también nota un buen uso de «when» en las dos cláusulas y quiere felicitarla por eso. La tarea tenía un mínimo de 60 palabras.",
+  "pregunta": "¿Qué debe hacer la docente con la palabra «sensible» en la descripción de Valentina?",
+  "opciones": {
+   "A": "mantener «sensible», porque coincide en forma y en sentido con el adjetivo en español",
+   "B": "cambiarla por «sensitivity», porque después de «very» se necesita un sustantivo",
+   "C": "cambiarla por «sensitive», porque «sensible» en inglés significa «sensato»"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Es un falso amigo: «sensible» en inglés describe a una persona sensata, con buen juicio, no a alguien que se conmueve fácilmente.",
+   "B": "Después de «very» y en función de atributo se necesita un adjetivo, no un sustantivo; «sensitivity» es el sustantivo.",
+   "C": "«Sensitive» es el adjetivo para quien se afecta o se conmueve con facilidad; «sensible» significa sensato o razonable."
+  },
+  "tipo_por_opcion": {
+   "A": "Falso amigo",
+   "B": "Clase de palabra equivocada",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** «Sensitive» significa «sensible» (que se afecta, se conmueve o reacciona con facilidad); «sensible» significa «sensato», «razonable». El sustantivo de «sensitive» es «sensitivity», y el de «sensible», «good sense». **Interpretación.** La docente debe corregir el falso amigo sin perder de vista que la estructura de la oración está bien. **En este caso.** Valentina describe a una niña que llora con facilidad, así que la palabra es «sensitive»: «My little sister is very sensitive». El mínimo de palabras es relleno. **Las trampas.** Una opción acepta el falso amigo; la otra detecta que algo falla, pero propone un sustantivo donde se necesita un adjetivo.",
+  "recordatorio": "sensitive = sensible; sensible = sensato.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Swan, M. y Smith, B. (eds.) (2001). Learner English (2.ª ed.), capítulo sobre hablantes de español y catalán. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-036",
+  "id_situacion": "ENA-s036",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Conectores: although y despite",
+  "familia": "ENA-conectores",
+  "situacion": "El docente Iván Ospina, de una institución educativa oficial de Rionegro (Antioquia), revisa crónicas de 26 estudiantes de grado 10.° sobre una salida pedagógica a un parque natural. Juliana escribió: «Despite it was raining, the students went to the field trip and visited the waterfall.» El docente señala que en la primera parte hay dos problemas, uno de conector y otro de colocación. La salida tuvo un costo de 25.000 pesos por estudiante.",
+  "pregunta": "¿Cuál versión corrige los dos problemas de la primera parte de la oración de Juliana?",
+  "opciones": {
+   "A": "Although it was raining, the students went on the field trip",
+   "B": "Despite of the rain, the students went on the field trip",
+   "C": "Despite it was raining, the students went on the field trip"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "«Although» introduce una cláusula con sujeto y verbo; además, en inglés se dice «go on a field trip», no «go to».",
+   "B": "Corrige la colocación, pero «despite of» no existe: se dice «despite the rain» o «in spite of the rain».",
+   "C": "Corrige la colocación, pero «despite» es preposición y no puede introducir una cláusula con sujeto y verbo."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Preposición añadida",
+   "C": "Corrección incompleta"
+  },
+  "justificacion": "**La regla.** «Although» y «even though» son conjunciones: van seguidas de una cláusula (sujeto + verbo). «Despite» e «in spite of» son preposiciones: van seguidas de un sustantivo o un gerundio («despite the rain») o de «the fact that» + cláusula. «Despite of» no existe. Además, la colocación es «go on a trip / field trip». **Interpretación.** La oración combina un error de conector y uno de colocación; la corrección debe atender ambos. **En este caso.** «Although it was raining, the students went on the field trip». El costo de la salida es relleno. **Las trampas.** Una opción mezcla «despite» con «of»; la otra corrige solo la colocación.",
+  "recordatorio": "although + cláusula; despite + sustantivo; go on a trip.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Oxford Collocations Dictionary for Students of English (2.ª ed., 2009). Oxford University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-037",
+  "id_situacion": "ENA-s037",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Conectores: adición frente a contraste",
+  "familia": "ENA-conectores",
+  "situacion": "En una institución educativa oficial de Santa Rosa de Cabal (Risaralda), la docente Ángela Marín revisa párrafos argumentativos de 30 estudiantes de grado 11.° sobre las redes sociales. Simón escribió: «Social media helps students share resources for their projects. On the other hand, it allows them to contact their teachers quickly.» El párrafo debía defender una sola postura, a favor, con tres argumentos. La docente usa una rúbrica de coherencia y cohesión.",
+  "pregunta": "¿Qué ajuste debe proponer la docente sobre el conector «On the other hand» en el párrafo de Simón?",
+  "opciones": {
+   "A": "mantenerlo, porque presenta una segunda idea dentro del mismo párrafo",
+   "B": "cambiarlo por «In addition», porque la segunda oración suma otra ventaja",
+   "C": "cambiarlo por «However», porque marca mejor el paso entre dos oraciones"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "«On the other hand» no introduce cualquier segunda idea: anuncia un contraste, y aquí ambas oraciones son ventajas.",
+   "B": "La segunda oración añade otro argumento a favor; un conector de adición como «In addition» o «Moreover» expresa esa relación.",
+   "C": "«However» también expresa contraste; cambia el conector, pero mantiene la relación lógica equivocada."
+  },
+  "tipo_por_opcion": {
+   "A": "Función del conector mal entendida",
+   "B": "Correcta",
+   "C": "Contraste donde hay adición"
+  },
+  "justificacion": "**La regla.** Los conectores expresan relaciones lógicas: adición (in addition, moreover, furthermore, also), contraste (however, on the other hand, nevertheless), causa y consecuencia (therefore, as a result). «On the other hand» presenta el otro lado de una comparación o una idea que contrasta con la anterior. **Interpretación.** El error de Simón es frecuente: usa un conector por su posición en el texto y no por la relación de sentido. **En este caso.** Ambas oraciones son ventajas de las redes sociales; la relación es de adición, así que corresponde «In addition» o «Moreover». La rúbrica es relleno. **Las trampas.** Una opción defiende el conector por su posición; la otra lo cambia por otro conector de contraste.",
+  "recordatorio": "Si suma, adición; si contrasta, contraste: el conector sigue a la lógica.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Biber, D. et al. (1999). Longman Grammar of Spoken and Written English. Longman",
+  "v": true
+ },
+ {
+  "id": "ENA-038",
+  "id_situacion": "ENA-s038",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pronunciación: terminación -ed",
+  "familia": "ENA-pron-ed",
+  "situacion": "El docente Mauricio Salamanca, de una institución educativa oficial de La Dorada (Caldas), trabaja pronunciación con 35 estudiantes de grado 9.° a partir de una canción. Al leer en voz alta «She watched the video and laughed», Esteban pronuncia «watched» con dos sílabas, /ˈwɒtʃɪd/, y «laughed» como /ˈlɑːfɪd/. El docente tiene parlantes nuevos en el aula y quiere dar una explicación de la regla que el grupo pueda aplicar a otros verbos.",
+  "pregunta": "¿Cuál explicación de la pronunciación de la terminación -ed debe dar el docente al grupo?",
+  "opciones": {
+   "A": "la terminación suena /ɪd/ siempre que la base termina en consonante sorda, como «watch»",
+   "B": "la terminación suena /d/ en todos los verbos regulares cuya base termina en consonante",
+   "C": "la terminación suena /ɪd/ solo tras /t/ o /d/; tras otra consonante sorda, suena /t/"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "Las sordas como /tʃ/ o /f/ producen /t/, no /ɪd/; la sílaba extra solo aparece tras /t/ o /d/ (wanted, needed).",
+   "B": "Tras consonante sorda la terminación se ensordece: «watched» /wɒtʃt/ y «laughed» /lɑːft/ terminan en /t/.",
+   "C": "-ed suena /ɪd/ tras /t/ o /d/, /t/ tras sonido sordo y /d/ tras sonido sonoro: /wɒtʃt/, /lɑːft/."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla aplicada fuera de contexto",
+   "B": "Sobregeneralización",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** La terminación -ed tiene tres realizaciones: /ɪd/ cuando la base termina en /t/ o /d/ (wanted, needed); /t/ cuando termina en otro sonido sordo como /p/, /k/, /f/, /s/, /ʃ/, /tʃ/ (stopped, watched, laughed); y /d/ cuando termina en un sonido sonoro, incluidas las vocales (played, called). Lo que cuenta es el sonido final, no la letra. **Interpretación.** El hispanohablante tiende a pronunciar todas las letras y añade una sílaba que el inglés no tiene. **En este caso.** «Watched» se pronuncia /wɒtʃt/ y «laughed» /lɑːft/, con una sola sílaba. Los parlantes nuevos son relleno. **Las trampas.** Una opción asocia la sílaba extra con todas las sordas; la otra asigna /d/ a toda consonante.",
+  "recordatorio": "-ed: /ɪd/ tras t o d; /t/ tras sorda; /d/ tras sonora.",
+  "dificultad": 3,
+  "fuente": "Roach, P. (2009). English Phonetics and Phonology (4.ª ed.). Cambridge University Press; Celce-Murcia, M., Brinton, D. y Goodwin, J. (2010). Teaching Pronunciation (2.ª ed.). Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-039",
+  "id_situacion": "ENA-s039",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pronunciación: terminación -s/-es",
+  "familia": "ENA-pron-s",
+  "situacion": "La docente Marta Lucía Gómez, de una institución educativa oficial de Cartago (Valle del Cauca), prepara un juego de pronunciación para 30 estudiantes de grado 7.° con tarjetas de verbos en tercera persona. Quiere un grupo de tres verbos que sirva de ejemplo de la terminación /ɪz/ y lo pondrá en una cartelera del salón. Tiene 45 tarjetas impresas y las clasificará por colores.",
+  "pregunta": "¿En cuál grupo de verbos la terminación -s/-es se pronuncia /ɪz/ en las tres palabras?",
+  "opciones": {
+   "A": "watches, buses, fixes",
+   "B": "watches, makes, plays",
+   "C": "pushes, cakes, roses"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "Las tres bases terminan en sibilante (/tʃ/, /s/, /ks/), y tras sibilante la terminación se pronuncia /ɪz/.",
+   "B": "Solo «watches» lleva /ɪz/; «makes» termina en /s/ (tras /k/ sorda) y «plays» en /z/ (tras vocal).",
+   "C": "«Pushes» y «roses» llevan /ɪz/, pero «cakes» termina en /s/, porque /k/ es sorda y no sibilante."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Mezcla de realizaciones",
+   "C": "Mezcla de realizaciones"
+  },
+  "justificacion": "**La regla.** La terminación -s/-es tiene tres realizaciones: /ɪz/ tras sibilantes (/s/, /z/, /ʃ/, /ʒ/, /tʃ/, /dʒ/), como en watches, buses, fixes, roses; /s/ tras otros sonidos sordos (makes, cakes, cats); y /z/ tras sonidos sonoros y vocales (plays, dogs). **Interpretación.** La regla se aplica igual al plural, a la tercera persona y al genitivo sajón. **En este caso.** Solo el grupo «watches, buses, fixes» tiene /ɪz/ en las tres palabras: «fixes» termina en /ks/, cuyo último sonido es la sibilante /s/. El número de tarjetas es relleno. **Las trampas.** Los otros grupos mezclan palabras con /ɪz/ con otras que terminan en /s/ o /z/.",
+  "recordatorio": "Sibilante al final: /ɪz/.",
+  "dificultad": 1,
+  "fuente": "Roach, P. (2009). English Phonetics and Phonology (4.ª ed.). Cambridge University Press; Celce-Murcia, M., Brinton, D. y Goodwin, J. (2010). Teaching Pronunciation (2.ª ed.). Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-040",
+  "id_situacion": "ENA-s040",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pronunciación: acento de palabra en derivadas",
+  "familia": "ENA-acento",
+  "situacion": "En una institución educativa oficial de Popayán (Cauca), el docente Sebastián Muñoz trabaja un proyecto de fotografía con 25 estudiantes de grado 10.°. Al presentar, Juan Pablo dice «photographer» con el acento en la primera sílaba, igual que en «photograph», y luego «photographic» también con acento inicial. El docente quiere explicar el patrón que siguen estas palabras derivadas; las fotos se exhibirán en un claustro del centro histórico.",
+  "pregunta": "¿Cuál explicación del acento en esta familia de palabras debe dar el docente a Juan Pablo?",
+  "opciones": {
+   "A": "el acento se queda en la primera sílaba en toda la familia de palabras derivadas",
+   "B": "con -er el acento pasa a «-to-», y con -ic, a la sílaba anterior al sufijo",
+   "C": "el acento va siempre en la penúltima sílaba, como en la mayoría del español"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "Solo «PHOtograph» lleva el acento en la primera sílaba; los sufijos -er e -ic lo desplazan.",
+   "B": "Se dice «PHOtograph», «phoTOgrapher» y «photoGRAphic»: -ic atrae el acento a la sílaba inmediatamente anterior.",
+   "C": "La penúltima solo coincide en «photoGRAphic»; en «PHOtograph» y «phoTOgrapher» el acento cae en otra sílaba."
+  },
+  "tipo_por_opcion": {
+   "A": "Patrón de la base generalizado",
+   "B": "Correcta",
+   "C": "Interferencia del español"
+  },
+  "justificacion": "**La regla.** En inglés, algunos sufijos desplazan el acento de la base. Los sufijos -ic y -ion atraen el acento a la sílaba inmediatamente anterior (photoGRAphic, eduCAtion); en la familia de «photograph», -er e -y lo llevan a la segunda sílaba (phoTOgrapher, phoTOgraphy). **Interpretación.** El acento de palabra no se conserva automáticamente en las derivadas, y una sílaba acentuada en el lugar equivocado afecta la inteligibilidad más que un sonido aislado. **En este caso.** Juan Pablo debe decir «phoTOgrapher» y «photoGRAphic». El lugar de la exposición es relleno. **Las trampas.** Una opción generaliza el acento de la base; la otra aplica la tendencia llana del español, que solo coincide en una de las palabras.",
+  "recordatorio": "PHOtograph, phoTOgrapher, photoGRAphic: el sufijo mueve el acento.",
+  "dificultad": 3,
+  "fuente": "Roach, P. (2009). English Phonetics and Phonology (4.ª ed.). Cambridge University Press; Wells, J. C. (2008). Longman Pronunciation Dictionary (3.ª ed.). Pearson Longman",
+  "v": true
+ },
+ {
+  "id": "ENA-041",
+  "id_situacion": "ENA-s041",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pronunciación: pares mínimos /ɪ/ e /iː/",
+  "familia": "ENA-pares",
+  "situacion": "La docente Natalia Arango, de una institución educativa oficial de Magangué (Bolívar), escucha a 31 estudiantes de grado 8.° en una actividad oral sobre su barrio. Varios dicen «I want to live here forever» de modo que «live» suena como «leave», y un visitante extranjero entendió que querían irse. La docente quiere preparar una actividad de pares mínimos de 15 minutos dirigida a ese problema; la actividad se hará en el patio, bajo un palo de mango.",
+  "pregunta": "¿Qué par mínimo y qué justificación se ajustan al problema que detectó la docente?",
+  "opciones": {
+   "A": "usar «ship – chip», porque el problema está en la consonante con que empieza la palabra",
+   "B": "usar «live – life», porque el problema está en la consonante final de la palabra",
+   "C": "usar «live – leave», porque el español tiene una sola /i/ frente a /ɪ/ e /iː/"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "/ʃ/ y /tʃ/ también se confunden, pero el problema detectado es la vocal, no la consonante inicial.",
+   "B": "«Live – life» contrasta /ɪ/ con /aɪ/ y /v/ con /f/; no aísla el rasgo que causa la confusión.",
+   "C": "El par aísla la oposición /ɪ/ – /iː/, que el español no distingue y que cambia el significado entre «live» y «leave»."
+  },
+  "tipo_por_opcion": {
+   "A": "Sonido que no es el problema",
+   "B": "Par que no aísla el rasgo",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Un par mínimo es un par de palabras que se diferencian en un solo sonido y sirve para trabajar una oposición concreta. El inglés distingue /ɪ/ (live, ship, sit) e /iː/ (leave, sheep, seat), mientras que el español tiene una sola vocal /i/, por lo que el hispanohablante tiende a asimilar ambas. **Interpretación.** Para que la actividad sea útil, el par debe aislar el rasgo que produce el malentendido. **En este caso.** La confusión entre «live» y «leave» es vocálica: el par «live – leave» (y otros como «ship – sheep» o «fill – feel») trabaja justo esa oposición. El lugar de la actividad es relleno. **Las trampas.** Los distractores proponen pares reales, pero de oposiciones que no causan este problema o que mezclan varios rasgos.",
+  "recordatorio": "Para la vocal corta y la larga: live – leave, ship – sheep.",
+  "dificultad": 3,
+  "fuente": "Roach, P. (2009). English Phonetics and Phonology (4.ª ed.). Cambridge University Press; Swan, M. y Smith, B. (eds.) (2001). Learner English (2.ª ed.), capítulo sobre hablantes de español y catalán. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-042",
+  "id_situacion": "ENA-s042",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pronunciación: /s/ + consonante al inicio",
+  "familia": "ENA-pron-inicial",
+  "situacion": "En una institución educativa oficial de Facatativá (Cundinamarca), el docente Hugo Rodríguez graba a 28 estudiantes de grado 9.° presentándose en un video. Muchos dicen /esˈkuːl/ por «school», /esˈtjuːdənt/ por «student» y /esˈpeɪn/ por «Spain». El docente nota que el resto de la pronunciación es comprensible y quiere atender este rasgo en una sesión de 20 minutos; los videos se suben al aula virtual de la institución.",
+  "pregunta": "¿Qué rasgo de pronunciación debe trabajar el docente en esa sesión y cuál es su origen?",
+  "opciones": {
+   "A": "la /e/ que se añade ante /s/ + consonante, que en español no inicia sílaba",
+   "B": "la /s/ de esas palabras, porque en muchas variedades del español se aspira",
+   "C": "la vocal larga /uː/ de «school», porque el español no tiene vocales largas"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El español no admite /s/ + consonante al inicio de sílaba y añade una /e/ de apoyo; ese grupo consonántico es lo que hay que trabajar.",
+   "B": "La aspiración de /s/ al final de sílaba existe en algunas variedades, pero aquí la /s/ se pronuncia; lo añadido es la /e/ inicial.",
+   "C": "La longitud vocálica es otro tema; el error común a «school», «student» y «Spain» es la vocal añadida al inicio."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Rasgo real, caso equivocado",
+   "C": "Rasgo ajeno al error"
+  },
+  "justificacion": "**La regla.** El inglés permite grupos consonánticos iniciales con /s/ (/sk/, /st/, /sp/, /sm/), mientras que el español no admite /s/ + consonante al inicio de sílaba y resuelve el grupo con una vocal de apoyo (escuela, estudiante, España). Esta epéntesis es uno de los rasgos más reconocibles del inglés de los hispanohablantes. **Interpretación.** Al buscar el patrón común de las tres palabras, el rasgo aparece con claridad. **En este caso.** El docente puede trabajar la /s/ sostenida, el encadenamiento con la palabra anterior («my school», «this student») y frases con grupos /s/ + consonante. El aula virtual es relleno. **Las trampas.** Un distractor atribuye el error a la aspiración de la /s/, que se da en otra posición; el otro se centra en una vocal que no es la fuente del error común.",
+  "recordatorio": "School no empieza por e: /s/ + consonante sin vocal de apoyo.",
+  "dificultad": 2,
+  "fuente": "Roach, P. (2009). English Phonetics and Phonology (4.ª ed.). Cambridge University Press; Swan, M. y Smith, B. (eds.) (2001). Learner English (2.ª ed.), capítulo sobre hablantes de español y catalán. Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-043",
+  "id_situacion": "ENA-s043",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pronunciación: entonación de las colas de pregunta",
+  "familia": "ENA-entonacion",
+  "situacion": "La docente Sonia Bermúdez, de una institución educativa oficial de Turbo (Antioquia), modela diálogos con 33 estudiantes de grado 10.°. En un guion, Camilo ve a su amiga con el uniforme de la banda y, seguro de la respuesta, le dice: «You're playing at the parade tomorrow, aren't you?» Los estudiantes leen todas las colas de pregunta con entonación ascendente. El desfile es por el aniversario del municipio y la banda tiene 40 integrantes.",
+  "pregunta": "¿Qué entonación debe modelar la docente en la cola «aren't you?» del guion y por qué razón?",
+  "opciones": {
+   "A": "ascendente, porque toda pregunta en inglés sube al final, igual que en español",
+   "B": "descendente, porque Camilo busca confirmar algo que ya da por cierto",
+   "C": "plana, porque las colas de pregunta no esperan ninguna respuesta del oyente"
+  },
+  "respuesta_correcta": "B",
+  "explicaciones_por_opcion": {
+   "A": "No toda pregunta sube: las de wh- suelen bajar, y la cola baja cuando el hablante está seguro y solo pide confirmación.",
+   "B": "Con la cola descendente el hablante pide confirmación de algo que cree cierto; Camilo ve el uniforme y está seguro.",
+   "C": "Las colas de pregunta sí esperan respuesta (de confirmación o de información); su entonación marca cuál de las dos se espera."
+  },
+  "tipo_por_opcion": {
+   "A": "Regla general donde rige la excepción",
+   "B": "Correcta",
+   "C": "Regla inventada"
+  },
+  "justificacion": "**La regla.** La cola de pregunta («question tag») puede pronunciarse con entonación descendente, cuando el hablante está bastante seguro y busca confirmación o acuerdo, o ascendente, cuando de verdad duda y pide información. **Interpretación.** El guion da la clave: Camilo ve a su amiga con el uniforme de la banda y está seguro de la respuesta. **En este caso.** La cola «aren't you?» debe modelarse con entonación descendente, porque Camilo pide confirmación de lo que ya da por cierto. La cantidad de integrantes de la banda es relleno. **Las trampas.** Una opción aplica la idea de que toda pregunta sube al final; la otra afirma que las colas no esperan respuesta y les asigna una entonación plana sin sustento.",
+  "recordatorio": "Cola que baja: confirmo lo que sé; cola que sube: pregunto de verdad.",
+  "dificultad": 3,
+  "fuente": "Roach, P. (2009). English Phonetics and Phonology (4.ª ed.). Cambridge University Press; Celce-Murcia, M., Brinton, D. y Goodwin, J. (2010). Teaching Pronunciation (2.ª ed.). Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-044",
+  "id_situacion": "ENA-s044",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Pronunciación: formas débiles en el habla conectada",
+  "familia": "ENA-habla-conectada",
+  "situacion": "El docente Diego Carvajal, de una institución educativa oficial de Zipaquirá (Cundinamarca), aplica un ejercicio de escucha a 29 estudiantes de grado 11.° en el que hablantes nativos dicen si pueden o no asistir a una reunión. Muchos confunden «I can come on Friday» con «I can't come on Friday», porque esperan oír la /t/ final. El audio dura cuatro minutos y fue grabado en un estudio. El docente quiere darles una pista fiable para distinguir las dos formas.",
+  "pregunta": "¿Qué pista debe dar el docente para distinguir «can» y «can't» en el habla corrida?",
+  "opciones": {
+   "A": "fijarse en la /t/ final de «can't», que siempre se oye con claridad en la frase",
+   "B": "fijarse en «can», que en la afirmativa lleva acento fuerte y vocal plena",
+   "C": "fijarse en que «can» afirmativo suele ser débil, /kən/, y «can't» va acentuado"
+  },
+  "respuesta_correcta": "C",
+  "explicaciones_por_opcion": {
+   "A": "En el habla corrida la /t/ de «can't» a menudo no se libera o se pierde ante consonante, por eso no es una pista fiable.",
+   "B": "Es al revés: en la afirmativa, ante un verbo, «can» suele ir átono con forma débil; la forma plena se usa con énfasis o al final.",
+   "C": "En la afirmativa, «can» suele reducirse a /kən/ y el acento recae en el verbo; «can't» conserva la vocal plena y el acento."
+  },
+  "tipo_por_opcion": {
+   "A": "Rasgo poco fiable",
+   "B": "Patrón invertido",
+   "C": "Correcta"
+  },
+  "justificacion": "**La regla.** Muchas palabras funcionales tienen forma débil en el habla corrida. «Can» afirmativo antes de un verbo suele pronunciarse /kən/, sin acento, y el acento recae en el verbo principal («I can COME»). «Can't» conserva su vocal plena (/kɑːnt/ en británico, /kænt/ en americano) y suele llevar acento («I CAN'T come»); su /t/ final a menudo no se libera. **Interpretación.** La pista fiable no es la consonante final, sino el ritmo: la vocal y el acento de la sílaba. **En este caso.** El docente debe enseñar a escuchar si «can» es débil o fuerte. La duración del audio y el estudio de grabación son relleno. **Las trampas.** Una opción se apoya en la /t/, que a menudo no se oye; la otra invierte el patrón de acento.",
+  "recordatorio": "can débil /kən/; can't fuerte: escucha la vocal, no la t.",
+  "dificultad": 3,
+  "fuente": "Roach, P. (2009). English Phonetics and Phonology (4.ª ed.). Cambridge University Press; Celce-Murcia, M., Brinton, D. y Goodwin, J. (2010). Teaching Pronunciation (2.ª ed.). Cambridge University Press",
+  "v": true
+ },
+ {
+  "id": "ENA-045",
+  "id_situacion": "ENA-s045",
+  "componente": "Idioma extranjero: Inglés",
+  "tema": "Análisis de errores: interferencia del español",
+  "familia": "ENA-interferencia",
+  "situacion": "La docente Ingrid Valencia, de una institución educativa oficial de Ibagué (Tolima), revisa textos de 34 estudiantes de grado 9.° sobre el gobierno escolar. Andrés Felipe escribió: «Is a big responsibility to vote in the student elections when you have 14 years.» La docente identifica dos interferencias del español en la misma oración y quiere corregir ambas. Las elecciones de personero se harán en marzo, durante la jornada de la mañana.",
+  "pregunta": "¿Cuál versión corrige las dos interferencias del español en la oración de Andrés Felipe?",
+  "opciones": {
+   "A": "It is a big responsibility to vote in the student elections when you are 14",
+   "B": "Is a big responsibility to vote in the student elections when you are 14",
+   "C": "It is a big responsibility to vote in the student elections when you have 14 years"
+  },
+  "respuesta_correcta": "A",
+  "explicaciones_por_opcion": {
+   "A": "El inglés exige un sujeto expreso, aquí el sujeto vacío «it», y expresa la edad con «be»: «when you are 14».",
+   "B": "Corrige la edad, pero deja el verbo sin sujeto; en inglés «is» necesita el sujeto «it» al inicio.",
+   "C": "Añade el sujeto «it», pero conserva el calco «have 14 years»; la edad se expresa con «be» (are 14 o are 14 years old)."
+  },
+  "tipo_por_opcion": {
+   "A": "Correcta",
+   "B": "Corrección incompleta",
+   "C": "Corrección incompleta"
+  },
+  "justificacion": "**La regla.** El inglés no es una lengua de sujeto omitido: toda cláusula finita necesita sujeto expreso, y cuando no hay un participante se usa un sujeto vacío («It is important…», «It's raining»). Además, la edad se expresa con «be»: «I am 14», «I am 14 years old», no con «have». **Interpretación.** Ambos errores vienen del español, que omite el sujeto («Es una gran responsabilidad») y expresa la edad con «tener». **En este caso.** La versión correcta es «It is a big responsibility to vote… when you are 14». La fecha y la jornada de las elecciones son relleno. **Las trampas.** Cada distractor corrige solo una interferencia, por lo que ambos parecen parcialmente válidos.",
+  "recordatorio": "Siempre un sujeto (it si no hay otro); la edad va con be.",
+  "dificultad": 3,
+  "fuente": "Swan, M. (2016). Practical English Usage (4.ª ed.). Oxford University Press; Swan, M. y Smith, B. (eds.) (2001). Learner English (2.ª ed.), capítulo sobre hablantes de español y catalán. Cambridge University Press",
+  "v": true
+ }
+]

@@ -26,6 +26,7 @@ COMP = {
     'Razonamiento cuantitativo': 'RC',
     'Matemáticas': 'MA',
     'Ciencias Naturales y Educación Ambiental': 'CN',
+    'Idioma extranjero: Inglés': 'EN',
 }
 
 if '--sync' in sys.argv:
@@ -61,7 +62,22 @@ def compact(q, src):
         if q.get(a): r[b] = q[a]
     if q.get('v') is False: r['v'] = False
     if q.get('referente'): r['rf'] = list(q['referente'])
+    if r['k'] == 'PED' and AREA_RE.search(' '.join([q.get('situacion', ''), q['pregunta']] + list(q['opciones'].values()))):
+        r['xm'] = ['en']      # pedagógica ambientada en ciencias o matemáticas: no se muestra en el perfil de inglés
+    if r['k'] == 'EN' and not r.get('rf'):
+        txt = ' '.join([q.get('situacion', ''), q['pregunta'], q.get('justificacion', ''), q.get('fuente', '')] + list(q['opciones'].values()))
+        rf = [x['id'] for x in REFS_ALL if x['id'] in EN_REFS and any(re.search(p, txt, 0 if re.search('[A-Z]{2,}', p) else re.I) for p in x['re'])]
+        if rf: r['rf'] = rf
     return r
+
+AREA_RE = re.compile(r'ciencias naturales|matemátic|laboratorio|fracci|ecuaci|geometr|biolog|químic|físic|fotosíntesis|célula|ecosistema|experiment|álgebra|estadístic|probabilid', re.I)
+REFS_ALL = json.load(open(os.path.join(CONTENT, 'referentes.json'), encoding='utf-8'))
+_ren = os.path.join(CONTENT, 'referente_en.json')
+if os.path.exists(_ren):
+    _r = json.load(open(_ren, encoding='utf-8')); _r['modes'] = ['en']; REFS_ALL.append(_r)
+for _r in REFS_ALL:
+    if _r['id'] == 'ebc': _r['modes'] = ['cn', 'ma']   # Guía 7 y lineamientos de ciencias y matemáticas; en inglés rige la Guía 22
+EN_REFS = {'ing', 'siee', 'dua', 'piar', 'pei'}
 
 # ---- generales revisadas ----
 G = json.load(open(os.path.join(CONTENT, 'generales_rev.json'), encoding='utf-8'))
@@ -96,7 +112,7 @@ META = {'version': '', 'fecha': __import__('datetime').date.today().isoformat(),
         'conteo': {k: {'g': cnt[(k, 'g')], 'n': cnt[(k, 'n')], 'd': [cntd[(k, d)] for d in (1, 2, 3)]} for k in COMP.values()}}
 DATA = {'meta': META, 'qs': QS, 'sit': SIT,
         'sobre': open(os.path.join(CONTENT, 'sobre.md'), encoding='utf-8').read(),
-        'refs': json.load(open(os.path.join(CONTENT, 'referentes.json'), encoding='utf-8'))}
+        'refs': REFS_ALL}
 _rid = {r['id'] for r in DATA['refs']}
 for q in QS:
     assert all(x in _rid for x in q.get('rf', [])), ('referente desconocido', q['id'])
@@ -122,7 +138,7 @@ os.makedirs(os.path.join(REPO, 'descargas'), exist_ok=True)
 open(os.path.join(REPO, 'descargas', 'osyc-concurso-docente-un-solo-archivo.html'), 'w', encoding='utf-8').write(html)
 open(os.path.join(REPO, 'sw.js'), 'w').write(open(os.path.join(src, 'sw.js')).read().replace('__VERSION__', ver))
 manifest = {'name': 'OSYC · Concurso docente 2026', 'short_name': 'OSYC docente',
-            'description': 'Estudio sin internet para el concurso docente 2026: Ciencias Naturales y Educación Ambiental, y Matemáticas.',
+            'description': 'Estudio sin internet para el concurso docente 2026: Ciencias Naturales y Educación Ambiental, Matemáticas e Inglés.',
             'start_url': './index.html#inicio', 'scope': './', 'display': 'standalone', 'orientation': 'portrait',
             'background_color': '#EEF3F8', 'theme_color': '#0B4F3C', 'lang': 'es-CO',
             'icons': [{'src': 'icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'},

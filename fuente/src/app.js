@@ -1,5 +1,5 @@
 /* OSYC · Concurso docente 2026 — motor de la app (vanilla JS, sin dependencias, sin internet).
-   Dos modos con avance separado: Ciencias Naturales y Educación Ambiental, y Matemáticas.
+   Tres modos con avance separado: Ciencias Naturales y Educación Ambiental, Matemáticas e Idioma extranjero: Inglés.
    El banco especializado de simulacros lo carga cada persona desde su archivo y se guarda solo en su equipo. */
 (function(){
 'use strict';
@@ -77,12 +77,13 @@ const Store = (() => {
 })();
 
 /* ---------- componentes y modos ---------- */
-const COMPN = { PED:'Conocimientos pedagógicos', PSI:'Prueba psicotécnica', LC:'Lectura crítica', RC:'Razonamiento cuantitativo', MA:'Matemáticas', CN:'Ciencias Naturales y Educación Ambiental' };
+const COMPN = { PED:'Conocimientos pedagógicos', PSI:'Prueba psicotécnica', LC:'Lectura crítica', RC:'Razonamiento cuantitativo', MA:'Matemáticas', CN:'Ciencias Naturales y Educación Ambiental', EN:'Idioma extranjero: Inglés' };
 const COMPC = Object.fromEntries(Object.entries(COMPN).map(([k, v]) => [v, k]));
-const COMPS = { PED:'Pedagógicos', PSI:'Psicotécnica', LC:'Lectura crítica', RC:'Razonamiento', MA:'Matemáticas', CN:'Ciencias' };
+const COMPS = { PED:'Pedagógicos', PSI:'Psicotécnica', LC:'Lectura crítica', RC:'Razonamiento', MA:'Matemáticas', CN:'Ciencias', EN:'Inglés' };
 const MODES = {
   cn: { t:'Ciencias Naturales y Educación Ambiental', short:'Ciencias', disc:'CN' },
-  ma: { t:'Matemáticas', short:'Matemáticas', disc:'MA' }
+  ma: { t:'Matemáticas', short:'Matemáticas', disc:'MA' },
+  en: { t:'Idioma extranjero: Inglés', short:'Inglés', disc:'EN' }
 };
 const COMUNES = ['PED','PSI','LC','RC'];
 const EXAM = { PED:48, LC:12, RC:12, DISC:42, PSI:26 };
@@ -93,7 +94,7 @@ const compsOf = m => ['PED','PSI','LC','RC',MODES[m].disc];
 const DEF_SETTINGS = { theme:'auto', fs:16, mode:'', lvl:'0', simN:20, simMin:40, simFb:false, simMix:{ p:'d3', w:[0,0,100] } };
 const MKEYS = ['qs','sims','days'];
 const blank = () => ({ qs:{}, sims:[], days:{} });
-const S = { settings:{...DEF_SETTINGS}, m:{ cn:blank(), ma:blank() } };
+const S = { settings:{...DEF_SETTINGS}, m:{ cn:blank(), ma:blank(), en:blank() } };
 const MODE = () => MODES[S.settings.mode] ? S.settings.mode : 'cn';
 const M = () => S.m[MODE()];
 const dirty = new Set(); let saveT = null;
@@ -103,21 +104,24 @@ window.addEventListener('pagehide', () => { flush(); if(SES && !SES.done) sesSto
 document.addEventListener('visibilitychange', () => { if(document.hidden){ flush(); if(route === 'quiz' && SES && !SES.done) sesStore(); } });
 
 /* ---------- catálogo ---------- */
-const toQ = r => ({ id:r.id, k:r.k, t:r.t, c:DATA.sit[r.s]||'', s:r.s, p:r.p, o:r.o.map(([L,t,fb,ty]) => ({ L, t, fb, ty, ok: L === r.a })), a:r.a, d:r.d, f:r.f, j:r.j, r:r.r, g:r.g, src:r.src, fu:r.fu, v:r.v, cd:r.cd, rf:r.rf });
+const toQ = r => ({ id:r.id, k:r.k, t:r.t, c:DATA.sit[r.s]||'', s:r.s, p:r.p, o:r.o.map(([L,t,fb,ty]) => ({ L, t, fb, ty, ok: L === r.a })), a:r.a, d:r.d, f:r.f, j:r.j, r:r.r, g:r.g, src:r.src, fu:r.fu, v:r.v, cd:r.cd, rf:r.rf, xm:r.xm });
 const GEN = DATA.qs.map(toQ);
 /* ---------- referentes del MEN: lecturas y enlaces desde las explicaciones ---------- */
 const REFS = DATA.refs || [], REFM = {};
 REFS.forEach(r => { REFM[r.id] = r; r._re = (r.re || []).map(p => { try{ return new RegExp(p, /[A-Z]{2,}/.test(p) ? '' : 'i'); }catch(e){ return null; } }).filter(Boolean); });
 const REFC = new WeakMap();
+const refOn = r => !r.modes || r.modes.includes(MODE());
+const refsOn = () => REFS.filter(refOn);
 function refsOf(q){
   if(!q) return []; if(REFC.has(q)) return REFC.get(q);
   const txt = [q.c, q.p, q.j, q.g, q.r, q.fu, q.comp, q.com, q.t].concat((q.o || []).map(o => (o.t || '') + ' ' + (o.fb || ''))).filter(Boolean).join('\n');
   const out = (q.rf || []).filter(id => REFM[id]);
-  const lim = q.src === 'e' || q.k === 'PED' ? null : (q.k === 'MA' || q.k === 'CN') ? ['ebc', 'dba'] : [];
+  const lim = q.src === 'e' || q.k === 'PED' ? null : (q.k === 'MA' || q.k === 'CN') ? ['ebc', 'dba'] : q.k === 'EN' ? REFS.map(r => r.id).filter(id => id !== 'ebc' && id !== 'dba') : [];
   REFS.forEach(r => { if(!out.includes(r.id) && (!lim || lim.includes(r.id)) && r._re.some(x => x.test(txt))) out.push(r.id); });
   REFC.set(q, out); return out;
 }
-function refChips(q){ const ids = refsOf(q); if(!ids.length) return '';
+const refList = () => MODE() === 'en' ? 'Guías 31, 34, 49 y 59, Guía 22 y DBA de inglés, PEI, SIEE, DUA y PIAR' : 'Guías 31, 34, 49 y 59, Estándares, DBA, PEI, SIEE, DUA y PIAR';
+function refChips(q){ const ids = refsOf(q).filter(id => refOn(REFM[id])); if(!ids.length) return '';
   return `<div class="refrow"><span class="tiny muted"><b>Repasar el referente:</b></span>${ids.map(id => `<button class="chip ver" data-act="refOpen" data-v="${esc(id)}">${esc(REFM[id].sh || REFM[id].t)}</button>`).join('')}</div>`; }
 function refBody(r){
   const html = md(r.md).replace(/\((verificar[^)]*)\)/g, '<span class="chip pend">$1</span>');
@@ -157,11 +161,12 @@ const espSims = m => ESP ? ESP.sims.filter(s => s.esp === MODES[m].t) : [];
 function rebuildCatalog(){
   const m = MODE(), cs = compsOf(m);
   QALL = Object.fromEntries(GEN.map(q => [q.id, q]));
-  QS = GEN.filter(q => cs.includes(q.k));
+  QS = GEN.filter(q => inMode(q, m, cs));
   if(ESP){ const ids = new Set(espSims(m).map(s => s.id)); ESP.qs.forEach(q => { QALL[q.id] = q; if(ids.has(q.sim) && cs.includes(q.k)) QS.push(q); }); }
   QMAP = Object.fromEntries(QS.map(q => [q.id, q]));
   document.documentElement.dataset.mode = m;
 }
+const inMode = (q, m, cs) => cs.includes(q.k) && !(q.xm && q.xm.includes(m));
 const lvOK = (q, lv) => lv === '0' || q.d === +lv;
 const dlev = q => q.d || 0;
 const lvChip = q => q.src === 'e' ? `<span class="chip ver">Simulacro ${esc(q.ed)}</span>` : `<span class="chip">${q.d===3?'●●● tercer nivel':q.d===2?'●●○ segundo nivel':'●○○ primer nivel'}</span>`;
@@ -205,7 +210,7 @@ function applyTheme(){
   const t = S.settings.theme; const dark = t === 'oscuro' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
   document.documentElement.style.setProperty('--fs', (S.settings.fs||16)+'px');
-  const mc = $('meta[name=theme-color]'); if(mc) mc.content = dark ? '#0C1230' : (MODE() === 'ma' ? '#1D4E9E' : '#0B4F3C');
+  const mc = $('meta[name=theme-color]'); if(mc) mc.content = dark ? '#0C1230' : (MODE() === 'ma' ? '#1D4E9E' : MODE() === 'en' ? '#8A2D52' : '#0B4F3C');
 }
 try{ matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyTheme); }catch(e){}
 
@@ -235,7 +240,7 @@ function modeCard(){
   const m = S.settings.mode;
   return `<div class="card"><h3>${m ? 'Área que está estudiando' : '¿Qué área va a estudiar?'}</h3>${m ? '' : '<p class="small">Cada área guarda su propio avance, sus simulacros y su repaso. Puede cambiar cuando quiera.</p>'}<div class="modes">${Object.entries(MODES).map(([k, x]) => `<button class="${m === k ? 'on' : ''}" data-act="setMode" data-v="${k}">${esc(x.t)}<small>${QS_count(k)} preguntas${espSims(k).length ? ' · '+espSims(k).length+' simulacros personales' : ''}</small></button>`).join('')}</div></div>`;
 }
-function QS_count(m){ const cs = compsOf(m); let n = GEN.filter(q => cs.includes(q.k)).length; if(ESP){ const ids = new Set(espSims(m).map(s => s.id)); n += ESP.qs.filter(q => ids.has(q.sim)).length; } return n; }
+function QS_count(m){ const cs = compsOf(m); let n = GEN.filter(q => inMode(q, m, cs)).length; if(ESP){ const ids = new Set(espSims(m).map(s => s.id)); n += ESP.qs.filter(q => ids.has(q.sim)).length; } return n; }
 
 VIEWS.inicio = () => {
   const mo = MODE(), all = Object.values(M().qs), n = all.reduce((a,s)=>a+s.n,0), ok = all.reduce((a,s)=>a+s.ok,0);
@@ -251,7 +256,7 @@ VIEWS.inicio = () => {
    <button class="btn full" style="margin-top:10px" data-act="startExam">Simulacro tipo examen · 140 en 5 h</button>
    ${last ? `<p class="small" style="margin:10px 0 0">Último simulacro: <b>${pct(last.ok,last.n)}%</b> el ${esc(fmtFecha(last.date))}. <a href="#rev-${M().sims.length-1}">Repasarlo</a></p>` : ''}</div>` + espC +
   (S.settings.mode ? modeCard() : '') +
-  `<div class="card tight read" data-go="refs"><b>Referentes para repasar</b><div class="small muted">Guías 31, 34, 49 y 59, Estándares, DBA, PEI, SIEE, DUA y PIAR: qué son, lo más importante y casos de práctica.</div></div>` +
+  `<div class="card tight read" data-go="refs"><b>Referentes para repasar</b><div class="small muted">${esc(refList())}: qué son, lo más importante y casos de práctica.</div></div>` +
   `<div class="card tight small"><a href="#sobre">Sobre el concurso</a>: qué se sabe de la prueba y qué debe verificar en cnsc.gov.co.</div>`;
 };
 
@@ -484,7 +489,7 @@ VIEWS.avance = () => {
   const conf = { seguro:[0,0], dudoso:[0,0], adivine:[0,0] }; all.forEach(([, s]) => { if(s.last && conf[s.last.conf]){ conf[s.last.conf][1]++; if(s.last.ok) conf[s.last.conf][0]++; } });
   const days = []; for(let i=13;i>=0;i--){ const d = addDays(today(), -i); days.push([d, M().days[d] ? M().days[d].q : 0]); } const mx = Math.max(1, ...days.map(x => x[1]));
   const bar = (a, b) => `<div class="bar ${b && a/b>=.8?'g':b && a/b>=.6?'y':'r'}" style="margin:4px 0 8px"><i style="width:${pct(a,b)}%"></i></div>`;
-  return `<div class="card sky"><h3>${esc(MODES[m].t)}</h3><div class="grid3"><div class="stat"><b>${n}</b><span>respuestas</span></div><div class="stat"><b>${pct(ok,n)}%</b><span>acierto</span></div><div class="stat"><b>${M().sims.length}</b><span>simulacros</span></div></div><p class="tiny" style="margin:8px 0 0">Este avance es solo de esta área. El de la otra área se ve al cambiar de modo.</p></div>
+  return `<div class="card sky"><h3>${esc(MODES[m].t)}</h3><div class="grid3"><div class="stat"><b>${n}</b><span>respuestas</span></div><div class="stat"><b>${pct(ok,n)}%</b><span>acierto</span></div><div class="stat"><b>${M().sims.length}</b><span>simulacros</span></div></div><p class="tiny" style="margin:8px 0 0">Este avance es solo de esta área. El de las otras áreas se ve al cambiar de modo.</p></div>
     <div class="card"><h3>Por componente</h3>${compsOf(m).map(k => { const x = bk[k] || [0,0]; return `<div class="between small"><span>${esc(COMPN[k])}</span><b>${x[1] ? pct(x[0],x[1])+'% · '+x[1] : 'sin respuestas'}</b></div>${bar(x[0], x[1])}`; }).join('')}</div>
     <div class="card"><h3>Por nivel de dificultad</h3>${[1,2,3].map(d => { const x = bd[d] || [0,0]; return `<div class="between small"><span>Nivel ${d}</span><b>${x[1] ? pct(x[0],x[1])+'% · '+x[1] : '—'}</b></div>${bar(x[0], x[1])}`; }).join('')}${bd[0] ? `<div class="between small"><span>Banco personal (sin nivel)</span><b>${pct(bd[0][0],bd[0][1])}% · ${bd[0][1]}</b></div>${bar(bd[0][0], bd[0][1])}` : ''}</div>
     <div class="card"><h3>Seguridad al responder</h3><p class="tiny muted">Según su última respuesta a cada pregunta.</p>${[['seguro','Dijo «seguro»'],['dudoso','Dijo «dudoso»'],['adivine','Dijo «adiviné»']].map(([k, t]) => `<div class="between small"><span>${t}</span><b>${conf[k][1] ? pct(conf[k][0], conf[k][1])+'% de '+conf[k][1] : '—'}</b></div>`).join('')}${conf.seguro[1] >= 10 && conf.seguro[0]/conf.seguro[1] < .7 ? '<p class="small" style="color:var(--warn)">Falla más de lo que cree: cuando dice «seguro», acierta menos del 70 %. Lea las justificaciones antes de pasar a la siguiente.</p>' : ''}</div>
@@ -494,29 +499,29 @@ VIEWS.avance = () => {
 
 /* ---------- más ---------- */
 VIEWS.mas = () => {
-  const items = [['refs','Referentes para repasar','Guías 31, 34, 49 y 59, Estándares, DBA, PEI, SIEE, DUA y PIAR, con casos de práctica'],['sobre','Sobre el concurso','Qué se sabe de la prueba y qué verificar en cnsc.gov.co'],['banco','Banco de preguntas','Cuántas hay por componente, nivel y origen'],['datos','Cargar mi banco de simulacros (JSON personal)','Su archivo, guardado solo en este teléfono'],['datos','Copias de seguridad','Exportar e importar el avance de esta área'],['ajustes','Ajustes','Tema oscuro, tamaño de letra, borrar avance']];
+  const items = [['refs','Referentes para repasar',refList()+', con casos de práctica'],['sobre','Sobre el concurso','Qué se sabe de la prueba y qué verificar en cnsc.gov.co'],['banco','Banco de preguntas','Cuántas hay por componente, nivel y origen'],['datos','Cargar mi banco de simulacros (JSON personal)','Su archivo, guardado solo en este teléfono'],['datos','Copias de seguridad','Exportar e importar el avance de esta área'],['ajustes','Ajustes','Tema oscuro, tamaño de letra, borrar avance']];
   return modeCard() + items.map(([r, t, d]) => `<div class="card tight read" data-go="${r}"><b>${esc(t)}</b><div class="small muted">${esc(d)}</div></div>`).join('') + `<p class="tiny muted">Versión ${esc(APPV)} · ${esc(DATA.meta.fecha)}. Funciona sin internet una vez abierta.</p>`;
 };
 VIEWS.sobre = () => `<div class="card lesson">${md(DATA.sobre)}</div>`;
 VIEWS.refs = () => `<p class="small">Lecturas cortas de los referentes que citan las explicaciones: qué es cada uno, lo más importante y qué tener en cuenta en el examen. Lo que no se pudo confirmar en la fuente oficial aparece marcado <span class="chip pend">verificar</span>.</p>` +
-  REFS.map(r => { const c = refCases(r.id).length, m = refCites(r.id).length;
+  refsOn().map(r => { const c = refCases(r.id).length, m = refCites(r.id).length;
     return `<div class="card tight read" data-go="ref-${esc(r.id)}"><b>${esc(r.t)}</b><div class="small muted">${esc(r.sub)}</div><div class="tiny muted" style="margin-top:4px">${c} ${c === 1 ? 'caso' : 'casos'} de práctica · ${m} ${m === 1 ? 'pregunta del banco lo cita' : 'preguntas del banco lo citan'} en este modo${(r.pend || []).length ? ' · ' + r.pend.length + ' por verificar' : ''}</div></div>`; }).join('') +
-  (REFS.length ? `<button class="btn full" data-act="startRefAll">Practicar 10 casos de todos los referentes</button>` : '');
-VIEWS.ref = arg => { const r = REFM[arg]; if(!r) return '<p>Ese referente no está en esta versión.</p><button class="btn" data-go="refs">Ver los referentes</button>';
+  (refsOn().length ? `<button class="btn full" data-act="startRefAll">Practicar 10 casos de todos los referentes</button>` : '');
+VIEWS.ref = arg => { const r = REFM[arg]; if(!r || !refOn(r)) return '<p>Ese referente no está en esta versión.</p><button class="btn" data-go="refs">Ver los referentes</button>';
   return `<div class="card"><h2 style="margin:0 0 4px">${esc(r.t)}</h2>${refBody(r)}${refBtns(r)}</div><button class="btn ghost full" data-go="refs">← Todos los referentes</button>`; };
 VIEWS.datos = () => {
   const m = MODE();
   const espInfo = ESP ? `<p class="small"><b>Cargado:</b> ${ESP.n} preguntas, ${ESP.nimg} con figura. Simulacros: ${ESP.sims.map(s => esc(s.id)).join(', ')}. En esta área: ${espSims(m).map(s => esc(s.id)).join(', ') || 'ninguno'}.</p><button class="btn sm red" data-act="espDel">Quitar mi banco de este teléfono</button>` : '<p class="small">Todavía no ha cargado su archivo.</p>';
   return `<div class="card"><h3>Cargar mi banco de simulacros (JSON personal)</h3><p class="small">Elija su archivo de banco de preguntas (por ejemplo, <i>Banco_preguntas_Doces.json</i>). La app toma la parte «Banco de preguntas especializadas» tal como viene, con sus imágenes, y la guarda solo en este teléfono. No se sube a ningún lado.</p>
       <input type="file" id="espFile" data-chg="espFile">${ESPMSG ? `<p class="small ${ESPMSG.ok?'':'warn'}" id="espMsg"><b>${ESPMSG.ok?'Listo:':'No se pudo cargar:'}</b> ${esc(ESPMSG.msg)}</p>` : ''}${espInfo}</div>
-    <div class="card"><h3>Copia de seguridad de ${esc(MODES[m].short)}</h3><p class="small">Guarda las respuestas, el repaso y los simulacros de esta área. La otra área tiene su propia copia.</p>
+    <div class="card"><h3>Copia de seguridad de ${esc(MODES[m].short)}</h3><p class="small">Guarda las respuestas, el repaso y los simulacros de esta área. Cada una de las otras áreas tiene su propia copia.</p>
       <div class="grid2"><button class="btn" data-act="expDown">Descargar copia</button><button class="btn" data-act="expCopy">Copiar al portapapeles</button></div>
       <label class="f" for="impFile">Restaurar desde un archivo</label><input type="file" id="impFile" data-chg="impFile">
       <label class="f" for="impTxt">O pegue el texto de la copia</label><textarea id="impTxt"></textarea><button class="btn full" style="margin-top:8px" data-act="impPaste">Restaurar</button></div>`;
 };
 VIEWS.ajustes = () => `<div class="card"><h3>Tema</h3><div class="seg">${[['auto','Automático'],['claro','Claro'],['oscuro','Oscuro']].map(([v,t]) => `<button class="${S.settings.theme===v?'on':''}" data-act="theme" data-v="${v}">${t}</button>`).join('')}</div>
     <h3 style="margin-top:14px">Tamaño de letra</h3><div class="seg">${[[15,'Pequeña'],[16,'Normal'],[18,'Grande'],[20,'Muy grande']].map(([v,t]) => `<button class="${(S.settings.fs||16)===v?'on':''}" data-act="fs" data-v="${v}">${t}</button>`).join('')}</div></div>
-  <div class="card"><h3>Borrar el avance de ${esc(MODES[MODE()].short)}</h3><p class="small">Borra respuestas, repaso y simulacros de esta área en este teléfono. La otra área y su banco personal no se tocan.</p><button class="btn red" data-act="reset">Borrar avance de esta área</button></div>`;
+  <div class="card"><h3>Borrar el avance de ${esc(MODES[MODE()].short)}</h3><p class="small">Borra respuestas, repaso y simulacros de esta área en este teléfono. Las otras áreas y el banco personal no se tocan.</p><button class="btn red" data-act="reset">Borrar avance de esta área</button></div>`;
 
 /* ---------- banco personal ---------- */
 let ESPMSG = null;
@@ -611,7 +616,7 @@ async function setMode(m){
 const ACT = {
   back: () => history.length > 1 ? history.back() : go('inicio'),
   setMode: d => setMode(d.v).then(() => toast('Ahora estudia '+MODES[d.v].short+'.')),
-  modeSwap: () => setMode(S.settings.mode ? (MODE() === 'cn' ? 'ma' : 'cn') : 'cn').then(() => toast('Ahora estudia '+MODES[MODE()].short+'.')),
+  modeSwap: () => setMode(S.settings.mode ? ({ cn:'ma', ma:'en', en:'cn' })[MODE()] : 'cn').then(() => toast('Ahora estudia '+MODES[MODE()].short+'.')),
   theme: d => { S.settings.theme = d.v; save('settings'); applyTheme(); render(); },
   fs: d => { S.settings.fs = +d.v; save('settings'); applyTheme(); render(); },
   lvl: d => { S.settings.lvl = d.v; save('settings'); render(); },

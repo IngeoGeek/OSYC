@@ -1,7 +1,7 @@
 {
  "name": "OSYC · Concurso docente 2026",
  "short_name": "OSYC docente",
- "description": "Estudio sin internet para el concurso docente 2026: Ciencias Naturales y Educación Ambiental, y Matemáticas.",
+ "description": "Estudio sin internet para el concurso docente 2026: Ciencias Naturales y Educación Ambiental, Matemáticas e Inglés.",
  "start_url": "./index.html#inicio",
  "scope": "./",
  "display": "standalone",
